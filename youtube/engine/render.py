@@ -11,7 +11,8 @@ import importlib.util, math, os, subprocess, sys, random
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-W, H, FPS = 1920, 1080, 30
+W, H = 1920, 1080
+FPS = int(os.environ.get("FPS", 30))
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT_DIR = os.path.join(HERE, "fonts")
 
@@ -299,6 +300,41 @@ def overlay(fr, ov, t):
         tree_overlay(fr, ov, t, fade_out)
     elif typ == "clipping":
         clipping_overlay(fr, ov, t, fade_out)
+    elif typ == "subtitle":
+        subtitle_overlay(fr, ov, t, fade_out)
+
+SUB_STYLE = {  # speaker -> (text colour, bubble colour)
+    "TTS": ((200, 228, 255), (20, 40, 70, 200)),
+    "IRA": ((255, 190, 190), (70, 10, 16, 190)),
+    "WHISPER": ((255, 190, 190), (70, 10, 16, 190)),
+}
+_sub_cache = {}
+def subtitle_overlay(fr, ov, t, fade_out):
+    k = ease_out(win(t, ov.get("at", 0), 0.25))
+    key = (ov["text"], ov.get("who", ""))
+    if key not in _sub_cache:
+        f = font("noto-sans-devanagari-700", 44)
+        col, bub = SUB_STYLE.get(ov.get("who", ""), (WHITE, (0, 0, 0, 165)))
+        words = ov["text"].split(); lines = []; cur = ""
+        for w_ in words:
+            if f.getlength(cur + " " + w_) > 1500 and cur: lines.append(cur); cur = w_
+            else: cur = (cur + " " + w_).strip()
+        lines.append(cur)
+        tag = ov.get("tag", "")
+        lh = 64; bw = int(max(f.getlength(l) for l in lines)) + 80
+        if tag: bw = max(bw, int(font(HEAD, 34).getlength(tag)) + 80)
+        bh = len(lines) * lh + 40 + (44 if tag else 0)
+        im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([0, 0, bw, bh], radius=18, fill=bub)
+        y = 18
+        if tag:
+            d.text((40, 10), tag, font=font(HEAD, 34), fill=(RED if ov.get("who") in ("IRA", "WHISPER") else SAND)); y += 44
+        for l in lines:
+            lw = f.getlength(l); d.text(((bw - lw) / 2, y), l, font=f, fill=col); y += lh
+        _sub_cache[key] = im
+    im = _sub_cache[key]
+    paste_center(fr, im, W / 2, H - 60 - im.height / 2, alpha=k * fade_out)
 
 def stamp_layer(txt, size):
     f = font(HEAD, size)
@@ -397,7 +433,7 @@ def load_timeline(path):
             if p.get("img"): p["img"] = os.path.join(base, p["img"])
     return mod.SCENES
 
-def render(scenes, out, audio=None, preview=None, only=None):
+def render(scenes, out, audio=None, preview=None, rng=None):
     starts, acc = [], 0.0
     for sc in scenes: starts.append(acc); acc += sc["dur"]
     total = acc
@@ -411,10 +447,11 @@ def render(scenes, out, audio=None, preview=None, only=None):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
     if audio: cmd += ["-i", audio, "-c:a", "aac", "-b:a", "192k", "-shortest"]
-    cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out]
+    cmd += ["-c:v", "libx264", "-preset", os.environ.get("PRESET", "medium"), "-crf", os.environ.get("CRF", "19"), "-pix_fmt", "yuv420p", "-movflags", "+faststart", out]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     nframes = int(round(total * FPS))
-    for fi in range(nframes):
+    f0, f1 = (0, nframes) if not rng else (int(rng[0] * FPS), min(nframes, int(rng[1] * FPS)))
+    for fi in range(f0, f1):
         tt = fi / FPS
         i = max(j for j, s in enumerate(starts) if s <= tt + 1e-9)
         sc = scenes[i]; t = tt - starts[i]
@@ -438,7 +475,8 @@ def render(scenes, out, audio=None, preview=None, only=None):
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    audio = preview = None
+    audio = preview = rng = None
+    if "--range" in args: i = args.index("--range"); rng = (float(args[i + 1]), float(args[i + 2])); del args[i:i + 3]
     if "--audio" in args: i = args.index("--audio"); audio = args[i + 1]; del args[i:i + 2]
     if "--preview" in args: i = args.index("--preview"); preview = float(args[i + 1]); del args[i:i + 2]
-    render(load_timeline(args[0]), args[1], audio, preview)
+    render(load_timeline(args[0]), args[1], audio, preview, rng)
