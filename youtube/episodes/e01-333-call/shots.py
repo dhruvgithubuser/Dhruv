@@ -13,12 +13,17 @@ WPS = 2.0          # spoken words per second (120 wpm, dramatic Hindi read)
 LINE_GAP = 0.45    # pause after each spoken line
 REAL_TIMINGS = {}  # filled from the voice-over SRT later
 
-STYLE = ("Cinematic semi-realistic 2D horror illustration, professionally painted animated film still, "
-         "clean confident linework on characters, painterly detailed backgrounds, Indian characters with "
-         "realistic Indian facial features, dramatic chiaroscuro lighting, moonlight and fog, subtle film grain, "
-         "colour palette of dark blue, charcoal, muted purple, cold grey and desaturated green, supernatural "
-         "elements glow red, orange or pale yellow, human light sources are warm amber, expressive faces, "
-         "readable silhouettes, 16:9 widescreen, no text, no logo, no watermark")
+STYLE = ("2D animated horror cartoon still, bold clean black outlines, flat cel-shaded colours with one or two "
+         "shadow tones, expressive stylised Indian characters with large readable eyes and clear silhouettes, "
+         "placed in a moody painterly background with volumetric fog, moonlight shafts and soft film grain, "
+         "colour palette of dark blue, teal, charcoal and muted purple, warm amber for human light sources, "
+         "supernatural elements glow red, orange or pale yellow, cinematic composition, 16:9 widescreen, "
+         "no text, no logo, no watermark")
+
+# drawn in code by engine/procs.py until (unless) a real image file exists
+PROC = {"E01-01": ("clock", {}), "E01-02": ("phone", {"ring": True}), "E01-17": ("console", {"mode": "one"}),
+        "E01-58": ("console", {"mode": "all"}), "E01-06": ("skyline", {}), "E01-57": ("skyline", {"windows": True}),
+        "E01-23": ("corridor", {})}
 
 DNA = {
  "KABIR": "Kabir: Indian man, 34, long oval face, sharp jaw, three-day stubble, thin scar through left eyebrow, deep-set dark brown eyes, swept-back black hair with one grey streak at right temple, charcoal t-shirt, open dark olive field jacket with rolled sleeves, steel kada on right wrist, studio headphones around neck",
@@ -109,7 +114,7 @@ IMAGES = {
 C = {"push": dict(zoom=(1.0, 1.12)), "pull": dict(zoom=(1.12, 1.0)), "still": dict(zoom=(1.0, 1.04)),
      "panL": dict(zoom=(1.08, 1.1), pan=((0.6, 0), (-0.6, 0))), "panR": dict(zoom=(1.08, 1.1), pan=((-0.6, 0), (0.6, 0))),
      "up": dict(zoom=(1.08, 1.12), pan=((0, 0.6), (0, -0.6))), "down": dict(zoom=(1.08, 1.12), pan=((0, -0.6), (0, 0.6)))}
-CLOCK = lambda txt, at=0.3: dict(type="datecard", text=txt, at=at, accent=True, size=190, y=540, type_dur=0.2)
+CLOCK = lambda txt, at=0.3: dict(type="datecard", text=txt, at=at, accent=True, size=140, y=150, type_dur=0.2)
 LINE3 = dict(type="label", text="LINE 3 · PIHU · LIVE", at=0.3, y=90, size=48, color=(230, 60, 60))
 
 SHOTS = {
@@ -241,6 +246,8 @@ def build_scenes():
             sc = dict(dur=seg, xfade=0.35 if scenes else 0)
             if img is None:
                 sc["type"] = "black"
+            elif img in PROC and not os.path.exists(os.path.join(HERE, "images", img + ".png")):
+                sc.update(type="proc", proc=PROC[img][0], kw=PROC[img][1], **C[cam])
             else:
                 sc.update(type="image", img=f"images/{img}.png", label=f"{img} · {sid}",
                           desc=IMAGES[img][2][:68], **C[cam])
@@ -298,6 +305,7 @@ def write_docs():
           "3. Save each image as `images/<ID>.png` (e.g. `images/E01-07.png`), 16:9 at 1536×1024 or larger.",
           "4. Studio frames: make `E01-07` first and attach it to every later studio shot so the room stays the same.", "",
           "**STYLE (start of every prompt):**", "```", STYLE, "```", ""]
+    pm += ["**Drawn in code already (optional to replace with your own art):** " + ", ".join(PROC), ""]
     for iid, (tpl, chars, desc) in IMAGES.items():
         dna = " ".join(f"[{DNA[c]}]" for c in chars)
         att = f" · attach sheets: {', '.join(chars)}" if chars else ""

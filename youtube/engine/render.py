@@ -8,6 +8,7 @@ and type params, plus optional 'overlays'. Missing illustrations render as label
 placeholders, so the cut can be timed before the art exists.
 """
 import importlib.util, math, os, subprocess, sys, random
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -246,6 +247,9 @@ def scene_frame(sc, t, T):
             if k > 0:
                 g = fr.convert("L").convert("RGBA")
                 fr = Image.blend(fr, g, k * 0.85)
+    elif typ == "proc":
+        import procs
+        fr = kenburns(procs.frame(sc["proc"], t, T, **sc.get("kw", {})), t / T, sc.get("zoom", (1.0, 1.08)), sc.get("pan", ((0, 0), (0, 0))))
     elif typ == "map":
         fr = map_frame(sc, t, T)
     elif typ == "black":

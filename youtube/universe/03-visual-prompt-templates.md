@@ -13,15 +13,19 @@ image. Midjourney v7 with `--cref` / `--sref` is the alternative. Use one tool f
 
 ---
 
-## STYLE (master)
+## STYLE (master, updated 28 Nov 2026 to match the user's reference images)
+The user's references: flat 2D cartoon characters with bold outlines (a man on a sofa with a ghost, a
+cel-shaded couple with a red-eyed ghost), set in atmospheric corridors with fog and moonlight. So the rule is:
+**cartoon characters, cinematic backgrounds.** Flat-shaded characters are also easier to keep consistent and to rig for blinks and mouth movement.
 ```
-Cinematic semi-realistic 2D horror illustration, professionally painted animated film still,
-clean confident linework on characters, painterly detailed backgrounds, Indian characters with
-realistic Indian facial features, dramatic chiaroscuro lighting, moonlight and fog, subtle film
-grain, colour palette of dark blue, charcoal, muted purple, cold grey and desaturated green,
-supernatural elements glow red, orange or pale yellow, human light sources are warm amber,
-expressive faces, readable silhouettes, 16:9 widescreen, no text, no logo, no watermark
+2D animated horror cartoon still, bold clean black outlines, flat cel-shaded colours with one or two
+shadow tones, expressive stylised Indian characters with large readable eyes and clear silhouettes,
+placed in a moody painterly background with volumetric fog, moonlight shafts and soft film grain,
+colour palette of dark blue, teal, charcoal and muted purple, warm amber for human light sources,
+supernatural elements glow red, orange or pale yellow, cinematic composition, 16:9 widescreen,
+no text, no logo, no watermark
 ```
+Use the reference images **only as style guides**. Never put them, or frames from other channels, into our videos.
 **Never:** `cartoon, chibi, anime, 3D render, plastic skin, oversaturated, gore, blood splatter, text`
 
 ---

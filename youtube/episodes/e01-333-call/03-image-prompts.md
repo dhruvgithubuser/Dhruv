@@ -8,8 +8,10 @@
 
 **STYLE (start of every prompt):**
 ```
-Cinematic semi-realistic 2D horror illustration, professionally painted animated film still, clean confident linework on characters, painterly detailed backgrounds, Indian characters with realistic Indian facial features, dramatic chiaroscuro lighting, moonlight and fog, subtle film grain, colour palette of dark blue, charcoal, muted purple, cold grey and desaturated green, supernatural elements glow red, orange or pale yellow, human light sources are warm amber, expressive faces, readable silhouettes, 16:9 widescreen, no text, no logo, no watermark
+2D animated horror cartoon still, bold clean black outlines, flat cel-shaded colours with one or two shadow tones, expressive stylised Indian characters with large readable eyes and clear silhouettes, placed in a moody painterly background with volumetric fog, moonlight shafts and soft film grain, colour palette of dark blue, teal, charcoal and muted purple, warm amber for human light sources, supernatural elements glow red, orange or pale yellow, cinematic composition, 16:9 widescreen, no text, no logo, no watermark
 ```
+
+**Drawn in code already (optional to replace with your own art):** E01-01, E01-02, E01-17, E01-58, E01-06, E01-57, E01-23
 
 ### E01-01 · T7 · used in S01, S52, S72
 ```
