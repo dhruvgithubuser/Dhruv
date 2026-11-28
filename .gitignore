@@ -22,3 +22,8 @@ data/DoctrineORMModule/cache/
 # Legacy ZF1
 demos/
 extras/documentation
+
+# YouTube pipeline
+youtube/engine/node_modules/
+youtube/**/renders/*.png
+__pycache__/
