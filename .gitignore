@@ -25,5 +25,5 @@ extras/documentation
 
 # YouTube pipeline
 youtube/engine/node_modules/
-youtube/**/renders/*.png
+youtube/**/renders/
 __pycache__/
