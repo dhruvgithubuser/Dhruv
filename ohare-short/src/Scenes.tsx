@@ -172,9 +172,9 @@ const HookTitle: React.FC<{ out: number }> = ({ out }) => {
   if (f >= out) return null;
   const o = 1 - lin(f, out - 8, out);
   return (
-    <div style={{ position: 'absolute', left: 40, right: 40, top: 170, opacity: o, textAlign: 'center' }}>
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 78, lineHeight: 1.04, color: '#fff', textShadow: '0 6px 0 #000, 0 10px 30px rgba(0,0,0,0.9)', whiteSpace: 'nowrap' }}>ONE PILOT. 30 SECONDS OF AMMO.</div>
-      <div style={{ display: 'inline-block', marginTop: 14, background: 'rgba(20,40,80,0.9)', border: `5px solid ${C.gold}`, padding: '4px 26px', fontFamily: HEAD, fontWeight: 700, fontSize: 88, color: '#fff', whiteSpace: 'nowrap' }}>A CARRIER TO SAVE</div>
+    <div style={{ position: 'absolute', left: 30, right: 30, top: 780, opacity: o, textAlign: 'center' }}>
+      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 64, lineHeight: 1.04, color: '#fff', textShadow: '0 6px 0 #000, 0 10px 30px rgba(0,0,0,0.9)', whiteSpace: 'nowrap' }}>ONE PILOT. 30 SECONDS OF AMMO.</div>
+      <div style={{ display: 'inline-block', marginTop: 14, background: 'rgba(20,40,80,0.9)', border: `5px solid ${C.gold}`, padding: '4px 26px', fontFamily: HEAD, fontWeight: 700, fontSize: 84, color: '#fff', whiteSpace: 'nowrap' }}>A CARRIER TO SAVE</div>
       <div style={{ marginTop: 16, fontFamily: TYPE, fontWeight: 700, fontSize: 32, letterSpacing: 4, color: C.gold, textShadow: '0 3px 10px #000' }}>PACIFIC · 20 FEBRUARY 1942</div>
     </div>
   );
