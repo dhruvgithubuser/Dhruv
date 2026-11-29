@@ -13,17 +13,17 @@ from diffusers import AutoencoderKL, LCMScheduler, StableDiffusionPipeline
 from huggingface_hub import hf_hub_download
 
 STYLE = ", cinematic film still, 1942 World War II Pacific war drama, 35mm film grain, dramatic lighting, photorealistic"
-NEG = ("text, letters, numbers, watermark, logo, woman, female, painting, oil painting, illustration, drawing, cartoon, anime, 3d render, cgi, "
+NEG = ("jet, missile, rocket, modern helmet, visor, flag patch, skirt, dress, woman, girl, text, letters, numbers, watermark, logo, woman, female, painting, oil painting, illustration, drawing, cartoon, anime, 3d render, cgi, "
        "modern jet, helicopter, modern clothing, smartphone, two moons, floating objects, deformed, disfigured, extra limbs, extra fingers, cropped body, cut off feet, blurry, lowres, gore, duplicate, two heads")
 PILOT = "a young American navy fighter pilot in 1942, square jaw, short dark hair, khaki flight suit, brown leather flight jacket, yellow life vest, leather flying helmet with goggles pushed up"
 SHOTS = {
-    "o01_hero": ("full body shot, head to toe, " + PILOT + ", standing on an aircraft carrier flight deck beside a stubby blue-grey F4F Wildcat fighter plane, looking up at the sky, wind, dramatic sunset sky, determined", 9401),
-    "o02_deck": ("the wooden flight deck of a 1942 aircraft carrier at sea, a row of stubby blue-grey F4F Wildcat fighter planes with propellers, deck crew in colored jerseys running, a pilot climbing into a cockpit, full figures, ocean horizon", 9402),
-    "o03_bombers": ("a formation of nine twin-engine Japanese navy bombers with red circle insignia flying in a V formation above white clouds over the Pacific ocean, late afternoon sun", 9403),
-    "o04_cockpit": (PILOT + ", seen from the side in the cockpit of a fighter plane, goggles down, gripping the control stick, upper body and hands visible, tracer fire streaking past the canopy, sky and clouds outside", 9404),
+    "o01_hero": ("full body shot, head to toe, " + PILOT + ", standing on a carrier flight deck in front of a 1942 Grumman F4F Wildcat propeller fighter plane with a big three-blade propeller and round radial engine cowling, navy blue-grey paint, white star insignia, looking up at the sky, dramatic sunset, determined", 9501),
+    "o02_deck": ("a 1942 aircraft carrier wooden flight deck seen from the island, several WW2 propeller fighter planes with folded wings parked in rows, sailors in blue denim shirts and white caps walking between them, full figures, ocean horizon, morning light", 9502),
+    "o03_bombers": ("a formation of nine large twin-engine propeller bombers flying in a V formation above white clouds, WW2 Japanese navy bombers, olive green paint with red circle roundels on the wings, seen from slightly above, afternoon sun", 9503),
+    "o04_cockpit": ("a 1942 navy fighter pilot inside a cramped WW2 propeller fighter cockpit, brown leather flying helmet, round flying goggles, leather jacket, yellow life vest, gripping the control stick, side view, upper body and hands, the canopy frame around him, tracer fire and clouds outside", 9504),
     "o05_dogfight": ("a single blue-grey American F4F Wildcat fighter diving through a formation of twin-engine Japanese bombers, machine gun tracer fire, one bomber trailing fire and black smoke, clouds, Pacific ocean below, action", 9405),
     "o06_sailors": ("full body sailors in 1942 US Navy dungarees and white caps standing on the deck of an aircraft carrier, pointing up at the sky, black smoke trails and falling burning plane in the distance, ocean, tense", 9406),
-    "o07_dress": ("full body, head to toe, " + PILOT.replace("khaki flight suit, brown leather flight jacket, yellow life vest, leather flying helmet with goggles pushed up", "navy dress blue uniform with gold buttons and white officer cap") + ", standing at attention in a formal office with an American flag, proud, warm light", 9407),
+    "o07_dress": ("full body, head to toe, a young American man, 1942 navy lieutenant in navy dress blue uniform jacket and trousers with gold buttons and white officer cap, square jaw, standing at attention beside an American flag in a wood-paneled office, proud, warm light", 9507),
     "o08_chicago": ("a rainy Chicago street at night in 1939, a lone man in a fedora hat and long overcoat walking toward a dark 1939 coupe car parked under a street lamp, full body, wet cobblestones reflecting light, film noir, ominous", 9408),
     "o09_night": ("a single navy fighter plane silhouetted against a huge full moon over a dark Pacific ocean at night, clouds, lonely, haunting", 9409),
 }
