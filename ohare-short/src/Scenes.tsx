@@ -225,7 +225,7 @@ const S01: React.FC = () => {
       <Flash at={wh} />
       <Dim />
       <HookTitle out={wh} />
-      <Verdict at={wh + 4} text="WHY DIDN'T THEY DIE?" y={1080} rot={-6} />
+      <Verdict at={wh + 4} text="WHY?" y={1080} rot={-6} />
     </AbsoluteFill>
   );
 };
