@@ -25,6 +25,7 @@ SHOTS = {
     "o06_sailors": ("full body sailors in 1942 US Navy dungarees and white caps standing on the deck of an aircraft carrier, pointing up at the sky, black smoke trails and falling burning plane in the distance, ocean, tense", 9406),
     "o07_dress": ("full body, head to toe, a young American man, 1942 navy lieutenant in navy dress blue uniform jacket and trousers with gold buttons and white officer cap, square jaw, standing at attention beside an American flag in a wood-paneled office, proud, warm light", 9507),
     "o08_chicago": ("a rainy Chicago street at night in 1939, a lone man in a fedora hat and long overcoat walking toward a dark 1939 coupe car parked under a street lamp, full body, wet cobblestones reflecting light, film noir, ominous", 9408),
+    "o10_cover": ("full body shot, head to toe, " + PILOT + ", standing on a carrier deck in front of a WW2 propeller fighter plane with a big propeller, looking straight at the camera, determined, epic orange sunset sky behind him with a V formation of twin-engine bombers and one bomber trailing fire and black smoke, orange tracer lines, movie poster composition", 9610),
     "o09_night": ("a single navy fighter plane silhouetted against a huge full moon over a dark Pacific ocean at night, clouds, lonely, haunting", 9409),
 }
 
