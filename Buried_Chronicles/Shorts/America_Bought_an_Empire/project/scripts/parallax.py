@@ -21,7 +21,6 @@ W, H, FPS = 1080, 1920, 30
 MOTION = {
     "e02_fleet": ("right", 1.0, 8, 0, 0),
     "e03_paris": ("push", 1.1, 9, 0, 0),
-    "e04_quill": ("push", 1.3, 8, 0, 0),
     "e05_rebels": ("push", 1.1, 8, 0, -0.1),
     "e06_chair": ("push", 1.3, 8, 0, 0),
     "e07_manila": ("push", 1.1, 8, 0, -0.1),

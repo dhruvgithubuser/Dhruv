@@ -18,11 +18,8 @@ Generated locally with Realistic Vision 5.1 + LCM (576x1024, 9:16), then turned 
 - **Camera:** slow push in
 - **Framing:** 9:16, subject in the central safe area
 
-## e04_quill (Scene 3)
-- **Prompt:** close-up of an old gentleman's hand with a white cuff holding a feather quill pen over a blank parchment document with a red wax seal, candlelight on a wooden desk, shallow depth of field, cinematic film still, 1898 historical period drama, 35mm lens, muted sepia bronze charcoal and dark olive palette, dramatic sunlight and deep shadows, subtle film grain, photorealistic
-- **Lens/angle:** macro close-up, 85mm, shallow depth of field
-- **Camera:** push in
-- **Framing:** 9:16, subject in the central safe area
+## e04_quill (Scene 3): REPLACED
+Two generations produced gibberish writing (and once three hands). Per the brief (no AI gibberish text on documents), the shot was replaced by a code-drawn treaty motion graphic with the real title and date only.
 
 ## e05_rebels (Scene 4)
 - **Prompt:** full body, a line of Filipino revolutionary soldiers in 1898 wearing striped blue and white cotton uniforms and wide straw hats, holding rifles, standing at the edge of a tropical forest beside bamboo huts, proud and determined, golden sunlight, cinematic film still, 1898 historical period drama, 35mm lens, muted sepia bronze charcoal and dark olive palette, dramatic sunlight and deep shadows, subtle film grain, photorealistic

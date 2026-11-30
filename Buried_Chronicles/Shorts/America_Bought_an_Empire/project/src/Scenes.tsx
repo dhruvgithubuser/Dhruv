@@ -13,7 +13,7 @@ import { C, H, HEAD, SANS, SCENES, SERIF, TYPE, W, ease, hash01, lin, pf, wf } f
 
 // length (s) of each parallax clip, as rendered by scripts/parallax.py
 const CLIP_S: Record<string, number> = {
-  e02_fleet: 8, e03_paris: 9, e04_quill: 8, e05_rebels: 8, e06_chair: 8, e07_manila: 8, e08_battle: 8, e09_dawn: 9,
+  e02_fleet: 8, e03_paris: 9, e05_rebels: 8, e06_chair: 8, e07_manila: 8, e08_battle: 8, e09_dawn: 9,
 };
 const GRADE = 'saturate(0.55) sepia(0.28) contrast(1.1) brightness(0.95)';
 
@@ -363,6 +363,21 @@ const S02: React.FC = () => {
   );
 };
 
+/** The treaty as a motion graphic (real title and date only; ruled lines, no invented text); the seal stamps at `seal`. */
+const TreatyDoc: React.FC<{ at: number; seal: number }> = ({ at, seal }) => {
+  const f = useCurrentFrame();
+  if (f < at) return null;
+  const k = ease(f, at, at + 14); const sk = ease(f, seal, seal + 6);
+  return (
+    <div style={{ position: 'absolute', left: 120, top: 1000, width: 840, height: 600, background: 'linear-gradient(160deg, #efe3c4, #d6c396)', transform: `translateY(${(1 - k) * 500}px) rotate(${-5 + 2 * k}deg) scale(${1 + 0.04 * lin(f, at, at + 240)})`, opacity: k, boxShadow: '0 40px 80px rgba(0,0,0,0.85)', padding: '48px 56px' }}>
+      <div style={{ fontFamily: SERIF, fontWeight: 900, fontSize: 58, color: '#2a2117', textAlign: 'center', borderBottom: '3px double #2a2117', paddingBottom: 12 }}>TREATY OF PARIS</div>
+      <div style={{ fontFamily: TYPE, fontWeight: 700, fontSize: 30, color: '#4a3a28', textAlign: 'center', marginTop: 14, letterSpacing: 4 }}>10 DECEMBER 1898</div>
+      {Array.from({ length: 7 }, (_, i) => <div key={i} style={{ height: 10, background: 'rgba(60,45,30,0.22)', marginTop: i ? 22 : 36, width: `${lin(f, at + 6 + i * 3, at + 14 + i * 3) * (88 - (i % 3) * 9)}%` }} />)}
+      {f >= seal && <div style={{ position: 'absolute', right: 70, bottom: 50, width: 140, height: 140, borderRadius: '50%', background: 'radial-gradient(circle at 40% 35%, #d2382a, #7a120c)', boxShadow: '0 6px 14px rgba(0,0,0,0.5)', transform: `scale(${1.8 - 0.8 * sk})`, opacity: Math.min(1, sk * 2) }} />}
+    </div>
+  );
+};
+
 // S03 the deal: Paris, the treaty, the cessions, $20 million to Spain.
 const S03: React.FC = () => {
   const f = useCurrentFrame();
@@ -372,12 +387,13 @@ const S03: React.FC = () => {
       <Shot name="e03_paris" from={0} to={ga + 6} />
       {f >= ga - 4 && f < pa && <AbsoluteFill style={{ background: NAVY, opacity: lin(f, ga - 4, ga + 4) }}><Img src={staticFile('assets/backgrounds/paper.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover', opacity: 0.1 }} /></AbsoluteFill>}
       {f >= ga - 4 && f < pa + 6 && <WorldStrip at={[wf(3, 'philippines'), wf(3, 'puerto'), wf(3, 'guam')]} y={760} />}
-      <Shot name="e04_quill" from={pa} to={end(3)} />
+      {f >= pa - 2 && <AbsoluteFill style={{ opacity: lin(f, pa - 2, pa + 6) }}><Shot name="e03_paris" from={pa - 2} to={end(3)} fadeIn={0} /><AbsoluteFill style={{ background: 'rgba(8,6,4,0.55)' }} /></AbsoluteFill>}
+      <TreatyDoc at={pa - 2} seal={pa + 14} />
       <Dim />
       <Slate at={4} place="PARIS" date="10 DECEMBER 1898" out={ga} />
       <Banner at={tr} out={ga} text="TREATY OF PARIS" y={1080} color={C.gold} />
       <Banner at={wf(3, 'philippines')} out={pa} text="THE PHILIPPINES" y={560} color={C.gold} />
-      <Money at={pa + 4} y={720} label="PAID BY AMERICA TO SPAIN" />
+      <Money at={pa + 4} y={560} label="PAID BY AMERICA TO SPAIN" />
     </AbsoluteFill>
   );
 };
