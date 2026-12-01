@@ -1,6 +1,6 @@
 # Pearl Harbor: 5 Warnings America Ignored — YouTube SEO package
 
-**Video:** `output/pearl-harbor-5-warnings-america-ignored-1941.mp4` (16:9, 1920×1080, 30 fps, about 10:00, −14 LUFS)
+**Video:** `output/pearl-harbor-5-warnings-america-ignored-1941_send.mp4` (16:9, 1920×1080, 30 fps, 10:01, −14 LUFS / −1.5 dBTP, BT.709); full-quality master: `output/pearl-harbor-5-warnings-america-ignored-1941.mp4`
 **Thumbnail:** `output/thumbnail-1280x720.jpg` (THEY KNEW? · SPOTTED 46 MIN EARLY)
 **Captions:** `output/pearl-harbor-5-warnings-america-ignored-1941.srt` (upload as English subtitles)
 **Publish:** Saturday 5 Dec 2026, 9:30 PM IST (11:00 AM ET / 8:00 AM PT / 4:00 PM UK). This is two days before the 85th anniversary on 7 Dec, so it is indexed in time for anniversary searches.
