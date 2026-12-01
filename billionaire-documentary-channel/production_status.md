@@ -5,7 +5,7 @@ _Last updated: 2026-12-01_
 ## Current state
 | Item | Status |
 |---|---|
-| Current phase | **Film 1 (Phil Knight): rendering the full 10.5-minute film** |
+| Current phase | **Film 1 (Phil Knight): finished, awaiting producer review** |
 | Current topic | **T01, Phil Knight (Nike)**: approved by the producer ("proceed with the first video") |
 | Approval status | ⏳ Waiting for the producer's review of the finished film (final QA gate) |
 
@@ -39,10 +39,10 @@ Copy this block for each approved project.
 | Image generation | Not needed for v1 | — |
 | Image-to-video prompts / generation | Parchment maps rendered as animated clips | — |
 | Voiceover | ✅ Free Kokoro `am_michael` (10:30) | Voice not yet locked |
-| Editing | ⏳ Full render in progress | — |
+| Editing | ✅ `final/final_video.mp4`: 10:31, 1080p30, −14 LUFS | Pending review |
 | Thumbnail and title | ✅ Concepts in `publishing/upload_package.md` | Pending |
 | Publishing package | ✅ Description, chapters, tags, pinned comment | Pending |
-| Quality assurance | ⏳ After render | — |
+| Quality assurance | ✅ Automated checks passed (duration, loudness, frame review); human review items in `publishing/upload_package.md` | Pending |
 | Publish | Never automatic: needs explicit producer approval | — |
 
 ## Approval gates (the pipeline stops at each one)
