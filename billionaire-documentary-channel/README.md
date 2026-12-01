@@ -3,6 +3,8 @@
 Cinematic, long-form (10–15 min) documentaries about real entrepreneurs and the business empires they built.
 
 - **Start here:** `production_status.md`
+- **Format rules (master):** `channel/consistency_bible.md`
+- **Schedule:** `channel/content_calendar.xlsx`. Long-form every Saturday 20:00 IST; Shorts Mon/Wed/Fri 18:30 IST
 - **Channel rules:** `channel/` (identity, storytelling, visual style, character consistency, topic database, tooling)
 - **New documentary:** copy `projects/_TEMPLATE/` to `projects/<person_name>_documentary/`
 

@@ -1,5 +1,7 @@
 # Visual Style Bible
 
+> Where this file and `consistency_bible.md` disagree, **`consistency_bible.md` wins**. It fixes the chapter names, timings, schedule, thumbnail layout, map and ledger devices for every video.
+
 ## Core look
 Photorealistic cinematic historical business documentary.
 - Natural skin texture, realistic proportions

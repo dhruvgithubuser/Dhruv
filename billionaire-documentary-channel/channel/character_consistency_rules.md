@@ -1,5 +1,7 @@
 # Character Consistency Rules
 
+> Where this file and `consistency_bible.md` disagree, **`consistency_bible.md` wins**. It fixes the chapter names, timings, schedule, thumbnail layout, map and ledger devices for every video.
+
 Character consistency is mandatory across every scene of every documentary.
 
 ## 1. Before any visual is generated

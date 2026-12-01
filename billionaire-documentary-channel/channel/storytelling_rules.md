@@ -1,5 +1,7 @@
 # Storytelling Rules
 
+> Where this file and `consistency_bible.md` disagree, **`consistency_bible.md` wins**. It fixes the chapter names, timings, schedule, thumbnail layout, map and ledger devices for every video.
+
 ## Six-act structure (applies to every documentary)
 
 | Act | Approx. time (12.5 min film) | Purpose |
