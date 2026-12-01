@@ -157,10 +157,10 @@ fin.statement(T('As the founder tells it') - .1, 'THE BANK CALLS THE FBI', sub="
 fin.photo(T('The founder is') - .1, 'media/runners_1958.jpg', frm=(.64, .3, 1.9), to=(.64, .28, 2.2))
 fin.photo(T('He has bet everything') - .1, 'media/waffle_racer.jpg', frm=(.5, .4, 1.6), to=(.5, .4, 1.9))
 fin.statement(T('His company is still') - .1, 'BLUE RIBBON SPORTS', color=CYAN, size=190)
-fin.statement(T('Nike', after=T('new name')) - .1, 'NIKE', color=GOLD, size=300)
+fin.statement(film.end('new name') + .5, 'NIKE', color=GOLD, size=300)
 
 # ================================================================= I · THE BEGINNING
-(fin.photo(CH('THE BEGINNING') + 2.4, 'media/burnside_1937.jpg', frm=(.5, .5, 1.0), to=(.52, .5, 1.12)) if HAVE('burnside_1937.jpg') else fin.statement(CH('THE BEGINNING') + 2.4, 'PORTLAND, OREGON', sub='February 24, 1938', color=GOLD, size=190))
+(fin.photo(CH('THE BEGINNING') + 1.6, 'media/burnside_1937.jpg', frm=(.5, .5, 1.0), to=(.52, .5, 1.12)) if HAVE('burnside_1937.jpg') else fin.statement(CH('THE BEGINNING') + 2.4, 'PORTLAND, OREGON', sub='February 24, 1938', color=GOLD, size=190))
 fin.statement(T('His father, Bill') - .1, 'LAWYER, THEN PUBLISHER', sub="Knight's father, Bill", color=GOLD, size=150)
 fin.photo(T('The boy found') - .1, 'media/hayward_2011.jpg', frm=(.5, .55, 1.0), to=(.5, .55, 1.12))
 fin.photo(T('At the University of Oregon') - .1, 'media/runners_1958.jpg', frm=(.5, .45, 1.0), to=(.6, .42, 1.25))
@@ -177,7 +177,7 @@ fin.statement(T('He thought of the blue') - .1, 'BLUE RIBBON SPORTS', sub='By hi
 fin.photo(T('He left Japan') - .1, 'media/onitsuka_shop.jpg', frm=(.5, .45, 1.0), to=(.5, .4, 1.15))
 
 # ================================================================= II · THE STRUGGLE
-fin.photo(CH('THE STRUGGLE') + 2.4, 'media/knight_bowerman_1958.jpg', frm=(.6, .5, 1.25), to=(.55, .5, 1.4))
+fin.photo(CH('THE STRUGGLE') + 1.6, 'media/knight_bowerman_1958.jpg', frm=(.6, .5, 1.25), to=(.55, .5, 1.4))
 fin.number(T('Each man put in') - .1, 500, label='Each man put in', sub='Knight and Bowerman, 1964', dur=1.2, color=GOLD)
 fin.statement(T('There was no store') - .1, 'NO STORE', sub='Knight sold the shoes from the trunk of his car', color=GOLD, size=230)
 fin.number(T('In the first year') - .1, 1300, prefix='', label='Pairs sold in the first year', sub='about', dur=1.2, color=GREEN)
@@ -195,7 +195,7 @@ fin.statement(T('He found a lifeline') - .1, 'NISSHO IWAI', sub='A Japanese trad
 fin.photo(T('He was growing fast') - .1, 'media/kobe_harbor.jpg', frm=(.6, .5, 1.3), to=(.62, .5, 1.45))
 
 # ================================================================= III · THE TURNING POINT
-fin.photo(CH('THE TURNING POINT') + 2.4, 'media/onitsuka_shop.jpg', frm=(.5, .3, 1.4), to=(.5, .3, 1.6))
+fin.photo(CH('THE TURNING POINT') + 1.6, 'media/onitsuka_shop.jpg', frm=(.5, .3, 1.4), to=(.5, .3, 1.6))
 fin.footage(T('Onitsuka made every') - .2, 'media/map2_kobe.mp4')
 fin.number(T('It pushed for') - .1, 51, prefix='', suffix='%', label='The stake Onitsuka pushed for', sub="of Knight's company, 1971", dur=1.0, color=RED)
 fin.scene(T('Knight had a choice') - .1, crossroads)
@@ -215,7 +215,7 @@ fin.statement(T('The two companies went') - .1, 'BLUE RIBBON v. ONITSUKA', sub='
 fin.photo(T('and kept the name') - .2, 'media/onitsuka_shop.jpg', frm=(.5, .75, 1.5), to=(.5, .75, 1.7))
 
 # ================================================================= IV · THE EMPIRE
-fin.photo(CH('THE EMPIRE') + 2.4, 'media/burnside_1937.jpg', frm=(.4, .5, 1.3), to=(.45, .5, 1.45))
+fin.photo(CH('THE EMPIRE') + 1.6, 'media/burnside_1937.jpg', frm=(.4, .5, 1.3), to=(.45, .5, 1.45))
 fin.statement(T('the cash crisis from') - .3, 'ACCOUNT FROZEN', sub='As Knight describes it in Shoe Dog, the bank also contacted the FBI', color=RED, size=190)
 fin.statement(T('stepped in and paid') - .1, 'NISSHO IWAI PAYS THE BANK', color=GOLD, size=140)
 fin.photo(T('Blue Ribbon survived') - .1, 'media/hayward_2011.jpg', frm=(.4, .55, 1.2), to=(.45, .55, 1.35))
@@ -232,7 +232,7 @@ fin.photo(T('Nike was no longer') - .1, 'media/nike_campus.jpg', frm=(.5, .45, 1
 fin.number(T('In its 2025') - .1, 46_300_000_000, label='Nike revenue, fiscal 2025', sub='Source: Nike Form 10-K (year to May 31, 2025)', dur=1.8, color=GOLD)
 
 # ================================================================= V · THE PRICE
-fin.photo(CH('THE PRICE') + 2.4, 'media/nike_hq_2010.jpg', frm=(.3, .5, 1.3), to=(.35, .5, 1.45))
+fin.photo(CH('THE PRICE') + 1.6, 'media/nike_hq_2010.jpg', frm=(.3, .5, 1.3), to=(.35, .5, 1.45))
 fin.statement(T('Nike did not own') - .1, 'NIKE DID NOT OWN THE FACTORIES', sub='Contractors in Asia made its shoes', color=BLUE, size=110)
 fin.statement(T('In the 1990s') - .1, 'LOW PAY  ·  LONG HOURS  ·  ABUSE', sub='What activists, journalists and students accused those factories of', color=RED, size=110)
 fin.photo(T('On May') - .1, 'media/knight_1996.png', card=.36, label='Phil Knight at a White House event on working conditions, 1996')
@@ -243,7 +243,7 @@ fin.photo(T('The cost was personal') - .1, 'media/matt_knight_arena.jpg', frm=(.
 fin.statement(T('Later that year') - .1, 'STEPS DOWN AS CEO', sub='November 2004  ·  chairman until 2016', color=BLUE, size=170)
 
 # ================================================================= VI · THE LEGACY
-fin.photo(CH('THE LEGACY') + 2.4, 'media/knight_2010.jpg', frm=(.4, .3, 1.0), to=(.38, .28, 1.12))
+fin.photo(CH('THE LEGACY') + 1.6, 'media/knight_2010.jpg', frm=(.4, .3, 1.0), to=(.38, .28, 1.12))
 fin.statement(T('He called it') - .1, 'SHOE DOG', sub='Memoir, 2016', color=GOLD, size=240)
 fin.bars(T('He has also given') - .1, [('Stanford, 2016', 400, GOLD), ('OHSU challenge, met 2015', 500, GOLD), ('OHSU pledge, 2025', 2000, GOLD), ('Univ. of Oregon, 2026', 1000, GOLD)],
          'Selected Knight gifts, millions of dollars', fmt=lambda v: f'${v:,.0f}M', stagger=1.6)

@@ -38,8 +38,27 @@ Phil Knight, Shoe Dog (Simon & Schuster, 2016) · Nike FY2025 Form 10-K (sec.gov
 NOTES
 Net worth figures are estimates (Forbes real-time and Bloomberg, late November 2026) and include the Knight family. Accounts marked "as Knight tells it" come from his memoir. All photos are real, free-licence or public-domain images, credited below. Maps are illustrative. The narration uses a synthetic (AI) voice.
 
-PHOTO CREDITS
-[auto-filled from media credits: see credits section below]
+PHOTO CREDITS (Wikimedia Commons)
+- Osyffar / Wikimedia Commons / CC0  https://commons.wikimedia.org/wiki/File:Nike_Air_Jordan_I.jpg
+- University of Oregon / Wikimedia Commons / Public domain  https://commons.wikimedia.org/wiki/File:Bill_Bowerman.jpg
+- Oregon Department of Transportation / Wikimedia Commons / CC BY 2.0  https://commons.wikimedia.org/wiki/File:Burnside_in_1937_(8516830500).jpg
+- This file comes from the Historic American Buildings Survey (HABS), Historic Ame / Wikimedia Commons / Public domain  https://commons.wikimedia.org/wiki/File:Deady_Hall_Eugene_OR_1951.jpg
+- Jsayre64 / Wikimedia Commons / CC BY-SA 3.0  https://commons.wikimedia.org/wiki/File:Hayward_Field_6-4-11.JPG
+- Uncredited / Wikimedia Commons / Public domain  https://commons.wikimedia.org/wiki/File:Michael_Jordan_dunk_contest_February_1985.jpg
+- United Press International / Wikimedia Commons / Public domain  https://commons.wikimedia.org/wiki/File:Michael_Jordan_holds_up_his_Chicago_Bulls_jersey_on_September_12,_1984.jpg
+- University of Oregon / Wikimedia Commons / Public domain  https://commons.wikimedia.org/wiki/File:Phil_Knight-1957.jpg
+- Department of Defense. Defense Information Systems Agency. White House Communica / Wikimedia Commons / Public domain  https://commons.wikimedia.org/wiki/File:Phil_Knight_at_White_House_event_1996_(cropped).png
+- Neon Tommy / Wikimedia Commons / CC BY-SA 2.0  https://commons.wikimedia.org/wiki/File:Philknightfootball.jpg
+- University of Oregon / Wikimedia Commons / Public domain  https://commons.wikimedia.org/wiki/File:Knight_and_Bowerman.jpg
+- Balon Greyjoy / Wikimedia Commons / CC0  https://commons.wikimedia.org/wiki/File:20190901_Kobe_harbor-1.jpg
+- Visitor7 / Wikimedia Commons / CC BY-SA 3.0  https://commons.wikimedia.org/wiki/File:Matt_Knight_Arena_(Eugene,_Oregon).jpg
+- Gary Halvorson, Oregon State Archives / Wikimedia Commons / CC BY 4.0  https://commons.wikimedia.org/wiki/File:Nike_Campus,_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg
+- Carson, Brandon / Wikimedia Commons / CC BY 2.0  https://commons.wikimedia.org/wiki/File:Nike_Headquarters_Oregon.jpg
+- jenaragon94 / Wikimedia Commons / CC BY 2.0  https://commons.wikimedia.org/wiki/File:2024_United_States_Olympic_trials_(track_and_field)_(53814348675).jpg
+- Henry / Wikimedia Commons / CC BY 2.0  https://commons.wikimedia.org/wiki/File:Onitsuka_Tiger_shop_2016_(25908953781).jpg
+- University of Oregon / Wikimedia Commons / Public domain  https://commons.wikimedia.org/wiki/File:Track_runners_1958_-_Phil_Knight_second_from_right.jpg
+- Steve Castillo / Wikimedia Commons / CC BY 3.0  https://commons.wikimedia.org/wiki/File:Knight_Management_Center.jpg
+- Kazuhiro Keino / Wikimedia Commons / CC BY 2.0  https://commons.wikimedia.org/wiki/File:Nike_Waffle_Racer_Vintage_(11023100684).jpg
 
 New documentary every Saturday · Shorts Mon/Wed/Fri
 #PhilKnight #Nike #BusinessDocumentary
