@@ -233,7 +233,7 @@ def music(path_wav):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("src"); ap.add_argument("out")
-    ap.add_argument("--handle", default="@ROOPREKHA04")
+    ap.add_argument("--handle", default="@URVLIFESTYLESTORE")
     ap.add_argument("--preview", action="store_true", help="only write a contact sheet")
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
     handle = a.handle.upper()
