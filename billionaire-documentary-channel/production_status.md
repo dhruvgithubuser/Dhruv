@@ -5,9 +5,9 @@ _Last updated: 2026-12-01_
 ## Current state
 | Item | Status |
 |---|---|
-| Current phase | **Phase 1: Topic approval** (waiting for the producer) |
-| Current topic | None approved yet. The recommended launch topic is **T01, Phil Knight (Nike)** |
-| Approval status | ⏳ Waiting: choose 1 of the recommended 5 in `channel/phase1_topic_proposals.md` |
+| Current phase | **Film 1 (Phil Knight): rendering the full 10.5-minute film** |
+| Current topic | **T01, Phil Knight (Nike)**: approved by the producer ("proceed with the first video") |
+| Approval status | ⏳ Waiting for the producer's review of the finished film (final QA gate) |
 
 ## Channel foundation
 | Deliverable | Status |
@@ -30,19 +30,19 @@ Copy this block for each approved project.
 
 | Stage | Status | Approved by producer? |
 |---|---|---|
-| Research dossier | Not started | — |
-| Outline | Not started | — |
-| Character bible | Not started | — |
-| Full script | Not started | — |
-| Scene breakdown | Not started | — |
-| Image prompts | Not started | — |
-| Image generation | Not started | — |
-| Image-to-video prompts / generation | Not started | — |
-| Voiceover | Not started | — |
-| Editing | Not started | — |
-| Thumbnail and title | Not started | — |
-| Publishing package | Not started | — |
-| Quality assurance | Not started | — |
+| Research dossier | ✅ `projects/phil_knight_documentary/research/` (53 facts checked) | — |
+| Outline | ✅ Merged into the script (the producer asked to proceed straight to the video) | — |
+| Character bible | ✅ Real photos only (no AI likeness) | — |
+| Full script | ✅ 1,259 words, `writing/final_script.txt` | Pending review |
+| Scene breakdown | ✅ `build_files/episode.py` (about 120 shots) | — |
+| Image prompts | Not needed: real public-domain and free-licence photos used | — |
+| Image generation | Not needed for v1 | — |
+| Image-to-video prompts / generation | Parchment maps rendered as animated clips | — |
+| Voiceover | ✅ Free Kokoro `am_michael` (10:30) | Voice not yet locked |
+| Editing | ⏳ Full render in progress | — |
+| Thumbnail and title | ✅ Concepts in `publishing/upload_package.md` | Pending |
+| Publishing package | ✅ Description, chapters, tags, pinned comment | Pending |
+| Quality assurance | ⏳ After render | — |
 | Publish | Never automatic: needs explicit producer approval | — |
 
 ## Approval gates (the pipeline stops at each one)
