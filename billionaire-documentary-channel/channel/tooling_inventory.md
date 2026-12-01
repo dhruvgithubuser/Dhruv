@@ -12,6 +12,18 @@ Rule: never claim an asset was generated unless the tool confirms it. If a capab
 | Image processing | ImageMagick `convert`, Python Pillow | Contact sheets, resizing, thumbnail compositing |
 | Repository storage | git branch `ccr-dc253b40-xhzyf8` | Generated media should NOT be committed (size); keep text deliverables in git |
 
+## Installed video skills (MoneyMasteryHub, free)
+Installed 2026-12-01 into `~/.claude/skills/`. The code was reviewed before installing: it makes no hidden network calls and doesn't touch credentials. It only downloads from archive.org, Wikimedia, NASA and GitHub (and from Pexels, only with your own key).
+
+| Skill | Setup | Use for this channel |
+|---|---|---|
+| `finance-documentary-studio` | ✅ Set up and self-test passed | **Main engine**: billionaire and company stories, charts, money counters, real photos and archive film, separate vertical Short. Its "market terminal" look must be adapted to our bronze and parchment style (see consistency_bible.md) |
+| `complete-history-studio` | ✅ Set up and self-test passed | **Parchment maps** with real historical borders, chapter cards, ink-and-wash drawings: matches our Map #1 and Map #2 spec |
+| `claude-footage-editor` | Copied, not set up | Cutting Shorts and captions |
+| `heist-dark-history-studio`, `entire-history-studio`, `orbit-space-videos`, `engineering-failures-video`, `clipper` | Copied, not set up | Other niches, not needed for this channel |
+
+**Doesn't persist:** the cloud container is temporary. At the start of a new session, run `bash billionaire-documentary-channel/tools/install_video_skills.sh` (it takes a few minutes) to reinstall and set up the two main studios.
+
 ## Available but blocked
 | Capability | Tool | Blocker |
 |---|---|---|
