@@ -513,7 +513,7 @@ S[67] = () => (<Paper><Headline text="NO ONE HAD THE WHOLE PICTURE" at={wf(67, '
   <Five at={[-30, -30, -30, -30, -30]} string={0} snap={wf(67, 'system')} y={330} /></Paper>);
 // 68 2,403 paid
 S[68] = () => (<Paper dark={0.35}>
-  <Ph img={['memorial.jpg', 'arizona.jpg']} tone="bw" at={0} x={300} y={90} w={1320} h={560} rot={-1} caption="USS ARIZONA MEMORIAL · NAMES OF THE DEAD" seed={26} />
+  <Ph img={['memorial.jpg', 'arizona.jpg']} tone="bw" at={0} x={300} y={90} w={1320} h={560} rot={-1} caption={A('memorial.jpg') ? 'USS ARIZONA MEMORIAL · NAMES OF THE DEAD' : 'USS ARIZONA, DECEMBER 7, 1941'} seed={26} />
   <Counter to={2403} from={2403} at={0} dur={1} x={960} y={700} size={120} label="PAID FOR IT" color={C.red} light /></Paper>);
 // 69 CTA
 S[69] = () => { const f = F(); return (<Paper>
