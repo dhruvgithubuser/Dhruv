@@ -20,6 +20,8 @@ _Last updated: 2026-12-01_
 | `channel/phase1_topic_proposals.md` | ✅ Full topic cards and top-5 recommendation |
 | `channel/tooling_inventory.md` | ✅ What the pipeline can and cannot generate right now |
 | `projects/_TEMPLATE/` | ✅ Folder skeleton to copy for each documentary |
+| `channel/20_day_content_calendar.xlsx` | ✅ 20-day calendar, topic bank and 13-phase production tracker |
+| `channel/channel_name_options.md` | ⏳ Round 2 name options; waiting for the producer's choice |
 
 ## Per-project tracker
 Copy this block for each approved project.
