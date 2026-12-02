@@ -2,29 +2,49 @@
 
 **Video:** `output/pearl-harbor-5-warnings-america-ignored-1941_send.mp4` (16:9, 1920×1080, 30 fps, 10:01, −14 LUFS / −1.5 dBTP, BT.709); full-quality master: `output/pearl-harbor-5-warnings-america-ignored-1941.mp4`
 **Thumbnail:** `output/thumbnail-1280x720.jpg` (THEY KNEW? · SPOTTED 46 MIN EARLY)
+**Title:** Pearl Harbor Attack: 5 Warnings America Ignored | WW2
 **Captions:** `output/pearl-harbor-5-warnings-america-ignored-1941.srt` (upload as English subtitles)
 **Publish:** Saturday 5 Dec 2026, 9:30 PM IST (11:00 AM ET / 8:00 AM PT / 4:00 PM UK). This is two days before the 85th anniversary on 7 Dec, so it is indexed in time for anniversary searches.
 
 ---
 
-## 5 best titles (title-linted against the thumbnail)
+## Keyword research (2 Dec 2026)
 
-| # | Title | Chars | Lint |
+vidIQ has 0 credits until 18 Dec, so this uses public YouTube data: search-box autocomplete for demand, and the top 20 long-form (4–20 min) results per query for competition. The creator's own keyword checks, which take priority: **december 7 1941 · world war 2 · ww2 · pearl harbor · pearl harbor attack · opana radar**.
+
+| Query | Demand signal (autocomplete) | Competition (top 20, 4–20 min) | Verdict |
 |---|---|---|---|
-| 1 ⭐ | **Pearl Harbor: 5 Warnings America Ignored (1941 Documentary)** | 59 | 84 |
-| 2 | Did America Know? 5 Pearl Harbor Warnings That Failed (1941) | 60 | 84 |
-| 3 | Pearl Harbor 1941: The Warnings That Came Too Late | 50 | 84 |
-| 4 | Pearl Harbor Was Spotted 46 Minutes Early. Nobody Listened | 58 | 84 if the thumbnail stamp is changed to "5 WARNINGS IGNORED"; 66 with the current stamp |
-| 5 | Pearl Harbor Documentary: The Radar, the Sub and 3 More Warnings | 64 | 66 (cut at 60 characters on desktop) |
+| pearl harbor / pearl harbor attack | top suggestions | median ≈400K views. Imperial War Museums 10.6M, BazBattles 494K, Kings and Generals 664K | Head term: must be in the title, but we won't rank top 20 yet |
+| pearl harbor documentary | top suggestion | median 579K | Same as above: put it in the description and tags |
+| december 7 1941 | strong (speech, radio, "pearl harbor") | old newsreels and the FDR speech | Description line 1 and tags |
+| pearl harbor why did it happen / attack explained | suggested | median ≈265K, plus HISTORY (177K, 5 months old) | Secondary |
+| pearl harbor warnings / pearl harbor radar | low | **median < 50 views**. Small new uploads; "What If Pearl Harbor Got the Warning?" got 166K in 1 month | ⭐ Winnable angle: the title carries it |
+| uss ward first to fire / sinks mini sub | suggested | median ≈200. The History Guy has 179K (7 years old) | Long-tail: chapter titles and tags |
+| did america know about pearl harbor | no autocomplete (sensitive) | Grunge 531K, Discovery 115K | Leave out of the title; the description answers it |
 
-Use title 1. It leads with the searched phrase "Pearl Harbor" and contains "documentary" and "1941". The thumbnail says something the title doesn't (THEY KNEW?). For an A/B test, title 2 is the best partner.
+**Watch out:** a tiny channel posted "Pearl Harbor: The Warning America Ignored (85 Years Late)" two days ago. Our numbered "5 Warnings" angle and the Opana radar detail set us apart.
 
----
+## Titles from the creator's keyword sets (title-linted with the thumbnail)
+
+| # | Title | Keywords used | Chars | Lint |
+|---|---|---|---|---|
+| 1 ⭐ | **Pearl Harbor Attack: 5 Warnings America Ignored \| WW2** | pearl harbor, pearl harbor attack, ww2 | 53 | 88 |
+| 2 | Opana Radar Saw the Pearl Harbor Attack at 7:02 AM \| WW2 | opana radar, pearl harbor attack, ww2 | 56 | 88 |
+| 3 | WW2 Pearl Harbor Attack: Every Warning America Missed (1941) | ww2, pearl harbor attack | 60 | 88 |
+| 4 | December 7, 1941: The Pearl Harbor Attack Nobody Stopped | december 7 1941, pearl harbor attack | 56 | 84 |
+| 5 | Pearl Harbor 1941: How the Opana Radar Warning Was Ignored | pearl harbor, opana radar | 58 | 84 |
+| 6 | Pearl Harbor Attack 1941: The 5 Warnings Before December 7 | pearl harbor attack, december 7 | 58 | 84 |
+
+Use title 1: it leads with the searched head term and the channel's "WW2" tag. Use title 2 as the A/B test. The thumbnail carries "THEY KNEW?", so it doesn't repeat the title.
+
+Query test: the three searches this video should win are **"pearl harbor attack warnings"**, **"pearl harbor opana radar"** and **"pearl harbor december 7 1941 ww2"**. Title 1 and the first two description lines contain all of their words.
 
 ## Description (click to copy)
 
 ```
-Pearl Harbor was not a total surprise. America got five warnings before December 7, 1941: a rumor in January, a ship grid in September, a war warning in November, a submarine sunk at 6:37 AM and a radar echo at 7:02 AM. Every one reached someone. Every one failed. This Pearl Harbor documentary shows why, without conspiracy theories.
+The Pearl Harbor attack on December 7, 1941 was not a total surprise. America got 5 warnings, including the Opana radar that saw the Japanese planes 46 minutes before the first bombs. This WW2 documentary shows why every warning failed, with no conspiracy theories.
+
+The five warnings: a rumor in January, a ship grid in September, a war warning in November, a submarine sunk at 6:37 AM, and the radar echo at 7:02 AM. Every one reached someone. Every one failed.
 
 You will see:
 • The Grew cable: a rumor of "a surprise mass attack on Pearl Harbor," 10 months early
@@ -62,10 +82,10 @@ Subscribe to Buried Chronicles for the stories behind the history.
 
 ---
 
-## Tags (click to copy; 439 characters, under YouTube's 500-character limit)
+## Tags (click to copy; 304 characters, 17 tags)
 
 ```
-pearl harbor documentary,pearl harbor,pearl harbor attack,pearl harbor 1941,december 7 1941,did america know about pearl harbor,pearl harbor warnings,pearl harbor radar,opana point radar,uss ward,uss arizona,ww2 documentary,world war 2 history,ww2 pacific,attack on pearl harbor explained,pearl harbor conspiracy,kimmel and short,magic purple code,day of infamy,us history documentary,military history,history documentary,buried chronicles
+pearl harbor attack,pearl harbor,pearl harbor documentary,december 7 1941,opana radar,pearl harbor radar,pearl harbor warnings,world war 2,ww2,ww2 documentary,uss ward first to fire,uss arizona,pearl harbor 1941,pearl harbor attack explained,pearl harbor why did it happen,day of infamy,buried chronicles
 ```
 
 ## Hashtags
