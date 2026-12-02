@@ -178,5 +178,11 @@
   "prompt": "empty running track at sunrise, mist, long shadows",
   "seed": 50,
   "steps": 7
+ },
+ {
+  "id": "b_camera",
+  "prompt": "close up of a vintage 1960s Japanese film camera with a chrome body and leather grip on a wooden desk",
+  "seed": 131,
+  "steps": 7
  }
 ]
