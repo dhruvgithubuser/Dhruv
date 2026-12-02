@@ -199,7 +199,7 @@ const HawaiiMap: React.FC<{ route: number; pins: number }> = ({ route, pins }) =
         {p > 0 && <path d={`M${oahu[0]},${oahu[1]} Q${mx},${my} ${bx},${by}`} fill="none" stroke={C.red} strokeWidth={8} strokeDasharray="22 14" strokeLinecap="round" />}
         {p > 0 && p < 1 && <g transform={`translate(${bx},${by}) rotate(${-150})`}><path d="M-30,0 L22,-3 L32,0 L22,3 Z M-4,-2 L-12,-22 L-4,-22 L8,-2 Z M-4,2 L-12,22 L-4,22 L8,2 Z" fill={C.ink} /></g>}
         {[[oahu, 0], [nii, 1]].map(([pt, i]) => { const [x, y] = pt as [number, number]; const k = ease(f, pins + (i as number) * 30, pins + (i as number) * 30 + 10); return k > 0 ? <g key={i as number} opacity={k}><circle cx={x} cy={y} r={22 + 6 * Math.sin(f / 6)} fill="none" stroke={C.red} strokeWidth={4} /><circle cx={x} cy={y} r={12} fill={C.red} stroke="#f2e8d2" strokeWidth={4} /></g> : null; })}
-        {lab(oahu[0] + 10, oahu[1] + 110, 'Pearl Harbor', pins)}
+        {lab(oahu[0] - 60, oahu[1] + 110, 'Pearl Harbor', pins)}
         {lab(oahu[0], oahu[1] - 130, 'OAHU', pins, 44)}
         {lab(nii[0] + 120, nii[1] + 120, 'Niihau', pins + 30, 60, C.red)}
         {lab(kau[0] + 40, kau[1] - 150, 'Kauai', pins + 30, 40)}
@@ -255,7 +255,7 @@ const S02: React.FC = () => {
       <HawaiiMap route={wf(2, 'damaged') - 6} pins={4} />
       <Slate at={2} place="7 DECEMBER 1941" date="2ND WAVE · PEARL HARBOR" />
       <Print src="assets/archival/zero.jpg" at={z} out={wf(2, 'niihau') - 2} y={420} w={760} h={480} rot={-3} label="A ZERO IN HIS PLANE'S MARKINGS" pos="50% 50%" tag="MUSEUM" />
-      <Chips top={190} items={[{ at: wf(2, 'niihau'), t: '≈150 MI FROM PEARL HARBOR' }]} />
+      <Chips top={380} items={[{ at: wf(2, 'niihau'), t: '≈145 MI FROM PEARL HARBOR' }]} />
     </AbsoluteFill>
   );
 };
@@ -332,7 +332,7 @@ const S08: React.FC = () => {
       </Shake>
       <Flash at={s} /><Flash at={s + 8} /><Flash at={s + 16} />
       <Dim />
-      <Count at={s} to={3} label="BULLETS IN BEN" dur={16} />
+      <Count at={s} to={3} label="TIMES BEN WAS SHOT" dur={16} />
       <Chips top={520} items={[{ at: th, t: 'STILL FIGHTING' }, { at: r, t: 'ELLA: A ROCK' }]} out={d} />
       <Verdict at={d - 2} text="PILOT DEAD" y={1060} rot={-6} />
     </AbsoluteFill>

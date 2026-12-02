@@ -14,9 +14,9 @@ from huggingface_hub import hf_hub_download
 
 STYLE = ", cinematic film still, 1941 Hawaii World War II drama, 35mm film grain, natural light, photorealistic"
 NEG = ("jet, missile, rocket, modern helmet, modern clothing, car, truck, power lines, smartphone, text, letters, numbers, watermark, logo, signature, painting, oil painting, illustration, drawing, cartoon, anime, 3d render, cgi, "
-       "helicopter, sombrero, split screen, two panels, collage, frame, border, caption, two moons, floating objects, deformed, disfigured, extra limbs, extra fingers, cropped body, blurry, lowres, gore, blood, duplicate, two heads")
+       "helicopter, sombrero, split screen, two panels, star, white star, american insignia, two planes, flying plane, black and white, monochrome, roundel, cockade, collage, frame, border, caption, two moons, floating objects, deformed, disfigured, extra limbs, extra fingers, cropped body, blurry, lowres, gore, blood, duplicate, two heads")
 SHOTS = {
-    "n01_crash": ("one wrecked World War II fighter plane crash-landed on its belly in dry brown scrubland, close up, broken propeller blades bent back, torn grey metal wing with a red circle, dust and thin smoke, flat dry island, ocean horizon, afternoon", 7201),
+    "n01_crash": ("kodachrome color photograph, a single grey propeller fighter plane crash-landed on its belly in a golden dry grass field, bent propeller, thin smoke, three Hawaiian ranch men in straw hats standing near it, blue ocean, sunny afternoon", 7401),
     "n02_village": ("a few small wooden ranch houses with tin roofs on flat dry brown scrubland, dirt road, low thorny kiawe trees, wooden fence, blue ocean horizon, no mountains, hot afternoon, wide shot", 7202),
     "n03_papers": ("folded yellowed military papers and a hand-drawn map tied with string on a rough wooden table, a leather pistol holster beside them, warm window light, still life, close up", 7203),
     "n04_party": ("an outdoor evening gathering in a 1940s Hawaiian village, Native Hawaiian men and women sitting at a long wooden table with food and fruit, kerosene lanterns, a young Japanese man in a brown leather flight jacket sitting among them, warm golden lantern light, full figures, wide shot", 7104),

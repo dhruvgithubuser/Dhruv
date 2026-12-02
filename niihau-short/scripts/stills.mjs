@@ -10,7 +10,7 @@ const [out, list, cols = '5'] = process.argv.slice(2);
 const times = list.split(',').map(Number);
 const browserExecutable = process.env.REMOTION_BROWSER;
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts') });
-const composition = await selectComposition({ serveUrl, id: 'NapoleonCoffin', browserExecutable });
+const composition = await selectComposition({ serveUrl, id: 'Niihau', browserExecutable });
 const dir = fs.mkdtempSync(path.join(path.dirname(path.resolve(out)), 'st-'));
 const files = [];
 for (const t of times) {
