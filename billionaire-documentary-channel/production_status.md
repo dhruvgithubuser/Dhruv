@@ -5,7 +5,7 @@ _Last updated: 2026-12-01_
 ## Current state
 | Item | Status |
 |---|---|
-| Current phase | **Film 1 (Phil Knight): finished, awaiting producer review** |
+| Current phase | **Film 1 (Phil Knight) v2 cinematic cut: finished, awaiting producer review** (`final/final_video_v2.mp4`) |
 | Current topic | **T01, Phil Knight (Nike)**: approved by the producer ("proceed with the first video") |
 | Approval status | ⏳ Waiting for the producer's review of the finished film (final QA gate) |
 
