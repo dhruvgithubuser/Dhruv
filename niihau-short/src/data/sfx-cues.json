@@ -1,0 +1,232 @@
+[
+ {
+  "file": "wind.wav",
+  "at": 0.0,
+  "volume": 0.35
+ },
+ {
+  "file": "hiss.wav",
+  "at": 0.1,
+  "volume": 0.2
+ },
+ {
+  "file": "ticks.wav",
+  "at": 4.93,
+  "volume": 0.2
+ },
+ {
+  "file": "impact.wav",
+  "at": 7.23,
+  "volume": 0.5
+ },
+ {
+  "file": "stamp.wav",
+  "at": 7.33,
+  "volume": 0.45
+ },
+ {
+  "file": "stamp.wav",
+  "at": 8.15,
+  "volume": 0.45
+ },
+ {
+  "file": "paper.wav",
+  "at": 8.55,
+  "volume": 0.35
+ },
+ {
+  "file": "plane.wav",
+  "at": 10.89,
+  "volume": 0.5
+ },
+ {
+  "file": "engine.wav",
+  "at": 11.49,
+  "volume": 0.3
+ },
+ {
+  "file": "impact.wav",
+  "at": 14.03,
+  "volume": 0.45
+ },
+ {
+  "file": "ticks.wav",
+  "at": 14.43,
+  "volume": 0.2
+ },
+ {
+  "file": "wind.wav",
+  "at": 14.779,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 16.359,
+  "volume": 0.4
+ },
+ {
+  "file": "ticks.wav",
+  "at": 17.759,
+  "volume": 0.3
+ },
+ {
+  "file": "ticks.wav",
+  "at": 19.699,
+  "volume": 0.2
+ },
+ {
+  "file": "ticks.wav",
+  "at": 20.659,
+  "volume": 0.2
+ },
+ {
+  "file": "paper.wav",
+  "at": 24.605,
+  "volume": 0.35
+ },
+ {
+  "file": "paper.wav",
+  "at": 25.125,
+  "volume": 0.35
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 26.125,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 27.605,
+  "volume": 0.4
+ },
+ {
+  "file": "hiss.wav",
+  "at": 28.188,
+  "volume": 0.3
+ },
+ {
+  "file": "ticks.wav",
+  "at": 29.108,
+  "volume": 0.2
+ },
+ {
+  "file": "impact.wav",
+  "at": 30.648,
+  "volume": 0.45
+ },
+ {
+  "file": "stamp.wav",
+  "at": 30.748,
+  "volume": 0.4
+ },
+ {
+  "file": "rumble.wav",
+  "at": 31.511,
+  "volume": 0.3
+ },
+ {
+  "file": "paper.wav",
+  "at": 31.711,
+  "volume": 0.3
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 35.411,
+  "volume": 0.3
+ },
+ {
+  "file": "explosion.wav",
+  "at": 36.111,
+  "volume": 0.4
+ },
+ {
+  "file": "wind.wav",
+  "at": 37.466,
+  "volume": 0.3
+ },
+ {
+  "file": "paper.wav",
+  "at": 37.766,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 40.586,
+  "volume": 0.45
+ },
+ {
+  "file": "musket.wav",
+  "at": 41.852,
+  "volume": 0.6
+ },
+ {
+  "file": "musket.wav",
+  "at": 42.122,
+  "volume": 0.55
+ },
+ {
+  "file": "musket.wav",
+  "at": 42.392,
+  "volume": 0.55
+ },
+ {
+  "file": "ticks.wav",
+  "at": 42.092,
+  "volume": 0.2
+ },
+ {
+  "file": "impact.wav",
+  "at": 43.992,
+  "volume": 0.55
+ },
+ {
+  "file": "impact.wav",
+  "at": 46.792,
+  "volume": 0.4
+ },
+ {
+  "file": "stamp.wav",
+  "at": 47.652,
+  "volume": 0.45
+ },
+ {
+  "file": "wind.wav",
+  "at": 48.468,
+  "volume": 0.35
+ },
+ {
+  "file": "musket.wav",
+  "at": 51.808,
+  "volume": 0.35
+ },
+ {
+  "file": "stamp.wav",
+  "at": 52.008,
+  "volume": 0.45
+ },
+ {
+  "file": "paper.wav",
+  "at": 52.741,
+  "volume": 0.35
+ },
+ {
+  "file": "ticks.wav",
+  "at": 52.841,
+  "volume": 0.2
+ },
+ {
+  "file": "stamp.wav",
+  "at": 54.601,
+  "volume": 0.45
+ },
+ {
+  "file": "impact.wav",
+  "at": 54.941,
+  "volume": 0.35
+ },
+ {
+  "file": "ticks.wav",
+  "at": 56.161,
+  "volume": 0.2
+ }
+]
