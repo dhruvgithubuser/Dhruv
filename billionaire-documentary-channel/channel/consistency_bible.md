@@ -6,6 +6,27 @@ Why it matters: viewers and the algorithm both reward a channel that delivers th
 
 ---
 
+## 0. Visual direction v2: producer feedback, 2 Dec 2026 (this overrides the parts of §4–§5 it conflicts with)
+The producer rejected v1 for being too simple and too dark. Every film from now on must be **cinematic, bright and rich**:
+
+| Element | Rule |
+|---|---|
+| **Grade** | Bright, warm, colourful (golden highlights, lifted shadows). No dark "terminal" backgrounds. Drifting light leaks on every frame. Fine film grain. |
+| **Text** | Never a plain text card. All on-screen statements are **CapCut-style animated captions** (Montserrat Black; words pop in with scale and blur; key word on a gold highlight block) over a blurred, moving scene image. |
+| **Characters** | Cinematic reconstruction scenes (AI, disclosed with an "AI RECONSTRUCTION" tag): the subject seen **from behind, in silhouette or as hands**. Faces come only from real, credited photos. |
+| **Products** | Each signature product gets a **hero reveal**: a cutout floating in a spotlight with rotating light rays, a floor reflection, a light sweep, the name and the year. |
+| **Motion** | Every photo moves (zoom in or out). Real photos of people get **2.5D parallax** (subject cut from background). |
+| **Transitions** | A mix of zoom-blur punch, whip pan with motion blur, white flash, light-leak burn and dissolve, chosen per shot. Never more than 2 of the same in a row. |
+| **Impacts** | Key beats (numbers, verdicts, "Just Do It") get a camera punch with shake and a flash. |
+| **Pacing** | A new visual every 2–4 seconds. |
+| **Chapter cards** | Big glowing Roman numeral over a blurred chapter scene, title in Cinzel, place and year in italic, with a light-leak burst. |
+| **Kept from v1** | Parchment maps, the Crossroads card, The Ledger, and the same chapter names and order. |
+
+**Engine:** `projects/phil_knight_documentary/build_files/cine.py` (effects layer) and `episode2.py` (reference shot list).
+**AI images:** generated locally with Segmind SSD-1B (Apache-2.0) and LCM-LoRA (OpenRAIL++), both allowing commercial use, then upscaled 2×.
+
+---
+
 ## 1. The Voice (locked)
 
 ### 1.1 Choose once, then never change

@@ -1,0 +1,182 @@
+[
+ {
+  "id": "co_desk",
+  "prompt": "1975 night office, man in a white shirt seen from behind at a wooden desk under one desk lamp, papers and shoe boxes, rain on the window",
+  "seed": 21,
+  "steps": 7
+ },
+ {
+  "id": "co_bank",
+  "prompt": "1970s bank interior, marble counter, brass teller windows, empty, shafts of window light",
+  "seed": 22,
+  "steps": 7
+ },
+ {
+  "id": "co_phone",
+  "prompt": "1970s rotary telephone on a desk covered in invoices, close up, dramatic side light",
+  "seed": 23,
+  "steps": 7
+ },
+ {
+  "id": "b_track",
+  "prompt": "1950s college running track, young runners in vintage singlets racing, golden hour, wooden bleachers",
+  "seed": 24,
+  "steps": 7
+ },
+ {
+  "id": "b_spikes",
+  "prompt": "close up of worn vintage leather running spikes on a cinder track, 1950s",
+  "seed": 25,
+  "steps": 7
+ },
+ {
+  "id": "b_runner_back",
+  "prompt": "young man with short blond hair in a 1960s white shirt standing alone on a running track, seen from behind, sunset",
+  "seed": 26,
+  "steps": 7
+ },
+ {
+  "id": "b_library",
+  "prompt": "1962 university library, young man with short blond hair seen from behind writing at a desk, stacks of books, lamp light",
+  "seed": 27,
+  "steps": 7
+ },
+ {
+  "id": "b_camera_shoes",
+  "prompt": "a vintage Japanese film camera next to a pair of running shoes on a wooden table, still life, dramatic light",
+  "seed": 28,
+  "steps": 7
+ },
+ {
+  "id": "b_plane",
+  "prompt": "1962 propeller airliner on a runway at dusk, passengers boarding",
+  "seed": 29,
+  "steps": 7
+ },
+ {
+  "id": "b_kobe1962",
+  "prompt": "1960s Japanese port city street at dusk, Kobe, shop signs, people walking, vintage",
+  "seed": 30,
+  "steps": 7
+ },
+ {
+  "id": "b_factory",
+  "prompt": "1960s Japanese shoe factory, rows of workers stitching running shoes, sunlight through tall windows",
+  "seed": 31,
+  "steps": 7
+ },
+ {
+  "id": "s_handshake",
+  "prompt": "close up of two men shaking hands, 1960s suits and wristwatch, warm light",
+  "seed": 32,
+  "steps": 7
+ },
+ {
+  "id": "s_trunk",
+  "prompt": "1960s station wagon with open tailgate full of cardboard shoe boxes, parked next to a running track, golden hour",
+  "seed": 33,
+  "steps": 7
+ },
+ {
+  "id": "s_cash",
+  "prompt": "a few old dollar bills and coins on a wooden table, 1960s, close up, warm light",
+  "seed": 34,
+  "steps": 7
+ },
+ {
+  "id": "s_classroom",
+  "prompt": "1960s college classroom, chalkboard covered in numbers, empty wooden desks, sunlight",
+  "seed": 35,
+  "steps": 7
+ },
+ {
+  "id": "s_ledger",
+  "prompt": "old ledger book with handwritten columns of numbers, fountain pen, desk lamp, close up",
+  "seed": 36,
+  "steps": 7
+ },
+ {
+  "id": "s_ship",
+  "prompt": "cargo ship loading wooden crates in a 1960s harbor at sunrise, cranes",
+  "seed": 37,
+  "steps": 7
+ },
+ {
+  "id": "t_tea",
+  "prompt": "two cups of green tea and contract papers on a low table in a 1970s Japanese office, no people",
+  "seed": 38,
+  "steps": 7
+ },
+ {
+  "id": "t_sketch",
+  "prompt": "close up of a woman's hand drawing a curved line with a pencil on paper, design studio, warm light",
+  "seed": 39,
+  "steps": 7
+ },
+ {
+  "id": "t_kitchen",
+  "prompt": "1970s kitchen counter with an old waffle iron, morning light through a window",
+  "seed": 40,
+  "steps": 7
+ },
+ {
+  "id": "t_olympic",
+  "prompt": "1972 track and field stadium, athletes at the start line, crowd, summer evening light",
+  "seed": 41,
+  "steps": 7
+ },
+ {
+  "id": "t_court",
+  "prompt": "1970s courtroom with wooden panels, empty, light from tall windows",
+  "seed": 42,
+  "steps": 7
+ },
+ {
+  "id": "e_stock",
+  "prompt": "1980 stock exchange trading floor, crowd of traders in suits, papers flying",
+  "seed": 43,
+  "steps": 7
+ },
+ {
+  "id": "e_arena",
+  "prompt": "1984 basketball arena, single spotlight on a polished hardwood court, dark empty seats",
+  "seed": 44,
+  "steps": 7
+ },
+ {
+  "id": "e_city",
+  "prompt": "busy American city street at night, 1988, neon lights, crowds, rain reflections",
+  "seed": 45,
+  "steps": 7
+ },
+ {
+  "id": "p_factory",
+  "prompt": "1990s shoe factory in Southeast Asia, long rows of sewing machines, workers seen from a distance, fluorescent light",
+  "seed": 46,
+  "steps": 7
+ },
+ {
+  "id": "p_podium",
+  "prompt": "1998 press conference podium with many microphones, empty, camera flashes, Washington",
+  "seed": 47,
+  "steps": 7
+ },
+ {
+  "id": "l_lab",
+  "prompt": "modern cancer research laboratory, scientist hands with pipette, blue and warm light",
+  "seed": 48,
+  "steps": 7
+ },
+ {
+  "id": "l_campus",
+  "prompt": "modern university science building at golden hour, students walking",
+  "seed": 49,
+  "steps": 7
+ },
+ {
+  "id": "l_sunrise",
+  "prompt": "empty running track at sunrise, mist, long shadows",
+  "seed": 50,
+  "steps": 7
+ }
+]
