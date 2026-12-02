@@ -105,6 +105,7 @@ def counter(t0, value, label, sub=None, bg=None, prefix='$', suffix='', dur=1.4,
     def fn(c, t, u):
         bg_image(c, t, t0, bg)
         k = ease_out(K(t, t0 + .15, dur)); v = value * k
+        if value >= 1e5 and k < 1: q = 10 ** max(0, len(str(int(value))) - 3); v = round(v / q) * q
         s = (prefix + f'{v:,.{decimals}f}' + suffix) if value < 1e9 or k < 1 else (prefix + f'{value:,.{decimals}f}' + suffix)
         size = 190
         while tw(s, size, MONT, 2) > W - 220: size -= 8
