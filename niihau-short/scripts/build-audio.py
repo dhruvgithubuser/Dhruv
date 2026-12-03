@@ -589,17 +589,17 @@ def main():
     for k, v in files.items():
         save(k, v)
     w = word_t
-    cues = [("wind.wav", 0.0, 0.35), ("hiss.wav", 0.1, 0.2), ("ticks.wav", w(1, "6"), 0.2), ("impact.wav", w(1, "dead"), 0.5), ("stamp.wav", w(1, "dead") + 0.1, 0.45), ("stamp.wav", w(1, "why"), 0.45),
-            ("paper.wav", S[2], 0.35), ("plane.wav", w(2, "damaged") - 0.6, 0.5), ("engine.wav", w(2, "damaged"), 0.3), ("impact.wav", w(2, "niihau"), 0.45), ("ticks.wav", w(2, "niihau") + 0.4, 0.2),
-            ("wind.wav", S[3], 0.3), ("stamp.wav", w(3, "empty"), 0.4), ("ticks.wav", w(3, "136"), 0.3), ("ticks.wav", w(3, "phones"), 0.2), ("ticks.wav", w(3, "electricity"), 0.2),
-            ("paper.wav", w(4, "pistol"), 0.35), ("paper.wav", w(4, "papers"), 0.35), ("whoosh.wav", w(4, "then") - 0.2, 0.3), ("stamp.wav", w(4, "party"), 0.4),
-            ("hiss.wav", S[5], 0.3), ("ticks.wav", w(5, "radio"), 0.2), ("impact.wav", w(5, "pearl"), 0.45), ("stamp.wav", w(5, "pearl") + 0.1, 0.4),
-            ("rumble.wav", S[6], 0.3), ("paper.wav", w(6, "two"), 0.3), ("whoosh.wav", w(6, "escapes"), 0.3), ("explosion.wav", w(6, "burns") - 0.2, 0.4),
-            ("wind.wav", S[7], 0.3), ("paper.wav", S[7] + 0.3, 0.3), ("stamp.wav", w(7, "hostage"), 0.45),
-            ("musket.wav", w(8, "shot"), 0.6), ("musket.wav", w(8, "shot") + 0.27, 0.55), ("musket.wav", w(8, "shot") + 0.54, 0.55), ("ticks.wav", w(8, "three"), 0.2),
-            ("impact.wav", w(8, "throws") + 0.4, 0.55), ("impact.wav", w(8, "rock"), 0.4), ("stamp.wav", w(8, "dies"), 0.45),
-            ("wind.wav", S[9], 0.35), ("musket.wav", w(9, "shotgun") + 0.5, 0.35), ("stamp.wav", w(9, "himself") + 0.1, 0.45),
-            ("paper.wav", S[10] + 0.1, 0.35), ("ticks.wav", w(10, "ben"), 0.2), ("stamp.wav", w(10, "nothing"), 0.45), ("impact.wav", w(10, "should"), 0.35), ("ticks.wav", w(10, "below"), 0.2)]
+    cues = [("explosion.wav", 0.0, 0.45), ("rumble.wav", 0.0, 0.35), ("plane.wav", 0.05, 0.4), ("stamp.wav", w(1, "wrong"), 0.4),
+            ("wind.wav", S[2], 0.3), ("paper.wav", S[2] + 0.1, 0.3), ("impact.wav", w(2, "zero"), 0.4), ("whoosh.wav", w(2, "zero") + 0.1, 0.3), ("ticks.wav", w(2, "niihau"), 0.2),
+            ("wind.wav", S[3], 0.3), ("stamp.wav", w(3, "empty"), 0.4), ("ticks.wav", w(3, "136"), 0.3), ("ticks.wav", w(3, "phones"), 0.2), ("ticks.wav", w(3, "electricity"), 0.2), ("stamp.wav", w(3, "idea"), 0.35),
+            ("paper.wav", w(4, "pistol"), 0.35), ("whoosh.wav", w(4, "then") - 0.2, 0.3), ("stamp.wav", w(4, "party"), 0.4),
+            ("hiss.wav", S[5], 0.3), ("ticks.wav", w(5, "radio"), 0.2), ("impact.wav", w(5, "news"), 0.45), ("stamp.wav", w(5, "news") + 0.1, 0.4),
+            ("rumble.wav", S[6], 0.3), ("paper.wav", w(6, "two"), 0.3), ("explosion.wav", w(6, "burned") - 0.2, 0.4),
+            ("wind.wav", S[7], 0.3), ("stamp.wav", w(7, "hostage"), 0.45),
+            ("musket.wav", w(8, "shot"), 0.6), ("musket.wav", w(8, "shot") + 0.27, 0.55), ("musket.wav", w(8, "shot") + 0.54, 0.55),
+            ("impact.wav", w(8, "threw") + 0.4, 0.55), ("impact.wav", w(8, "rock"), 0.4), ("stamp.wav", w(8, "died"), 0.45),
+            ("wind.wav", S[9], 0.35), ("stamp.wav", w(9, "himself"), 0.45),
+            ("paper.wav", S[10] + 0.1, 0.35), ("ticks.wav", w(10, "ben"), 0.2), ("stamp.wav", w(10, "nothing"), 0.45), ("rumble.wav", w(10, "all"), 0.35)]
     cues = [c for c in cues if c[2] > 0]
     (ROOT / "src" / "data" / "sfx-cues.json").write_text(json.dumps([{"file": f, "at": round(a, 3), "volume": v} for f, a, v in cues], indent=1))
     print("sfx", len(files), "cues", len(cues), "(music: creator's own track, untouched)")

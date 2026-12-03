@@ -165,17 +165,28 @@ const Print: React.FC<{ src: string; at: number; out?: number; y?: number; w?: n
   );
 };
 
-/** The hook as a headline, fully visible on frame 0 (matches the YouTube title). */
-const HookTitle: React.FC<{ out: number }> = ({ out }) => {
+/** The hook as a headline, fully visible on frame 0: 3-5 words, read in under a second. */
+const HookTitle: React.FC<{ out?: number; at?: number }> = ({ out = 1e9, at = -99 }) => {
   const f = useCurrentFrame();
-  if (f >= out) return null;
-  const o = 1 - lin(f, out - 8, out);
+  if (f >= out || f < at) return null;
+  const o = (at > 0 ? lin(f, at, at + 4) : 1) * (1 - lin(f, out - 6, out));
   return (
-    <div style={{ position: 'absolute', left: 30, right: 30, top: 760, opacity: o, textAlign: 'center' }}>
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 70, lineHeight: 1.04, color: '#fff', textShadow: '0 6px 0 #000, 0 10px 30px rgba(0,0,0,0.9)', whiteSpace: 'nowrap' }}>A PEARL HARBOR PILOT CRASHED</div>
-      <div style={{ display: 'inline-block', marginTop: 14, background: 'rgba(142,27,22,0.92)', border: `5px solid ${C.gold}`, padding: '4px 26px', fontFamily: HEAD, fontWeight: 700, fontSize: 76, color: '#fff', whiteSpace: 'nowrap' }}>WHERE NOBODY KNEW</div>
-      <div style={{ marginTop: 16, fontFamily: TYPE, fontWeight: 700, fontSize: 32, letterSpacing: 4, color: C.gold, textShadow: '0 3px 10px #000' }}>NIIHAU, HAWAII · DECEMBER 1941</div>
+    <div style={{ position: 'absolute', left: 30, right: 30, top: 700, opacity: o, textAlign: 'center' }}>
+      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 112, lineHeight: 1, color: '#fff', textShadow: '0 8px 0 #000, 0 12px 34px rgba(0,0,0,0.95)', whiteSpace: 'nowrap' }}>PEARL HARBOR PILOT</div>
+      <div style={{ display: 'inline-block', marginTop: 18, background: 'rgba(142,27,22,0.94)', border: `6px solid ${C.gold}`, padding: '6px 34px', fontFamily: HEAD, fontWeight: 700, fontSize: 120, color: '#fff', whiteSpace: 'nowrap' }}>WRONG ISLAND</div>
     </div>
+  );
+};
+
+/** The real photo of the USS Arizona burning, full frame: the most recognisable image of the day (first and last frame). */
+const Arizona: React.FC<{ from?: number }> = ({ from = 0 }) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ background: '#000' }}>
+      <Img src={staticFile('assets/archival/arizona.jpg')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: '42% 50%', filter: 'grayscale(1) sepia(0.25) contrast(1.15)', transform: `scale(${1.08 + 0.05 * lin(f, from, from + 90)})` }} />
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse 70% 40% at 45% 45%, rgba(255,140,50,0.28), rgba(255,90,20,0) 70%)', mixBlendMode: 'screen' }} />
+      <div style={{ position: 'absolute', left: 40, top: 190, fontFamily: TYPE, fontWeight: 700, fontSize: 26, letterSpacing: 3, color: 'rgba(246,236,212,0.8)' }}>REAL PHOTO · USS ARIZONA · 7 DEC 1941</div>
+    </AbsoluteFill>
   );
 };
 
@@ -208,59 +219,32 @@ const HawaiiMap: React.FC<{ route: number; pins: number }> = ({ route, pins }) =
   );
 };
 
-/** Two-option question cards for the comments. */
-const Ask: React.FC<{ at: number; q: string; a: string; b: string }> = ({ at, q, a, b }) => {
-  const f = useCurrentFrame();
-  if (f < at) return null;
-  const card = (t: number, l: string, txt: string, x: number, col: string) => f < t ? null : (
-    <div style={{ position: 'absolute', left: x, top: 1000, width: 440, transform: `scale(${0.8 + 0.2 * ease(f, t, t + 8)})`, opacity: lin(f, t, t + 6), background: 'rgba(14,10,6,0.88)', border: `4px solid ${col}`, padding: '18px 22px', textAlign: 'center' }}>
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 40, color: col }}>{l}</div>
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 52, color: '#fff' }}>{txt}</div>
-    </div>
-  );
-  return (
-    <>
-      <div style={{ position: 'absolute', left: 40, right: 40, top: 760, textAlign: 'center', opacity: lin(f, at, at + 8), fontFamily: HEAD, fontWeight: 700, fontSize: 72, lineHeight: 1.05, color: '#fff', textShadow: '0 8px 24px #000' }}>{q}</div>
-      {card(at + 4, 'A', a, 70, '#6fbf73')}
-      {card(at + 12, 'B', b, 570, C.redHi)}
-    </>
-  );
-};
-
 /* ───────────── scenes ───────────── */
 
-// S01 hook: the crashed Zero in a Niihau field, headline from frame 0; "2 DEAD"; "WHY?"
-const S01: React.FC = () => {
-  const sx = wf(1, '6'), dd = wf(1, 'dead'), wh = wf(1, 'why');
-  return (
-    <AbsoluteFill style={{ background: '#000' }}>
-      <Shake hits={[dd]} amp={14}>
-        <Shot name="n01_crash" from={0} to={end(1)} fadeIn={0} />
-        <Haze color="200,190,170" o={0.25} y={900} />
-      </Shake>
-      <Dim />
-      <HookTitle out={sx} />
-      <Chips top={190} items={[{ at: sx, t: '6 DAYS LATER…' }]} />
-      <Verdict at={dd} out={wh} text="2 DEAD" y={1060} rot={-6} />
-      <Verdict at={wh} text="WHY?" y={1060} rot={-6} />
-    </AbsoluteFill>
-  );
-};
+// S01 hook (about 1.5 s): the burning Arizona and a 3-word headline from frame 0.
+const S01: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}>
+    <Arizona />
+    <Dim top={0.5} bottom={0.6} />
+    <HookTitle />
+  </AbsoluteFill>
+);
 
-// S02 7 December 1941: from Pearl Harbor to Niihau; a Zero in his markings.
+// S02 7 December 1941: the crashed Zero in a field, then the flight path to Niihau.
 const S02: React.FC = () => {
   const z = wf(2, 'zero');
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <HawaiiMap route={wf(2, 'damaged') - 6} pins={4} />
-      <Slate at={2} place="7 DECEMBER 1941" date="2ND WAVE · PEARL HARBOR" />
-      <Print src="assets/archival/zero.jpg" at={z} out={wf(2, 'niihau') - 2} y={420} w={760} h={480} rot={-3} label="A ZERO IN HIS PLANE'S MARKINGS" pos="50% 50%" tag="MUSEUM" />
+      <Shot name="n01_crash" from={0} to={z + 8} fadeIn={0} />
+      <Dim />
+      <Slate at={2} place="7 DECEMBER 1941" date="2ND WAVE · PEARL HARBOR" out={z} />
+      <Sequence from={z} layout="none"><AbsoluteFill style={{ opacity: 1 }}><HawaiiMap route={4} pins={0} /></AbsoluteFill></Sequence>
       <Chips top={380} items={[{ at: wf(2, 'niihau'), t: '≈145 MI FROM PEARL HARBOR' }]} />
     </AbsoluteFill>
   );
 };
 
-// S03 "uninhabited": 136 people, no phones, no electricity.
+// S03 "empty": 136 people, no phones, no electricity, no idea about the war.
 const S03: React.FC = () => {
   const n = wf(3, '136');
   return (
@@ -268,8 +252,8 @@ const S03: React.FC = () => {
       <Shot name="n02_village" from={0} to={end(3)} />
       <Dim />
       <Verdict at={wf(3, 'empty') - 2} out={n} text={'"EMPTY ISLAND"'} color={C.gold} y={420} rot={-6} />
-      <Count at={n} to={136} label="PEOPLE LIVED HERE" dur={24} />
-      <Chips top={520} items={[{ at: wf(3, 'phones'), t: '✕ NO PHONES' }, { at: wf(3, 'electricity'), t: '✕ NO ELECTRICITY' }]} />
+      <Count at={n} to={136} label="PEOPLE LIVED HERE" dur={20} />
+      <Chips top={520} items={[{ at: wf(3, 'phones'), t: '✕ NO PHONES' }, { at: wf(3, 'electricity'), t: '✕ NO ELECTRICITY' }, { at: wf(3, 'idea'), t: '✕ NO IDEA ABOUT THE WAR' }]} />
     </AbsoluteFill>
   );
 };
@@ -282,8 +266,7 @@ const S04: React.FC = () => {
       <Shot name="n03_papers" from={0} to={th + 6} />
       <Shot name="n04_party" from={th} to={end(4)} />
       <Dim />
-      <Slate at={2} place="HAWILA KALEOHANO" date="NIIHAU RESIDENT" out={th} />
-      <Chips top={430} items={[{ at: wf(4, 'pistol'), t: 'PISTOL: TAKEN' }, { at: wf(4, 'papers'), t: 'PAPERS: TAKEN' }]} out={th} />
+      <Slate at={2} place="HAWILA KALEOHANO" date="TOOK THE PISTOL & PAPERS" out={th} />
       <Verdict at={wf(4, 'party') - 2} text="A PARTY" color={C.gold} y={1060} rot={-6} />
     </AbsoluteFill>
   );
@@ -295,22 +278,19 @@ const S05: React.FC = () => (
     <Shot name="n05_radio" from={0} to={end(5)} />
     <Dim top={0.6} bottom={0.7} />
     <Chips top={190} items={[{ at: wf(5, 'radio') - 2, t: 'BATTERY RADIO' }]} />
-    <Verdict at={wf(5, 'pearl') - 2} text="PEARL HARBOR" y={1060} rot={-6} />
+    <Verdict at={wf(5, 'news') - 2} text="PEARL HARBOR" y={1060} rot={-6} />
   </AbsoluteFill>
 );
 
 // S06 the Haradas help him; he burns his plane (real photo of the remains).
-const S06: React.FC = () => {
-  const b = wf(6, 'burns');
-  return (
-    <AbsoluteFill style={{ background: '#000' }}>
-      <Shot name="n06_fire" from={0} to={end(6)} />
-      <Dim />
-      <Chips top={190} items={[{ at: wf(6, 'two'), t: 'YOSHIO & IRENE HARADA' }, { at: wf(6, 'escapes'), t: 'THE PILOT ESCAPES' }]} />
-      <Print src="assets/archival/burned.jpg" at={b} y={520} w={820} h={560} rot={2} label="WHAT WAS LEFT OF HIS ZERO" pos="50% 50%" />
-    </AbsoluteFill>
-  );
-};
+const S06: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}>
+    <Shot name="n06_fire" from={0} to={end(6)} />
+    <Dim />
+    <Chips top={190} items={[{ at: wf(6, 'two'), t: 'YOSHIO & IRENE HARADA' }]} />
+    <Print src="assets/archival/burned.jpg" at={wf(6, 'burned')} y={520} w={820} h={560} rot={2} label="WHAT WAS LEFT OF HIS ZERO" pos="50% 50%" />
+  </AbsoluteFill>
+);
 
 // S07 Ben and Ella Kanahele taken hostage.
 const S07: React.FC = () => (
@@ -324,7 +304,7 @@ const S07: React.FC = () => (
 
 // S08 shot three times; the stone wall; the rock.
 const S08: React.FC = () => {
-  const s = wf(8, 'shot'), th = wf(8, 'throws'), r = wf(8, 'rock'), d = wf(8, 'dies');
+  const s = wf(8, 'shot'), th = wf(8, 'threw'), r = wf(8, 'rock'), d = wf(8, 'died');
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       <Shake hits={[s, s + 8, s + 16, th]} amp={22}>
@@ -332,7 +312,7 @@ const S08: React.FC = () => {
       </Shake>
       <Flash at={s} /><Flash at={s + 8} /><Flash at={s + 16} />
       <Dim />
-      <Count at={s} to={3} label="TIMES BEN WAS SHOT" dur={16} />
+      <Count at={s} to={3} label="TIMES BEN WAS SHOT" dur={14} />
       <Chips top={520} items={[{ at: th, t: 'STILL FIGHTING' }, { at: r, t: 'ELLA: A ROCK' }]} out={d} />
       <Verdict at={d - 2} text="PILOT DEAD" y={1060} rot={-6} />
     </AbsoluteFill>
@@ -346,25 +326,21 @@ const S09: React.FC = () => (
     <AbsoluteFill style={{ background: 'rgba(0,0,0,0.35)' }} />
     <Dim top={0.6} bottom={0.75} />
     <Slate at={2} place="YOSHIO HARADA" date="HAWAII-BORN · HELPED THE PILOT" />
-    <Verdict at={wf(9, 'himself') + 2} text="2 DEAD" y={1060} rot={-6} />
+    <Verdict at={wf(9, 'himself')} text="2 DEAD" y={1060} rot={-6} />
   </AbsoluteFill>
 );
 
-// S10 Ben's medals, Ella's nothing; the question.
+// S10 Ben's medals, Ella's nothing; "All because of one..." cuts back to the first frame, so the Short loops.
 const S10: React.FC = () => {
-  const f = useCurrentFrame();
-  const q = wf(10, 'should'), b = wf(10, 'below');
+  const al = wf(10, 'all');
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <Shot name="n09_dusk" from={0} to={end(10) + 40} />
+      <Shot name="n09_dusk" from={0} to={al + 4} />
       <Dim top={0.6} bottom={0.75} />
-      <Print src="assets/archival/purple.png" at={2} out={q} y={300} w={440} h={600} rot={-3} label="PURPLE HEART" pos="50% 40%" tag="1945" fit="contain" />
-      <Chips top={190} items={[{ at: wf(10, 'ben'), t: 'BEN: MEDAL FOR MERIT + PURPLE HEART' }]} out={q} />
-      <Verdict at={wf(10, 'nothing') - 2} out={q} text="ELLA: NOTHING" y={1060} rot={-6} />
-      <Ask at={q} q="SHOULD ELLA HAVE GOT A MEDAL?" a="YES" b="NO" />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 1600, textAlign: 'center', opacity: lin(f, b + 6, b + 16) }}>
-        <span style={{ background: C.red, color: '#fff', fontFamily: SANS, fontWeight: 800, fontSize: 40, padding: '12px 30px', letterSpacing: 2 }}>FOLLOW · BURIED CHRONICLES</span>
-      </div>
+      <Print src="assets/archival/purple.png" at={2} out={wf(10, 'ella')} y={300} w={440} h={600} rot={-3} label="PURPLE HEART" pos="50% 40%" tag="1945" fit="contain" />
+      <Chips top={190} items={[{ at: wf(10, 'ben'), t: 'BEN: MEDAL FOR MERIT + PURPLE HEART' }]} out={al} />
+      <Verdict at={wf(10, 'nothing') - 2} out={al} text="ELLA: NOTHING" y={1060} rot={-6} />
+      <Sequence from={al} layout="none"><Arizona /><Dim top={0.5} bottom={0.6} /><HookTitle at={8} /></Sequence>
     </AbsoluteFill>
   );
 };

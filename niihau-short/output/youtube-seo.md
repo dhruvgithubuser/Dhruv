@@ -1,6 +1,6 @@
 # The Niihau Incident — YouTube Short SEO package
 
-**Video:** `output/pearl-harbor-pilot-crashed-where-nobody-knew-niihau-1941.mp4` (9:16, 1080×1920, 30 fps, about 59 s, −14 LUFS)
+**Video:** `output/pearl-harbor-pilot-crashed-where-nobody-knew-niihau-1941.mp4` (9:16, 1080×1920, 30 fps, 42 s, −14 LUFS). **Re-cut 3 Dec**: 1.5 s hook on a real photo, ends on a line that loops back to the first frame
 **Cover:** `output/cover-9x16.jpg` (SHOT 3 TIMES · HE STILL WON)
 **Captions:** `output/pearl-harbor-pilot-crashed-where-nobody-knew-niihau-1941.srt`
 **Post:** today, Wed 2 Dec 2026, 10:30 PM IST (12:00 PM ET / 5:00 PM UK), per the content calendar. This replaces the planned Isandlwana flag Short. Niihau is a US topic with proven demand: one Short on it has 904K views. It also leads into Saturday's Pearl Harbor long video.
@@ -17,12 +17,12 @@
 - **Timing:** Pearl Harbor week. The 85th anniversary is 7 Dec, and search interest peaks this week.
 - **The other options:** Isandlwana colours gets low search demand, and its audience is UK. Iwo Jima's flag is a February-anniversary topic, and that search is already dominated by a 3.9M-view Short.
 
-## Hook (yt-script hookscore)
+## Hook (re-cut 3 Dec, after the channel audit)
 
-| Hook | Score |
-|---|---|
-| ⭐ **"You find a Pearl Harbor pilot in your field, but nobody on your island knows about the war. 6 days later, 2 men are dead. Why?"** | **77 STRONG** (The Question) |
-| "You're shot 3 times by a Pearl Harbor pilot, but you're not dead yet. What would you do?" | 74 STRONG |
+- **First frame (0–1.4 s):** the real photo of the USS Arizona burning, with the headline **PEARL HARBOR PILOT / WRONG ISLAND** and the spoken line "Pearl Harbor pilot, wrong island." The line is 1.36 s long.
+- **Loop:** the last line is "Ben got two medals. Ella got nothing. All because of one…" It cuts straight back to the first frame, so it reads "…one Pearl Harbor pilot. Wrong island." on replay.
+- **No spoken call to action or end card.** The question is in the pinned comment.
+- **Original hook:** "You find a Pearl Harbor pilot in your field…" scored 77 but took 8 s to say.
 
 ## 5 titles (title-linted with the cover "SHOT 3 TIMES")
 
@@ -34,7 +34,7 @@
 | 4 | The Pearl Harbor Pilot Who Landed on the Wrong Island (1941) | 60 | 98 |
 | 5 | Niihau 1941: The Pearl Harbor Battle Nobody Talks About | 55 | 98 |
 
-Title 1 matches the headline on the first frame ("A PEARL HARBOR PILOT CRASHED / WHERE NOBODY KNEW").
+The first-frame headline (PEARL HARBOR PILOT / WRONG ISLAND) works with every title here.
 
 ## Description (click to copy)
 

@@ -1,805 +1,640 @@
 {
  "fps": 30,
- "duration": 57.914,
+ "duration": 41.752,
  "voice": "kokoro am_michael/am_onyx blend (en-us)",
  "phrases": [
   {
    "scene": 1,
-   "text": "You find a Pearl Harbor pilot in your field, but nobody on your island knows about the war. 6 days later, 2 men are dead. Why?",
-   "start": 0.35,
-   "end": 8.49,
+   "text": "Pearl Harbor pilot. Wrong island.",
+   "start": 0.08,
+   "end": 1.666,
    "words": [
     {
-     "w": "You",
-     "start": 0.25,
-     "end": 0.41
-    },
-    {
-     "w": "find",
-     "start": 0.41,
-     "end": 0.57
-    },
-    {
-     "w": "a",
-     "start": 0.57,
-     "end": 0.69
-    },
-    {
      "w": "Pearl",
-     "start": 0.69,
-     "end": 0.93
+     "start": 0.0,
+     "end": 0.2
     },
     {
      "w": "Harbor",
-     "start": 0.93,
-     "end": 1.25
+     "start": 0.2,
+     "end": 0.46
     },
     {
-     "w": "pilot",
-     "start": 1.25,
-     "end": 1.59
+     "w": "pilot.",
+     "start": 0.46,
+     "end": 0.8
     },
     {
-     "w": "in",
-     "start": 1.59,
-     "end": 1.87
+     "w": "Wrong",
+     "start": 0.8,
+     "end": 1.1
     },
     {
-     "w": "your",
-     "start": 1.87,
-     "end": 1.97
-    },
-    {
-     "w": "field,",
-     "start": 1.97,
-     "end": 2.29
-    },
-    {
-     "w": "but",
-     "start": 2.55,
-     "end": 2.57
-    },
-    {
-     "w": "nobody",
-     "start": 2.57,
-     "end": 2.99
-    },
-    {
-     "w": "on",
-     "start": 2.99,
-     "end": 3.37
-    },
-    {
-     "w": "your",
-     "start": 3.37,
-     "end": 3.47
-    },
-    {
-     "w": "island",
-     "start": 3.47,
-     "end": 3.77
-    },
-    {
-     "w": "knows",
-     "start": 3.77,
-     "end": 4.21
-    },
-    {
-     "w": "about",
-     "start": 4.21,
-     "end": 4.51
-    },
-    {
-     "w": "the",
-     "start": 4.51,
-     "end": 4.67
-    },
-    {
-     "w": "war.",
-     "start": 4.67,
-     "end": 4.93
-    },
-    {
-     "w": "6",
-     "start": 4.93,
-     "end": 5.75
-    },
-    {
-     "w": "days",
-     "start": 5.75,
-     "end": 6.05
-    },
-    {
-     "w": "later,",
-     "start": 6.05,
-     "end": 6.49
-    },
-    {
-     "w": "2",
-     "start": 6.49,
-     "end": 6.81
-    },
-    {
-     "w": "men",
-     "start": 6.81,
-     "end": 7.07
-    },
-    {
-     "w": "are",
-     "start": 7.07,
-     "end": 7.23
-    },
-    {
-     "w": "dead.",
-     "start": 7.23,
-     "end": 7.49
-    },
-    {
-     "w": "Why?",
-     "start": 8.15,
-     "end": 8.23
+     "w": "island.",
+     "start": 1.1,
+     "end": 1.36
     }
    ]
   },
   {
    "scene": 2,
-   "text": "December 7, 1941. A damaged Zero from the attack crash-lands on Niihau.",
-   "start": 8.85,
-   "end": 14.799,
+   "text": "December 7, 1941. His damaged Zero crash-lands on Niihau.",
+   "start": 1.786,
+   "end": 6.78,
    "words": [
     {
      "w": "December",
-     "start": 8.75,
-     "end": 9.07
+     "start": 1.686,
+     "end": 1.986
     },
     {
      "w": "7,",
-     "start": 9.07,
-     "end": 9.51
+     "start": 1.986,
+     "end": 2.766
     },
     {
      "w": "1941.",
-     "start": 9.85,
-     "end": 10.63
+     "start": 2.766,
+     "end": 3.446
     },
     {
-     "w": "A",
-     "start": 11.47,
-     "end": 11.49
+     "w": "His",
+     "start": 4.186,
+     "end": 4.206
     },
     {
      "w": "damaged",
-     "start": 11.49,
-     "end": 11.77
+     "start": 4.206,
+     "end": 4.566
     },
     {
      "w": "Zero",
-     "start": 11.77,
-     "end": 12.27
-    },
-    {
-     "w": "from",
-     "start": 12.27,
-     "end": 12.65
-    },
-    {
-     "w": "the",
-     "start": 12.65,
-     "end": 12.77
-    },
-    {
-     "w": "attack",
-     "start": 12.77,
-     "end": 13.03
+     "start": 4.566,
+     "end": 5.026
     },
     {
      "w": "crash-lands",
-     "start": 13.03,
-     "end": 13.71
+     "start": 5.026,
+     "end": 5.746
     },
     {
      "w": "on",
-     "start": 13.71,
-     "end": 14.03
+     "start": 5.746,
+     "end": 6.006
     },
     {
      "w": "Niihau.",
-     "start": 14.03,
-     "end": 14.799
+     "start": 6.006,
+     "end": 6.78
     }
    ]
   },
   {
    "scene": 3,
-   "text": "Japan thought the island was empty. 136 people lived there. No phones. No electricity.",
-   "start": 15.079,
-   "end": 21.565,
+   "text": "Japan thought it was empty. 136 people lived there. No phones, no electricity, and no idea there was a war.",
+   "start": 7.02,
+   "end": 14.674,
    "words": [
     {
      "w": "Japan",
-     "start": 14.979,
-     "end": 15.319
+     "start": 6.92,
+     "end": 7.18
     },
     {
      "w": "thought",
-     "start": 15.319,
-     "end": 15.639
+     "start": 7.18,
+     "end": 7.6
     },
     {
-     "w": "the",
-     "start": 15.639,
-     "end": 15.799
-    },
-    {
-     "w": "island",
-     "start": 15.799,
-     "end": 16.079
+     "w": "it",
+     "start": 7.6,
+     "end": 7.72
     },
     {
      "w": "was",
-     "start": 16.079,
-     "end": 16.359
+     "start": 7.72,
+     "end": 7.82
     },
     {
      "w": "empty.",
-     "start": 16.359,
-     "end": 16.779
+     "start": 7.82,
+     "end": 8.2
     },
     {
      "w": "136",
-     "start": 17.759,
-     "end": 17.759
+     "start": 9.18,
+     "end": 9.18
     },
     {
      "w": "people",
-     "start": 17.759,
-     "end": 18.659
+     "start": 9.18,
+     "end": 10.08
     },
     {
      "w": "lived",
-     "start": 18.659,
-     "end": 18.879
+     "start": 10.08,
+     "end": 10.32
     },
     {
      "w": "there.",
-     "start": 18.879,
-     "end": 19.179
+     "start": 10.32,
+     "end": 10.62
     },
     {
      "w": "No",
-     "start": 19.699,
-     "end": 19.699
+     "start": 11.18,
+     "end": 11.2
     },
     {
-     "w": "phones.",
-     "start": 19.699,
-     "end": 20.059
+     "w": "phones,",
+     "start": 11.2,
+     "end": 11.54
     },
     {
-     "w": "No",
-     "start": 20.539,
-     "end": 20.659
+     "w": "no",
+     "start": 11.9,
+     "end": 12.02
     },
     {
-     "w": "electricity.",
-     "start": 20.659,
-     "end": 21.139
+     "w": "electricity,",
+     "start": 12.02,
+     "end": 12.5
+    },
+    {
+     "w": "and",
+     "start": 12.96,
+     "end": 12.98
+    },
+    {
+     "w": "no",
+     "start": 12.98,
+     "end": 13.16
+    },
+    {
+     "w": "idea",
+     "start": 13.16,
+     "end": 13.56
+    },
+    {
+     "w": "there",
+     "start": 13.56,
+     "end": 13.9
+    },
+    {
+     "w": "was",
+     "start": 13.9,
+     "end": 14.06
+    },
+    {
+     "w": "a",
+     "start": 14.06,
+     "end": 14.16
+    },
+    {
+     "w": "war.",
+     "start": 14.16,
+     "end": 14.42
     }
    ]
   },
   {
    "scene": 4,
-   "text": "Hawila Kaleohano grabs the pilot's pistol and papers. Then the islanders throw him a party.",
-   "start": 21.845,
-   "end": 28.208,
+   "text": "They took his pistol and papers. Then they threw him a party.",
+   "start": 14.914,
+   "end": 18.11,
    "words": [
     {
-     "w": "Hawila",
-     "start": 21.845,
-     "end": 22.575
+     "w": "They",
+     "start": 14.814,
+     "end": 14.994
     },
     {
-     "w": "Kaleohano",
-     "start": 22.575,
-     "end": 23.305
+     "w": "took",
+     "start": 14.994,
+     "end": 15.174
     },
     {
-     "w": "grabs",
-     "start": 23.305,
-     "end": 23.925
-    },
-    {
-     "w": "the",
-     "start": 23.925,
-     "end": 24.165
-    },
-    {
-     "w": "pilot's",
-     "start": 24.165,
-     "end": 24.605
+     "w": "his",
+     "start": 15.174,
+     "end": 15.334
     },
     {
      "w": "pistol",
-     "start": 24.605,
-     "end": 24.965
+     "start": 15.334,
+     "end": 15.674
     },
     {
      "w": "and",
-     "start": 24.965,
-     "end": 25.125
+     "start": 15.674,
+     "end": 15.894
     },
     {
      "w": "papers.",
-     "start": 25.125,
-     "end": 25.405
+     "start": 15.894,
+     "end": 16.214
     },
     {
      "w": "Then",
-     "start": 26.325,
-     "end": 26.325
+     "start": 16.894,
+     "end": 16.914
     },
     {
-     "w": "the",
-     "start": 26.325,
-     "end": 26.485
+     "w": "they",
+     "start": 16.914,
+     "end": 17.014
     },
     {
-     "w": "islanders",
-     "start": 26.485,
-     "end": 27.045
-    },
-    {
-     "w": "throw",
-     "start": 27.045,
-     "end": 27.345
+     "w": "threw",
+     "start": 17.014,
+     "end": 17.214
     },
     {
      "w": "him",
-     "start": 27.345,
-     "end": 27.525
+     "start": 17.214,
+     "end": 17.394
     },
     {
      "w": "a",
-     "start": 27.525,
-     "end": 27.605
+     "start": 17.394,
+     "end": 17.454
     },
     {
      "w": "party.",
-     "start": 27.605,
-     "end": 27.885
+     "start": 17.454,
+     "end": 17.874
     }
    ]
   },
   {
    "scene": 5,
-   "text": "That night, a radio brings the news of Pearl Harbor.",
-   "start": 28.488,
-   "end": 31.531,
+   "text": "That night, a radio brought the news.",
+   "start": 18.31,
+   "end": 20.336,
    "words": [
     {
      "w": "That",
-     "start": 28.388,
-     "end": 28.608
+     "start": 18.21,
+     "end": 18.41
     },
     {
      "w": "night,",
-     "start": 28.608,
-     "end": 28.868
+     "start": 18.41,
+     "end": 18.65
     },
     {
      "w": "a",
-     "start": 29.088,
-     "end": 29.108
+     "start": 18.83,
+     "end": 18.85
     },
     {
      "w": "radio",
-     "start": 29.108,
-     "end": 29.488
+     "start": 18.85,
+     "end": 19.23
     },
     {
-     "w": "brings",
-     "start": 29.488,
-     "end": 29.868
+     "w": "brought",
+     "start": 19.23,
+     "end": 19.57
     },
     {
      "w": "the",
-     "start": 29.868,
-     "end": 30.128
+     "start": 19.57,
+     "end": 19.75
     },
     {
-     "w": "news",
-     "start": 30.128,
-     "end": 30.368
-    },
-    {
-     "w": "of",
-     "start": 30.368,
-     "end": 30.648
-    },
-    {
-     "w": "Pearl",
-     "start": 30.648,
-     "end": 30.868
-    },
-    {
-     "w": "Harbor.",
-     "start": 30.868,
-     "end": 31.268
+     "w": "news.",
+     "start": 19.75,
+     "end": 19.97
     }
    ]
   },
   {
    "scene": 6,
-   "text": "Two Japanese-American residents decide to help him. The pilot escapes, and burns his plane.",
-   "start": 31.811,
-   "end": 37.486,
+   "text": "Two Japanese-American residents helped him escape. He burned his plane.",
+   "start": 20.536,
+   "end": 24.893,
    "words": [
     {
      "w": "Two",
-     "start": 31.711,
-     "end": 31.931
+     "start": 20.436,
+     "end": 20.676
     },
     {
      "w": "Japanese-American",
-     "start": 31.931,
-     "end": 33.031
+     "start": 20.676,
+     "end": 21.796
     },
     {
      "w": "residents",
-     "start": 33.031,
-     "end": 33.391
+     "start": 21.796,
+     "end": 22.116
     },
     {
-     "w": "decide",
-     "start": 33.391,
-     "end": 33.871
+     "w": "helped",
+     "start": 22.116,
+     "end": 22.596
     },
     {
-     "w": "to",
-     "start": 33.871,
-     "end": 34.091
+     "w": "him",
+     "start": 22.596,
+     "end": 22.756
     },
     {
-     "w": "help",
-     "start": 34.091,
-     "end": 34.271
+     "w": "escape.",
+     "start": 22.756,
+     "end": 23.096
     },
     {
-     "w": "him.",
-     "start": 34.271,
-     "end": 34.531
+     "w": "He",
+     "start": 23.716,
+     "end": 23.736
     },
     {
-     "w": "The",
-     "start": 35.051,
-     "end": 35.131
-    },
-    {
-     "w": "pilot",
-     "start": 35.131,
-     "end": 35.411
-    },
-    {
-     "w": "escapes,",
-     "start": 35.411,
-     "end": 35.831
-    },
-    {
-     "w": "and",
-     "start": 35.831,
-     "end": 36.311
-    },
-    {
-     "w": "burns",
-     "start": 36.311,
-     "end": 36.531
+     "w": "burned",
+     "start": 23.736,
+     "end": 23.976
     },
     {
      "w": "his",
-     "start": 36.531,
-     "end": 36.871
+     "start": 23.976,
+     "end": 24.256
     },
     {
      "w": "plane.",
-     "start": 36.871,
-     "end": 37.151
+     "start": 24.256,
+     "end": 24.556
     }
    ]
   },
   {
    "scene": 7,
-   "text": "Then they take Ben Kanahele and his wife Ella hostage.",
-   "start": 37.766,
-   "end": 41.292,
+   "text": "Then they took Ben Kanahele and his wife Ella hostage.",
+   "start": 25.093,
+   "end": 28.485,
    "words": [
     {
      "w": "Then",
-     "start": 37.666,
-     "end": 37.866
+     "start": 24.993,
+     "end": 25.173
     },
     {
      "w": "they",
-     "start": 37.866,
-     "end": 37.946
+     "start": 25.173,
+     "end": 25.273
     },
     {
-     "w": "take",
-     "start": 37.946,
-     "end": 38.206
+     "w": "took",
+     "start": 25.273,
+     "end": 25.473
     },
     {
      "w": "Ben",
-     "start": 38.206,
-     "end": 38.446
+     "start": 25.473,
+     "end": 25.713
     },
     {
      "w": "Kanahele",
-     "start": 38.446,
-     "end": 39.286
+     "start": 25.713,
+     "end": 26.533
     },
     {
      "w": "and",
-     "start": 39.286,
-     "end": 39.806
+     "start": 26.533,
+     "end": 27.013
     },
     {
      "w": "his",
-     "start": 39.806,
-     "end": 39.926
+     "start": 27.013,
+     "end": 27.133
     },
     {
      "w": "wife",
-     "start": 39.926,
-     "end": 40.186
+     "start": 27.133,
+     "end": 27.393
     },
     {
      "w": "Ella",
-     "start": 40.186,
-     "end": 40.586
+     "start": 27.393,
+     "end": 27.793
     },
     {
      "w": "hostage.",
-     "start": 40.586,
-     "end": 40.846
+     "start": 27.793,
+     "end": 28.073
     }
    ]
   },
   {
    "scene": 8,
-   "text": "Ben is shot three times. He still throws the pilot into a stone wall. Ella grabs a rock. The pilot dies.",
-   "start": 41.532,
-   "end": 48.488,
+   "text": "Ben was shot three times. He still threw the pilot into a stone wall. Ella grabbed a rock. The pilot died.",
+   "start": 28.685,
+   "end": 35.117,
    "words": [
     {
      "w": "Ben",
-     "start": 41.432,
-     "end": 41.672
+     "start": 28.585,
+     "end": 28.825
     },
     {
-     "w": "is",
-     "start": 41.672,
-     "end": 41.852
+     "w": "was",
+     "start": 28.825,
+     "end": 29.025
     },
     {
      "w": "shot",
-     "start": 41.852,
-     "end": 42.092
+     "start": 29.025,
+     "end": 29.245
     },
     {
      "w": "three",
-     "start": 42.092,
-     "end": 42.472
+     "start": 29.245,
+     "end": 29.545
     },
     {
      "w": "times.",
-     "start": 42.472,
-     "end": 42.892
+     "start": 29.545,
+     "end": 29.885
     },
     {
      "w": "He",
-     "start": 43.372,
-     "end": 43.372
+     "start": 30.385,
+     "end": 30.385
     },
     {
      "w": "still",
-     "start": 43.372,
-     "end": 43.592
+     "start": 30.385,
+     "end": 30.605
     },
     {
-     "w": "throws",
-     "start": 43.592,
-     "end": 43.852
+     "w": "threw",
+     "start": 30.605,
+     "end": 30.845
     },
     {
      "w": "the",
-     "start": 43.852,
-     "end": 44.132
+     "start": 30.845,
+     "end": 30.985
     },
     {
      "w": "pilot",
-     "start": 44.132,
-     "end": 44.352
+     "start": 30.985,
+     "end": 31.205
     },
     {
      "w": "into",
-     "start": 44.352,
-     "end": 44.712
+     "start": 31.205,
+     "end": 31.525
     },
     {
      "w": "a",
-     "start": 44.712,
-     "end": 44.832
+     "start": 31.525,
+     "end": 31.645
     },
     {
      "w": "stone",
-     "start": 44.832,
-     "end": 45.052
+     "start": 31.645,
+     "end": 31.865
     },
     {
      "w": "wall.",
-     "start": 45.052,
-     "end": 45.532
+     "start": 31.865,
+     "end": 32.285
     },
     {
      "w": "Ella",
-     "start": 45.532,
-     "end": 46.112
+     "start": 32.285,
+     "end": 32.855
     },
     {
-     "w": "grabs",
-     "start": 46.112,
-     "end": 46.692
+     "w": "grabbed",
+     "start": 32.855,
+     "end": 33.425
     },
     {
      "w": "a",
-     "start": 46.692,
-     "end": 46.792
+     "start": 33.425,
+     "end": 33.465
     },
     {
      "w": "rock.",
-     "start": 46.792,
-     "end": 47.012
+     "start": 33.465,
+     "end": 33.705
     },
     {
      "w": "The",
-     "start": 47.432,
-     "end": 47.432
+     "start": 34.145,
+     "end": 34.205
     },
     {
      "w": "pilot",
-     "start": 47.432,
-     "end": 47.652
+     "start": 34.205,
+     "end": 34.425
     },
     {
-     "w": "dies.",
-     "start": 47.652,
-     "end": 48.072
+     "w": "died.",
+     "start": 34.425,
+     "end": 34.845
     }
    ]
   },
   {
    "scene": 9,
-   "text": "His helper, Yoshio Harada, turns the shotgun on himself.",
-   "start": 48.768,
-   "end": 52.621,
+   "text": "His helper, Yoshio Harada, shot himself.",
+   "start": 35.317,
+   "end": 38.035,
    "words": [
     {
      "w": "His",
-     "start": 48.668,
-     "end": 48.888
+     "start": 35.217,
+     "end": 35.397
     },
     {
      "w": "helper,",
-     "start": 48.888,
-     "end": 49.208
+     "start": 35.397,
+     "end": 35.697
     },
     {
      "w": "Yoshio",
-     "start": 49.208,
-     "end": 49.848
+     "start": 35.697,
+     "end": 36.377
     },
     {
      "w": "Harada,",
-     "start": 49.848,
-     "end": 50.328
+     "start": 36.377,
+     "end": 36.857
     },
     {
-     "w": "turns",
-     "start": 50.328,
-     "end": 51.088
-    },
-    {
-     "w": "the",
-     "start": 51.088,
-     "end": 51.308
-    },
-    {
-     "w": "shotgun",
-     "start": 51.308,
-     "end": 51.568
-    },
-    {
-     "w": "on",
-     "start": 51.568,
-     "end": 51.908
+     "w": "shot",
+     "start": 36.857,
+     "end": 37.317
     },
     {
      "w": "himself.",
-     "start": 51.908,
-     "end": 52.348
+     "start": 37.317,
+     "end": 37.637
     }
    ]
   },
   {
    "scene": 10,
-   "text": "Ben got two medals. Ella got nothing. Should she have? Tell me below.",
-   "start": 52.941,
-   "end": 56.754,
+   "text": "Ben got two medals. Ella got nothing. All because of one",
+   "start": 38.275,
+   "end": 41.602,
    "words": [
     {
      "w": "Ben",
-     "start": 52.841,
-     "end": 53.041
+     "start": 38.175,
+     "end": 38.375
     },
     {
      "w": "got",
-     "start": 53.041,
-     "end": 53.261
+     "start": 38.375,
+     "end": 38.595
     },
     {
      "w": "two",
-     "start": 53.261,
-     "end": 53.481
+     "start": 38.595,
+     "end": 38.795
     },
     {
      "w": "medals.",
-     "start": 53.481,
-     "end": 53.761
+     "start": 38.795,
+     "end": 39.035
     },
     {
      "w": "Ella",
-     "start": 54.301,
-     "end": 54.401
+     "start": 39.475,
+     "end": 39.635
     },
     {
      "w": "got",
-     "start": 54.401,
-     "end": 54.601
+     "start": 39.635,
+     "end": 39.795
     },
     {
      "w": "nothing.",
-     "start": 54.601,
-     "end": 54.941
+     "start": 39.795,
+     "end": 40.155
     },
     {
-     "w": "Should",
-     "start": 54.941,
-     "end": 55.181
+     "w": "All",
+     "start": 40.515,
+     "end": 40.635
     },
     {
-     "w": "she",
-     "start": 55.181,
-     "end": 55.361
+     "w": "because",
+     "start": 40.635,
+     "end": 40.895
     },
     {
-     "w": "have?",
-     "start": 55.361,
-     "end": 55.641
+     "w": "of",
+     "start": 40.895,
+     "end": 41.155
     },
     {
-     "w": "Tell",
-     "start": 55.921,
-     "end": 56.001
-    },
-    {
-     "w": "me",
-     "start": 56.001,
-     "end": 56.161
-    },
-    {
-     "w": "below.",
-     "start": 56.161,
-     "end": 56.421
+     "w": "one",
+     "start": 41.155,
+     "end": 41.415
     }
    ]
   }

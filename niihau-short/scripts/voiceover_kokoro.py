@@ -25,24 +25,24 @@ from scipy.signal import resample_poly, butter, sosfilt
 ROOT = Path(__file__).resolve().parent.parent
 KDIR = Path(sys.argv[1])
 SR = 48000
-SPEED = 1.08
+SPEED = 1.12
 PAUSE_SCALE = 0.8
-LEAD = 0.35  # silence before the first word
+LEAD = 0.08  # the hook starts almost on frame 0
 
 # (scene, spoken text (what the TTS reads), caption text (exact script wording), pause after in s)
 PHRASES = [
-    (1, "You find a Pearl Harbor pilot in your field, but nobody on your island knows about the war. Six days later, two men are dead. Why?", "You find a Pearl Harbor pilot in your field, but nobody on your island knows about the war. 6 days later, 2 men are dead. Why?", 0.45),
-    (2, "December seventh, nineteen forty-one. A damaged Zero from the attack crash-lands on Nee-ee-how.", "December 7, 1941. A damaged Zero from the attack crash-lands on Niihau.", 0.35),
-    (3, "Japan thought the island was empty. One hundred thirty-six people lived there. No phones. No electricity.", "Japan thought the island was empty. 136 people lived there. No phones. No electricity.", 0.35),
-    (4, "Hah-vee-lah Kah-leh-oh-hah-no grabs the pilot's pistol and papers. Then the islanders throw him a party.", "Hawila Kaleohano grabs the pilot's pistol and papers. Then the islanders throw him a party.", 0.35),
-    (5, "That night, a radio brings the news of Pearl Harbor.", "That night, a radio brings the news of Pearl Harbor.", 0.35),
-    (6, "Two Japanese-American residents decide to help him. The pilot escapes, and burns his plane.", "Two Japanese-American residents decide to help him. The pilot escapes, and burns his plane.", 0.35),
-    (7, "Then they take Ben Kah-nah-heh-leh and his wife Ella hostage.", "Then they take Ben Kanahele and his wife Ella hostage.", 0.3),
-    (8, "Ben is shot three times. He still throws the pilot into a stone wall. Ella grabs a rock. The pilot dies.", "Ben is shot three times. He still throws the pilot into a stone wall. Ella grabs a rock. The pilot dies.", 0.35),
-    (9, "His helper, Yoh-shee-oh Hah-rah-dah, turns the shotgun on himself.", "His helper, Yoshio Harada, turns the shotgun on himself.", 0.4),
-    (10, "Ben got two medals. Ella got nothing. Should she have? Tell me below.", "Ben got two medals. Ella got nothing. Should she have? Tell me below.", 0.2),
+    (1, "Pearl Harbor pilot, wrong island.", "Pearl Harbor pilot. Wrong island.", 0.15, 1.32),
+    (2, "December seventh, nineteen forty-one. His damaged Zero crash-lands on Nee-ee-how.", "December 7, 1941. His damaged Zero crash-lands on Niihau.", 0.3),
+    (3, "Japan thought it was empty. One hundred thirty-six people lived there. No phones, no electricity, and no idea there was a war.", "Japan thought it was empty. 136 people lived there. No phones, no electricity, and no idea there was a war.", 0.3),
+    (4, "They took his pistol and papers. Then they threw him a party.", "They took his pistol and papers. Then they threw him a party.", 0.25),
+    (5, "That night, a radio brought the news.", "That night, a radio brought the news.", 0.25),
+    (6, "Two Japanese-American residents helped him escape. He burned his plane.", "Two Japanese-American residents helped him escape. He burned his plane.", 0.25),
+    (7, "Then they took Ben Kah-nah-heh-leh and his wife Ella hostage.", "Then they took Ben Kanahele and his wife Ella hostage.", 0.25),
+    (8, "Ben was shot three times. He still threw the pilot into a stone wall. Ella grabbed a rock. The pilot died.", "Ben was shot three times. He still threw the pilot into a stone wall. Ella grabbed a rock. The pilot died.", 0.25),
+    (9, "His helper, Yoh-shee-oh Hah-rah-dah, shot himself.", "His helper, Yoshio Harada, shot himself.", 0.3),
+    (10, "Ben got two medals. Ella got nothing. All because of one", "Ben got two medals. Ella got nothing. All because of one", 0.0),
 ]
-TAIL = 1.0  # title card after the last word
+TAIL = 0.15  # the last line runs straight back into the first (replay loop)
 
 
 def voice_style():
@@ -71,8 +71,10 @@ def main():
     np.savez(npz, narrator=voice_style())
     tts = Kokoro(str(KDIR / "model.onnx"), str(npz))
     parts, phrases, t = [np.zeros(int(LEAD * SR))], [], LEAD
-    for scene, spoken, caption, pause in PHRASES:
-        audio, sr = tts.create(spoken, voice="narrator", speed=SPEED, lang="en-us")
+    for row in PHRASES:
+        scene, spoken, caption, pause = row[:4]
+        speed = row[4] if len(row) > 4 else SPEED  # the 1.5 s hook line runs faster
+        audio, sr = tts.create(spoken, voice="narrator", speed=speed, lang="en-us")
         a = resample_poly(audio.astype(np.float64), SR, sr)
         env = np.abs(a)
         idx = np.where(env > env.max() * 10 ** (-42 / 20))[0]
@@ -110,9 +112,10 @@ def add_words(vo, phrases):
     a16 = resample_poly(vo, 1, 3).astype(np.float32)
     model = WhisperModel("base.en", device="cpu", compute_type="int8")
     for p in phrases:
-        seg = a16[int((p["start"] - 0.1) * 16000): int((p["end"] + 0.15) * 16000)]
+        t0 = max(0.0, p["start"] - 0.1)  # the hook starts at 0.08 s: never slice before 0
+        seg = np.concatenate([np.zeros(8000, np.float32), a16[int(t0 * 16000): int((p["end"] + 0.15) * 16000)]])  # 0.5 s pad helps whisper on line 1
         segs, _ = model.transcribe(seg, word_timestamps=True, language="en")
-        heard = [(w.word.strip(), w.start + p["start"] - 0.1, w.end + p["start"] - 0.1) for s in segs for w in s.words]
+        heard = [(w.word.strip(), max(0.0, w.start - 0.5) + t0, max(0.0, w.end - 0.5) + t0) for s in segs for w in s.words]
         script = p["text"].split()
         sm = difflib.SequenceMatcher(a=[norm(w) for w in script], b=[norm(h[0]) for h in heard], autojunk=False)
         times = [None] * len(script)

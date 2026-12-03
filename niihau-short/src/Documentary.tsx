@@ -13,10 +13,11 @@ const Fade: React.FC<{ first: boolean; children: React.ReactNode }> = ({ first, 
   return <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>;
 };
 
-const KEY = new Set(["pearl", "harbor", "pilot", "nobody", "war", "6", "2", "dead", "why", "december", "7", "1941", "zero", "niihau", "empty", "136", "phones", "electricity", "pistol", "papers", "party", "radio", "news", "japaneseamerican", "escapes", "burns", "ben", "kanahele", "ella", "hostage", "three", "stone", "wall", "rock", "dies", "harada", "shotgun", "medals", "nothing", "should"]);
+const KEY = new Set(["pearl", "harbor", "pilot", "wrong", "island", "december", "7", "1941", "zero", "niihau", "empty", "136", "phones", "electricity", "war", "pistol", "papers", "party", "radio", "news", "japaneseamerican", "escape", "burned", "ben", "kanahele", "ella", "hostage", "three", "stone", "wall", "rock", "died", "harada", "himself", "medals", "nothing", "one"]);
 const CHUNKS = (() => {
   const out: { words: { w: string; start: number; end: number }[]; start: number; end: number }[] = [];
   for (const p of PHRASES) {
+    if (p.scene === 1) continue; // the 1.5 s hook line is already the on-screen headline
     let cur: { w: string; start: number; end: number }[] = [];
     (p.words ?? []).forEach((w, i, all) => {
       cur.push(w);
