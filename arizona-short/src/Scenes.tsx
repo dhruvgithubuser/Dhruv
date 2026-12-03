@@ -27,7 +27,7 @@ const Shot: React.FC<{ name: string; from: number; to: number; fadeIn?: number }
 };
 const ShotInner: React.FC<{ name: string; rate: number; fadeIn: number }> = ({ name, rate, fadeIn }) => {
   const f = useCurrentFrame();
-  const arch = name.startsWith('a');
+  const arch = name.startsWith('archival_'); // a* shots are AI stills: always labelled DRAMATIZED RECONSTRUCTION
   return (
     <AbsoluteFill style={{ opacity: fadeIn ? lin(f, 0, fadeIn) : 1 }}>
       <OffthreadVideo src={staticFile(`assets/clips/${name}.mp4`)} playbackRate={rate} muted style={{ width: W, height: H, objectFit: 'cover', filter: arch ? 'contrast(1.08)' : GRADE }} />
@@ -163,32 +163,36 @@ const Print: React.FC<{ src: string; at: number; out?: number; y?: number; w?: n
   );
 };
 
-/** The hook as a headline, fully visible on frame 0: 3-5 words, read in under a second. */
-const HookTitle: React.FC<{ out?: number; at?: number }> = ({ out = 1e9, at = -99 }) => {
+/** The hook as a headline, fully visible on frame 0 ("POV:" format), with a punch-in. */
+const HookTitle: React.FC<{ out?: number; at?: number; still?: boolean }> = ({ out = 1e9, at = -99, still }) => {
   const f = useCurrentFrame();
   if (f >= out || f < at) return null;
   const o = (at > 0 ? lin(f, at, at + 4) : 1) * (1 - lin(f, out - 6, out));
+  const k = still ? 1.1 : 1.1 - 0.1 * ease(f, 0, 10); // the loop ends on 1.1, the same as frame 0
   return (
-    <div style={{ position: 'absolute', left: 30, right: 30, top: 700, opacity: o, textAlign: 'center' }}>
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 104, lineHeight: 1, color: '#fff', textShadow: '0 8px 0 #000, 0 12px 34px rgba(0,0,0,0.95)', whiteSpace: 'nowrap' }}>SURVIVED THE ARIZONA</div>
-      <div style={{ display: 'inline-block', marginTop: 18, background: 'rgba(142,27,22,0.94)', border: `6px solid ${C.gold}`, padding: '6px 34px', fontFamily: HEAD, fontWeight: 700, fontSize: 112, color: '#fff', whiteSpace: 'nowrap' }}>THEN WENT BACK</div>
+    <div style={{ position: 'absolute', left: 20, right: 20, top: 640, opacity: o, textAlign: 'center', transform: `scale(${k})` }}>
+      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 84, letterSpacing: 6, color: C.gold, textShadow: '0 6px 0 #000, 0 10px 28px rgba(0,0,0,0.95)' }}>POV:</div>
+      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 76, lineHeight: 1, color: '#fff', textShadow: '0 8px 0 #000, 0 12px 34px rgba(0,0,0,0.95)', whiteSpace: 'nowrap' }}>YOU SURVIVED THE ARIZONA</div>
+      <div style={{ display: 'inline-block', marginTop: 18, background: 'rgba(142,27,22,0.94)', border: `6px solid ${C.gold}`, padding: '6px 30px', fontFamily: HEAD, fontWeight: 700, fontSize: 92, color: '#fff', whiteSpace: 'nowrap' }}>THEN WENT BACK</div>
     </div>
   );
 };
 
 /** A real photograph, full frame, with a slow push and a REAL PHOTO label. */
-const FullPhoto: React.FC<{ src: string; label: string; pos?: string; from?: number; zoom?: number; grade?: string }> = ({ src, label, pos = '50% 50%', from = 0, zoom = 0.07, grade = 'grayscale(1) sepia(0.25) contrast(1.15)' }) => {
+const FullPhoto: React.FC<{ src: string; label: string; pos?: string; from?: number; zoom?: number; grade?: string; z?: [number, number, number] }> = ({ src, label, pos = '50% 50%', from = 0, zoom = 0.07, grade = 'grayscale(1) sepia(0.25) contrast(1.15)', z }) => {
   const f = useCurrentFrame();
+  const sc = z ? z[0] + (z[1] - z[0]) * ease(f, 0, z[2]) : 1.06 + zoom * lin(f, from, from + 240);
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <Img src={staticFile(src)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, filter: grade, transform: `scale(${1.06 + zoom * lin(f, from, from + 240)})` }} />
+      <Img src={staticFile(src)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, filter: grade, transform: `scale(${sc})` }} />
       <div style={{ position: 'absolute', left: 40, bottom: 330, fontFamily: TYPE, fontWeight: 700, fontSize: 24, letterSpacing: 3, color: 'rgba(246,236,212,0.85)', textShadow: '0 2px 8px #000' }}>{label}</div>
     </AbsoluteFill>
   );
 };
 
 /** The real photo of the USS Arizona burning: first and last frame. */
-const Arizona: React.FC = () => <FullPhoto src="assets/archival/arizona.jpg" label="REAL PHOTO · USS ARIZONA · 7 DEC 1941" pos="42% 50%" zoom={0.05} />;
+// The hook opens wide (1.0) and zooms in hard; the loop ending zooms back out to exactly 1.0, so the last frame matches frame 0.
+const Arizona: React.FC<{ z?: [number, number, number] }> = ({ z = [1.0, 1.32, 60] }) => <FullPhoto src="assets/archival/arizona.jpg" label="REAL PHOTO · USS ARIZONA · 7 DEC 1941" pos="42% 50%" z={z} />;
 
 /** Big date card, typed on. */
 const DateCard: React.FC<{ at: number; text: string; sub?: string; out?: number; y?: number }> = ({ at, text, sub, out, y = 200 }) => {
@@ -250,7 +254,7 @@ const S02: React.FC = () => {
       </Shake>
       <Flash at={ex} /><Flash at={ex + 8} color="255,170,90" />
       <Dim />
-      <DateCard at={0} out={wf(2, 'die') - 10} text="7 DECEMBER 1941" sub="PEARL HARBOR" />
+      <DateCard at={0} out={wf(2, '1177') - 2} text="7 DECEMBER 1941" sub="PEARL HARBOR" />
       <Count at={wf(2, '1177') - 2} to={1177} label="MEN DIED ABOARD" dur={30} />
     </AbsoluteFill>
   );
@@ -328,7 +332,7 @@ const S09: React.FC = () => {
       <FullPhoto src="assets/archival/wall.jpg" label="REAL PHOTO · THE ARIZONA MEMORIAL WALL OF NAMES" pos="50% 40%" zoom={0.1} grade="sepia(0.15) contrast(1.05)" />
       <Dim />
       <Count at={wf(9, '1177') - 2} to={1177} label="NEVER LEFT" dur={24} />
-      <Sequence from={l + 8} layout="none"><Arizona /><Dim top={0.5} bottom={0.6} /><HookTitle at={4} /></Sequence>
+      <Sequence from={l + 8} layout="none"><Arizona z={[1.2, 1.0, Math.max(6, end(9) - 12 - l - 8)]} /><Dim top={0.5} bottom={0.6} /><HookTitle at={4} still /></Sequence>
     </AbsoluteFill>
   );
 };

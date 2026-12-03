@@ -7,11 +7,11 @@ The creator's instruction on 3 Dec 2026 was: "For the upcoming, keep the things 
 | Rule | Spec |
 |---|---|
 | Length | **40–50 s** (never over 60 s) |
-| Frame 0 | The **most recognisable image** of the story, full-bleed (a real photo when one exists: the Arizona, a famous face, the event itself) |
-| Headline on frame 0 | **3–5 words** in 2 lines (white line plus a red box with a gold border), fully visible from frame 0 with no fade-in |
-| First spoken line | **≤ 1.5 s**, with a known name, place or number in the first 3 words (e.g. "Pearl Harbor pilot, wrong island.") |
+| Frame 0 | The **most recognisable image** of the story, full-bleed (a real photo when one exists: the Arizona, a famous face, the event itself), with a **hard zoom-in from frame 0** (scale 1.0 → about 1.3 over 2 s) and a headline punch-in (creator's instruction, 3 Dec) |
+| Headline on frame 0 | A gold **"POV:"** tag plus **3–5 words** in 2 lines (white line plus a red box with a gold border), fully visible from frame 0 with no fade-in |
+| First spoken line | Starts with **"POV:"** (creator's instruction, 3 Dec), e.g. "POV: You survived. Then you went back." About 2 s in total, with the key phrase landing by about 1.1 s |
 | Captions | Hidden during the hook line (the headline already says it), then word-by-word, up to 4 words per chunk |
-| Ending | **Replay loop**: the last line runs into the first line ("…All because of one" → "Pearl Harbor pilot. Wrong island."), and the last frame is the frame-0 image plus headline. Tail ≤ 0.2 s, music fade ≤ 1 s |
+| Ending | **Replay loop**: the last line runs into the first line ("…All because of one" → "Pearl Harbor pilot. Wrong island."), and the last frame is the frame-0 image plus headline, zoomed back out to the exact frame-0 framing. Tail ≤ 0.2 s, music fade ≤ 1 s |
 | Call to action | **No spoken call to action, no end card, no follow pill.** The question goes in the pinned comment |
 | Visuals | Real archival photos (labelled REAL PHOTO / MUSEUM) plus AI dramatized stills with depth parallax (labelled DRAMATIZED RECONSTRUCTION), maps from Natural Earth, stamps and counters |
 | Audio | Kokoro narration (am_michael/am_onyx blend), SFX under the voice, the creator's own "War Trailer" track as the bed (never generated music), −14 LUFS, true peak ≤ −1.5 dBTP |

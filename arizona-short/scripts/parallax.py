@@ -19,15 +19,10 @@ W, H, FPS = 1080, 1920, 30
 # per shot: (kind, strength, seconds, focus x, focus y) - focus in -1..1 is the point the camera pushes toward.
 # kinds: push (dolly in), pull (dolly out), left/right (truck with parallax), rise, drift
 MOTION = {
-    "n01_crash": ("push", 1.2, 9, 0.0, 0.1),
-    "n02_village": ("right", 1.0, 8, 0, 0),
-    "n03_papers": ("push", 1.3, 7, 0, 0),
-    "n04_party": ("push", 1.1, 7, 0, 0),
-    "n05_radio": ("push", 1.3, 7, 0, 0),
-    "n06_fire": ("rise", 1.0, 8, 0, 0),
-    "n07_couple": ("push", 1.1, 7, 0, 0),
-    "n08_wall": ("push", 1.4, 8, 0, 0.1),
-    "n09_dusk": ("pull", 1.1, 8, 0, 0),
+    "a01_rope": ("push", 1.3, 9, 0.0, 0.1),
+    "a02_diver": ("rise", 1.0, 8, 0, 0),
+    "a03_veteran": ("push", 1.2, 8, 0, 0),
+    "a04_harbor": ("right", 1.0, 8, 0, 0),
 }
 
 

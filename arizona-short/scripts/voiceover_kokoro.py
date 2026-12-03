@@ -31,7 +31,7 @@ LEAD = 0.08  # the hook starts almost on frame 0
 
 # (scene, spoken text (what the TTS reads), caption text (exact script wording), pause after in s)
 PHRASES = [
-    (1, "They survived. Then they went back.", "They survived. Then they went back.", 0.15, 1.3),
+    (1, "P.O.V. you survived, then you went back.", "POV: You survived. Then you went back.", 0.15, 1.42),
     (2, "December seventh, nineteen forty-one. The U.S.S. Arizona explodes at Pearl Harbor. One thousand one hundred seventy-seven men die aboard.", "December 7, 1941. The USS Arizona explodes at Pearl Harbor. 1,177 men die aboard.", 0.3),
     (3, "Lauren Bruner is burned over seventy percent of his body. He climbs a line to a nearby ship.", "Lauren Bruner is burned over 70 percent of his body. He climbs a line to a nearby ship.", 0.25),
     (4, "He's the second-to-last man off the Arizona.", "He's the second-to-last man off the Arizona.", 0.3),
@@ -39,7 +39,7 @@ PHRASES = [
     (6, "So from nineteen eighty-two, survivors were given a choice. When they died, divers could place their ashes inside the ship.", "So from 1982, survivors were given a choice. When they died, divers could place their ashes inside the ship.", 0.3),
     (7, "Forty-four of them chose it.", "44 of them chose it.", 0.3),
     (8, "The last was Lauren Bruner. December seventh, twenty nineteen. Seventy-eight years to the day.", "The last was Lauren Bruner. December 7, 2019. 78 years to the day.", 0.3),
-    (9, "Because one thousand one hundred seventy-seven of their shipmates never left.", "Because 1,177 of their shipmates never left.", 0.0),
+    (9, "Because one thousand one hundred seventy-seven of your shipmates never left.", "Because 1,177 of your shipmates never left.", 0.0),
 ]
 TAIL = 0.15  # the last line runs straight back into the first (replay loop)
 

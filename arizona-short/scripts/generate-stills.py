@@ -14,10 +14,10 @@ from huggingface_hub import hf_hub_download
 
 STYLE = ", cinematic film still, 35mm film grain, photorealistic"
 NEG = ("jet, missile, rocket, modern clothing, smartphone, text, letters, numbers, watermark, logo, signature, painting, illustration, drawing, cartoon, anime, 3d render, cgi, "
-       "split screen, two panels, collage, frame, border, caption, deformed, disfigured, extra limbs, extra fingers, blurry, lowres, gore, blood, duplicate, two heads")
+       "split screen, two panels, collage, frame, border, caption, deformed, disfigured, extra limbs, extra fingers, blurry, lowres, gore, blood, duplicate, two heads, face close-up, portrait, posing, coral reef")
 SHOTS = {
-    "a01_rope": ("a 1941 American sailor in a white navy uniform pulling himself hand over hand along a thick rope stretched between two grey warships, huge black smoke and orange fire behind him, seen from the side at a distance, Pearl Harbor 1941, dramatic", 8101),
-    "a02_diver": ("underwater, a scuba diver in murky blue-green water gently placing a small white urn into a dark rusted opening of a sunken battleship, coral growth on steel, shafts of sunlight from above, solemn, quiet", 8102),
+    "a01_rope": ("silhouette of a sailor seen from behind, climbing hand over hand along a thick rope stretched across a gap between two burning grey battleships, thick black smoke and orange flames, 1941 naval disaster, face not visible, dramatic", 8201),
+    "a02_diver": ("underwater, a scuba diver in murky green water beside the rusted steel hull of a sunken battleship, holding a small white urn toward a dark round opening in the rusty metal deck, shafts of light, solemn, no fish, no coral reef", 8202),
     "a03_veteran": ("an elderly American navy veteran in a blue garrison cap seen from behind, standing at a white railing looking out over a calm harbor at sunset, an American flag on a pole in the distance, golden light, solemn", 8103),
     "a04_harbor": ("a calm tropical harbor at dusk, a long white modern memorial structure floating on the water, an American flag on a tall pole beside it, faint oil sheen on the water surface, golden pink sky, wide shot", 8104),
 }
