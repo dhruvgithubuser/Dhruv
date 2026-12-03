@@ -1,8 +1,8 @@
 # Pearl Harbor Survivors Buried Inside the USS Arizona: YouTube Short SEO package
 
-- **Video:** `output/pearl-harbor-survivors-buried-inside-uss-arizona.mp4` (9:16, 1080×1920, 30 fps, about 42 s, −14 LUFS). Built to `docs/buried-chronicles-shorts-playbook.md`:
-  - a 1.5 s hook on a real photo;
-  - an ending that loops back to the start;
+- **Video:** `output/pearl-harbor-survivors-buried-inside-uss-arizona.mp4` (9:16, 1080×1920, 30 fps, about 43 s, −14 LUFS). Built to `docs/buried-chronicles-shorts-playbook.md`:
+  - a "POV: You survived. Then you went back." hook on the real Arizona photo, with a hard zoom-in from frame 0;
+  - the ending "…1,177 of your shipmates never left." zooms back out to frame 0, so it replays seamlessly;
   - no spoken call to action.
 - **Cover:** `output/cover-9x16.jpg` (BACK TO THE SHIP · 44 MEN).
 - **Captions:** `output/pearl-harbor-survivors-buried-inside-uss-arizona.srt`.
