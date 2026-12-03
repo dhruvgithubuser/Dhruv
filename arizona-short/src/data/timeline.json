@@ -1,0 +1,574 @@
+{
+ "fps": 30,
+ "duration": 41.992,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "They survived. Then they went back.",
+   "start": 0.08,
+   "end": 1.536,
+   "words": [
+    {
+     "w": "They",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "w": "survived.",
+     "start": 0.14,
+     "end": 0.36
+    },
+    {
+     "w": "Then",
+     "start": 0.78,
+     "end": 0.82
+    },
+    {
+     "w": "they",
+     "start": 0.82,
+     "end": 0.92
+    },
+    {
+     "w": "went",
+     "start": 0.92,
+     "end": 1.06
+    },
+    {
+     "w": "back.",
+     "start": 1.06,
+     "end": 1.3
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "December 7, 1941. The USS Arizona explodes at Pearl Harbor. 1,177 men die aboard.",
+   "start": 1.656,
+   "end": 10.708,
+   "words": [
+    {
+     "w": "December",
+     "start": 1.556,
+     "end": 1.876
+    },
+    {
+     "w": "7,",
+     "start": 1.876,
+     "end": 2.296
+    },
+    {
+     "w": "1941.",
+     "start": 2.556,
+     "end": 3.316
+    },
+    {
+     "w": "The",
+     "start": 4.016,
+     "end": 4.036
+    },
+    {
+     "w": "USS",
+     "start": 4.036,
+     "end": 4.516
+    },
+    {
+     "w": "Arizona",
+     "start": 5.796,
+     "end": 5.796
+    },
+    {
+     "w": "explodes",
+     "start": 5.796,
+     "end": 6.216
+    },
+    {
+     "w": "at",
+     "start": 6.216,
+     "end": 6.596
+    },
+    {
+     "w": "Pearl",
+     "start": 6.596,
+     "end": 6.776
+    },
+    {
+     "w": "Harbor.",
+     "start": 6.776,
+     "end": 7.216
+    },
+    {
+     "w": "1,177",
+     "start": 7.216,
+     "end": 8.676
+    },
+    {
+     "w": "men",
+     "start": 8.676,
+     "end": 9.756
+    },
+    {
+     "w": "die",
+     "start": 9.756,
+     "end": 10.056
+    },
+    {
+     "w": "aboard.",
+     "start": 10.056,
+     "end": 10.376
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "Lauren Bruner is burned over 70 percent of his body. He climbs a line to a nearby ship.",
+   "start": 10.948,
+   "end": 16.642,
+   "words": [
+    {
+     "w": "Lauren",
+     "start": 10.848,
+     "end": 11.188
+    },
+    {
+     "w": "Bruner",
+     "start": 11.188,
+     "end": 11.788
+    },
+    {
+     "w": "is",
+     "start": 11.788,
+     "end": 11.968
+    },
+    {
+     "w": "burned",
+     "start": 11.968,
+     "end": 12.208
+    },
+    {
+     "w": "over",
+     "start": 12.208,
+     "end": 12.568
+    },
+    {
+     "w": "70",
+     "start": 12.568,
+     "end": 12.948
+    },
+    {
+     "w": "percent",
+     "start": 12.948,
+     "end": 13.328
+    },
+    {
+     "w": "of",
+     "start": 13.328,
+     "end": 13.508
+    },
+    {
+     "w": "his",
+     "start": 13.508,
+     "end": 13.608
+    },
+    {
+     "w": "body.",
+     "start": 13.608,
+     "end": 13.968
+    },
+    {
+     "w": "He",
+     "start": 14.568,
+     "end": 14.588
+    },
+    {
+     "w": "climbs",
+     "start": 14.588,
+     "end": 14.788
+    },
+    {
+     "w": "a",
+     "start": 14.788,
+     "end": 15.048
+    },
+    {
+     "w": "line",
+     "start": 15.048,
+     "end": 15.288
+    },
+    {
+     "w": "to",
+     "start": 15.288,
+     "end": 15.588
+    },
+    {
+     "w": "a",
+     "start": 15.588,
+     "end": 15.688
+    },
+    {
+     "w": "nearby",
+     "start": 15.688,
+     "end": 15.848
+    },
+    {
+     "w": "ship.",
+     "start": 15.848,
+     "end": 16.428
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "He's the second-to-last man off the Arizona.",
+   "start": 16.842,
+   "end": 19.458,
+   "words": [
+    {
+     "w": "He's",
+     "start": 16.742,
+     "end": 16.982
+    },
+    {
+     "w": "the",
+     "start": 16.982,
+     "end": 17.082
+    },
+    {
+     "w": "second-to-last",
+     "start": 17.082,
+     "end": 17.742
+    },
+    {
+     "w": "man",
+     "start": 17.742,
+     "end": 18.142
+    },
+    {
+     "w": "off",
+     "start": 18.142,
+     "end": 18.542
+    },
+    {
+     "w": "the",
+     "start": 18.542,
+     "end": 18.722
+    },
+    {
+     "w": "Arizona.",
+     "start": 18.722,
+     "end": 18.962
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "The ship was never raised. It's still a war grave.",
+   "start": 19.698,
+   "end": 22.65,
+   "words": [
+    {
+     "w": "The",
+     "start": 19.598,
+     "end": 19.758
+    },
+    {
+     "w": "ship",
+     "start": 19.758,
+     "end": 19.958
+    },
+    {
+     "w": "was",
+     "start": 19.958,
+     "end": 20.138
+    },
+    {
+     "w": "never",
+     "start": 20.138,
+     "end": 20.398
+    },
+    {
+     "w": "raised.",
+     "start": 20.398,
+     "end": 20.738
+    },
+    {
+     "w": "It's",
+     "start": 21.198,
+     "end": 21.378
+    },
+    {
+     "w": "still",
+     "start": 21.378,
+     "end": 21.618
+    },
+    {
+     "w": "a",
+     "start": 21.618,
+     "end": 21.698
+    },
+    {
+     "w": "war",
+     "start": 21.698,
+     "end": 21.938
+    },
+    {
+     "w": "grave.",
+     "start": 21.938,
+     "end": 22.278
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "So from 1982, survivors were given a choice. When they died, divers could place their ashes inside the ship.",
+   "start": 22.89,
+   "end": 29.873,
+   "words": [
+    {
+     "w": "So",
+     "start": 22.79,
+     "end": 22.99
+    },
+    {
+     "w": "from",
+     "start": 23.03,
+     "end": 23.17
+    },
+    {
+     "w": "1982,",
+     "start": 23.17,
+     "end": 23.83
+    },
+    {
+     "w": "survivors",
+     "start": 23.83,
+     "end": 24.67
+    },
+    {
+     "w": "were",
+     "start": 24.67,
+     "end": 25.05
+    },
+    {
+     "w": "given",
+     "start": 25.05,
+     "end": 25.21
+    },
+    {
+     "w": "a",
+     "start": 25.21,
+     "end": 25.39
+    },
+    {
+     "w": "choice.",
+     "start": 25.39,
+     "end": 25.61
+    },
+    {
+     "w": "When",
+     "start": 26.53,
+     "end": 26.55
+    },
+    {
+     "w": "they",
+     "start": 26.55,
+     "end": 26.67
+    },
+    {
+     "w": "died,",
+     "start": 26.67,
+     "end": 27.01
+    },
+    {
+     "w": "divers",
+     "start": 27.81,
+     "end": 27.81
+    },
+    {
+     "w": "could",
+     "start": 27.81,
+     "end": 28.07
+    },
+    {
+     "w": "place",
+     "start": 28.07,
+     "end": 28.33
+    },
+    {
+     "w": "their",
+     "start": 28.33,
+     "end": 28.57
+    },
+    {
+     "w": "ashes",
+     "start": 28.57,
+     "end": 28.83
+    },
+    {
+     "w": "inside",
+     "start": 28.83,
+     "end": 29.25
+    },
+    {
+     "w": "the",
+     "start": 29.25,
+     "end": 29.57
+    },
+    {
+     "w": "ship.",
+     "start": 29.57,
+     "end": 29.75
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "44 of them chose it.",
+   "start": 30.113,
+   "end": 31.589,
+   "words": [
+    {
+     "w": "44",
+     "start": 30.013,
+     "end": 30.353
+    },
+    {
+     "w": "of",
+     "start": 30.353,
+     "end": 30.833
+    },
+    {
+     "w": "them",
+     "start": 30.833,
+     "end": 30.933
+    },
+    {
+     "w": "chose",
+     "start": 30.933,
+     "end": 31.173
+    },
+    {
+     "w": "it.",
+     "start": 31.173,
+     "end": 31.513
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "The last was Lauren Bruner. December 7, 2019. 78 years to the day.",
+   "start": 31.829,
+   "end": 37.398,
+   "words": [
+    {
+     "w": "The",
+     "start": 31.729,
+     "end": 31.889
+    },
+    {
+     "w": "last",
+     "start": 31.889,
+     "end": 32.109
+    },
+    {
+     "w": "was",
+     "start": 32.109,
+     "end": 32.409
+    },
+    {
+     "w": "Lauren",
+     "start": 32.409,
+     "end": 32.769
+    },
+    {
+     "w": "Bruner.",
+     "start": 32.769,
+     "end": 33.749
+    },
+    {
+     "w": "December",
+     "start": 33.749,
+     "end": 33.849
+    },
+    {
+     "w": "7,",
+     "start": 33.849,
+     "end": 35.269
+    },
+    {
+     "w": "2019.",
+     "start": 35.269,
+     "end": 35.269
+    },
+    {
+     "w": "78",
+     "start": 35.269,
+     "end": 36.149
+    },
+    {
+     "w": "years",
+     "start": 36.149,
+     "end": 36.689
+    },
+    {
+     "w": "to",
+     "start": 36.689,
+     "end": 36.889
+    },
+    {
+     "w": "the",
+     "start": 36.889,
+     "end": 36.969
+    },
+    {
+     "w": "day.",
+     "start": 36.969,
+     "end": 37.189
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "Because 1,177 of their shipmates never left.",
+   "start": 37.638,
+   "end": 41.842,
+   "words": [
+    {
+     "w": "Because",
+     "start": 37.538,
+     "end": 37.818
+    },
+    {
+     "w": "1,177",
+     "start": 37.818,
+     "end": 38.738
+    },
+    {
+     "w": "of",
+     "start": 38.738,
+     "end": 39.998
+    },
+    {
+     "w": "their",
+     "start": 39.998,
+     "end": 40.138
+    },
+    {
+     "w": "shipmates",
+     "start": 40.138,
+     "end": 40.638
+    },
+    {
+     "w": "never",
+     "start": 40.638,
+     "end": 41.238
+    },
+    {
+     "w": "left.",
+     "start": 41.238,
+     "end": 41.578
+    }
+   ]
+  }
+ ]
+}
