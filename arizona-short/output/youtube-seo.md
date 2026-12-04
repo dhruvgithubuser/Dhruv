@@ -1,14 +1,12 @@
 # Pearl Harbor Survivors Buried Inside the USS Arizona: YouTube Short SEO package
 
-- **Video:** `output/pearl-harbor-survivors-buried-inside-uss-arizona.mp4` (9:16, 1080×1920, 30 fps, about 43 s, −14 LUFS). Built to `docs/buried-chronicles-shorts-playbook.md`:
-  - a "POV: You survived. Then you went back." hook on the real Arizona photo, with a hard zoom-in from frame 0;
-  - the ending "…1,177 of your shipmates never left." zooms back out to frame 0, so it replays seamlessly;
-  - no spoken call to action.
+- **Video:** `output/pearl-harbor-survivors-buried-inside-uss-arizona.mp4` (9:16, 1080×1920, 30 fps, **65 s**, −14 LUFS).
+  - **v2 (4 Dec):** the whole Short is told in POV ("you", a sailor on the USS Arizona), with a persistent POV tag. The hook "POV: You survived the Arizona. Then you went back." plays over the real Arizona photo with a zoom-in from frame 0. The ending "…1,177 of your shipmates never left." loops back to frame 0.
+  - **v1** (43 s) is kept locally in `output/v1/`.
 - **Cover:** `output/cover-9x16.jpg` (BACK TO THE SHIP · 44 MEN).
 - **Captions:** `output/pearl-harbor-survivors-buried-inside-uss-arizona.srt`.
-- **Research and sources:** `output/research_brief.md`.
-- **Script:** `output/script.md`.
-- **Post:** Thu 4 Dec 2026, 10:30 PM IST (12:00 PM ET / 5:00 PM UK), the fixed daily slot. That's 3 days before the 85th anniversary.
+- **Research and sources:** `output/research_brief.md`. The v2 additions come from Wikipedia: "Attack on Pearl Harbor" (the forward magazine; nearly half of U.S. deaths; still leaks oil) and "Lou Conter" (bomb between the forward turrets).
+- **Post:** **Fri 4 Dec 2026**, 10:30 PM IST (12:00 PM ET / 5:00 PM UK).
 
 ## Titles (linted with the cover)
 | # | Title | Chars | Lint |
@@ -27,9 +25,9 @@
 
 ## Description (click to copy)
 ```
-December 7, 1941: the USS Arizona explodes at Pearl Harbor and 1,177 men die aboard. The ship was never raised. It is still a war grave. So from 1982, the men who survived the Arizona were given a choice: when they died, divers could place their ashes inside the ship, with their shipmates.
+POV: You're a sailor on the USS Arizona, December 7, 1941. Just after 8 in the morning, a Japanese bomb hits between your forward turrets and sets off the ammunition magazine. 1,177 of your shipmates die aboard, nearly half of all the Americans killed at Pearl Harbor that day. A few get off along a line from the repair ship Vestal. One of them, Lauren Bruner, is burned over 70 percent of his body, the second-to-last man off.
 
-44 USS Arizona survivors chose it. The last was Lauren Bruner, who escaped the burning ship in 1941 with burns over 70 percent of his body, the second-to-last man off. He was interred in the Arizona on December 7, 2019, 78 years to the day.
+The Arizona was never raised. Most of her crew are still inside, and she still leaks oil. From 1982, survivors were given a choice: when they died, divers could place their ashes inside the ship, with their shipmates. 44 chose it. The last was Lauren Bruner, on December 7, 2019, 78 years to the day. The last Arizona survivor, Lou Conter, died in 2024 at 102.
 
 Would you choose to rest with your shipmates? Tell me in the comments.
 
