@@ -3,19 +3,19 @@
 - **Video:** `output/pearl-harbor-survivors-buried-inside-uss-arizona.mp4` (9:16, 1080×1920, 30 fps, **65 s**, −14 LUFS).
   - **v2 (4 Dec):** the whole Short is told in POV ("you", a sailor on the USS Arizona), with a persistent POV tag. The hook "POV: You survived the Arizona. Then you went back." plays over the real Arizona photo with a zoom-in from frame 0. The ending "…1,177 of your shipmates never left." loops back to frame 0.
   - **v1** (43 s) is kept locally in `output/v1/`.
-- **Cover:** `output/cover-9x16.jpg` (BACK TO THE SHIP · 44 MEN).
+- **Cover:** `output/cover-9x16.jpg` (WITH THEM · FOREVER, over the real aerial photo of the memorial, with the 1941 photo as an inset).
 - **Captions:** `output/pearl-harbor-survivors-buried-inside-uss-arizona.srt`.
 - **Research and sources:** `output/research_brief.md`. The v2 additions come from Wikipedia: "Attack on Pearl Harbor" (the forward magazine; nearly half of U.S. deaths; still leaks oil) and "Lou Conter" (bomb between the forward turrets).
 - **Post:** **Fri 4 Dec 2026**, 10:30 PM IST (12:00 PM ET / 5:00 PM UK).
 
-## Titles (linted with the cover)
+## POV titles (title-linted with the cover "WITH THEM · FOREVER")
 | # | Title | Chars | Lint |
 |---|---|---|---|
-| 1 ⭐ | **Pearl Harbor Survivors Buried Inside the USS Arizona (1941)** | 59 | 88 |
-| 2 | 1,177 Died on the USS Arizona. Survivors Chose to Join Them | 59 | 88 |
-| 3 | USS Arizona: The Pearl Harbor Survivors Who Returned (1941) | 59 | 88 |
-| 4 | Pearl Harbor 1941: Why Survivors Rest Inside the USS Arizona | 60 | 88 |
-| 5 | The Last Pearl Harbor Survivor Buried in the USS Arizona | 56 | 70 (no number) |
+| 1 ⭐ | **POV: You Survived the USS Arizona. Then You Went Back (1941)** (matches the hook) | 60 | 100 |
+| 2 | POV: 1,177 of Your Shipmates Never Left the USS Arizona | 55 | 100 |
+| 3 | POV: You're a Sailor on the USS Arizona, December 7, 1941 | 57 | 100 |
+| 4 | POV: You Survived Pearl Harbor. 44 Men Chose to Go Back | 55 | 100 |
+| 5 | Pearl Harbor Survivors Buried Inside the USS Arizona (1941) (non-POV backup) | 59 | 88 |
 
 ## SEO keywords (YouTube autocomplete, 3 Dec 2026)
 - **Primary:** uss arizona · pearl harbor survivors · uss arizona survivors
