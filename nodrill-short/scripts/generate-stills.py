@@ -17,7 +17,7 @@ NEG = ("jet, missile, rocket, modern clothing, smartphone, text, letters, number
        "split screen, two panels, collage, frame, border, caption, deformed, disfigured, extra limbs, extra fingers, blurry, lowres, gore, blood, duplicate, two heads, face close-up, portrait, posing, coral reef")
 SHOTS = {
     "d01_radio": ("a 1941 navy radio room, a radioman in a white sailor uniform seen from behind tapping a brass telegraph key, headphones on, grey metal radio sets with dials, morning light through a window, black smoke outside", 8301),
-    "d02_window": ("view from inside a 1941 naval air station office through a large window, a single dive bomber plane diving toward a hangar across the airfield, an explosion and black smoke, the silhouette of an officer at the window seen from behind", 8302),
+    "d02_window": ("view from inside a 1941 naval air station office through a tall window, one single dive bomber plane alone in the sky diving steeply toward a hangar across the airfield, a burst of fire and black smoke, the dark silhouette of an officer at the window seen from behind", 8312),
 }
 
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
