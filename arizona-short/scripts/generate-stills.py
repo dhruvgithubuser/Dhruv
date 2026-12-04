@@ -20,6 +20,9 @@ SHOTS = {
     "a02_diver": ("underwater, a scuba diver in murky green water beside the rusted steel hull of a sunken battleship, holding a small white urn toward a dark round opening in the rusty metal deck, shafts of light, solemn, no fish, no coral reef", 8202),
     "a03_veteran": ("an elderly American navy veteran in a blue garrison cap seen from behind, standing at a white railing looking out over a calm harbor at sunset, an American flag on a pole in the distance, golden light, solemn", 8103),
     "a04_harbor": ("a calm tropical harbor at dusk, a long white modern memorial structure floating on the water, an American flag on a tall pole beside it, faint oil sheen on the water surface, golden pink sky, wide shot", 8104),
+    "a05_deckpov": ("first-person point of view from the wooden deck of a 1941 battleship, looking forward past a big gun turret, sailors in white uniforms running, huge black smoke and orange fire ahead, chaos, dramatic", 8605),
+    "a06_ropepov": ("first-person point of view, a man's own hands gripping a thick rope stretched over water toward a grey repair ship, thick black smoke all around, fire glow, desperate, dramatic", 8606),
+    "a08_oil": ("rainbow oil sheen drops spreading on calm blue-green harbor water above the dark shadow of a sunken ship, a single flower lei floating, sunlight, quiet", 8608),
 }
 
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)

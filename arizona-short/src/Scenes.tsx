@@ -12,7 +12,7 @@ import { C, H, HEAD, SANS, SCENES, SERIF, TYPE, W, ease, hash01, lin, pf, wf } f
  */
 
 // length (s) of each parallax clip, as rendered by scripts/parallax.py
-const CLIP_S: Record<string, number> = { a01_rope: 9, a02_diver: 8, a03_veteran: 8, a04_harbor: 8 };
+const CLIP_S: Record<string, number> = { a01_rope: 9, a02_diver: 8, a03_veteran: 8, a04_harbor: 8, a05_deckpov: 8, a06_ropepov: 8, a08_oil: 8 };
 const GRADE = 'saturate(0.55) sepia(0.28) contrast(1.1) brightness(0.95)';
 
 /** One moving shot, from scene-local frame `from` to `to`; stretched to fit, with a short dissolve in. */
@@ -235,106 +235,140 @@ const ShipDiagram: React.FC<{ at: number; y?: number }> = ({ at, y = 330 }) => {
 
 /* ───────────── scenes ───────────── */
 
-// S01 hook (about 1.5 s): the Arizona burning (real photo), 3-word headline from frame 0.
+// S01 hook: the Arizona burning (real photo), hard zoom-in from frame 0, POV headline.
 const S01: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}><Arizona /><Dim top={0.5} bottom={0.6} /><HookTitle /></AbsoluteFill>
+);
+
+// S02 you're a sailor on the Arizona (POV, dramatized).
+const S02: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <Arizona />
-    <Dim top={0.5} bottom={0.6} />
-    <HookTitle />
+    <Shot name="a05_deckpov" from={0} to={end(2)} />
+    <Haze color="60,55,50" o={0.3} y={700} />
+    <Dim />
+    <DateCard at={2} out={wf(2, 'sailor') - 2} text="7 DECEMBER 1941" sub="PEARL HARBOR" />
+    <Chips top={190} items={[{ at: wf(2, 'arizona') - 2, t: 'YOU: SAILOR, USS ARIZONA' }, { at: wf(2, 'battleship') - 2, t: 'BATTLESHIP ROW' }]} />
   </AbsoluteFill>
 );
 
-// S02 7 December 1941: the Japanese aerial photo; the explosion; 1,177 dead.
-const S02: React.FC = () => {
-  const ex = wf(2, 'explodes');
+// S03 the bomb and the magazine (real Japanese aerial photo).
+const S03: React.FC = () => {
+  const m = wf(3, 'magazine');
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <Shake hits={[ex, ex + 8]} amp={20}>
-        <FullPhoto src="assets/archival/jpview.jpg" label="REAL PHOTO · TAKEN FROM A JAPANESE PLANE · 7 DEC 1941" pos="55% 50%" />
-      </Shake>
-      <Flash at={ex} /><Flash at={ex + 8} color="255,170,90" />
+      <Shake hits={[wf(3, 'bomb'), m, m + 8]} amp={24}><FullPhoto src="assets/archival/jpview.jpg" label="REAL PHOTO · TAKEN FROM A JAPANESE PLANE · 7 DEC 1941" pos="55% 50%" /></Shake>
+      <Flash at={wf(3, 'bomb')} /><Flash at={m} color="255,170,90" /><Flash at={m + 8} />
       <Dim />
-      <DateCard at={0} out={wf(2, '1177') - 2} text="7 DECEMBER 1941" sub="PEARL HARBOR" />
-      <Count at={wf(2, '1177') - 2} to={1177} label="MEN DIED ABOARD" dur={30} />
+      <Chips top={190} items={[{ at: wf(3, '8') - 2, t: 'JUST AFTER 8:00 AM' }, { at: wf(3, 'turrets') - 2, t: 'BOMB: BETWEEN THE FORWARD TURRETS' }]} />
+      <Verdict at={m - 2} text="MAGAZINE EXPLODES" y={1060} rot={-6} />
     </AbsoluteFill>
   );
 };
 
-// S03 Lauren Bruner: burned over 70%, climbs a line to the Vestal.
-const S03: React.FC = () => (
+// S04 1,177 shipmates; nearly half of all Americans killed that day (real photo).
+const S04: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <Shot name="a01_rope" from={0} to={end(3) + 90} />
+    <FullPhoto src="assets/archival/arizona.jpg" label="REAL PHOTO · USS ARIZONA · 7 DEC 1941" pos="42% 50%" zoom={0.12} />
+    <Dim />
+    <Count at={wf(4, '1177') - 2} to={1177} label="YOUR SHIPMATES · DEAD" dur={26} />
+    <Chips top={470} items={[{ at: wf(4, 'half') - 2, t: 'NEARLY HALF OF ALL U.S. DEAD THAT DAY' }]} />
+  </AbsoluteFill>
+);
+
+// S05 a line from the Vestal (POV hands on the rope, dramatized).
+const S05: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}>
+    <Shot name="a06_ropepov" from={0} to={end(5)} />
+    <Haze color="60,55,50" o={0.3} y={800} />
+    <Dim />
+    <Chips top={190} items={[{ at: wf(5, 'line') - 2, t: 'A LINE FROM THE USS VESTAL' }, { at: wf(5, 'hand') - 2, t: 'HAND OVER HAND' }]} />
+  </AbsoluteFill>
+);
+
+// S06 Lauren Bruner: burned over 70%, second-to-last man off.
+const S06: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}>
+    <Shot name="a01_rope" from={0} to={end(6)} />
     <Haze color="60,55,50" o={0.3} y={700} />
     <Dim />
     <Slate at={2} place="LAUREN BRUNER" date="FIRE CONTROLMAN · USS ARIZONA" />
-    <Chips top={470} items={[{ at: wf(3, '70') - 2, t: 'BURNS OVER 70% OF HIS BODY' }, { at: wf(3, 'line') - 2, t: 'A LINE TO THE USS VESTAL' }]} />
+    <Chips top={470} items={[{ at: wf(6, '70') - 2, t: 'BURNS OVER 70% OF HIS BODY' }]} />
+    <Verdict at={wf(6, 'secondtolast') - 2} text="2ND-TO-LAST MAN OFF" y={1060} rot={-6} />
   </AbsoluteFill>
 );
 
-// S04 second-to-last man off.
-const S04: React.FC = () => (
+// S07 never raised; still inside; still leaks oil (dramatized oil on the water).
+const S07: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <Shot name="a01_rope" from={-80} to={end(4)} fadeIn={0} />
-    <Haze color="60,55,50" o={0.3} y={700} />
+    <Shot name="a08_oil" from={0} to={end(7)} />
     <Dim />
-    <Verdict at={wf(4, 'secondtolast') - 2} text="2ND-TO-LAST MAN OFF" y={1060} rot={-6} />
+    <Chips top={190} items={[{ at: wf(7, 'raised') - 2, t: 'NEVER RAISED' }, { at: wf(7, 'inside') - 2, t: 'MOST OF THE CREW: STILL INSIDE' }, { at: wf(7, 'oil') - 2, t: 'STILL LEAKS OIL' }]} />
   </AbsoluteFill>
 );
 
-// S05 never raised: the memorial over the wreck (real photo); a war grave.
-const S05: React.FC = () => (
+// S08 the 1962 memorial (real photo).
+const S08: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
     <FullPhoto src="assets/archival/aerial.jpg" label="REAL PHOTO · THE MEMORIAL, BUILT OVER THE WRECK" pos="42% 50%" grade="saturate(0.8) contrast(1.08)" />
     <Dim />
-    <Chips top={190} items={[{ at: wf(5, 'raised') - 2, t: 'NEVER RAISED' }]} />
-    <Verdict at={wf(5, 'grave') - 2} text="A WAR GRAVE" y={1060} rot={-6} />
+    <DateCard at={wf(8, '1962') - 4} text="1962" sub="A MEMORIAL OVER THE WRECK" />
   </AbsoluteFill>
 );
 
-// S06 from 1982: the choice; divers place the ashes inside (dramatized) + Turret No. 4 schematic.
-const S06: React.FC = () => (
+// S09 from 1982: your choice; divers place the ashes inside (dramatized) + Turret No. 4 schematic.
+const S09: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <Shot name="a02_diver" from={0} to={end(6)} />
+    <Shot name="a02_diver" from={0} to={end(9)} />
     <Dim />
-    <DateCard at={wf(6, '1982') - 2} out={wf(6, 'when')} text="SINCE 1982" sub="A CHOICE FOR SURVIVORS" />
-    <ShipDiagram at={wf(6, 'divers') - 4} y={250} />
+    <DateCard at={wf(9, '1982') - 2} out={wf(9, 'when')} text="SINCE 1982" sub="YOUR CHOICE" />
+    <ShipDiagram at={wf(9, 'divers') - 4} y={250} />
   </AbsoluteFill>
 );
 
-// S07 44 chose it: the plaque of survivors interred (real photo).
-const S07: React.FC = () => (
+// S10 44 chose it (real photo of the plaque).
+const S10: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
     <FullPhoto src="assets/archival/urnlist.jpg" label="REAL PHOTO · PLAQUE OF SURVIVORS INTERRED IN THE SHIP" pos="30% 60%" zoom={0.12} grade="sepia(0.2) contrast(1.1)" />
     <Dim />
-    <Count at={wf(7, '44') - 2} to={44} label="SURVIVORS CHOSE IT" dur={20} />
+    <Count at={wf(10, '44') - 2} to={44} label="SURVIVORS CHOSE IT" dur={14} />
   </AbsoluteFill>
 );
 
-// S08 the last: Lauren Bruner, 7 December 2019, 78 years to the day.
-const S08: React.FC = () => {
-  const d = wf(8, 'december');
+// S11 the last: Lauren Bruner, 7 December 2019, 78 years to the day.
+const S11: React.FC = () => {
+  const d = wf(11, 'december');
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       <Shot name="a03_veteran" from={0} to={d + 6} />
-      <Shot name="a04_harbor" from={d} to={end(8)} />
+      <Shot name="a04_harbor" from={d} to={end(11)} />
       <Dim />
-      <Chips top={190} items={[{ at: wf(8, 'last') - 2, t: 'THE 44TH AND LAST: LAUREN BRUNER' }]} out={d} />
+      <Chips top={190} items={[{ at: wf(11, 'last') - 2, t: 'THE 44TH AND LAST: LAUREN BRUNER' }]} out={d} />
       <DateCard at={d - 2} text="7 DECEMBER 2019" sub="78 YEARS TO THE DAY" y={260} />
     </AbsoluteFill>
   );
 };
 
-// S09 1,177 never left: the wall of names (real photo), then back to the first frame (replay loop).
-const S09: React.FC = () => {
-  const l = wf(9, 'left');
+// S12 Lou Conter, the last Arizona survivor, died 2024 aged 102 (real photo of the memorial; no AI image of a real person).
+const S12: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}>
+    <FullPhoto src="assets/archival/aerial.jpg" label="REAL PHOTO · THE USS ARIZONA MEMORIAL" pos="60% 50%" zoom={0.1} grade="saturate(0.6) contrast(1.08) brightness(0.8)" />
+    <Dim />
+    <Slate at={2} place="LOU CONTER" date="LAST USS ARIZONA SURVIVOR" />
+    <DateCard at={wf(12, '2024') - 4} text="2024 · AGE 102" sub="THE LAST ONE" y={480} />
+  </AbsoluteFill>
+);
+
+// S13 1,177 never left: the wall of names (real photo), then back to the first frame (replay loop).
+const S13: React.FC = () => {
+  const l = wf(13, 'left');
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       <FullPhoto src="assets/archival/wall.jpg" label="REAL PHOTO · THE ARIZONA MEMORIAL WALL OF NAMES" pos="50% 40%" zoom={0.1} grade="sepia(0.15) contrast(1.05)" />
       <Dim />
-      <Count at={wf(9, '1177') - 2} to={1177} label="NEVER LEFT" dur={24} />
-      <Sequence from={l + 8} layout="none"><Arizona z={[1.2, 1.0, Math.max(6, end(9) - 12 - l - 8)]} /><Dim top={0.5} bottom={0.6} /><HookTitle at={4} still /></Sequence>
+      <Count at={wf(13, '1177') - 2} to={1177} label="NEVER LEFT" dur={20} />
+      <Sequence from={l + 8} layout="none"><Arizona z={[1.2, 1.0, Math.max(6, end(13) - 12 - l - 8)]} /><Dim top={0.5} bottom={0.6} /><HookTitle at={4} still /></Sequence>
     </AbsoluteFill>
   );
 };
 
-export const SCENE_COMPS = [S01, S02, S03, S04, S05, S06, S07, S08, S09];
+export const SCENE_COMPS = [S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13];

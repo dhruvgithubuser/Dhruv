@@ -590,14 +590,16 @@ def main():
         save(k, v)
     w = word_t
     cues = [("explosion.wav", 0.0, 0.45), ("rumble.wav", 0.0, 0.35), ("stamp.wav", w(1, "back"), 0.35),
-            ("paper.wav", S[2] + 0.1, 0.3), ("ticks.wav", S[2] + 0.2, 0.2), ("plane.wav", S[2] + 0.5, 0.3), ("explosion.wav", w(2, "explodes"), 0.6), ("rumble.wav", w(2, "explodes"), 0.4), ("ticks.wav", w(2, "1177"), 0.3),
-            ("wind.wav", S[3], 0.35), ("hiss.wav", S[3] + 0.2, 0.2), ("paper.wav", S[3] + 0.1, 0.3), ("impact.wav", w(3, "70"), 0.35), ("whoosh.wav", w(3, "line"), 0.3),
-            ("explosion.wav", S[4] + 0.2, 0.3), ("stamp.wav", w(4, "secondtolast"), 0.45),
-            ("wind.wav", S[5], 0.3), ("ticks.wav", w(5, "raised"), 0.2), ("stamp.wav", w(5, "grave"), 0.45),
-            ("hiss.wav", S[6], 0.25), ("paper.wav", w(6, "1982"), 0.3), ("ticks.wav", w(6, "divers"), 0.2),
-            ("paper.wav", S[7] + 0.1, 0.3), ("ticks.wav", w(7, "44"), 0.3), ("impact.wav", w(7, "chose"), 0.3),
-            ("wind.wav", S[8], 0.3), ("paper.wav", w(8, "december"), 0.3), ("ticks.wav", w(8, "78"), 0.2),
-            ("wind.wav", S[9], 0.3), ("ticks.wav", w(9, "1177"), 0.3), ("rumble.wav", w(9, "left"), 0.35)]
+            ("wind.wav", S[2], 0.3), ("paper.wav", S[2] + 0.1, 0.3), ("plane.wav", S[2] + 1.0, 0.35), ("ticks.wav", w(2, "battleship"), 0.2),
+            ("plane.wav", S[3], 0.45), ("explosion.wav", w(3, "bomb"), 0.5), ("explosion.wav", w(3, "magazine"), 0.65), ("rumble.wav", w(3, "magazine"), 0.45), ("stamp.wav", w(3, "magazine") + 0.2, 0.4),
+            ("rumble.wav", S[4], 0.3), ("ticks.wav", w(4, "1177"), 0.3), ("impact.wav", w(4, "half"), 0.35),
+            ("wind.wav", S[5], 0.35), ("hiss.wav", S[5] + 0.2, 0.2), ("whoosh.wav", w(5, "line"), 0.3),
+            ("paper.wav", S[6] + 0.1, 0.3), ("impact.wav", w(6, "70"), 0.35), ("stamp.wav", w(6, "secondtolast"), 0.45),
+            ("wind.wav", S[7], 0.3), ("ticks.wav", w(7, "raised"), 0.2), ("ticks.wav", w(7, "inside"), 0.2), ("ticks.wav", w(7, "oil"), 0.2),
+            ("paper.wav", w(8, "1962"), 0.3), ("hiss.wav", S[9], 0.25), ("paper.wav", w(9, "1982"), 0.3), ("ticks.wav", w(9, "divers"), 0.2),
+            ("ticks.wav", w(10, "44"), 0.3), ("wind.wav", S[11], 0.3), ("paper.wav", w(11, "december"), 0.3),
+            ("paper.wav", S[12] + 0.1, 0.3), ("ticks.wav", w(12, "2024"), 0.25),
+            ("wind.wav", S[13], 0.3), ("ticks.wav", w(13, "1177"), 0.3), ("rumble.wav", w(13, "left"), 0.35)]
     cues = [c for c in cues if c[2] > 0]
     (ROOT / "src" / "data" / "sfx-cues.json").write_text(json.dumps([{"file": f, "at": round(a, 3), "volume": v} for f, a, v in cues], indent=1))
     print("sfx", len(files), "cues", len(cues), "(music: creator's own track, untouched)")

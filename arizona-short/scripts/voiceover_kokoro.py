@@ -25,21 +25,25 @@ from scipy.signal import resample_poly, butter, sosfilt
 ROOT = Path(__file__).resolve().parent.parent
 KDIR = Path(sys.argv[1])
 SR = 48000
-SPEED = 1.12
+SPEED = 1.28
 PAUSE_SCALE = 0.8
 LEAD = 0.08  # the hook starts almost on frame 0
 
 # (scene, spoken text (what the TTS reads), caption text (exact script wording), pause after in s)
 PHRASES = [
-    (1, "P.O.V. you survived, then you went back.", "POV: You survived. Then you went back.", 0.15, 1.42),
-    (2, "December seventh, nineteen forty-one. The U.S.S. Arizona explodes at Pearl Harbor. One thousand one hundred seventy-seven men die aboard.", "December 7, 1941. The USS Arizona explodes at Pearl Harbor. 1,177 men die aboard.", 0.3),
-    (3, "Lauren Bruner is burned over seventy percent of his body. He climbs a line to a nearby ship.", "Lauren Bruner is burned over 70 percent of his body. He climbs a line to a nearby ship.", 0.25),
-    (4, "He's the second-to-last man off the Arizona.", "He's the second-to-last man off the Arizona.", 0.3),
-    (5, "The ship was never raised. It's still a war grave.", "The ship was never raised. It's still a war grave.", 0.3),
-    (6, "So from nineteen eighty-two, survivors were given a choice. When they died, divers could place their ashes inside the ship.", "So from 1982, survivors were given a choice. When they died, divers could place their ashes inside the ship.", 0.3),
-    (7, "Forty-four of them chose it.", "44 of them chose it.", 0.3),
-    (8, "The last was Lauren Bruner. December seventh, twenty nineteen. Seventy-eight years to the day.", "The last was Lauren Bruner. December 7, 2019. 78 years to the day.", 0.3),
-    (9, "Because one thousand one hundred seventy-seven of your shipmates never left.", "Because 1,177 of your shipmates never left.", 0.0),
+    (1, "P.O.V. you survived the Arizona. Then you went back.", "POV: You survived the Arizona. Then you went back.", 0.15, 1.38),
+    (2, "December seventh, nineteen forty-one. You're a sailor on the U.S.S. Arizona, moored on Battleship Row at Pearl Harbor.", "December 7, 1941. You're a sailor on the USS Arizona, moored on Battleship Row at Pearl Harbor.", 0.25),
+    (3, "Just after eight in the morning, a Japanese bomb hits between your forward turrets, and sets off the ammunition magazine.", "Just after 8 in the morning, a Japanese bomb hits between your forward turrets, and sets off the ammunition magazine.", 0.25),
+    (4, "One thousand one hundred seventy-seven of your shipmates die aboard. Nearly half of all the Americans killed that day.", "1,177 of your shipmates die aboard. Nearly half of all the Americans killed that day.", 0.3),
+    (5, "You're one of the few who get off. A line is thrown across from the repair ship Vestal. Men climb it, hand over hand.", "You're one of the few who get off. A line is thrown across from the repair ship Vestal. Men climb it, hand over hand.", 0.25),
+    (6, "One of them, Lauren Bruner, is burned over seventy percent of his body. He's the second-to-last man off the ship.", "One of them, Lauren Bruner, is burned over 70 percent of his body. He's the second-to-last man off the ship.", 0.3),
+    (7, "The Arizona is never raised. Most of your shipmates are still inside. She still leaks oil.", "The Arizona is never raised. Most of your shipmates are still inside. She still leaks oil.", 0.25),
+    (8, "In nineteen sixty-two, a memorial is built over her.", "In 1962, a memorial is built over her.", 0.25),
+    (9, "Then, from nineteen eighty-two, you're given a choice. When you die, divers can place your ashes inside the ship. With them.", "Then, from 1982, you're given a choice. When you die, divers can place your ashes inside the ship. With them.", 0.3),
+    (10, "Forty-four survivors chose it.", "44 survivors chose it.", 0.25),
+    (11, "The last was Lauren Bruner. December seventh, twenty nineteen. Seventy-eight years to the day.", "The last was Lauren Bruner. December 7, 2019. 78 years to the day.", 0.3),
+    (12, "The last Arizona survivor, Lou Conter, died in twenty twenty-four. He was one hundred two.", "The last Arizona survivor, Lou Conter, died in 2024. He was 102.", 0.3),
+    (13, "Because one thousand one hundred seventy-seven of your shipmates never left.", "Because 1,177 of your shipmates never left.", 0.0),
 ]
 TAIL = 0.15  # the last line runs straight back into the first (replay loop)
 

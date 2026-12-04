@@ -23,6 +23,9 @@ MOTION = {
     "a02_diver": ("rise", 1.0, 8, 0, 0),
     "a03_veteran": ("push", 1.2, 8, 0, 0),
     "a04_harbor": ("right", 1.0, 8, 0, 0),
+    "a05_deckpov": ("push", 1.3, 8, 0, 0.1),
+    "a06_ropepov": ("push", 1.2, 8, 0, 0),
+    "a08_oil": ("pull", 1.0, 8, 0, 0),
 }
 
 
