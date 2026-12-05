@@ -280,10 +280,10 @@ const S03: React.FC = () => (
   </AbsoluteFill>
 );
 
-// S04 officers urge Nagumo to strike again (real portrait over the carrier deck).
+// S04 officers urge Nagumo to strike again (real portrait over the real carrier-deck photo).
 const S04: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <Shot name="t01_carrier" from={0} to={end(4)} />
+    <FullPhoto src="assets/archival/carrier_deck.jpg" label="REAL PHOTO · ABOARD A JAPANESE CARRIER · 7 DEC 1941" pos="28% 50%" zoom={0.1} grade="grayscale(1) sepia(0.2) contrast(1.1)" />
     <Dim />
     <Print src="assets/archival/nagumo.jpg" at={wf(4, 'nagumo') - 8} y={300} w={560} h={640} rot={-3} label="VICE ADM. CHUICHI NAGUMO" pos="50% 25%" />
     <Chips top={190} items={[{ at: wf(4, 'strike') - 2, t: 'A THIRD STRIKE?' }]} />

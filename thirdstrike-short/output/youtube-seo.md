@@ -54,6 +54,6 @@ Nagumo had his reasons: fuel, losses, landing in the dark. Nimitz said it would 
 ## Upload settings
 - **Audience:** Not made for kids.
 - **Category:** Education.
-- **Altered or synthetic content:** **Yes**. The carrier deck, the admiral silhouette and the oil tanks are AI-generated and labelled.
+- **Altered or synthetic content:** **Yes**. The admiral silhouette and the oil tanks are AI-generated and labelled. The carrier deck is a real 1941 photo.
 - **Related video:** "Pearl Harbor Attack: 5 Warnings America Ignored | WW2".
 - **Captions:** upload the `.srt` file.
