@@ -283,3 +283,15 @@ Next Saturday: [Next subject].
 - [ ] Caption style and parchment year tag
 - [ ] Related video linked to the full documentary
 - [ ] Scheduled for **Mon / Wed / Fri 18:30 IST**
+
+## Sister channel: From The Beginning (decided 5 Dec 2026)
+The producer also runs **From The Beginning** (@FromTheBeginning9). The two channels must not look or sound alike:
+
+| | Billionaires Unfold | From The Beginning |
+|---|---|---|
+| Subject | The **person** and the fortune | The **brand** and its history |
+| Look | Bright cinematic v2 (as in the Phil Knight film): light grade, CapCut-style motion, product hero reveals | Painted vintage oil look; thumbnail = painted founder left, product centre, cream serif brand name, gold years |
+| Language | Documentary English | Slow, simple English (ESL-friendly) |
+| Topics | Avoid brand-history retellings FTB has already covered | Iconic consumer brands, founders before ~1960 |
+
+Before planning any topic, check that the other channel hasn't covered the same angle.
