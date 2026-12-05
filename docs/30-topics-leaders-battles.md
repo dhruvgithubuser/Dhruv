@@ -1,4 +1,4 @@
-# 30 fresh topics: great leaders and battles (US/UK audience), 5 Dec 2026
+# 50 fresh topics: great leaders, battles and empires (US/UK audience), 5 Dec 2026
 
 **How these were chosen:**
 - None repeats a video already on the channel, or a topic in the 30-day blueprint.
@@ -10,6 +10,7 @@
 - ⭐ = top 10 priority.
 - ⚑ = re-check in a second source before narration (the claim is famous but its wording or numbers are debated).
 - S = Short, L = long video.
+- Section C (empires) was added after the first 30. It avoids empire topics already on the channel: "America Bought an Empire for $20 Million", Admiral Byng, Rorke's Drift and Isandlwana.
 
 ## A. Leaders (15)
 
@@ -50,6 +51,48 @@
 | 28 | Cannae, 216 BC | L | Cannae: The Perfect Trap That Destroyed a Roman Army | "Rome brings the biggest army it has ever fielded ⚑." | Studied by generals for 2,000 years; broad US interest | Caesar Short |
 | 29 | Yorktown, 1781 | S | The Day the British Army Surrendered America (1781) | "October 19, 1781. The British march out to surrender." | The end of the Revolution; the "World Turned Upside Down" tune is legend ⚑; US | Trenton long video |
 | 30 | Bunker Hill, 1775 | S | "Don't Fire Until You See the Whites of Their Eyes"? | "June 17, 1775. The Americans are short of powder." | A famous quote whose attribution is disputed, so the question title is honest; US | Trenton long video |
+
+## C. Empires: British and American (20)
+
+### British Empire (10)
+
+| # | Topic | Format | Title | Hook (first line) | Why it works | Links to |
+|---|---|---|---|---|---|---|
+| 31 ⭐ | The whole British Empire | L | The ENTIRE British Empire in 20 Minutes | "At its peak, about a quarter of the world's land answered to one small island ⚑." | The Ethos "ENTIRE ___" format on the biggest UK topic; 1920s peak size and population ⚑ | Every British Short below |
+| 32 ⭐ | Retreat from Kabul, 1842 | S | 16,000 Left Kabul. Only One Man Arrived? | "January 1842. A doctor on a dying horse rides up to the fort at Jalalabad." | Dr William Brydon; "only one survivor" is a myth (others were captured or turned up later), so the question title is honest; numbers ⚑ | Entire British Empire long video |
+| 33 ⭐ | Anglo-Zanzibar War, 1896 | S | The Shortest War in History Lasted Under an Hour | "9 AM, 27 August 1896. The British ultimatum runs out." | A famous superlative; 38 to 45 minutes depending on the source ⚑ | Entire British Empire long video |
+| 34 | Gordon at Khartoum, 1885 | S + L | The Relief Army Arrived Two Days Too Late | "POV: You're besieged in Khartoum, and London has stopped answering." | Gordon was killed on 26 Jan 1885; the river column arrived about two days later ⚑ | Anglo-Zulu War long video |
+| 35 | Opium Wars / Hong Kong | S | Britain Went to War to Keep Selling Opium (1839) | "China burns 20,000 chests of British opium ⚑. Britain sends warships." | A strange, true cause of war; Hong Kong Island ceded in 1842 | Hong Kong handover Short |
+| 36 | Hong Kong handover, 1997 | S | The Night Britain Handed Back Hong Kong (1997) | "Midnight, 1 July 1997. The Union Flag comes down for the last time." | The 1898 99-year lease on the New Territories ran out; a living-memory UK event | Opium Wars Short |
+| 37 | Fashoda Incident, 1898 | S | Britain and France Nearly Went to War Over a Mud Fort | "POV: You're a French officer in Sudan, and Kitchener just arrived with gunboats." | Little known; a near-war between allies-to-be; no gore, so ad-friendly | Khartoum Short |
+| 38 ⭐ | Fall of Singapore, 1942 | S + L | Britain's Worst Defeat: Singapore, 1942 | "February 1942. The 'impregnable fortress' surrenders in a week." | Churchill called it the "worst disaster" in British history ⚑; about 80,000 taken prisoner ⚑; ties into your WW2 Pacific arc | Midway long video, Pearl Harbor series |
+| 39 | Suez Crisis, 1956 | L | Suez 1956: The Week the British Empire Ended | "November 1956. Britain invades Egypt, and America says stop." | The US forced the British withdrawal; Eden resigned in Jan 1957; US + UK angle | Entire British Empire long video |
+| 40 | Burning of Washington, 1814 | S | The Day Britain Burned the White House (1814) | "August 24, 1814. Dinner is still on the table when the British arrive ⚑." | US + UK crossover; Dolley Madison saving the Washington portrait ⚑. **Check it's not already a Short** from the 1812 long video | War of 1812 long video |
+
+### American expansion (10)
+
+| # | Topic | Format | Title | Hook (first line) | Why it works | Links to |
+|---|---|---|---|---|---|---|
+| 41 ⭐ | How America became an empire | L | 1898: The Year America Became an Empire | "In one summer the US takes Cuba, Puerto Rico, Guam and the Philippines, and Hawaii is annexed." | One year, one arc; ties together your $20 million Short and the Shorts below | America Bought an Empire Short |
+| 42 ⭐ | USS Maine, 1898 | S | Did Spain Really Sink the USS Maine? | "February 15, 1898. Havana harbour. The Maine explodes." | Over 260 killed ⚑; the cause is still debated (a 1976 Navy study pointed to an internal coal fire), so the question title is honest | 1898 long video |
+| 43 ⭐ | Louisiana Purchase, 1803 | S | America Doubled in Size for $15 Million (1803) | "Napoleon needs cash, and Jefferson only wanted one city." | The US wanted New Orleans and was offered all of Louisiana; a strange-turn story | Mexican–American War long video |
+| 44 | Alaska, 1867 | S | "Seward's Folly": America Bought Alaska for $7.2 Million | "1867. Russia wants to sell. Most Americans have never seen it." | A cheap deal, gold later; how much it was mocked at the time is debated ⚑ | Greenland Short |
+| 45 ⭐ | Greenland offer, 1946 | S | America Tried to Buy Greenland Before (1946) | "1946. Truman offers Denmark $100 million in gold ⚑." | High current US interest; Denmark refused; label carefully, stick to 1946 facts, no politics | Alaska Short |
+| 46 | Hawaii, 1893 | S | The Queen Who Was Overthrown in Her Own Palace (1893) | "January 1893. US Marines come ashore in Honolulu." | Queen Liliʻuokalani; annexed in 1898; the US formally apologised in 1993 | Pearl Harbor series, 1898 long video |
+| 47 | Mexican–American War, 1846–48 | L | How America Took Half of Mexico | "1846. A border clash on the Rio Grande starts a war." | California and the Southwest; the "half" figure counts Texas ⚑; huge US interest | Louisiana Purchase Short |
+| 48 | Panama, 1903 | S | America Helped Create a Country to Build a Canal | "November 1903. Panama declares independence, and a US warship is waiting ⚑." | A strange-turn story; the canal opened in 1914 | 1898 long video |
+| 49 ⭐ | The Pig War, 1859 | S | America and Britain Almost Went to War Over a Pig | "June 1859. An American farmer shoots a British pig." | US + UK crossover; the only casualty was the pig; settled by arbitration in 1872 | Burning of Washington Short |
+| 50 | Oregon dispute, 1846 | S | "54-40 or Fight": When America Almost Fought Britain Again | "1844. A presidential slogan threatens war with Britain." | Ended in a compromise at the 49th parallel, today's US–Canada border; US + UK crossover | Pig War Short |
+
+### Empire arcs I'd make first
+
+1. **US + UK crossover week:** the Pig War, the Burning of Washington and "54-40 or Fight" as Shorts. All three appeal to US *and* UK viewers at once.
+2. **1898 arc:** the "1898: The Year America Became an Empire" long video, with the USS Maine, Hawaii and Panama as Shorts. It builds on your existing $20 million Short.
+3. **British Empire arc:** "The ENTIRE British Empire in 20 Minutes", with Kabul, Zanzibar and Singapore as Shorts. Do it after the Anglo-Zulu War long video, which will already be bringing in British Empire viewers.
+
+**Care notes:**
+- Empire topics touch colonised peoples. Tell them from the record, name who suffered, and avoid "glory of empire" framing.
+- Keep thumbnails free of gore so the videos stay ad-friendly.
 
 ## Recommended order (best first)
 
