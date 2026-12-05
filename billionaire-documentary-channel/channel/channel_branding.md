@@ -1,8 +1,9 @@
 # Channel Branding: Names, About Section, Keywords
 
-> ✅ **CHOSEN NAME (5 Dec 2026): TITANS UNFOLD**, handle **@TitansUnfold** (backups: @TitansUnfoldTV, @TitansUnfoldDocs). Chosen by the producer.
-> **Tagline:** *Titans Unfold: the real stories behind the world's biggest fortunes.*
-> **End line (every film):** *"Every titan has a beginning. Next Saturday: [Name]."*
+> ✅ **CHOSEN NAME (5 Dec 2026): BILLIONAIRES UNFOLD**, handle **@BillionairesUnfold** (backups: @BillionairesUnfoldTV, @BillionairesUnfoldDocs). Chosen by the producer (replaces Titans Unfold).
+> **Tagline:** *Billionaires Unfold: the real stories behind the world's biggest fortunes.*  
+> **Display name:** Billionaires Unfold | Business Documentaries
+> **End line (every film):** *"Every billionaire has a beginning. Next Saturday: [Name]."*
 
 ## 1. Channel name ideas (round 3, checked 5 Dec 2026)
 Earlier rounds were taken. For each name below, an exact-match web search found no existing YouTube channel. **Web search can miss small channels, so confirm by claiming the @handle on YouTube before you commit.**
@@ -12,7 +13,7 @@ Earlier rounds were taken. For each name below, an exact-match web search found 
 | ⭐ 1 | **The Golden Ledger** | @TheGoldenLedger | Matches our signature "Ledger" device and the gold palette. Premium, memorable, and says money and story in two words |
 | 2 | **Moguls Untold** | @MogulsUntold | Promises the hidden story, which is the whole channel |
 | 3 | **Billion Origins** | @BillionOrigins | Plain and searchable: where billions began |
-| 4 | **Titans Unfold** | @TitansUnfold | Cinematic, story-driven |
+| 4 | **Billionaires Unfold** | @BillionairesUnfold | Cinematic, story-driven |
 | 5 | **Riches Rewound** | @RichesRewound | Fits our "rewind to the beginning" storytelling |
 | 6 | **Empire Atlas** | @EmpireAtlas | Fits the parchment maps |
 | 7 | **The Founder's Road** | @TheFoundersRoad | Journey and struggle framing |
@@ -22,30 +23,31 @@ Earlier rounds were taken. For each name below, an exact-match web search found 
 
 **Recommendation:** **The Golden Ledger.** It ties directly to the film's signature device, so the brand and the content reinforce each other. Every film can end on "That's this week's entry in The Golden Ledger."
 
-## 2. About section (800 characters; YouTube allows 1,000)
-Replace `[your email]`:
+## 2. About section (846 characters; YouTube allows 1,000)
+The final text is in `youtube_about.txt` (replace `[your email]`):
 
 ```
 Before the billions, there was a story.
 
-Titans Unfold makes cinematic documentaries about the real people behind the world's biggest business empires: Nike, Nvidia, Reliance, Walmart, IKEA and more. Each film follows one founder from childhood to empire: the struggle, the turning point, the risky decisions, the controversies and the legacy.
+Billionaires Unfold makes cinematic documentaries about the real people behind the world's biggest fortunes: Nike, Nvidia, Reliance, Tata, Walmart, IKEA and more. Each film follows one billionaire from childhood to empire: the struggle, the turning point, the risky decisions, the controversies and the legacy.
 
-Every fact is checked against multiple sources: company filings, memoirs, court records and trusted news. Estimates are marked as estimates. We never invent quotes. Some scenes are AI-generated reconstructions, always labelled on screen; real people appear only in real, credited photos.
+Every fact is checked against multiple sources: company filings, memoirs, court records and trusted news. Estimates are marked as estimates, and we never invent quotes. Some scenes are AI-generated reconstructions, always labelled on screen; real people appear only in real, credited photos.
 
-📅 New documentary every Saturday · Shorts every Mon, Wed & Fri
+📅 New documentary every Saturday
+⚡ Shorts every Monday, Wednesday & Friday
 
-Subscribe for real billionaire stories, told the way they happened.
+Subscribe and turn on the bell for real billionaire stories, told the way they happened.
 
-Business enquiries: [your email]
+📩 Business enquiries: [your email]
 ```
 
 **Channel tagline** (banner, 1 line): *Before the billions, there was a story.*
 
-## 3. YouTube channel keywords field (paste-ready, 393 of 500 characters)
+## 3. YouTube channel keywords field (paste-ready, 414 of 500 characters)
 YouTube Studio → Settings → Channel → Basic info → Keywords. This field holds about 500 characters, so use this short list there:
 
 ```
-billionaire documentary, business documentary, billionaire story, self made billionaire, rags to riches, entrepreneur story, founder story, company history, how companies started, business empire, startup story, success story, nike history, phil knight, jensen huang, nvidia history, ambani story, tata history, indian billionaires, richest people in the world, business lessons, brand history
+billionaires unfold, billionaire documentary, business documentary, billionaire story, self made billionaire, rags to riches, entrepreneur story, founder story, company history, how companies started, business empire, success story, startup story, richest people in the world, nike history, phil knight, jensen huang, nvidia history, ambani story, tata history, indian billionaires, business lessons, brand history
 ```
 
 ## 4. The full 500-keyword bank
@@ -53,6 +55,7 @@ billionaire documentary, business documentary, billionaire story, self made bill
 
 | Group | Count | Example |
 |---|---|---|
+| Brand | 10 | billionaires unfold, billionaire documentaries |
 | Core niche | 63 | billionaire documentary, rags to riches story |
 | Billionaire names | 100 | jensen huang story, dhirubhai ambani story |
 | Company origins | 100 | how nike started, how zerodha started |

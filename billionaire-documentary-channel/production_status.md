@@ -58,7 +58,7 @@ Copy this block for each approved project.
 
 ## Open blockers
 - **Voice not yet chosen:** pick George (recommended) or Brian, then fill in the LOCKED VOICE block in `consistency_bible.md` §1.1
-- ✅ **Channel name chosen: Titans Unfold** (@TitansUnfold). Still to do: claim the handle, then make the logo, banner and 8-second intro
+- ✅ **Channel name chosen: Billionaires Unfold** (@BillionairesUnfold). Still to do: claim the handle, then make the logo, banner and 8-second intro
 - **Voiceover cost:** about 300 vidIQ credits per film, against 150 credits a month on the current plan. Use ElevenLabs directly with the same voice, or upgrade
 - **vidIQ has 0 credits** (renews 2026-12-18; 150 credits per cycle on the current plan). Until then: no keyword/outlier data, and no image, video, voiceover, music or thumbnail generation through vidIQ.
 - **The vidIQ account is linked to a different YouTube channel** ("Toon Tales Ki Duniya"), not this documentary channel. Connect the documentary channel before using channel analytics or publishing tools.

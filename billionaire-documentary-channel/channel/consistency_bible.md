@@ -1,4 +1,4 @@
-# Channel Consistency Bible: Titans Unfold
+# Channel Consistency Bible: Billionaires Unfold
 
 **This document overrides everything else.** Every long-form video and every Short follows it exactly. If a video needs to break a rule, the producer must approve that in writing first.
 
@@ -116,14 +116,14 @@ Every film has the same structure, the same chapter names and the same signature
 | Timecode (12:35 film) | Segment | Fixed elements |
 |---|---|---|
 | 0:00–0:30 | **COLD OPEN** | One verified, dramatic moment. The subject is first seen **in silhouette**, and their face is revealed on the last line. Ends on a question. |
-| 0:30–0:38 | **THE SEAL** (8-second channel intro) | A parchment sheet **unfolds** to reveal the Titans Unfold mark, and a gold wax seal presses down. Same music sting and sound every time. |
+| 0:30–0:38 | **THE SEAL** (8-second channel intro) | A parchment sheet **unfolds** to reveal the Billionaires Unfold mark, and a gold wax seal presses down. Same music sting and sound every time. |
 | 0:38–2:30 | **I · THE BEGINNING** | Always opens on **Parchment Map #1** (birthplace, with a date stamp). Childhood, family, first contact with money. |
 | 2:30–4:45 | **II · THE STRUGGLE** | Struggle visual code (§5.3). Rejection, debt, failure: documented only. |
 | 4:45–6:45 | **III · THE TURNING POINT** | **The Crossroads card**: a parchment card showing the decision and the 2–3 options that were open. Then 1.5–2 s of silence, then the choice. |
 | 6:45–9:30 | **IV · THE EMPIRE** | Always includes **Parchment Map #2** (expansion: routes, factories, markets). Success visual code (§5.3). |
 | 9:30–11:30 | **V · THE PRICE** | Controversies, mistakes, criticism, all attributed to their sources. Cool, hard light. |
 | 11:30–12:15 | **VI · THE LEGACY** | Ends with **The Ledger card** (§3.2) and the final line that connects the story to the viewer. |
-| 12:15–12:35 | **END SCREEN** (20 s) | Fixed layout: next film on the left, subscribe on the right. Fixed narrator line: *"Every titan has a beginning. Next Saturday: [Name]."* |
+| 12:15–12:35 | **END SCREEN** (20 s) | Fixed layout: next film on the left, subscribe on the right. Fixed narrator line: *"Every billionaire has a beginning. Next Saturday: [Name]."* |
 
 Allowed runtime: 11:30–14:00. Each chapter may stretch or shrink by up to 30%, but the order, names and signature elements never change.
 
