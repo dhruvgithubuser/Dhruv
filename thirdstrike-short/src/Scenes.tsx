@@ -283,7 +283,7 @@ const S03: React.FC = () => (
 // S04 officers urge Nagumo to strike again (real portrait over the real carrier-deck photo).
 const S04: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <FullPhoto src="assets/archival/carrier_deck.jpg" label="REAL PHOTO · ABOARD A JAPANESE CARRIER · 7 DEC 1941" pos="34% 50%" z={[1.55, 1.65, 150]} origin="40% 92%" grade="grayscale(1) sepia(0.25) contrast(1.25) brightness(0.78)" />
+    <FullPhoto src="assets/archival/carrier_deck.jpg" label="REAL PHOTO · ABOARD A JAPANESE CARRIER · 7 DEC 1941" pos="22% 50%" z={[1.0, 1.12, 150]} origin="45% 80%" grade="grayscale(1) sepia(0.25) contrast(1.3) brightness(0.72)" />
     <Dim />
     <Print src="assets/archival/nagumo.jpg" at={wf(4, 'nagumo') - 8} y={300} w={560} h={640} rot={-3} label="VICE ADM. CHUICHI NAGUMO" pos="50% 25%" />
     <Chips top={190} items={[{ at: wf(4, 'strike') - 2, t: 'A THIRD STRIKE?' }]} />
