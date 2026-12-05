@@ -271,10 +271,10 @@ const S02: React.FC = () => (
   </AbsoluteFill>
 );
 
-// S03 8:40, already torpedoed, she backs out firing (dramatized bridge).
+// S03 8:40, already torpedoed, she gets underway past burning Battleship Row (real photo).
 const S03: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <Shot name="v01_bridge" from={0} to={end(3)} />
+    <FullPhoto src="assets/archival/westvirginia.jpg" label="REAL PHOTO · USS WEST VIRGINIA BURNING · 7 DEC 1941" pos="45% 50%" z={[1.05, 1.3, 220]} />
     <Flashes pts={[[200, 400], [880, 360], [560, 300]]} every={17} />
     <Dim />
     <DateCard at={wf(3, '840') - 4} out={wf(3, 'torpedo')} text="8:40 AM" sub="NEVADA GETS UNDERWAY" />

@@ -196,12 +196,12 @@ const Telegram: React.FC<{ at: number; lines: string[]; head?: string; out?: num
 };
 
 /** A real photograph, full frame, with a slow push and a REAL PHOTO label. */
-const FullPhoto: React.FC<{ src: string; label: string; pos?: string; from?: number; zoom?: number; grade?: string; z?: [number, number, number] }> = ({ src, label, pos = '50% 50%', from = 0, zoom = 0.07, grade = 'grayscale(1) sepia(0.25) contrast(1.15)', z }) => {
+const FullPhoto: React.FC<{ src: string; label: string; pos?: string; from?: number; zoom?: number; grade?: string; z?: [number, number, number]; origin?: string }> = ({ src, label, pos = '50% 50%', from = 0, zoom = 0.07, grade = 'grayscale(1) sepia(0.25) contrast(1.15)', z, origin = '50% 50%' }) => {
   const f = useCurrentFrame();
   const sc = z ? z[0] + (z[1] - z[0]) * ease(f, 0, z[2]) : 1.06 + zoom * lin(f, from, from + 240);
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <Img src={staticFile(src)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, filter: grade, transform: `scale(${sc})` }} />
+      <Img src={staticFile(src)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, filter: grade, transform: `scale(${sc})`, transformOrigin: origin }} />
       <div style={{ position: 'absolute', left: 40, bottom: 330, fontFamily: TYPE, fontWeight: 700, fontSize: 24, letterSpacing: 3, color: 'rgba(246,236,212,0.85)', textShadow: '0 2px 8px #000' }}>{label}</div>
     </AbsoluteFill>
   );
@@ -283,7 +283,7 @@ const S03: React.FC = () => (
 // S04 officers urge Nagumo to strike again (real portrait over the real carrier-deck photo).
 const S04: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <FullPhoto src="assets/archival/carrier_deck.jpg" label="REAL PHOTO · ABOARD A JAPANESE CARRIER · 7 DEC 1941" pos="28% 50%" zoom={0.1} grade="grayscale(1) sepia(0.2) contrast(1.1)" />
+    <FullPhoto src="assets/archival/carrier_deck.jpg" label="REAL PHOTO · ABOARD A JAPANESE CARRIER · 7 DEC 1941" pos="34% 50%" z={[1.55, 1.65, 150]} origin="40% 92%" grade="grayscale(1) sepia(0.25) contrast(1.25) brightness(0.78)" />
     <Dim />
     <Print src="assets/archival/nagumo.jpg" at={wf(4, 'nagumo') - 8} y={300} w={560} h={640} rot={-3} label="VICE ADM. CHUICHI NAGUMO" pos="50% 25%" />
     <Chips top={190} items={[{ at: wf(4, 'strike') - 2, t: 'A THIRD STRIKE?' }]} />

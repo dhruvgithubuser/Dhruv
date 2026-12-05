@@ -51,7 +51,7 @@ uss nevada,uss nevada pearl harbor,pearl harbor,pearl harbor 1941,december 7 194
 ## Upload settings
 - **Audience:** Not made for kids.
 - **Category:** Education.
-- **Altered or synthetic content:** **Yes**. The bridge and the battleship-steaming shots are AI-generated and labelled.
+- **Altered or synthetic content:** **Yes**. The battleship-steaming shot is AI-generated and labelled. Every other image is a real 1941–44 photo.
 - **Related video:** "Pearl Harbor Attack: 5 Warnings America Ignored | WW2".
 - **Captions:** upload the `.srt` file.
 
