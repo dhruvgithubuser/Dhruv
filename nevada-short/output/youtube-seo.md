@@ -18,9 +18,10 @@
 ## Titles (title-linted with the cover)
 | # | Title | Chars | Lint |
 |---|---|---|---|
-| 1 ⭐ | **USS Nevada 1941: The Battleship That Ran for the Channel** | 56 | 100 |
-| 2 | 8 Battleships at Pearl Harbor. Only 1 Got Moving (1941) | 55 | 98 |
-| 3 | The Pearl Harbor Battleship That Fought Again on D-Day | 54 | 80 |
+| 1 ⭐ | **Pearl Harbor's Bravest Battleship?** (question title: the Mon/Wed/Fri A/B test) | 34 | 98 |
+| 2 | USS Nevada 1941: The Battleship That Ran for the Channel (keyword backup) | 56 | 100 |
+| 3 | 8 Battleships at Pearl Harbor. Only 1 Got Moving (1941) | 55 | 98 |
+| 4 | The Pearl Harbor Battleship That Fought Again on D-Day | 54 | 80 |
 
 ## Description (click to copy)
 ```
@@ -53,3 +54,9 @@ uss nevada,uss nevada pearl harbor,pearl harbor,pearl harbor 1941,december 7 194
 - **Altered or synthetic content:** **Yes**. The bridge and the battleship-steaming shots are AI-generated and labelled.
 - **Related video:** "Pearl Harbor Attack: 5 Warnings America Ignored | WW2".
 - **Captions:** upload the `.srt` file.
+
+## Playlist and series
+- **Playlist:** "Pearl Harbor 1941" (add the radar, Niihau and Arizona Shorts and the long video).
+- **Title rule:** no hashtags in the title; hashtags only at the end of the description.
+- **First hour:** post the pinned comment within 5 minutes; reply to the first comments.
+- **48 hours:** log views, "Viewed vs swiped away", average % viewed and subscribers in the KPI Tracker (week-plan workbook).

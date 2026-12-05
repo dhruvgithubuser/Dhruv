@@ -5,7 +5,7 @@
   - an ending that loops back to the start;
   - no spoken call to action.
 - **Cover:** `output/cover-9x16.jpg` (WHY STOP? · OIL UNTOUCHED).
-- **Post:** Tue 8 Dec 2026, 10:30 PM IST (12:00 PM ET / 5:00 PM UK).
+- **Post:** Wed 9 Dec 2026, 10:30 PM IST (12:00 PM ET / 5:00 PM UK).
 
 ## Fact check (Wikipedia "Attack on Pearl Harbor", citing Gailey 1997, Willmott 1983, Parshall 2010, Yergin 1991)
 - **Targets:** two waves (353 planes) hit Pearl Harbor. The navy yard, the oil tank farms and the submarine base were left unscathed.
@@ -57,3 +57,9 @@ Nagumo had his reasons: fuel, losses, landing in the dark. Nimitz said it would 
 - **Altered or synthetic content:** **Yes**. The admiral silhouette and the oil tanks are AI-generated and labelled. The carrier deck is a real 1941 photo.
 - **Related video:** "Pearl Harbor Attack: 5 Warnings America Ignored | WW2".
 - **Captions:** upload the `.srt` file.
+
+## Playlist and series
+- **Playlist:** "Pearl Harbor 1941" (add the radar, Niihau and Arizona Shorts and the long video).
+- **Title rule:** no hashtags in the title; hashtags only at the end of the description.
+- **First hour:** post the pinned comment within 5 minutes; reply to the first comments.
+- **48 hours:** log views, "Viewed vs swiped away", average % viewed and subscribers in the KPI Tracker (week-plan workbook).

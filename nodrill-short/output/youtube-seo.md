@@ -54,3 +54,9 @@ The message went out in plain English, not code, so every station could act at o
 - **Altered or synthetic content:** **Yes**. The radio room and the window view are AI-generated and labelled.
 - **Related video:** "Pearl Harbor Attack: 5 Warnings America Ignored | WW2".
 - **Captions:** upload the `.srt` file.
+
+## Playlist and series
+- **Playlist:** "Pearl Harbor 1941" (add the radar, Niihau and Arizona Shorts and the long video).
+- **Title rule:** no hashtags in the title; hashtags only at the end of the description.
+- **First hour:** post the pinned comment within 5 minutes; reply to the first comments.
+- **48 hours:** log views, "Viewed vs swiped away", average % viewed and subscribers in the KPI Tracker (week-plan workbook).
