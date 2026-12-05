@@ -1,5 +1,9 @@
 # Channel Branding: Names, About Section, Keywords
 
+> ✅ **CHOSEN NAME (5 Dec 2026): TITANS UNFOLD**, handle **@TitansUnfold** (backups: @TitansUnfoldTV, @TitansUnfoldDocs). Chosen by the producer.
+> **Tagline:** *Titans Unfold: the real stories behind the world's biggest fortunes.*
+> **End line (every film):** *"Every titan has a beginning. Next Saturday: [Name]."*
+
 ## 1. Channel name ideas (round 3, checked 5 Dec 2026)
 Earlier rounds were taken. For each name below, an exact-match web search found no existing YouTube channel. **Web search can miss small channels, so confirm by claiming the @handle on YouTube before you commit.**
 
@@ -19,12 +23,12 @@ Earlier rounds were taken. For each name below, an exact-match web search found 
 **Recommendation:** **The Golden Ledger.** It ties directly to the film's signature device, so the brand and the content reinforce each other. Every film can end on "That's this week's entry in The Golden Ledger."
 
 ## 2. About section (800 characters; YouTube allows 1,000)
-Replace `[CHANNEL NAME]` and `[your email]`:
+Replace `[your email]`:
 
 ```
 Before the billions, there was a story.
 
-[CHANNEL NAME] makes cinematic documentaries about the real people behind the world's biggest business empires: Nike, Nvidia, Reliance, Walmart, IKEA and more. Each film follows one founder from childhood to empire: the struggle, the turning point, the risky decisions, the controversies and the legacy.
+Titans Unfold makes cinematic documentaries about the real people behind the world's biggest business empires: Nike, Nvidia, Reliance, Walmart, IKEA and more. Each film follows one founder from childhood to empire: the struggle, the turning point, the risky decisions, the controversies and the legacy.
 
 Every fact is checked against multiple sources: company filings, memoirs, court records and trusted news. Estimates are marked as estimates. We never invent quotes. Some scenes are AI-generated reconstructions, always labelled on screen; real people appear only in real, credited photos.
 

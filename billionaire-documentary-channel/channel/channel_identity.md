@@ -1,5 +1,7 @@
 # Channel Identity
 
+**Channel name: Titans Unfold** (@TitansUnfold), chosen 5 Dec 2026.
+
 ## Positioning
 A premium cinematic documentary channel exploring the real stories behind the world's most successful entrepreneurs and billionaires.
 
