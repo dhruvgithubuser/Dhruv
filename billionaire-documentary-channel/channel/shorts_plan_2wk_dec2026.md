@@ -72,7 +72,7 @@ The formula column judges the **title only**. It isn't a claim about why a video
 | 29 | Sun 20 · A | **Walmart's Founder Lost His First Store to a Lease** | "Sam Walton lost his best store over one missing clause." | His 1945 Ben Franklin franchise in Newport, Arkansas had no renewal clause; he lost it in 1950 and started over in Bentonville | Stakes / mistake | US |
 | 30 | Sun 20 · B | **Biocon Started in a Garage With ₹10,000** | "India's biotech queen started in a garage." | Kiran Mazumdar-Shaw, 1978, with about ₹10,000 | Someone else's result | IN |
 
-**Market balance:** 10 India, 9 US/UK, 11 global. That meets the identity rule of at least one India-resonant subject per five uploads.
+**Market balance:** 9 India-led, 8 US/UK-led, 13 global. That meets the identity rule of at least one India-resonant subject per five uploads.
 
 ## 4. What you can make this week with what we have
 - **Ready now:** #11, #12, #13 (Phil Knight). The photos, AI scenes, voice pipeline and cine engine all exist from film 1, so these can be cut straight from the v2 film.
