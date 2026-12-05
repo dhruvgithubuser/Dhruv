@@ -121,7 +121,7 @@ def pill(c, s, x, y, h='#000000', a=170, fg=CREAM, size=30):
 
 def tag(c, s, t, a, b):
     e = env(t, a, b, .3, .3)
-    if e: pill(c, s, W / 2, 1262, '#000000', 160 * e, size=24)
+    if e: pill(c, s, W / 2, 1238, '#000000', 160 * e, size=24)
 
 def credit(c, s, t, a, b):
     e = env(t, a, b, .3, .3)
@@ -256,7 +256,7 @@ def captions(c, t):
             if cur and tw(' '.join(cur + [w_]), f, 1) > 920: lines.append(cur); cur = []
             cur.append(w_)
         lines.append(cur)
-        y0 = 1385 - (len(lines) - 1) * 46; kw = key.split()
+        y0 = 1400 - (len(lines) - 1) * 46; kw = key.split()
         c.save(); c.translate(W / 2, y0); c.scale(.82 + .18 * k, .82 + .18 * k)
         for li, ln in enumerate(lines):
             full = ' '.join(ln); x = -tw(full, f, 1) / 2; y = li * 92
@@ -294,6 +294,10 @@ def draw_shot(c, sh, t):
 def frame(c, t):
     idx = next(i for i, s in enumerate(SHOTS) if s[0] <= t < s[1] or i == len(SHOTS) - 1)
     cur = SHOTS[idx]; draw_shot(c, cur, t)
+    if cur[2] == 'full':     # dark bands so stamps and captions read on bright scenes
+        for y0, y1, c0, c1 in ((0, 760, 190, 0), (1120, 1920, 0, 185)):
+            g = skia.GradientShader.MakeLinear([(0, y0), (0, y1)], [col('#0B0805', c0), col('#0B0805', c1)])
+            gp = skia.Paint(); gp.setShader(g); c.drawRect(skia.Rect(0, y0, W, y1), gp)
     # transition into the current shot
     tb = cur[0]; kind = TRANS.get(round(tb, 2)); d = t - tb
     if kind and idx > 0 and d < .35:
