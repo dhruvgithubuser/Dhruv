@@ -9,6 +9,22 @@
 - **Rule:** no realistic face of a real person (Logan Ramsey, Roosevelt). Use an **anonymous** radioman, seen from behind or in silhouette.
 - **Label:** the image is AI-made, so the upload stays marked "Altered or synthetic content: Yes".
 
+### ✈ The plane: get it right
+Every concept now includes **one** Japanese plane of the type that attacked Pearl Harbor:
+- **Aichi D3A "Val" dive bomber:** the plane Ramsey saw diving on Ford Island. It has fixed landing gear with wheel covers ("spats") under the wings, a long glass canopy for two crew and a big round engine.
+- **Nakajima B5N "Kate" bomber:** retractable gear and a long three-seat canopy.
+- **Markings:** light grey-green paint and **red circle (hinomaru) roundels**. **No** rising-sun rays on the plane.
+
+AI generators often add extra planes, jets or garbled numbers. So:
+1. Use **one plane only**, and keep it medium-sized, not filling the frame.
+2. **Reference image:** if your tool accepts one (Midjourney `--cref`/`--sref`, Leonardo, Firefly "Reference", ChatGPT image upload), upload `thumbnail-reference-kate-1941.jpg`. It's the real U.S. Navy photo of a B5N "Kate" over Pearl Harbor on 7 Dec 1941 (public domain).
+3. **Most accurate option:** cut the plane out of that real photo (Canva "BG Remover") and place it on your image.
+
+**Add to every negative prompt:**
+```
+second plane, formation of planes, squadron, jet, modern aircraft, helicopter, swept wings, twin engines, two tails, distorted propeller, text or numbers on the plane, swastika, rising sun rays on plane
+```
+
 ---
 
 ## ⭐ Concept A: "THIS IS NO DRILL" (recommended)
@@ -17,19 +33,19 @@
 
 **Image prompt (9:16):**
 ```
-Vertical 9:16 cinematic photograph, December 1941 US Navy radio room at dawn, a lone young radioman seen from behind and slightly to the side, headphones on, hand pressing a telegraph key, face not visible, large window behind him showing a distant black smoke column rising over a harbor, warm orange fire glow from the window cutting through dark blue shadows, 1940s radio equipment with glowing dials, dust in the light beams, tense still moment, shallow depth of field, Kodak Super-XX film look, sepia and charcoal tones with one warm orange accent, heavy film grain, strong contrast, empty dark area in the upper middle for text, photorealistic, high detail
+Vertical 9:16 cinematic photograph, December 1941 US Navy radio room at dawn, a lone young radioman seen from behind and slightly to the side, headphones on, hand pressing a telegraph key, face not visible, large window behind him showing a distant black smoke column rising over a harbor and a single 1941 Japanese Aichi D3A Val dive bomber (fixed spatted landing gear, long greenhouse canopy, radial engine, light gray-green paint, red circle roundels) diving steeply toward the smoke, sharp silhouette against the bright sky, warm orange fire glow from the window cutting through dark blue shadows, 1940s radio equipment with glowing dials, dust in the light beams, tense still moment, shallow depth of field, Kodak Super-XX film look, sepia and charcoal tones with one warm orange accent, heavy film grain, strong contrast, empty dark area in the upper middle for text, photorealistic, high detail
 ```
 **Negative prompt:**
 ```
-text, letters, words, watermark, logo, signature, readable face, modern equipment, computer screens, mushroom cloud, nuclear explosion, modern ships, aircraft carrier, multiple planes, jets, color photo look, cartoon, painting, blood, gore, extra fingers, deformed hands
+text, letters, words, watermark, logo, signature, readable face, modern equipment, computer screens, mushroom cloud, nuclear explosion, modern ships, aircraft carrier, second plane, formation of planes, jet, modern aircraft, helicopter, swept wings, twin engines, distorted propeller, numbers on the plane, color photo look, cartoon, painting, blood, gore, extra fingers, deformed hands
 ```
 **Text overlay:**
 - **Line 1:** `THIS IS` in white, Oswald Bold, about 130 px, with a black shadow.
 - **Line 2:** `NO DRILL` in white letters inside a deep red box (#8e1b16) with a gold border (#f0c96a), about 190 px. This is the biggest element.
 - **Small tag** under it: `PEARL HARBOR · 1941` in gold Courier Prime, about 46 px, letter-spaced. Don't put a send time on it: the exact time is disputed.
-- **Position:** centre of the upper half (y ≈ 300–900), over the dark window area.
+- **Position:** centre of the upper half (y ≈ 300–900), over the dark part of the window. **Don't cover the diving plane:** if it sits in the upper middle, move the text box just below it, so the plane points down at `NO DRILL`.
 
-**16:9 version:** same scene, radioman on the left third, smoke column in the window on the right. Put `NO DRILL` big on the right over the smoke, and `PEARL HARBOR 1941` small underneath.
+**16:9 version:** same scene. Radioman on the left third; smoke column and the diving plane in the window on the right. Put `NO DRILL` big on the right, just under the plane, and `PEARL HARBOR 1941` small underneath.
 
 ---
 
@@ -39,9 +55,11 @@ text, letters, words, watermark, logo, signature, readable face, modern equipmen
 
 **Image prompt (9:16):**
 ```
-Vertical 9:16 close-up, an aged cream-colored 1941 naval message form lying on a wooden radio desk, blank typed lines (no readable text), a brass telegraph key and a pair of old headphones beside it, scattered ash and a faint orange glow of fire reflected on the paper, dark smoky background, dramatic side light, sepia tones with deep shadows, film grain, photorealistic, top-down 45 degree angle, empty space on the paper for text
+Vertical 9:16 close-up, an aged cream-colored 1941 naval message form lying on a wooden radio desk, blank typed lines (no readable text), a brass telegraph key and a pair of old headphones beside it, scattered ash and a faint orange glow of fire reflected on the paper, in the blurred background an open window with a smoky sky and one 1941 Japanese Aichi D3A Val dive bomber in silhouette (fixed landing gear, radial engine, red circle roundels) diving through the smoke, dramatic side light, sepia tones with deep shadows, film grain, photorealistic, top-down 45 degree angle, empty space on the paper for text
 ```
 **Negative prompt:** use the Concept A list.
+
+**Plane:** keep it small and slightly out of focus in the background. The message stays the hero.
 
 **Text overlay:**
 - Type it **on the paper** in Courier Prime Bold, black: `AIR RAID`, then `PEARL HARBOR.`, then `THIS IS NO DRILL.`
@@ -58,12 +76,14 @@ Vertical 9:16 close-up, an aged cream-colored 1941 naval message form lying on a
 
 **Image prompt (9:16):**
 ```
-Vertical 9:16 dramatic split composition, top half: a 1940s green radar oscilloscope screen glowing with a large blip cluster in a dark room, bottom half: a 1930s four-funnel US Navy destroyer at sea at dawn with gun smoke drifting from its deck gun, thin torn-paper seam dividing the two halves, sepia and charcoal palette with green glow and orange muzzle flash accents, film grain, cinematic lighting, photorealistic, no people faces
+Vertical 9:16 dramatic split composition, top half: a single 1941 Japanese Nakajima B5N Kate bomber (long three-seat greenhouse canopy, radial engine, gray-green paint, red circle roundels) flying low over a smoking harbor, seen from slightly above, with a faint green 1940s radar oscilloscope glow and blip cluster blended into the sky, bottom half: a 1930s four-funnel US Navy destroyer at sea at dawn with gun smoke drifting from its deck gun, thin torn-paper seam dividing the two halves, sepia and charcoal palette with green glow and orange muzzle flash accents, film grain, cinematic lighting, photorealistic, no people faces
 ```
-**Negative prompt:** use the Concept A list, plus `modern warship, missiles, helicopter`.
+**Negative prompt:** use the Concept A list, plus `modern warship, missiles`.
+
+**Tip:** this concept matches the real photo closely. Upload `thumbnail-reference-kate-1941.jpg` as the reference, or use the real photo itself for the top half. Label it "REAL PHOTO" and you need less AI.
 
 **Text overlay:**
-- Top: red ✕ mark with `RADAR · 7:02` in white.
+- Top, under the plane: red ✕ mark with `RADAR · 7:02` in white.
 - Middle: red ✕ mark with `DESTROYER · BEFORE 7`, matching the video.
 - Middle box, red with a gold border: `IGNORED`.
 - Bottom of the safe zone, white: `THEN: NO DRILL`.
