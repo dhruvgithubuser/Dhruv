@@ -37,3 +37,8 @@ ffmpeg -i $W/video.mp4 -i $W/mix.wav -c:v copy -c:a aac -b:a 192k -shortest shor
 - On screen for the first 6 s and on the end card: "2D illustration · AI-assisted · synthetic voice". When uploading, also tick YouTube's **Altered or synthetic content** box.
 - No logos, badges or trademark designs anywhere; plates were prompted with "no badge, no logo" and checked frame by frame.
 - People are drawn as 2D editorial illustrations, not realistic likenesses.
+
+## v1 choices (6 Dec 2026)
+- Plates used: s0 = variant 1, s1 = v1, s2 = v1, s4 = v1, s5 = v0, s6 = v1 with the second car painted out, s7 = v0 (re-prompted: the first s7 pair had a beard and looked too old; the first s6 pair showed a modern supercar or four cars).
+- Weakest plates, worth replacing in a better image tool before publishing: **s5** (labelled "350 GT", but drawn as a generic 1950s coupé) and **s6** (labelled "Miura", but a generic 1960s coupé, not the Miura's low mid-engine shape).
+- Output: `short01_v1.mp4`, 58.5 s, 1080×1920, 30 fps, −14.1 LUFS. It is not committed to git (56 MB); rebuild with the commands above.

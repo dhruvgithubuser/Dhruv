@@ -261,7 +261,7 @@ def draw_chart(c, t, a, b):
 def draw_pie(c, t, a, b):
     t74 = wt('1974'); e = env(t, a + .15, b, .3, .25)
     if not e: return
-    cx, cy, R = W / 2, 600, 175
+    cx, cy, R = 250, 600, 130
     t2 = a + 1.8; v1 = ease((t - (a + .35)) / .6); v2 = ease((t - t2) / .8)
     share = 1.0 - .51 * v1 - .49 * v2
     c.drawCircle(cx, cy, R + 10, skia.Paint(AntiAlias=True, Color=col(CHAR, 190 * e)))
@@ -269,11 +269,11 @@ def draw_pie(c, t, a, b):
     if share > .002:
         c.drawArc(skia.Rect(cx - R, cy - R, cx + R, cy + R), -90, 360 * share, True, skia.Paint(AntiAlias=True, Color=col(CRIMSON, 255 * e)))
     c.drawCircle(cx, cy, R, skia.Paint(AntiAlias=True, Color=col(CREAM, 255 * e), Style=skia.Paint.kStroke_Style, StrokeWidth=5))
-    txt(c, f'{round(share * 100)}%', cx, cy, 92, '#FFFFFF', 255 * e, stroke=8, face='Montserrat-Black.ttf')
-    txt(c, 'Ferruccio का हिस्सा', cx, cy + R + 62, 46, CREAM, 255 * e, stroke=5)
+    txt(c, f'{round(share * 100)}%', cx, cy, 70, '#FFFFFF', 255 * e, stroke=8, face='Montserrat-Black.ttf')
+    txt(c, 'Ferruccio का हिस्सा', cx, cy + R + 52, 40, CREAM, 255 * e, stroke=5)
     if t > a + .5:
         lab = '1974: 0%' if t > t2 else '1972: 49%'
-        pill(c, lab, cx, cy - R - 70, 44, e, CRIMSON if t > t2 else CHAR, '#FFFFFF', 'Poppins-Bold.ttf')
+        pill(c, lab, cx, cy - R - 60, 40, e, CRIMSON if t > t2 else CHAR, '#FFFFFF', 'Poppins-Bold.ttf')
 
 # ---------------------------------------------------------------- end card
 def endcard(c, t, a):
@@ -352,8 +352,8 @@ def frame(c, t):
     tag(c, 'GIOTTO BIZZARRINI · engineer', t, wt('Giotto') - .1, wt('Giotto') + 2.9)
     tag(c, 'Ferrari 250 GTO पर काम किया था', t, wt('250') - .3, SHOTS[4][1] - .1, bg=CHAR)
     t64 = wt('1964'); stamp(c, '1964', t, t64, t64 + 1.7)
-    tag(c, '350 GT', t, wt('350') - .05, SHOTS[5][1] - .05, y=1080, bg=CRIMSON)
-    t66 = SHOTS[7][0]; stamp(c, '1966', t, t66 + .1, SHOTS[7][1] - .2, sub='Miura')
+    tag(c, '350 GT', t, wt('350') - .05, SHOTS[5][1] - .05, y=420, bg=CRIMSON)
+    t66 = SHOTS[7][0]; stamp(c, '1966', t, t66 + .1, SHOTS[7][1] - .2, y=420, sub='Miura')
     if cur[2] == 'plate' and cur[3]['key'] == 's7': draw_pie(c, t, cur[0], cur[1])
     tq = wt('क्यों')
     e = env(t, tq - .05, END_CARD + .05, .06, .1)
