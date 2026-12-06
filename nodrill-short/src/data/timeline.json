@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 38.352,
+ "duration": 68.444,
  "voice": "kokoro am_michael/am_onyx blend (en-us)",
  "phrases": [
   {
@@ -11,12 +11,12 @@
    "words": [
     {
      "w": "POV:",
-     "start": 0.0,
-     "end": 0.3
+     "start": 0.08,
+     "end": 0.8
     },
     {
      "w": "You",
-     "start": 0.98,
+     "start": 0.8,
      "end": 1.0
     },
     {
@@ -52,556 +52,926 @@
     {
      "w": "whole",
      "start": 1.9,
-     "end": 2.0
+     "end": 2.02
     },
     {
      "w": "fleet.",
-     "start": 2.0,
-     "end": 2.26
+     "start": 2.02,
+     "end": 2.22
     }
    ]
   },
   {
    "scene": 2,
-   "text": "December 7, 1941. 7:48 in the morning. Japanese planes reach Pearl Harbor.",
+   "text": "December 7, 1941. A quiet Sunday morning at Pearl Harbor.",
    "start": 2.586,
-   "end": 9.113,
+   "end": 7.139,
    "words": [
     {
      "w": "December",
      "start": 2.486,
-     "end": 2.826
+     "end": 2.786
     },
     {
      "w": "7,",
-     "start": 2.826,
-     "end": 3.206
+     "start": 2.786,
+     "end": 3.226
     },
     {
      "w": "1941.",
-     "start": 3.466,
-     "end": 4.086
+     "start": 3.566,
+     "end": 4.246
     },
     {
-     "w": "7:48",
-     "start": 4.786,
-     "end": 5.546
+     "w": "A",
+     "start": 5.006,
+     "end": 5.066
     },
     {
-     "w": "in",
-     "start": 5.546,
-     "end": 5.926
+     "w": "quiet",
+     "start": 5.066,
+     "end": 5.346
     },
     {
-     "w": "the",
-     "start": 5.926,
-     "end": 6.026
+     "w": "Sunday",
+     "start": 5.346,
+     "end": 5.646
     },
     {
-     "w": "morning.",
-     "start": 6.026,
-     "end": 6.306
+     "w": "morning",
+     "start": 5.646,
+     "end": 6.126
     },
     {
-     "w": "Japanese",
-     "start": 6.866,
-     "end": 7.266
-    },
-    {
-     "w": "planes",
-     "start": 7.266,
-     "end": 7.706
-    },
-    {
-     "w": "reach",
-     "start": 7.706,
-     "end": 8.126
+     "w": "at",
+     "start": 6.126,
+     "end": 6.346
     },
     {
      "w": "Pearl",
-     "start": 8.126,
-     "end": 8.426
+     "start": 6.346,
+     "end": 6.506
     },
     {
      "w": "Harbor.",
-     "start": 8.426,
-     "end": 8.846
+     "start": 6.506,
+     "end": 6.906
     }
    ]
   },
   {
    "scene": 3,
-   "text": "On Ford Island, Lieutenant Commander Logan Ramsey sees a single plane dive on the air station. Then the explosion.",
-   "start": 9.353,
-   "end": 16.203,
+   "text": "Before 7 AM, the destroyer USS Ward fires on a midget submarine at the harbor entrance. Her report moves slowly.",
+   "start": 7.419,
+   "end": 15.283,
    "words": [
     {
-     "w": "On",
-     "start": 9.253,
-     "end": 9.453
+     "w": "Before",
+     "start": 7.319,
+     "end": 7.519
     },
     {
-     "w": "Ford",
-     "start": 9.453,
-     "end": 9.673
+     "w": "7",
+     "start": 7.519,
+     "end": 7.899
     },
     {
-     "w": "Island,",
-     "start": 9.673,
-     "end": 10.073
+     "w": "AM,",
+     "start": 7.899,
+     "end": 8.979
     },
     {
-     "w": "Lieutenant",
-     "start": 10.473,
-     "end": 10.673
+     "w": "the",
+     "start": 8.979,
+     "end": 9.079
     },
     {
-     "w": "Commander",
-     "start": 10.673,
-     "end": 11.053
+     "w": "destroyer",
+     "start": 9.079,
+     "end": 9.399
     },
     {
-     "w": "Logan",
-     "start": 11.053,
-     "end": 11.473
+     "w": "USS",
+     "start": 9.399,
+     "end": 10.079
     },
     {
-     "w": "Ramsey",
-     "start": 11.473,
-     "end": 11.733
+     "w": "Ward",
+     "start": 10.079,
+     "end": 10.699
     },
     {
-     "w": "sees",
-     "start": 11.733,
-     "end": 12.233
-    },
-    {
-     "w": "a",
-     "start": 12.233,
-     "end": 12.473
-    },
-    {
-     "w": "single",
-     "start": 12.473,
-     "end": 12.713
-    },
-    {
-     "w": "plane",
-     "start": 12.713,
-     "end": 13.053
-    },
-    {
-     "w": "dive",
-     "start": 13.053,
-     "end": 13.393
+     "w": "fires",
+     "start": 10.699,
+     "end": 11.019
     },
     {
      "w": "on",
-     "start": 13.393,
-     "end": 13.753
+     "start": 11.019,
+     "end": 11.379
+    },
+    {
+     "w": "a",
+     "start": 11.379,
+     "end": 11.419
+    },
+    {
+     "w": "midget",
+     "start": 11.419,
+     "end": 11.679
+    },
+    {
+     "w": "submarine",
+     "start": 11.679,
+     "end": 12.039
+    },
+    {
+     "w": "at",
+     "start": 12.039,
+     "end": 12.499
     },
     {
      "w": "the",
-     "start": 13.753,
-     "end": 13.853
+     "start": 12.499,
+     "end": 12.579
     },
     {
-     "w": "air",
-     "start": 13.853,
-     "end": 14.013
+     "w": "harbor",
+     "start": 12.579,
+     "end": 12.759
     },
     {
-     "w": "station.",
-     "start": 14.013,
-     "end": 14.333
+     "w": "entrance.",
+     "start": 12.759,
+     "end": 13.099
     },
     {
-     "w": "Then",
-     "start": 15.193,
-     "end": 15.213
+     "w": "Her",
+     "start": 13.819,
+     "end": 13.839
     },
     {
-     "w": "the",
-     "start": 15.213,
-     "end": 15.373
+     "w": "report",
+     "start": 13.839,
+     "end": 14.119
     },
     {
-     "w": "explosion.",
-     "start": 15.373,
-     "end": 15.713
+     "w": "moves",
+     "start": 14.119,
+     "end": 14.419
+    },
+    {
+     "w": "slowly.",
+     "start": 14.419,
+     "end": 14.899
     }
    ]
   },
   {
    "scene": 4,
-   "text": "There's no time for codes.",
-   "start": 16.443,
-   "end": 17.947,
+   "text": "At 7:02, a radar station on Oahu picks up a huge formation of planes. An Army officer assumes they're American bombers.",
+   "start": 15.563,
+   "end": 23.961,
    "words": [
     {
-     "w": "There's",
-     "start": 16.343,
-     "end": 16.603
+     "w": "At",
+     "start": 15.463,
+     "end": 15.643
     },
     {
-     "w": "no",
-     "start": 16.603,
-     "end": 16.763
+     "w": "7:02,",
+     "start": 15.643,
+     "end": 16.003
     },
     {
-     "w": "time",
-     "start": 16.763,
-     "end": 17.083
+     "w": "a",
+     "start": 16.703,
+     "end": 16.783
     },
     {
-     "w": "for",
-     "start": 17.083,
-     "end": 17.283
+     "w": "radar",
+     "start": 16.783,
+     "end": 16.943
     },
     {
-     "w": "codes.",
-     "start": 17.283,
-     "end": 17.583
+     "w": "station",
+     "start": 16.943,
+     "end": 17.523
+    },
+    {
+     "w": "on",
+     "start": 17.523,
+     "end": 17.803
+    },
+    {
+     "w": "Oahu",
+     "start": 17.803,
+     "end": 18.143
+    },
+    {
+     "w": "picks",
+     "start": 18.143,
+     "end": 18.523
+    },
+    {
+     "w": "up",
+     "start": 18.523,
+     "end": 18.663
+    },
+    {
+     "w": "a",
+     "start": 18.663,
+     "end": 18.783
+    },
+    {
+     "w": "huge",
+     "start": 18.783,
+     "end": 19.063
+    },
+    {
+     "w": "formation",
+     "start": 19.063,
+     "end": 19.563
+    },
+    {
+     "w": "of",
+     "start": 19.563,
+     "end": 19.883
+    },
+    {
+     "w": "planes.",
+     "start": 19.883,
+     "end": 20.083
+    },
+    {
+     "w": "An",
+     "start": 21.103,
+     "end": 21.103
+    },
+    {
+     "w": "Army",
+     "start": 21.103,
+     "end": 21.343
+    },
+    {
+     "w": "officer",
+     "start": 21.343,
+     "end": 21.843
+    },
+    {
+     "w": "assumes",
+     "start": 21.843,
+     "end": 22.303
+    },
+    {
+     "w": "they're",
+     "start": 22.303,
+     "end": 22.783
+    },
+    {
+     "w": "American",
+     "start": 22.783,
+     "end": 23.003
+    },
+    {
+     "w": "bombers.",
+     "start": 23.003,
+     "end": 23.503
     }
    ]
   },
   {
    "scene": 5,
-   "text": "He orders a warning sent in plain English, to every station.",
-   "start": 18.147,
-   "end": 21.589,
+   "text": "At 7:48, Japanese planes reach Pearl Harbor.",
+   "start": 24.241,
+   "end": 27.67,
    "words": [
     {
-     "w": "He",
-     "start": 18.047,
-     "end": 18.207
+     "w": "At",
+     "start": 24.141,
+     "end": 24.321
     },
     {
-     "w": "orders",
-     "start": 18.207,
-     "end": 18.407
+     "w": "7:48,",
+     "start": 24.321,
+     "end": 25.081
     },
     {
-     "w": "a",
-     "start": 18.407,
-     "end": 18.647
+     "w": "Japanese",
+     "start": 25.481,
+     "end": 25.941
     },
     {
-     "w": "warning",
-     "start": 18.647,
-     "end": 18.907
+     "w": "planes",
+     "start": 25.941,
+     "end": 26.321
     },
     {
-     "w": "sent",
-     "start": 18.907,
-     "end": 19.247
+     "w": "reach",
+     "start": 26.321,
+     "end": 26.841
     },
     {
-     "w": "in",
-     "start": 19.247,
-     "end": 19.427
+     "w": "Pearl",
+     "start": 26.841,
+     "end": 27.021
     },
     {
-     "w": "plain",
-     "start": 19.427,
-     "end": 19.607
-    },
-    {
-     "w": "English,",
-     "start": 19.607,
-     "end": 20.147
-    },
-    {
-     "w": "to",
-     "start": 20.147,
-     "end": 20.627
-    },
-    {
-     "w": "every",
-     "start": 20.627,
-     "end": 20.847
-    },
-    {
-     "w": "station.",
-     "start": 20.847,
-     "end": 21.247
+     "w": "Harbor.",
+     "start": 27.021,
+     "end": 27.401
     }
    ]
   },
   {
    "scene": 6,
-   "text": "Air raid, Pearl Harbor. This is no drill.",
-   "start": 21.869,
-   "end": 24.412,
+   "text": "On Ford Island, Lieutenant Commander Logan Ramsey sees a single plane dive on the air station. Then the explosion.",
+   "start": 27.91,
+   "end": 34.76,
    "words": [
     {
-     "w": "Air",
-     "start": 21.869,
-     "end": 22.059
+     "w": "On",
+     "start": 27.81,
+     "end": 28.01
     },
     {
-     "w": "raid,",
-     "start": 22.059,
-     "end": 22.249
+     "w": "Ford",
+     "start": 28.01,
+     "end": 28.23
     },
     {
-     "w": "Pearl",
-     "start": 22.249,
-     "end": 22.509
+     "w": "Island,",
+     "start": 28.23,
+     "end": 28.65
     },
     {
-     "w": "Harbor.",
-     "start": 22.509,
-     "end": 22.889
+     "w": "Lieutenant",
+     "start": 29.03,
+     "end": 29.23
     },
     {
-     "w": "This",
-     "start": 23.449,
-     "end": 23.449
+     "w": "Commander",
+     "start": 29.23,
+     "end": 29.63
     },
     {
-     "w": "is",
-     "start": 23.449,
-     "end": 23.589
+     "w": "Logan",
+     "start": 29.63,
+     "end": 30.03
     },
     {
-     "w": "no",
-     "start": 23.589,
-     "end": 23.829
+     "w": "Ramsey",
+     "start": 30.03,
+     "end": 30.29
     },
     {
-     "w": "drill.",
-     "start": 23.829,
-     "end": 24.129
+     "w": "sees",
+     "start": 30.29,
+     "end": 30.79
+    },
+    {
+     "w": "a",
+     "start": 30.79,
+     "end": 31.03
+    },
+    {
+     "w": "single",
+     "start": 31.03,
+     "end": 31.25
+    },
+    {
+     "w": "plane",
+     "start": 31.25,
+     "end": 31.63
+    },
+    {
+     "w": "dive",
+     "start": 31.63,
+     "end": 31.97
+    },
+    {
+     "w": "on",
+     "start": 31.97,
+     "end": 32.31
+    },
+    {
+     "w": "the",
+     "start": 32.31,
+     "end": 32.41
+    },
+    {
+     "w": "air",
+     "start": 32.41,
+     "end": 32.57
+    },
+    {
+     "w": "station.",
+     "start": 32.57,
+     "end": 32.89
+    },
+    {
+     "w": "Then",
+     "start": 33.75,
+     "end": 33.77
+    },
+    {
+     "w": "the",
+     "start": 33.77,
+     "end": 33.93
+    },
+    {
+     "w": "explosion.",
+     "start": 33.93,
+     "end": 34.27
     }
    ]
   },
   {
    "scene": 7,
-   "text": "Copies of the message differ. Some say \"no drill.\" Some say \"not drill.\" The meaning never changed.",
-   "start": 24.732,
-   "end": 30.376,
+   "text": "There's no time for codes.",
+   "start": 35.0,
+   "end": 36.504,
    "words": [
     {
-     "w": "Copies",
-     "start": 24.632,
-     "end": 25.092
+     "w": "There's",
+     "start": 34.9,
+     "end": 35.16
     },
     {
-     "w": "of",
-     "start": 25.092,
-     "end": 25.192
+     "w": "no",
+     "start": 35.16,
+     "end": 35.32
     },
     {
-     "w": "the",
-     "start": 25.192,
-     "end": 25.292
+     "w": "time",
+     "start": 35.32,
+     "end": 35.62
     },
     {
-     "w": "message",
-     "start": 25.292,
-     "end": 25.492
+     "w": "for",
+     "start": 35.62,
+     "end": 35.84
     },
     {
-     "w": "differ.",
-     "start": 25.492,
-     "end": 25.852
-    },
-    {
-     "w": "Some",
-     "start": 26.452,
-     "end": 26.472
-    },
-    {
-     "w": "say",
-     "start": 26.472,
-     "end": 26.672
-    },
-    {
-     "w": "\"no",
-     "start": 26.672,
-     "end": 26.952
-    },
-    {
-     "w": "drill.\"",
-     "start": 26.952,
-     "end": 27.192
-    },
-    {
-     "w": "Some",
-     "start": 27.672,
-     "end": 27.712
-    },
-    {
-     "w": "say",
-     "start": 27.712,
-     "end": 27.892
-    },
-    {
-     "w": "\"not",
-     "start": 27.892,
-     "end": 28.172
-    },
-    {
-     "w": "drill.\"",
-     "start": 28.172,
-     "end": 28.472
-    },
-    {
-     "w": "The",
-     "start": 29.032,
-     "end": 29.032
-    },
-    {
-     "w": "meaning",
-     "start": 29.032,
-     "end": 29.232
-    },
-    {
-     "w": "never",
-     "start": 29.232,
-     "end": 29.612
-    },
-    {
-     "w": "changed.",
-     "start": 29.612,
-     "end": 29.972
+     "w": "codes.",
+     "start": 35.84,
+     "end": 36.14
     }
    ]
   },
   {
    "scene": 8,
-   "text": "The next day, President Roosevelt called it \"a date which will live in infamy.\" America declared war.",
-   "start": 30.616,
-   "end": 36.248,
+   "text": "He orders a warning sent in plain English, to every station.",
+   "start": 36.704,
+   "end": 40.145,
    "words": [
     {
-     "w": "The",
-     "start": 30.516,
-     "end": 30.676
+     "w": "He",
+     "start": 36.604,
+     "end": 36.764
     },
     {
-     "w": "next",
-     "start": 30.676,
-     "end": 30.836
+     "w": "orders",
+     "start": 36.764,
+     "end": 36.964
     },
     {
-     "w": "day,",
-     "start": 30.836,
-     "end": 31.136
+     "w": "a",
+     "start": 36.964,
+     "end": 37.204
     },
     {
-     "w": "President",
-     "start": 31.316,
-     "end": 31.676
+     "w": "warning",
+     "start": 37.204,
+     "end": 37.464
     },
     {
-     "w": "Roosevelt",
-     "start": 31.676,
-     "end": 31.936
-    },
-    {
-     "w": "called",
-     "start": 31.936,
-     "end": 32.456
-    },
-    {
-     "w": "it",
-     "start": 32.456,
-     "end": 32.736
-    },
-    {
-     "w": "\"a",
-     "start": 32.736,
-     "end": 32.756
-    },
-    {
-     "w": "date",
-     "start": 32.756,
-     "end": 32.956
-    },
-    {
-     "w": "which",
-     "start": 32.956,
-     "end": 33.196
-    },
-    {
-     "w": "will",
-     "start": 33.196,
-     "end": 33.356
-    },
-    {
-     "w": "live",
-     "start": 33.356,
-     "end": 33.656
+     "w": "sent",
+     "start": 37.464,
+     "end": 37.804
     },
     {
      "w": "in",
-     "start": 33.656,
-     "end": 33.836
+     "start": 37.804,
+     "end": 37.984
     },
     {
-     "w": "infamy.\"",
-     "start": 33.836,
-     "end": 34.256
+     "w": "plain",
+     "start": 37.984,
+     "end": 38.164
     },
     {
-     "w": "America",
-     "start": 35.256,
-     "end": 35.256
+     "w": "English,",
+     "start": 38.164,
+     "end": 38.704
     },
     {
-     "w": "declared",
-     "start": 35.256,
-     "end": 35.476
+     "w": "to",
+     "start": 38.704,
+     "end": 39.184
     },
     {
-     "w": "war.",
-     "start": 35.476,
-     "end": 35.996
+     "w": "every",
+     "start": 39.184,
+     "end": 39.404
+    },
+    {
+     "w": "station.",
+     "start": 39.404,
+     "end": 39.804
     }
    ]
   },
   {
    "scene": 9,
-   "text": "And it all started with one line.",
-   "start": 36.488,
-   "end": 38.202,
+   "text": "Air raid, Pearl Harbor. This is no drill.",
+   "start": 40.425,
+   "end": 42.968,
    "words": [
     {
-     "w": "And",
-     "start": 36.388,
-     "end": 36.568
+     "w": "Air",
+     "start": 40.425,
+     "end": 40.615
+    },
+    {
+     "w": "raid,",
+     "start": 40.615,
+     "end": 40.805
+    },
+    {
+     "w": "Pearl",
+     "start": 40.805,
+     "end": 41.065
+    },
+    {
+     "w": "Harbor.",
+     "start": 41.065,
+     "end": 41.445
+    },
+    {
+     "w": "This",
+     "start": 42.005,
+     "end": 42.005
+    },
+    {
+     "w": "is",
+     "start": 42.005,
+     "end": 42.145
+    },
+    {
+     "w": "no",
+     "start": 42.145,
+     "end": 42.385
+    },
+    {
+     "w": "drill.",
+     "start": 42.385,
+     "end": 42.665
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "Copies of the message differ. Some say \"no drill.\" Some say \"not drill.\" The meaning never changed.",
+   "start": 43.288,
+   "end": 48.933,
+   "words": [
+    {
+     "w": "Copies",
+     "start": 43.188,
+     "end": 43.648
+    },
+    {
+     "w": "of",
+     "start": 43.648,
+     "end": 43.748
+    },
+    {
+     "w": "the",
+     "start": 43.748,
+     "end": 43.848
+    },
+    {
+     "w": "message",
+     "start": 43.848,
+     "end": 44.048
+    },
+    {
+     "w": "differ.",
+     "start": 44.048,
+     "end": 44.428
+    },
+    {
+     "w": "Some",
+     "start": 45.008,
+     "end": 45.028
+    },
+    {
+     "w": "say",
+     "start": 45.028,
+     "end": 45.228
+    },
+    {
+     "w": "\"no",
+     "start": 45.228,
+     "end": 45.508
+    },
+    {
+     "w": "drill.\"",
+     "start": 45.508,
+     "end": 45.768
+    },
+    {
+     "w": "Some",
+     "start": 46.228,
+     "end": 46.268
+    },
+    {
+     "w": "say",
+     "start": 46.268,
+     "end": 46.448
+    },
+    {
+     "w": "\"not",
+     "start": 46.448,
+     "end": 46.728
+    },
+    {
+     "w": "drill.\"",
+     "start": 46.728,
+     "end": 47.028
+    },
+    {
+     "w": "The",
+     "start": 47.588,
+     "end": 47.588
+    },
+    {
+     "w": "meaning",
+     "start": 47.588,
+     "end": 47.788
+    },
+    {
+     "w": "never",
+     "start": 47.788,
+     "end": 48.168
+    },
+    {
+     "w": "changed.",
+     "start": 48.168,
+     "end": 48.528
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "Minutes later, the USS Arizona explodes. 1,177 of her crew are killed.",
+   "start": 49.173,
+   "end": 55.658,
+   "words": [
+    {
+     "w": "Minutes",
+     "start": 49.073,
+     "end": 49.313
+    },
+    {
+     "w": "later,",
+     "start": 49.313,
+     "end": 49.613
+    },
+    {
+     "w": "the",
+     "start": 49.773,
+     "end": 49.873
+    },
+    {
+     "w": "USS",
+     "start": 49.873,
+     "end": 50.333
+    },
+    {
+     "w": "Arizona",
+     "start": 50.333,
+     "end": 51.353
+    },
+    {
+     "w": "explodes.",
+     "start": 51.353,
+     "end": 51.993
+    },
+    {
+     "w": "1,177",
+     "start": 51.993,
+     "end": 53.373
+    },
+    {
+     "w": "of",
+     "start": 53.373,
+     "end": 54.653
+    },
+    {
+     "w": "her",
+     "start": 54.653,
+     "end": 54.713
+    },
+    {
+     "w": "crew",
+     "start": 54.713,
+     "end": 54.913
+    },
+    {
+     "w": "are",
+     "start": 54.913,
+     "end": 55.113
+    },
+    {
+     "w": "killed.",
+     "start": 55.113,
+     "end": 55.393
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "In about 90 minutes, 2,403 Americans are dead.",
+   "start": 55.938,
+   "end": 60.428,
+   "words": [
+    {
+     "w": "In",
+     "start": 55.838,
+     "end": 55.998
+    },
+    {
+     "w": "about",
+     "start": 55.998,
+     "end": 56.138
+    },
+    {
+     "w": "90",
+     "start": 56.138,
+     "end": 56.538
+    },
+    {
+     "w": "minutes,",
+     "start": 56.538,
+     "end": 56.898
+    },
+    {
+     "w": "2,403",
+     "start": 56.898,
+     "end": 58.438
+    },
+    {
+     "w": "Americans",
+     "start": 58.438,
+     "end": 59.438
+    },
+    {
+     "w": "are",
+     "start": 59.438,
+     "end": 59.938
+    },
+    {
+     "w": "dead.",
+     "start": 59.938,
+     "end": 60.178
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "text": "The next day, President Roosevelt called it \"a date which will live in infamy.\" America declared war.",
+   "start": 60.708,
+   "end": 66.34,
+   "words": [
+    {
+     "w": "The",
+     "start": 60.608,
+     "end": 60.768
+    },
+    {
+     "w": "next",
+     "start": 60.768,
+     "end": 60.908
+    },
+    {
+     "w": "day,",
+     "start": 60.908,
+     "end": 61.228
+    },
+    {
+     "w": "President",
+     "start": 61.228,
+     "end": 61.708
+    },
+    {
+     "w": "Roosevelt",
+     "start": 61.708,
+     "end": 62.008
+    },
+    {
+     "w": "called",
+     "start": 62.008,
+     "end": 62.588
     },
     {
      "w": "it",
-     "start": 36.568,
-     "end": 36.648
+     "start": 62.588,
+     "end": 62.828
+    },
+    {
+     "w": "\"a",
+     "start": 62.828,
+     "end": 62.848
+    },
+    {
+     "w": "date",
+     "start": 62.848,
+     "end": 63.028
+    },
+    {
+     "w": "which",
+     "start": 63.028,
+     "end": 63.288
+    },
+    {
+     "w": "will",
+     "start": 63.288,
+     "end": 63.448
+    },
+    {
+     "w": "live",
+     "start": 63.448,
+     "end": 63.768
+    },
+    {
+     "w": "in",
+     "start": 63.768,
+     "end": 63.928
+    },
+    {
+     "w": "infamy.\"",
+     "start": 63.928,
+     "end": 64.348
+    },
+    {
+     "w": "America",
+     "start": 65.308,
+     "end": 65.308
+    },
+    {
+     "w": "declared",
+     "start": 65.308,
+     "end": 65.568
+    },
+    {
+     "w": "war.",
+     "start": 65.568,
+     "end": 66.068
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "text": "And it all started with one line.",
+   "start": 66.58,
+   "end": 68.294,
+   "words": [
+    {
+     "w": "And",
+     "start": 66.48,
+     "end": 66.66
+    },
+    {
+     "w": "it",
+     "start": 66.66,
+     "end": 66.74
     },
     {
      "w": "all",
-     "start": 36.648,
-     "end": 36.788
+     "start": 66.74,
+     "end": 66.88
     },
     {
      "w": "started",
-     "start": 36.788,
-     "end": 37.128
+     "start": 66.88,
+     "end": 67.24
     },
     {
      "w": "with",
-     "start": 37.128,
-     "end": 37.408
+     "start": 67.24,
+     "end": 67.5
     },
     {
      "w": "one",
-     "start": 37.408,
-     "end": 37.628
+     "start": 67.5,
+     "end": 67.72
     },
     {
      "w": "line.",
-     "start": 37.628,
-     "end": 37.888
+     "start": 67.72,
+     "end": 67.98
     }
    ]
   }

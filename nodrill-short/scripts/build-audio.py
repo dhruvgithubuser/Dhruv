@@ -590,12 +590,17 @@ def main():
         save(k, v)
     w = word_t
     cues = [("explosion.wav", 0.0, 0.45), ("rumble.wav", 0.0, 0.35), ("stamp.wav", w(1, "fleet"), 0.35),
-            ("plane.wav", S[2], 0.45), ("paper.wav", S[2] + 0.1, 0.3), ("explosion.wav", w(2, "planes"), 0.45),
-            ("wind.wav", S[3], 0.3), ("plane.wav", w(3, "dive") - 0.6, 0.5), ("explosion.wav", w(3, "explosion"), 0.6), ("rumble.wav", w(3, "explosion"), 0.4),
-            ("stamp.wav", w(4, "codes"), 0.45), ("hiss.wav", S[5], 0.25), ("ticks.wav", w(5, "plain"), 0.25), ("ticks.wav", w(5, "every"), 0.25),
-            ("ticks.wav", S[6] + 0.1, 0.35), ("ticks.wav", S[6] + 1.1, 0.35), ("ticks.wav", S[6] + 2.1, 0.3),
-            ("paper.wav", w(7, "no"), 0.3), ("paper.wav", w(7, "not"), 0.3), ("stamp.wav", w(7, "meaning"), 0.4),
-            ("paper.wav", S[8] + 0.1, 0.3), ("impact.wav", w(8, "war"), 0.45), ("rumble.wav", w(9, "one"), 0.35)]
+            ("paper.wav", S[2] + 0.1, 0.3), ("wind.wav", S[2], 0.25),
+            ("musket.wav", w(3, "fires"), 0.4), ("rumble.wav", w(3, "fires"), 0.3), ("paper.wav", w(3, "slowly") - 0.3, 0.25),
+            ("paper.wav", S[4] + 0.1, 0.3), ("ticks.wav", w(4, "formation"), 0.3), ("hiss.wav", w(4, "formation"), 0.2), ("stamp.wav", w(4, "american"), 0.35),
+            ("plane.wav", S[5], 0.45), ("paper.wav", S[5] + 0.1, 0.3), ("explosion.wav", w(5, "planes"), 0.45),
+            ("wind.wav", S[6], 0.3), ("plane.wav", w(6, "dive") - 0.6, 0.5), ("explosion.wav", w(6, "explosion"), 0.6), ("rumble.wav", w(6, "explosion"), 0.4),
+            ("stamp.wav", w(7, "codes"), 0.45), ("hiss.wav", S[8], 0.25), ("ticks.wav", w(8, "plain"), 0.25), ("ticks.wav", w(8, "every"), 0.25),
+            ("ticks.wav", S[9] + 0.1, 0.35), ("ticks.wav", S[9] + 1.1, 0.35), ("ticks.wav", S[9] + 2.1, 0.3),
+            ("paper.wav", w(10, "no"), 0.3), ("paper.wav", w(10, "not"), 0.3), ("stamp.wav", w(10, "meaning"), 0.4),
+            ("explosion.wav", w(11, "explodes"), 0.6), ("rumble.wav", w(11, "explodes"), 0.45), ("impact.wav", w(11, "1177"), 0.35),
+            ("impact.wav", w(12, "2403"), 0.4),
+            ("paper.wav", S[13] + 0.1, 0.3), ("impact.wav", w(13, "war"), 0.45), ("rumble.wav", w(14, "one"), 0.35)]
     cues = [c for c in cues if c[2] > 0]
     (ROOT / "src" / "data" / "sfx-cues.json").write_text(json.dumps([{"file": f, "at": round(a, 3), "volume": v} for f, a, v in cues], indent=1))
     print("sfx", len(files), "cues", len(cues), "(music: creator's own track, untouched)")

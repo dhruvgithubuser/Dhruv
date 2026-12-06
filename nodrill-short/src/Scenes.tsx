@@ -11,7 +11,7 @@ import { C, H, HEAD, SANS, SCENES, SERIF, TYPE, W, ease, hash01, lin, pf, wf } f
  */
 
 // length (s) of each parallax clip, as rendered by scripts/parallax.py
-const CLIP_S: Record<string, number> = { d01_radio: 8, d02_window: 8 };
+const CLIP_S: Record<string, number> = { d01_radio: 8, d02_window: 8, r02_opana: 10 };
 const GRADE = 'saturate(0.55) sepia(0.28) contrast(1.1) brightness(0.95)';
 
 /** One moving shot, from scene-local frame `from` to `to`; stretched to fit, with a short dissolve in. */
@@ -260,91 +260,149 @@ const S01: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}><HookPhoto /><Dim top={0.5} bottom={0.6} /><HookTitle /></AbsoluteFill>
 );
 
-// S02 7:48 AM: the Japanese aerial photo.
-const S02: React.FC = () => {
-  const p = wf(2, 'planes');
+// S02 a quiet Sunday: Pearl Harbor from the air (real photo, a month before).
+const S02: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}>
+    <FullPhoto src="assets/archival/harbor41.jpg" label="REAL PHOTO · PEARL HARBOR, 30 OCT 1941" pos="45% 50%" zoom={0.1} grade="grayscale(1) sepia(0.3) contrast(1.1) brightness(0.95)" />
+    <Dim />
+    <DateCard at={0} text="7 DECEMBER 1941" sub="SUNDAY · PEARL HARBOR" />
+  </AbsoluteFill>
+);
+
+// S03 before 7 AM: USS Ward fires on a midget submarine (real photos).
+const S03: React.FC = () => {
+  const fire = wf(3, 'fires');
+  return (
+    <AbsoluteFill style={{ background: '#000' }}>
+      <Shake hits={[fire]} amp={14}><FullPhoto src="assets/archival/ward.jpg" label="REAL PHOTO · DESTROYER USS WARD (DD-139)" pos="55% 50%" zoom={0.12} /></Shake>
+      <Flash at={fire} />
+      <Dim />
+      <DateCard at={0} text="BEFORE 7 AM" sub="HARBOR ENTRANCE" out={wf(3, 'midget') - 4} />
+      <Print src="assets/archival/wardcrew.jpg" at={wf(3, 'midget') + 30} y={420} w={520} h={640} rot={3} label="THE WARD'S NO. 3 GUN CREW" pos="50% 40%" />
+      <Chips top={190} items={[{ at: wf(3, 'midget') - 2, t: 'MIDGET SUBMARINE SUNK' }, { at: wf(3, 'slowly') - 4, t: 'REPORT: MOVING SLOWLY' }]} />
+    </AbsoluteFill>
+  );
+};
+
+// S04 7:02: Opana radar sees the formation (dramatized station + the real radar plot).
+const S04: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}>
+    <Shot name="r02_opana" from={0} to={end(4)} />
+    <Dim />
+    <DateCard at={0} text="7:02 AM" sub="OPANA RADAR STATION, OAHU" out={wf(4, 'formation') + 4} />
+    <Print src="assets/archival/plot.jpg" at={wf(4, 'formation')} y={300} w={560} h={720} rot={-2} label="THE REAL OPANA PLOT · 7 DEC 1941" pos="50% 35%" />
+    <Chips top={1130} items={[{ at: wf(4, 'american') - 2, t: 'ASSUMED: U.S. BOMBERS' }]} />
+  </AbsoluteFill>
+);
+
+// S05 7:48 AM: the Japanese aerial photo.
+const S05: React.FC = () => {
+  const p = wf(5, 'planes');
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       <Shake hits={[p]} amp={16}><FullPhoto src="assets/archival/jpview.jpg" label="REAL PHOTO · TAKEN FROM A JAPANESE PLANE · 7 DEC 1941" pos="55% 50%" /></Shake>
       <Flash at={p} />
       <Dim />
-      <DateCard at={0} text="7 DECEMBER 1941" sub="7:48 AM · PEARL HARBOR" />
+      <DateCard at={0} text="7:48 AM" sub="JAPANESE PLANES ARRIVE" />
     </AbsoluteFill>
   );
 };
 
-// S03 Ramsey sees a single plane dive on the air station (dramatized), then the explosion.
-const S03: React.FC = () => {
-  const ex = wf(3, 'explosion');
+// S06 Ramsey sees a single plane dive on the air station (dramatized), then the explosion.
+const S06: React.FC = () => {
+  const ex = wf(6, 'explosion');
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <Shake hits={[ex]} amp={22}><Shot name="d02_window" from={0} to={end(3)} /></Shake>
+      <Shake hits={[ex]} amp={22}><Shot name="d02_window" from={0} to={end(6)} /></Shake>
       <Flash at={ex} /><Flash at={ex + 6} color="255,170,90" />
       <Dim />
       <Slate at={2} place="LT. CMDR. LOGAN RAMSEY" date="FORD ISLAND COMMAND CENTER" />
-      <Chips top={470} items={[{ at: wf(3, 'single') - 2, t: '1 PLANE · DIVING ON THE AIR STATION' }]} />
+      <Chips top={470} items={[{ at: wf(6, 'single') - 2, t: '1 PLANE · DIVING ON THE AIR STATION' }]} />
     </AbsoluteFill>
   );
 };
 
-// S04 no time for codes: the damaged hangar (real photo).
-const S04: React.FC = () => (
+// S07 no time for codes: the damaged hangar (real photo).
+const S07: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
     <FullPhoto src="assets/archival/ford_hangar.jpg" label="REAL PHOTO · DAMAGED HANGAR, FORD ISLAND, DEC 1941" pos="50% 50%" zoom={0.12} />
     <Dim />
-    <Verdict at={wf(4, 'codes') - 4} text="NO TIME FOR CODES" y={1060} rot={-6} />
+    <Verdict at={wf(7, 'codes') - 4} text="NO TIME FOR CODES" y={1060} rot={-6} />
   </AbsoluteFill>
 );
 
-// S05 plain English, every station (dramatized radio room).
-const S05: React.FC = () => (
+// S08 plain English, every station (dramatized radio room).
+const S08: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <Shot name="d01_radio" from={0} to={end(5) + 120} />
+    <Shot name="d01_radio" from={0} to={end(8) + 120} />
     <Dim />
-    <Chips top={190} items={[{ at: wf(5, 'plain') - 2, t: 'IN PLAIN ENGLISH' }, { at: wf(5, 'every') - 2, t: 'TO EVERY STATION' }]} />
+    <Chips top={190} items={[{ at: wf(8, 'plain') - 2, t: 'IN PLAIN ENGLISH' }, { at: wf(8, 'every') - 2, t: 'TO EVERY STATION' }]} />
   </AbsoluteFill>
 );
 
-// S06 the message, typed out.
-const S06: React.FC = () => (
+// S09 the message, typed out.
+const S09: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <Shot name="d01_radio" from={-120} to={end(6)} fadeIn={0} />
+    <Shot name="d01_radio" from={-120} to={end(9)} fadeIn={0} />
     <AbsoluteFill style={{ background: 'rgba(0,0,0,0.45)' }} />
     <Telegram at={2} lines={['AIR RAID', 'PEARL HARBOR.', 'THIS IS NO DRILL.']} size={88} />
   </AbsoluteFill>
 );
 
-// S07 copies differ: "no drill" / "not drill".
-const S07: React.FC = () => (
+// S10 copies differ: "no drill" / "not drill".
+const S10: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
     <FullPhoto src="assets/archival/ford_burning.jpg" label="REAL PHOTO · FORD ISLAND, 7 DEC 1941" pos="40% 50%" zoom={0.1} />
     <AbsoluteFill style={{ background: 'rgba(0,0,0,0.5)' }} />
-    <Telegram at={wf(7, 'no') - 4} lines={['...THIS IS NO DRILL']} head="ONE VERSION" y={300} rot={-3} size={58} />
-    <Telegram at={wf(7, 'not') - 4} lines={['...THIS IS NOT DRILL']} head="ANOTHER VERSION" y={640} rot={2} size={58} />
-    <Verdict at={wf(7, 'meaning') - 2} text="SAME MEANING" color={C.gold} y={1060} rot={-6} />
+    <Telegram at={wf(10, 'no') - 4} lines={['...THIS IS NO DRILL']} head="ONE VERSION" y={300} rot={-3} size={58} />
+    <Telegram at={wf(10, 'not') - 4} lines={['...THIS IS NOT DRILL']} head="ANOTHER VERSION" y={640} rot={2} size={58} />
+    <Verdict at={wf(10, 'meaning') - 2} text="SAME MEANING" color={C.gold} y={1060} rot={-6} />
   </AbsoluteFill>
 );
 
-// S08 the next day: FDR, "infamy", war.
-const S08: React.FC = () => (
-  <AbsoluteFill style={{ background: '#000' }}>
-    <FullPhoto src="assets/archival/fdr.jpg" label="REAL PHOTO · FDR ADDRESSES CONGRESS, 8 DEC 1941" pos="40% 40%" zoom={0.1} />
-    <Dim />
-    <DateCard at={2} text="8 DECEMBER 1941" sub='"A DATE WHICH WILL LIVE IN INFAMY"' y={200} />
-    <Verdict at={wf(8, 'war') - 2} text="WAR" y={1060} rot={-6} />
-  </AbsoluteFill>
-);
-
-// S09 "And it all started with one line." -> back to frame 0 (loop).
-const S09: React.FC = () => {
-  const l = wf(9, 'one');
+// S11 minutes later: the Arizona explodes (real photo).
+const S11: React.FC = () => {
+  const ex = wf(11, 'explodes');
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <Shot name="d01_radio" from={0} to={l + 12} />
+      <Shake hits={[ex]} amp={22}><Arizona z={[1.05, 1.3, 180]} /></Shake>
+      <Flash at={ex} /><Flash at={ex + 6} color="255,170,90" />
       <Dim />
-      <Sequence from={l + 8} layout="none"><HookPhoto z={[1.2, 1.0, Math.max(6, end(9) - 12 - l - 8)]} /><Dim top={0.5} bottom={0.6} /><HookTitle at={4} still /></Sequence>
+      <Count at={wf(11, '1177') - 4} to={1177} label="ARIZONA CREW KILLED" />
     </AbsoluteFill>
   );
 };
 
-export const SCENE_COMPS = [S01, S02, S03, S04, S05, S06, S07, S08, S09];
+// S12 in about 90 minutes: 2,403 Americans dead (real photo of West Virginia burning).
+const S12: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}>
+    <FullPhoto src="assets/archival/westvirginia.jpg" label="REAL PHOTO · USS WEST VIRGINIA BURNING · 7 DEC 1941" pos="45% 50%" z={[1.05, 1.25, 200]} />
+    <Dim />
+    <Count at={wf(12, '2403') - 4} to={2403} label="AMERICANS KILLED" />
+    <Chips top={480} items={[{ at: wf(12, '90') - 2, t: 'IN ABOUT 90 MINUTES' }]} />
+  </AbsoluteFill>
+);
+
+// S13 the next day: FDR, "infamy", war.
+const S13: React.FC = () => (
+  <AbsoluteFill style={{ background: '#000' }}>
+    <FullPhoto src="assets/archival/fdr.jpg" label="REAL PHOTO · FDR ADDRESSES CONGRESS, 8 DEC 1941" pos="40% 40%" zoom={0.1} />
+    <Dim />
+    <DateCard at={2} text="8 DECEMBER 1941" sub='"A DATE WHICH WILL LIVE IN INFAMY"' y={200} />
+    <Verdict at={wf(13, 'war') - 2} text="WAR" y={1060} rot={-6} />
+  </AbsoluteFill>
+);
+
+// S14 "And it all started with one line." -> back to frame 0 (loop).
+const S14: React.FC = () => {
+  const l = wf(14, 'one');
+  return (
+    <AbsoluteFill style={{ background: '#000' }}>
+      <Shot name="d01_radio" from={0} to={l + 12} />
+      <Dim />
+      <Sequence from={l + 8} layout="none"><HookPhoto z={[1.2, 1.0, Math.max(6, end(14) - 12 - l - 8)]} /><Dim top={0.5} bottom={0.6} /><HookTitle at={4} still /></Sequence>
+    </AbsoluteFill>
+  );
+};
+
+export const SCENE_COMPS = [S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14];

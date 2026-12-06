@@ -32,14 +32,19 @@ LEAD = 0.08  # the hook starts almost on frame 0
 # (scene, spoken text (what the TTS reads), caption text (exact script wording), pause after in s)
 PHRASES = [
     (1, "P.O.V. you have one line to warn the whole fleet.", "POV: You have one line to warn the whole fleet.", 0.15, 1.42),
-    (2, "December seventh, nineteen forty-one. Seven forty-eight in the morning. Japanese planes reach Pearl Harbor.", "December 7, 1941. 7:48 in the morning. Japanese planes reach Pearl Harbor.", 0.3),
-    (3, "On Ford Island, Lieutenant Commander Logan Ramsey sees a single plane dive on the air station. Then the explosion.", "On Ford Island, Lieutenant Commander Logan Ramsey sees a single plane dive on the air station. Then the explosion.", 0.3),
-    (4, "There's no time for codes.", "There's no time for codes.", 0.25),
-    (5, "He orders a warning sent in plain English, to every station.", "He orders a warning sent in plain English, to every station.", 0.35),
-    (6, "Air raid, Pearl Harbor. This is no drill.", "Air raid, Pearl Harbor. This is no drill.", 0.4),
-    (7, "Copies of the message differ. Some say no drill. Some say not drill. The meaning never changed.", "Copies of the message differ. Some say \"no drill.\" Some say \"not drill.\" The meaning never changed.", 0.3),
-    (8, "The next day, President Roosevelt called it a date which will live in infamy. America declared war.", "The next day, President Roosevelt called it \"a date which will live in infamy.\" America declared war.", 0.3),
-    (9, "And it all started with one line.", "And it all started with one line.", 0.0),
+    (2, "December seventh, nineteen forty-one. A quiet Sunday morning at Pearl Harbor.", "December 7, 1941. A quiet Sunday morning at Pearl Harbor.", 0.35),
+    (3, "Before seven A.M., the destroyer U.S.S. Ward fires on a midget submarine at the harbor entrance. Her report moves slowly.", "Before 7 AM, the destroyer USS Ward fires on a midget submarine at the harbor entrance. Her report moves slowly.", 0.35),
+    (4, "At seven oh two, a radar station on Oahu picks up a huge formation of planes. An Army officer assumes they're American bombers.", "At 7:02, a radar station on Oahu picks up a huge formation of planes. An Army officer assumes they're American bombers.", 0.35),
+    (5, "At seven forty-eight, Japanese planes reach Pearl Harbor.", "At 7:48, Japanese planes reach Pearl Harbor.", 0.3),
+    (6, "On Ford Island, Lieutenant Commander Logan Ramsey sees a single plane dive on the air station. Then the explosion.", "On Ford Island, Lieutenant Commander Logan Ramsey sees a single plane dive on the air station. Then the explosion.", 0.3),
+    (7, "There's no time for codes.", "There's no time for codes.", 0.25),
+    (8, "He orders a warning sent in plain English, to every station.", "He orders a warning sent in plain English, to every station.", 0.35),
+    (9, "Air raid, Pearl Harbor. This is no drill.", "Air raid, Pearl Harbor. This is no drill.", 0.4),
+    (10, "Copies of the message differ. Some say no drill. Some say not drill. The meaning never changed.", "Copies of the message differ. Some say \"no drill.\" Some say \"not drill.\" The meaning never changed.", 0.3),
+    (11, "Minutes later, the U.S.S. Arizona explodes. One thousand, one hundred seventy-seven of her crew are killed.", "Minutes later, the USS Arizona explodes. 1,177 of her crew are killed.", 0.35),
+    (12, "In about ninety minutes, two thousand, four hundred and three Americans are dead.", "In about 90 minutes, 2,403 Americans are dead.", 0.35),
+    (13, "The next day, President Roosevelt called it a date which will live in infamy. America declared war.", "The next day, President Roosevelt called it \"a date which will live in infamy.\" America declared war.", 0.3),
+    (14, "And it all started with one line.", "And it all started with one line.", 0.0),
 ]
 TAIL = 0.15  # the last line runs straight back into the first (replay loop)
 
