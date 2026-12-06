@@ -1,0 +1,16 @@
+from engine import *
+prep('karl', 'media/real/karl.jpg', 'photo', bw=True); prep('mw', 'media/real/motorwagen_ill.jpg', 'photo', bw=True)
+s = skia.Surface(W, H); c = s.getCanvas()
+g = skia.GradientShader.MakeLinear([(0, 0), (W, H)], [col('#2A1A0C'), col('#0B0705')]); p = skia.Paint(); p.setShader(g); c.drawRect(skia.Rect(0, 0, W, H), p)
+draw_full(c, 'mw', 0, 0, 1, 1.0, 1.0, bw=True); c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=col('#000000', 120)))
+gr = skia.GradientShader.MakeLinear([(0, 0), (W * .6, 0)], [col('#000000', 235), col('#000000', 0)]); p = skia.Paint(); p.setShader(gr); c.drawRect(skia.Rect(0, 0, W, H), p)
+x0, y0, fw, fh = framed_rect('karl', W * .2, H * .52, 640, 900); draw_photo_card(c, 'karl', x0, y0, fw, fh, 1.05, rot=-3, bw=True, border=16)
+text(c, 'POOR BOY', W * .68, H * .3, font('mont', 170), '#FFFFFF', 255, 2, shadow=24, stroke=10)
+ap = skia.Path(); ax, ay = W * .68, H * .5
+ap.moveTo(ax - 40, ay - 70); ap.lineTo(ax + 40, ay - 70); ap.lineTo(ax + 40, ay + 10); ap.lineTo(ax + 85, ay + 10); ap.lineTo(ax, ay + 80); ap.lineTo(ax - 85, ay + 10); ap.lineTo(ax - 40, ay + 10); ap.close()
+c.drawPath(ap, skia.Paint(AntiAlias=True, Color=col(ACC)))
+text(c, 'FIRST CAR', W * .68, H * .74, font('mont', 170), ACC, 255, 2, shadow=24, stroke=10)
+c.drawRoundRect(skia.Rect(W * .5, H * .84, W * .86, H * .93), 18, 18, skia.Paint(AntiAlias=True, Color=col(RED)))
+text(c, '1885', W * .68, H * .91, font('mont', 70), '#FFFFFF', 255, 8)
+im = Image.fromarray(s.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)[:, :, :3]).resize((1280, 720), Image.LANCZOS)
+im.save('thumbnail.jpg', quality=92); print('ok')

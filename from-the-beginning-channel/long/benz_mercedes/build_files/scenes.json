@@ -1,0 +1,104 @@
+[
+ {
+  "id": "crowd1885",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, autumn 1885 Mannheim, crowd of townspeople in 1880s coats and hats seen from behind watching a small three-wheeled motor carriage that has bumped into a brick factory wall, puff of smoke, brick workshop yard",
+  "seed": 11,
+  "steps": 7
+ },
+ {
+  "id": "railway1840",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1840s German steam locomotive with tall chimney on a rural railway line, steam clouds, overcast sky, oil painting style",
+  "seed": 12,
+  "steps": 7
+ },
+ {
+  "id": "mother_boy",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1840s poor German home interior, a mother and a small boy seen from behind sitting at a rough wooden table with one candle and a book, bare walls, warm candlelight",
+  "seed": 13,
+  "steps": 7
+ },
+ {
+  "id": "workshop_empty",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, empty 1870s mechanical workshop, bare workbenches, outlines where tools used to hang on the wall, dust in shafts of window light, abandoned",
+  "seed": 14,
+  "steps": 7
+ },
+ {
+  "id": "night_engine",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, night 1879 small workshop, oil lamp on a workbench, a single-cylinder iron engine with flywheel and brass fittings, tools and drawings, dramatic lamplight",
+  "seed": 15,
+  "steps": 7
+ },
+ {
+  "id": "bicycle_shop",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1880s German bicycle repair shop interior, penny-farthing bicycles and early safety bicycles, wheels hanging on the wall, wooden floor, window light",
+  "seed": 16,
+  "steps": 7
+ },
+ {
+  "id": "night_road",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1885 deserted cobblestone town street at night, gas lamp, a small three-wheeled motor carriage with large spoked wheels driving away, mist",
+  "seed": 17,
+  "steps": 7
+ },
+ {
+  "id": "empty_showroom",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1887 workshop corner, a single early three-wheeled motor carriage with spoked wheels standing alone under a skylight, dust sheet half pulled off, nobody around",
+  "seed": 18,
+  "steps": 7
+ },
+ {
+  "id": "dawn_departure",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, dawn August 1888, a woman in a long Victorian dress and hat and two teenage boys seen from behind pushing a small three-wheeled motor carriage out of a barn door, blue dawn light",
+  "seed": 19,
+  "steps": 7
+ },
+ {
+  "id": "dirt_road",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1888 rural Baden countryside, narrow dirt cart road with wagon ruts through wheat fields and a small village church, morning light, wide landscape",
+  "seed": 20,
+  "steps": 7
+ },
+ {
+  "id": "pharmacy",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1880s German pharmacy interior, wooden shelves of labelled glass apothecary jars and bottles, brass scale on the counter, warm window light, no people",
+  "seed": 21,
+  "steps": 7
+ },
+ {
+  "id": "boys_hill",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1888 two teenage boys in caps seen from behind pushing a small three-wheeled motor carriage up a steep dirt hill road, a woman in a long dress steering, dust, afternoon sun",
+  "seed": 22,
+  "steps": 7
+ },
+ {
+  "id": "factory1890s",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1890s factory floor in Mannheim, workers in aprons assembling early automobiles with wooden wheels, belts and pulleys, skylights, sepia",
+  "seed": 23,
+  "steps": 7
+ },
+ {
+  "id": "riviera_race",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1900 French Riviera road race, early racing car raising dust on a coastal road, spectators in hats, palm trees, sepia old photograph look",
+  "seed": 24,
+  "steps": 7
+ },
+ {
+  "id": "inflation",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, 1923 Germany, huge stacks of paper banknotes bundled on a wooden table, a single hand counting, dim light, period photograph",
+  "seed": 25,
+  "steps": 7
+ },
+ {
+  "id": "modern_road",
+  "prompt": "modern silver luxury sedan driving on a German autobahn at dusk, motion blur, light trails, no logos, no badges",
+  "seed": 26,
+  "steps": 7
+ },
+ {
+  "id": "courtroom_dark",
+  "prompt": "19th-century Germany, period-accurate costumes, muted desaturated colours, dark 1940s factory hall, rows of idle machines, cold grey light, empty, somber, no people",
+  "seed": 27,
+  "steps": 7
+ }
+]
