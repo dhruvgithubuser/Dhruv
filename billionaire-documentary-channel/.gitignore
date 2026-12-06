@@ -1,0 +1,7 @@
+# Large generated media stays out of git
+projects/*/visuals/generated_images/*
+projects/*/visuals/generated_video/*
+projects/*/audio/**/*.wav
+projects/*/audio/**/*.mp3
+projects/*/final/*
+!**/.gitkeep
