@@ -17,8 +17,15 @@ A Hindi-first, 2D hand-drawn illustrated business documentary channel. Nothing i
 | 9 | W1 research dossier | `04_LONG_DOCUMENTARIES/WEEK_01_LAMBORGHINI/research_dossier.md`; source copies in `13_SOURCE_ARCHIVE/lamborghini/` | ✅ awaiting G2 |
 | 10 | W1 script and scene prompts | `WEEK_01_LAMBORGHINI/script_hinglish.md`, `scene_sheet.csv` / `.md` (59 scenes, about 12:18) | ✅ awaiting G3 |
 
+## After stage 10
+| Stage | Output | Status |
+|---|---|---|
+| Shorts Days 1–4 (Lamborghini week) | `05_SHORTS/DAY_01…04/short.md`, `05_SHORTS/shorts_days01-04_scenes.csv` (built by `05_SHORTS/build_shorts.py`) | ✅ awaiting review |
+
+Shared prompt blocks and character tokens live in `07_VISUAL_ASSETS/prompt_blocks.py`, used by both the long-form and Shorts builders.
+
 ## Not done yet (next stages, after your review)
-- Shorts scripts for Days 1–30.
+- Shorts scripts for Days 5–30.
 - SEO packages and thumbnails.
 - Character reference sheets and scene images (prompts are ready).
 - Voiceover, animation and edit.
