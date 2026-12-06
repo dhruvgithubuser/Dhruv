@@ -1,7 +1,7 @@
 """BILLIONAIRES UNFOLD, Short 01 (Day 1): "Ferrari को चुनौती देने वाला आदमी / The Man Who Challenged Ferrari".
 Vertical 1080x1920, 30 fps, skia. 2D illustrated plates (gen_images.py) + vector map, chart and pie drawn here.
 Timing comes from the voiceover's beats.json (vo.py). Hindi text is shaped with PIL + raqm, then drawn as sprites.
-usage: python short01.py WORKDIR [stills t1 t2 ...] | [t0 t1]   -> WORKDIR/video.mp4 (video only; mix.py adds audio)"""
+usage: python short01.py WORKDIR [stills t1 t2 ...] | [t0 t1 [out.mp4]]   -> WORKDIR/video.mp4 (video only; mix.py adds audio)"""
 import os, sys, math, json, subprocess
 import numpy as np, skia
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw, ImageFont
@@ -386,6 +386,6 @@ if __name__ == '__main__':
     a = sys.argv[2:]
     if a and a[0] == 'stills':
         os.makedirs(os.path.join(WD, 'qa'), exist_ok=True); render(os.path.join(WD, 'qa', 'f'), stills=[float(x) for x in a[1:]])
-    elif len(a) == 2: render(os.path.join(WD, 'preview.mp4'), float(a[0]), float(a[1]))
+    elif len(a) in (2, 3): render(os.path.join(WD, a[2] if len(a) == 3 else 'preview.mp4'), float(a[0]), float(a[1]))
     else: render(os.path.join(WD, 'video.mp4'))
     print('END', END)
