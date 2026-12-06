@@ -21,12 +21,21 @@
 - **Toll:** the attack was over in about 90 minutes; 2,403 Americans were killed (Wikipedia, "Attack on Pearl Harbor", citing the National WWII Museum fact sheet).
 - **8 Dec:** FDR's "a date which will live in infamy" speech, and America declared war (Wikipedia, "Attack on Pearl Harbor").
 
-## Titles (title-linted with the cover)
-| # | Title | Chars | Lint |
-|---|---|---|---|
-| 1 ⭐ | **Air Raid Pearl Harbor. This Is No Drill (December 7, 1941)** | 58 | 98 |
-| 2 | The 8 Words That Warned Pearl Harbor (December 7, 1941) | 55 | 98 |
-| 3 | Pearl Harbor 1941: The Message That Started America's War | 57 | 98 |
+## Titles (each one checked with the thumbnail text "IT'S REAL. SEND IT.")
+| # | Title | Chars | Lint | Angle |
+|---|---|---|---|---|
+| 1 ⭐ | **Air Raid Pearl Harbor. This Is No Drill (December 7, 1941)** | 58 | 98 | Exact search phrase plus the date: strongest for search |
+| 2 | Pearl Harbor 1941: The 8 Words That Warned the Fleet | 52 | 98 | Curiosity: which 8 words? |
+| 3 | Pearl Harbor: 2 Warnings Ignored, Then "This Is No Drill" | 57 | 98 | Teases the new Ward and radar section |
+| 4 | "This Is No Drill": Pearl Harbor's 1941 Warning Message | 55 | 98 | Quote first, for people searching the quote |
+| 5 | Why Pearl Harbor's 1941 Warning Was Sent in Plain English | 57 | 98 | A "why" question: the plain-English twist |
+| 6 | December 7, 1941: The Radio Message That Warned Pearl Harbor | 60 | 98 | Date-led, for the anniversary (7 Dec) |
+
+**How to use them:**
+- Start with **#1** for the 7 December anniversary search traffic.
+- If views stall after 48 hours, switch to **#3** or **#2**. They make people curious, while #1 relies on search.
+- Every title keeps "Pearl Harbor" in its first ~40 characters, so the subject still shows when a phone cuts the title off.
+- Keep any title under 60 characters, with no hashtags in it.
 
 ## Description (click to copy)
 ```
