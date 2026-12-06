@@ -1,0 +1,6879 @@
+{
+ "fps": 30,
+ "duration": 600.28,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "You were taught Pearl Harbor was a surprise. It wasn't. America got five warnings, before 2,403 people died. Why did every one fail?",
+   "start": 0.35,
+   "end": 11.109,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.25,
+     "end": 0.45
+    },
+    {
+     "w": "were",
+     "start": 0.45,
+     "end": 0.53
+    },
+    {
+     "w": "taught",
+     "start": 0.53,
+     "end": 0.75
+    },
+    {
+     "w": "Pearl",
+     "start": 0.75,
+     "end": 1.07
+    },
+    {
+     "w": "Harbor",
+     "start": 1.07,
+     "end": 1.49
+    },
+    {
+     "w": "was",
+     "start": 1.49,
+     "end": 1.83
+    },
+    {
+     "w": "a",
+     "start": 1.83,
+     "end": 1.95
+    },
+    {
+     "w": "surprise.",
+     "start": 1.95,
+     "end": 2.29
+    },
+    {
+     "w": "It",
+     "start": 3.23,
+     "end": 3.27
+    },
+    {
+     "w": "wasn't.",
+     "start": 3.27,
+     "end": 3.79
+    },
+    {
+     "w": "America",
+     "start": 4.77,
+     "end": 4.77
+    },
+    {
+     "w": "got",
+     "start": 4.77,
+     "end": 5.05
+    },
+    {
+     "w": "five",
+     "start": 5.05,
+     "end": 5.49
+    },
+    {
+     "w": "warnings,",
+     "start": 5.49,
+     "end": 6.03
+    },
+    {
+     "w": "before",
+     "start": 6.03,
+     "end": 6.45
+    },
+    {
+     "w": "2,403",
+     "start": 6.45,
+     "end": 7.39
+    },
+    {
+     "w": "people",
+     "start": 7.39,
+     "end": 8.63
+    },
+    {
+     "w": "died.",
+     "start": 8.63,
+     "end": 8.93
+    },
+    {
+     "w": "Why",
+     "start": 9.63,
+     "end": 9.77
+    },
+    {
+     "w": "did",
+     "start": 9.77,
+     "end": 9.93
+    },
+    {
+     "w": "every",
+     "start": 9.93,
+     "end": 10.1
+    },
+    {
+     "w": "one",
+     "start": 10.1,
+     "end": 10.27
+    },
+    {
+     "w": "fail?",
+     "start": 10.27,
+     "end": 10.79
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "Some came months ahead. One came just minutes ahead. Each one reached someone. And each one failed.",
+   "start": 12.069,
+   "end": 18.756,
+   "words": [
+    {
+     "w": "Some",
+     "start": 11.969,
+     "end": 12.269
+    },
+    {
+     "w": "came",
+     "start": 12.269,
+     "end": 12.549
+    },
+    {
+     "w": "months",
+     "start": 12.549,
+     "end": 12.809
+    },
+    {
+     "w": "ahead.",
+     "start": 12.809,
+     "end": 13.209
+    },
+    {
+     "w": "One",
+     "start": 13.969,
+     "end": 14.089
+    },
+    {
+     "w": "came",
+     "start": 14.089,
+     "end": 14.389
+    },
+    {
+     "w": "just",
+     "start": 14.389,
+     "end": 14.689
+    },
+    {
+     "w": "minutes",
+     "start": 14.689,
+     "end": 14.909
+    },
+    {
+     "w": "ahead.",
+     "start": 14.909,
+     "end": 15.429
+    },
+    {
+     "w": "Each",
+     "start": 15.989,
+     "end": 16.049
+    },
+    {
+     "w": "one",
+     "start": 16.049,
+     "end": 16.349
+    },
+    {
+     "w": "reached",
+     "start": 16.349,
+     "end": 16.569
+    },
+    {
+     "w": "someone.",
+     "start": 16.569,
+     "end": 16.969
+    },
+    {
+     "w": "And",
+     "start": 17.349,
+     "end": 17.469
+    },
+    {
+     "w": "each",
+     "start": 17.469,
+     "end": 17.669
+    },
+    {
+     "w": "one",
+     "start": 17.669,
+     "end": 17.949
+    },
+    {
+     "w": "failed.",
+     "start": 17.949,
+     "end": 18.329
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "This is the story of five warnings, and why nobody put them together.",
+   "start": 19.556,
+   "end": 24.303,
+   "words": [
+    {
+     "w": "This",
+     "start": 19.456,
+     "end": 19.736
+    },
+    {
+     "w": "is",
+     "start": 19.736,
+     "end": 19.876
+    },
+    {
+     "w": "the",
+     "start": 19.876,
+     "end": 20.056
+    },
+    {
+     "w": "story",
+     "start": 20.056,
+     "end": 20.496
+    },
+    {
+     "w": "of",
+     "start": 20.496,
+     "end": 20.676
+    },
+    {
+     "w": "five",
+     "start": 20.676,
+     "end": 21.056
+    },
+    {
+     "w": "warnings,",
+     "start": 21.056,
+     "end": 21.516
+    },
+    {
+     "w": "and",
+     "start": 22.176,
+     "end": 22.356
+    },
+    {
+     "w": "why",
+     "start": 22.356,
+     "end": 22.556
+    },
+    {
+     "w": "nobody",
+     "start": 22.556,
+     "end": 22.996
+    },
+    {
+     "w": "put",
+     "start": 22.996,
+     "end": 23.416
+    },
+    {
+     "w": "them",
+     "start": 23.416,
+     "end": 23.636
+    },
+    {
+     "w": "together.",
+     "start": 23.636,
+     "end": 23.956
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "By 1941, relations between Japan and the United States were collapsing.",
+   "start": 25.583,
+   "end": 31.258,
+   "words": [
+    {
+     "w": "By",
+     "start": 25.483,
+     "end": 25.683
+    },
+    {
+     "w": "1941,",
+     "start": 25.683,
+     "end": 26.563
+    },
+    {
+     "w": "relations",
+     "start": 27.343,
+     "end": 27.943
+    },
+    {
+     "w": "between",
+     "start": 27.943,
+     "end": 28.443
+    },
+    {
+     "w": "Japan",
+     "start": 28.443,
+     "end": 28.763
+    },
+    {
+     "w": "and",
+     "start": 28.763,
+     "end": 29.323
+    },
+    {
+     "w": "the",
+     "start": 29.323,
+     "end": 29.423
+    },
+    {
+     "w": "United",
+     "start": 29.423,
+     "end": 29.583
+    },
+    {
+     "w": "States",
+     "start": 29.583,
+     "end": 30.143
+    },
+    {
+     "w": "were",
+     "start": 30.143,
+     "end": 30.423
+    },
+    {
+     "w": "collapsing.",
+     "start": 30.423,
+     "end": 30.763
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "The U.S. Pacific Fleet was based at Pearl Harbor, on the island of Oahu, in the middle of the Pacific.",
+   "start": 31.898,
+   "end": 38.914,
+   "words": [
+    {
+     "w": "The",
+     "start": 31.798,
+     "end": 31.998
+    },
+    {
+     "w": "U.S.",
+     "start": 31.998,
+     "end": 33.438
+    },
+    {
+     "w": "Pacific",
+     "start": 33.438,
+     "end": 33.438
+    },
+    {
+     "w": "Fleet",
+     "start": 33.438,
+     "end": 33.838
+    },
+    {
+     "w": "was",
+     "start": 33.838,
+     "end": 34.078
+    },
+    {
+     "w": "based",
+     "start": 34.078,
+     "end": 34.378
+    },
+    {
+     "w": "at",
+     "start": 34.378,
+     "end": 34.558
+    },
+    {
+     "w": "Pearl",
+     "start": 34.558,
+     "end": 34.798
+    },
+    {
+     "w": "Harbor,",
+     "start": 34.798,
+     "end": 35.238
+    },
+    {
+     "w": "on",
+     "start": 35.238,
+     "end": 35.858
+    },
+    {
+     "w": "the",
+     "start": 35.858,
+     "end": 35.958
+    },
+    {
+     "w": "island",
+     "start": 35.958,
+     "end": 36.378
+    },
+    {
+     "w": "of",
+     "start": 36.378,
+     "end": 36.578
+    },
+    {
+     "w": "Oahu,",
+     "start": 36.578,
+     "end": 36.998
+    },
+    {
+     "w": "in",
+     "start": 36.998,
+     "end": 37.518
+    },
+    {
+     "w": "the",
+     "start": 37.518,
+     "end": 37.598
+    },
+    {
+     "w": "middle",
+     "start": 37.598,
+     "end": 37.858
+    },
+    {
+     "w": "of",
+     "start": 37.858,
+     "end": 38.058
+    },
+    {
+     "w": "the",
+     "start": 38.058,
+     "end": 38.178
+    },
+    {
+     "w": "Pacific.",
+     "start": 38.178,
+     "end": 38.498
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "In command were Admiral Husband Kimmel for the Navy, and General Walter Short for the Army.",
+   "start": 39.554,
+   "end": 45.601,
+   "words": [
+    {
+     "w": "In",
+     "start": 39.454,
+     "end": 39.654
+    },
+    {
+     "w": "command",
+     "start": 39.654,
+     "end": 39.974
+    },
+    {
+     "w": "were",
+     "start": 39.974,
+     "end": 40.434
+    },
+    {
+     "w": "Admiral",
+     "start": 40.434,
+     "end": 40.754
+    },
+    {
+     "w": "Husband",
+     "start": 40.754,
+     "end": 41.434
+    },
+    {
+     "w": "Kimmel",
+     "start": 41.434,
+     "end": 41.734
+    },
+    {
+     "w": "for",
+     "start": 41.734,
+     "end": 42.094
+    },
+    {
+     "w": "the",
+     "start": 42.094,
+     "end": 42.194
+    },
+    {
+     "w": "Navy,",
+     "start": 42.194,
+     "end": 42.494
+    },
+    {
+     "w": "and",
+     "start": 43.054,
+     "end": 43.314
+    },
+    {
+     "w": "General",
+     "start": 43.314,
+     "end": 43.614
+    },
+    {
+     "w": "Walter",
+     "start": 43.614,
+     "end": 43.994
+    },
+    {
+     "w": "Short",
+     "start": 43.994,
+     "end": 44.514
+    },
+    {
+     "w": "for",
+     "start": 44.514,
+     "end": 44.874
+    },
+    {
+     "w": "the",
+     "start": 44.874,
+     "end": 44.994
+    },
+    {
+     "w": "Army.",
+     "start": 44.994,
+     "end": 45.294
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "Kimmel's battleships lined the harbor. Short's planes filled the airfields. And through 1941, warnings kept arriving.",
+   "start": 46.721,
+   "end": 55.221,
+   "words": [
+    {
+     "w": "Kimmel's",
+     "start": 46.621,
+     "end": 47.081
+    },
+    {
+     "w": "battleships",
+     "start": 47.081,
+     "end": 47.701
+    },
+    {
+     "w": "lined",
+     "start": 47.701,
+     "end": 47.981
+    },
+    {
+     "w": "the",
+     "start": 47.981,
+     "end": 48.261
+    },
+    {
+     "w": "harbor.",
+     "start": 48.261,
+     "end": 48.481
+    },
+    {
+     "w": "Short's",
+     "start": 48.481,
+     "end": 49.521
+    },
+    {
+     "w": "planes",
+     "start": 49.521,
+     "end": 49.941
+    },
+    {
+     "w": "filled",
+     "start": 49.941,
+     "end": 50.401
+    },
+    {
+     "w": "the",
+     "start": 50.401,
+     "end": 50.641
+    },
+    {
+     "w": "airfields.",
+     "start": 50.641,
+     "end": 51.141
+    },
+    {
+     "w": "And",
+     "start": 51.821,
+     "end": 52.021
+    },
+    {
+     "w": "through",
+     "start": 52.021,
+     "end": 52.201
+    },
+    {
+     "w": "1941,",
+     "start": 52.201,
+     "end": 53.081
+    },
+    {
+     "w": "warnings",
+     "start": 53.081,
+     "end": 53.941
+    },
+    {
+     "w": "kept",
+     "start": 53.941,
+     "end": 54.381
+    },
+    {
+     "w": "arriving.",
+     "start": 54.381,
+     "end": 54.841
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "Warning number one. January 27, 1941. The American ambassador in Tokyo, Joseph Grew, sends a cable to Washington.",
+   "start": 56.341,
+   "end": 66.73,
+   "words": [
+    {
+     "w": "Warning",
+     "start": 56.241,
+     "end": 56.641
+    },
+    {
+     "w": "number",
+     "start": 56.641,
+     "end": 56.941
+    },
+    {
+     "w": "one.",
+     "start": 56.941,
+     "end": 57.421
+    },
+    {
+     "w": "January",
+     "start": 58.401,
+     "end": 58.401
+    },
+    {
+     "w": "27,",
+     "start": 58.401,
+     "end": 60.461
+    },
+    {
+     "w": "1941.",
+     "start": 60.461,
+     "end": 60.461
+    },
+    {
+     "w": "The",
+     "start": 61.401,
+     "end": 61.421
+    },
+    {
+     "w": "American",
+     "start": 61.421,
+     "end": 61.761
+    },
+    {
+     "w": "ambassador",
+     "start": 61.761,
+     "end": 62.501
+    },
+    {
+     "w": "in",
+     "start": 62.501,
+     "end": 62.821
+    },
+    {
+     "w": "Tokyo,",
+     "start": 62.821,
+     "end": 63.241
+    },
+    {
+     "w": "Joseph",
+     "start": 63.241,
+     "end": 63.981
+    },
+    {
+     "w": "Grew,",
+     "start": 63.981,
+     "end": 64.881
+    },
+    {
+     "w": "sends",
+     "start": 64.881,
+     "end": 65.021
+    },
+    {
+     "w": "a",
+     "start": 65.021,
+     "end": 65.241
+    },
+    {
+     "w": "cable",
+     "start": 65.241,
+     "end": 65.481
+    },
+    {
+     "w": "to",
+     "start": 65.481,
+     "end": 65.801
+    },
+    {
+     "w": "Washington.",
+     "start": 65.801,
+     "end": 66.281
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "He reports a rumor, passed on by Peru's minister to Japan. If trouble comes, Japan plans a surprise mass attack on Pearl Harbor.",
+   "start": 67.37,
+   "end": 77.099,
+   "words": [
+    {
+     "w": "He",
+     "start": 67.27,
+     "end": 67.47
+    },
+    {
+     "w": "reports",
+     "start": 67.47,
+     "end": 67.69
+    },
+    {
+     "w": "a",
+     "start": 67.69,
+     "end": 68.01
+    },
+    {
+     "w": "rumor,",
+     "start": 68.01,
+     "end": 68.31
+    },
+    {
+     "w": "passed",
+     "start": 68.31,
+     "end": 69.01
+    },
+    {
+     "w": "on",
+     "start": 69.01,
+     "end": 69.37
+    },
+    {
+     "w": "by",
+     "start": 69.37,
+     "end": 69.63
+    },
+    {
+     "w": "Peru's",
+     "start": 69.63,
+     "end": 70.17
+    },
+    {
+     "w": "minister",
+     "start": 70.17,
+     "end": 70.37
+    },
+    {
+     "w": "to",
+     "start": 70.37,
+     "end": 70.79
+    },
+    {
+     "w": "Japan.",
+     "start": 70.79,
+     "end": 71.03
+    },
+    {
+     "w": "If",
+     "start": 72.09,
+     "end": 72.17
+    },
+    {
+     "w": "trouble",
+     "start": 72.17,
+     "end": 72.37
+    },
+    {
+     "w": "comes,",
+     "start": 72.37,
+     "end": 72.95
+    },
+    {
+     "w": "Japan",
+     "start": 73.43,
+     "end": 73.61
+    },
+    {
+     "w": "plans",
+     "start": 73.61,
+     "end": 74.15
+    },
+    {
+     "w": "a",
+     "start": 74.15,
+     "end": 74.51
+    },
+    {
+     "w": "surprise",
+     "start": 74.51,
+     "end": 74.83
+    },
+    {
+     "w": "mass",
+     "start": 74.83,
+     "end": 75.33
+    },
+    {
+     "w": "attack",
+     "start": 75.33,
+     "end": 75.89
+    },
+    {
+     "w": "on",
+     "start": 75.89,
+     "end": 76.13
+    },
+    {
+     "w": "Pearl",
+     "start": 76.13,
+     "end": 76.33
+    },
+    {
+     "w": "Harbor.",
+     "start": 76.33,
+     "end": 76.81
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "The report reaches the head of the Navy, Admiral Harold Stark, and Admiral Kimmel in Hawaii. And it is discounted by everyone involved, in Washington and in Hawaii.",
+   "start": 77.899,
+   "end": 89.325,
+   "words": [
+    {
+     "w": "The",
+     "start": 77.799,
+     "end": 77.979
+    },
+    {
+     "w": "report",
+     "start": 77.979,
+     "end": 78.259
+    },
+    {
+     "w": "reaches",
+     "start": 78.259,
+     "end": 78.759
+    },
+    {
+     "w": "the",
+     "start": 78.759,
+     "end": 78.959
+    },
+    {
+     "w": "head",
+     "start": 78.959,
+     "end": 79.139
+    },
+    {
+     "w": "of",
+     "start": 79.139,
+     "end": 79.239
+    },
+    {
+     "w": "the",
+     "start": 79.239,
+     "end": 79.359
+    },
+    {
+     "w": "Navy,",
+     "start": 79.359,
+     "end": 79.639
+    },
+    {
+     "w": "Admiral",
+     "start": 80.299,
+     "end": 80.499
+    },
+    {
+     "w": "Harold",
+     "start": 80.499,
+     "end": 80.999
+    },
+    {
+     "w": "Stark,",
+     "start": 80.999,
+     "end": 81.399
+    },
+    {
+     "w": "and",
+     "start": 81.399,
+     "end": 81.859
+    },
+    {
+     "w": "Admiral",
+     "start": 81.859,
+     "end": 82.299
+    },
+    {
+     "w": "Kimmel",
+     "start": 82.299,
+     "end": 82.639
+    },
+    {
+     "w": "in",
+     "start": 82.639,
+     "end": 82.939
+    },
+    {
+     "w": "Hawaii.",
+     "start": 82.939,
+     "end": 83.139
+    },
+    {
+     "w": "And",
+     "start": 83.919,
+     "end": 84.439
+    },
+    {
+     "w": "it",
+     "start": 84.439,
+     "end": 84.579
+    },
+    {
+     "w": "is",
+     "start": 84.579,
+     "end": 84.699
+    },
+    {
+     "w": "discounted",
+     "start": 84.699,
+     "end": 85.099
+    },
+    {
+     "w": "by",
+     "start": 85.099,
+     "end": 85.559
+    },
+    {
+     "w": "everyone",
+     "start": 85.559,
+     "end": 85.979
+    },
+    {
+     "w": "involved,",
+     "start": 85.979,
+     "end": 86.459
+    },
+    {
+     "w": "in",
+     "start": 86.459,
+     "end": 87.279
+    },
+    {
+     "w": "Washington",
+     "start": 87.279,
+     "end": 87.859
+    },
+    {
+     "w": "and",
+     "start": 87.859,
+     "end": 88.359
+    },
+    {
+     "w": "in",
+     "start": 88.359,
+     "end": 88.499
+    },
+    {
+     "w": "Hawaii.",
+     "start": 88.499,
+     "end": 88.879
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "A rumor passed between diplomats seemed too thin to act on. The attack was still more than ten months away.",
+   "start": 89.965,
+   "end": 96.939,
+   "words": [
+    {
+     "w": "A",
+     "start": 89.865,
+     "end": 90.045
+    },
+    {
+     "w": "rumor",
+     "start": 90.045,
+     "end": 90.265
+    },
+    {
+     "w": "passed",
+     "start": 90.265,
+     "end": 90.665
+    },
+    {
+     "w": "between",
+     "start": 90.665,
+     "end": 91.145
+    },
+    {
+     "w": "diplomats",
+     "start": 91.145,
+     "end": 91.405
+    },
+    {
+     "w": "seemed",
+     "start": 91.405,
+     "end": 92.105
+    },
+    {
+     "w": "too",
+     "start": 92.105,
+     "end": 92.405
+    },
+    {
+     "w": "thin",
+     "start": 92.405,
+     "end": 92.745
+    },
+    {
+     "w": "to",
+     "start": 92.745,
+     "end": 92.925
+    },
+    {
+     "w": "act",
+     "start": 92.925,
+     "end": 93.125
+    },
+    {
+     "w": "on.",
+     "start": 93.125,
+     "end": 93.425
+    },
+    {
+     "w": "The",
+     "start": 94.245,
+     "end": 94.325
+    },
+    {
+     "w": "attack",
+     "start": 94.325,
+     "end": 94.605
+    },
+    {
+     "w": "was",
+     "start": 94.605,
+     "end": 94.925
+    },
+    {
+     "w": "still",
+     "start": 94.925,
+     "end": 95.205
+    },
+    {
+     "w": "more",
+     "start": 95.205,
+     "end": 95.485
+    },
+    {
+     "w": "than",
+     "start": 95.485,
+     "end": 95.745
+    },
+    {
+     "w": "ten",
+     "start": 95.745,
+     "end": 96.005
+    },
+    {
+     "w": "months",
+     "start": 96.005,
+     "end": 96.225
+    },
+    {
+     "w": "away.",
+     "start": 96.225,
+     "end": 96.605
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "Warning number two. September 24, 1941. Tokyo sends a coded message to its consulate in Honolulu.",
+   "start": 98.059,
+   "end": 107.003,
+   "words": [
+    {
+     "w": "Warning",
+     "start": 97.959,
+     "end": 98.339
+    },
+    {
+     "w": "number",
+     "start": 98.339,
+     "end": 98.699
+    },
+    {
+     "w": "two.",
+     "start": 98.699,
+     "end": 99.079
+    },
+    {
+     "w": "September",
+     "start": 100.099,
+     "end": 100.099
+    },
+    {
+     "w": "24,",
+     "start": 100.099,
+     "end": 101.399
+    },
+    {
+     "w": "1941.",
+     "start": 101.399,
+     "end": 102.379
+    },
+    {
+     "w": "Tokyo",
+     "start": 103.339,
+     "end": 103.339
+    },
+    {
+     "w": "sends",
+     "start": 103.339,
+     "end": 103.839
+    },
+    {
+     "w": "a",
+     "start": 103.839,
+     "end": 104.039
+    },
+    {
+     "w": "coded",
+     "start": 104.039,
+     "end": 104.239
+    },
+    {
+     "w": "message",
+     "start": 104.239,
+     "end": 104.719
+    },
+    {
+     "w": "to",
+     "start": 104.719,
+     "end": 105.059
+    },
+    {
+     "w": "its",
+     "start": 105.059,
+     "end": 105.239
+    },
+    {
+     "w": "consulate",
+     "start": 105.239,
+     "end": 105.559
+    },
+    {
+     "w": "in",
+     "start": 105.559,
+     "end": 106.099
+    },
+    {
+     "w": "Honolulu.",
+     "start": 106.099,
+     "end": 106.499
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "text": "It divides Pearl Harbor into five zones, and asks for the positions of the warships in each one, plotted on a grid.",
+   "start": 107.643,
+   "end": 115.471,
+   "words": [
+    {
+     "w": "It",
+     "start": 107.543,
+     "end": 107.743
+    },
+    {
+     "w": "divides",
+     "start": 107.743,
+     "end": 108.123
+    },
+    {
+     "w": "Pearl",
+     "start": 108.123,
+     "end": 108.503
+    },
+    {
+     "w": "Harbor",
+     "start": 108.503,
+     "end": 108.863
+    },
+    {
+     "w": "into",
+     "start": 108.863,
+     "end": 109.243
+    },
+    {
+     "w": "five",
+     "start": 109.243,
+     "end": 109.623
+    },
+    {
+     "w": "zones,",
+     "start": 109.623,
+     "end": 109.983
+    },
+    {
+     "w": "and",
+     "start": 109.983,
+     "end": 110.903
+    },
+    {
+     "w": "asks",
+     "start": 110.903,
+     "end": 111.283
+    },
+    {
+     "w": "for",
+     "start": 111.283,
+     "end": 111.563
+    },
+    {
+     "w": "the",
+     "start": 111.563,
+     "end": 111.643
+    },
+    {
+     "w": "positions",
+     "start": 111.643,
+     "end": 112.043
+    },
+    {
+     "w": "of",
+     "start": 112.043,
+     "end": 112.343
+    },
+    {
+     "w": "the",
+     "start": 112.343,
+     "end": 112.463
+    },
+    {
+     "w": "warships",
+     "start": 112.463,
+     "end": 112.763
+    },
+    {
+     "w": "in",
+     "start": 112.763,
+     "end": 113.203
+    },
+    {
+     "w": "each",
+     "start": 113.203,
+     "end": 113.383
+    },
+    {
+     "w": "one,",
+     "start": 113.383,
+     "end": 113.823
+    },
+    {
+     "w": "plotted",
+     "start": 114.103,
+     "end": 114.423
+    },
+    {
+     "w": "on",
+     "start": 114.423,
+     "end": 114.803
+    },
+    {
+     "w": "a",
+     "start": 114.803,
+     "end": 114.883
+    },
+    {
+     "w": "grid.",
+     "start": 114.883,
+     "end": 115.123
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "text": "It was, in effect, a target map, drawn by Japanese intelligence, ship by ship.",
+   "start": 116.111,
+   "end": 121.576,
+   "words": [
+    {
+     "w": "It",
+     "start": 116.011,
+     "end": 116.211
+    },
+    {
+     "w": "was,",
+     "start": 116.211,
+     "end": 116.451
+    },
+    {
+     "w": "in",
+     "start": 116.451,
+     "end": 116.731
+    },
+    {
+     "w": "effect,",
+     "start": 116.731,
+     "end": 117.031
+    },
+    {
+     "w": "a",
+     "start": 117.211,
+     "end": 117.311
+    },
+    {
+     "w": "target",
+     "start": 117.311,
+     "end": 117.551
+    },
+    {
+     "w": "map,",
+     "start": 117.551,
+     "end": 117.951
+    },
+    {
+     "w": "drawn",
+     "start": 118.351,
+     "end": 118.651
+    },
+    {
+     "w": "by",
+     "start": 118.651,
+     "end": 118.991
+    },
+    {
+     "w": "Japanese",
+     "start": 118.991,
+     "end": 119.571
+    },
+    {
+     "w": "intelligence,",
+     "start": 119.571,
+     "end": 120.211
+    },
+    {
+     "w": "ship",
+     "start": 120.211,
+     "end": 120.731
+    },
+    {
+     "w": "by",
+     "start": 120.731,
+     "end": 121.011
+    },
+    {
+     "w": "ship.",
+     "start": 121.011,
+     "end": 121.271
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "text": "The reports were really meant for a Japanese spy working at the consulate, Takeo Yoshikawa.",
+   "start": 122.216,
+   "end": 128.519,
+   "words": [
+    {
+     "w": "The",
+     "start": 122.116,
+     "end": 122.296
+    },
+    {
+     "w": "reports",
+     "start": 122.296,
+     "end": 122.616
+    },
+    {
+     "w": "were",
+     "start": 122.616,
+     "end": 123.016
+    },
+    {
+     "w": "really",
+     "start": 123.016,
+     "end": 123.276
+    },
+    {
+     "w": "meant",
+     "start": 123.276,
+     "end": 123.676
+    },
+    {
+     "w": "for",
+     "start": 123.676,
+     "end": 123.956
+    },
+    {
+     "w": "a",
+     "start": 123.956,
+     "end": 124.076
+    },
+    {
+     "w": "Japanese",
+     "start": 124.076,
+     "end": 124.536
+    },
+    {
+     "w": "spy",
+     "start": 124.536,
+     "end": 124.936
+    },
+    {
+     "w": "working",
+     "start": 124.936,
+     "end": 125.536
+    },
+    {
+     "w": "at",
+     "start": 125.536,
+     "end": 125.776
+    },
+    {
+     "w": "the",
+     "start": 125.776,
+     "end": 125.856
+    },
+    {
+     "w": "consulate,",
+     "start": 125.856,
+     "end": 126.456
+    },
+    {
+     "w": "Takeo",
+     "start": 126.456,
+     "end": 127.488
+    },
+    {
+     "w": "Yoshikawa.",
+     "start": 127.488,
+     "end": 128.519
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "text": "American codebreakers could read Japanese diplomatic messages. But this one was not decrypted until the middle of October.",
+   "start": 129.159,
+   "end": 137.725,
+   "words": [
+    {
+     "w": "American",
+     "start": 129.059,
+     "end": 129.519
+    },
+    {
+     "w": "codebreakers",
+     "start": 129.519,
+     "end": 130.599
+    },
+    {
+     "w": "could",
+     "start": 130.599,
+     "end": 130.759
+    },
+    {
+     "w": "read",
+     "start": 130.759,
+     "end": 131.019
+    },
+    {
+     "w": "Japanese",
+     "start": 131.019,
+     "end": 131.779
+    },
+    {
+     "w": "diplomatic",
+     "start": 131.779,
+     "end": 132.219
+    },
+    {
+     "w": "messages.",
+     "start": 132.219,
+     "end": 133.179
+    },
+    {
+     "w": "But",
+     "start": 133.999,
+     "end": 134.099
+    },
+    {
+     "w": "this",
+     "start": 134.099,
+     "end": 134.299
+    },
+    {
+     "w": "one",
+     "start": 134.299,
+     "end": 134.559
+    },
+    {
+     "w": "was",
+     "start": 134.559,
+     "end": 134.739
+    },
+    {
+     "w": "not",
+     "start": 134.739,
+     "end": 134.999
+    },
+    {
+     "w": "decrypted",
+     "start": 134.999,
+     "end": 135.579
+    },
+    {
+     "w": "until",
+     "start": 135.579,
+     "end": 136.259
+    },
+    {
+     "w": "the",
+     "start": 136.259,
+     "end": 136.479
+    },
+    {
+     "w": "middle",
+     "start": 136.479,
+     "end": 136.719
+    },
+    {
+     "w": "of",
+     "start": 136.719,
+     "end": 136.919
+    },
+    {
+     "w": "October.",
+     "start": 136.919,
+     "end": 137.379
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "text": "And then it was dismissed, as being of little consequence. Spies counting ships seemed routine.",
+   "start": 138.365,
+   "end": 144.857,
+   "words": [
+    {
+     "w": "And",
+     "start": 138.265,
+     "end": 138.485
+    },
+    {
+     "w": "then",
+     "start": 138.485,
+     "end": 138.645
+    },
+    {
+     "w": "it",
+     "start": 138.645,
+     "end": 138.745
+    },
+    {
+     "w": "was",
+     "start": 138.745,
+     "end": 138.865
+    },
+    {
+     "w": "dismissed,",
+     "start": 138.865,
+     "end": 139.225
+    },
+    {
+     "w": "as",
+     "start": 139.225,
+     "end": 140.125
+    },
+    {
+     "w": "being",
+     "start": 140.125,
+     "end": 140.365
+    },
+    {
+     "w": "of",
+     "start": 140.365,
+     "end": 140.585
+    },
+    {
+     "w": "little",
+     "start": 140.585,
+     "end": 140.825
+    },
+    {
+     "w": "consequence.",
+     "start": 140.825,
+     "end": 141.445
+    },
+    {
+     "w": "Spies",
+     "start": 141.445,
+     "end": 142.845
+    },
+    {
+     "w": "counting",
+     "start": 142.845,
+     "end": 143.105
+    },
+    {
+     "w": "ships",
+     "start": 143.105,
+     "end": 143.545
+    },
+    {
+     "w": "seemed",
+     "start": 143.545,
+     "end": 143.885
+    },
+    {
+     "w": "routine.",
+     "start": 143.885,
+     "end": 144.265
+    }
+   ]
+  },
+  {
+   "scene": 18,
+   "text": "Warning number three. November 27, 1941. Washington sends a message to its commanders in the Pacific.",
+   "start": 145.977,
+   "end": 154.578,
+   "words": [
+    {
+     "w": "Warning",
+     "start": 145.877,
+     "end": 146.277
+    },
+    {
+     "w": "number",
+     "start": 146.277,
+     "end": 146.617
+    },
+    {
+     "w": "three.",
+     "start": 146.617,
+     "end": 147.077
+    },
+    {
+     "w": "November",
+     "start": 147.937,
+     "end": 147.937
+    },
+    {
+     "w": "27,",
+     "start": 147.937,
+     "end": 148.457
+    },
+    {
+     "w": "1941.",
+     "start": 149.137,
+     "end": 149.997
+    },
+    {
+     "w": "Washington",
+     "start": 151.377,
+     "end": 151.397
+    },
+    {
+     "w": "sends",
+     "start": 151.397,
+     "end": 151.857
+    },
+    {
+     "w": "a",
+     "start": 151.857,
+     "end": 152.117
+    },
+    {
+     "w": "message",
+     "start": 152.117,
+     "end": 152.417
+    },
+    {
+     "w": "to",
+     "start": 152.417,
+     "end": 152.757
+    },
+    {
+     "w": "its",
+     "start": 152.757,
+     "end": 152.937
+    },
+    {
+     "w": "commanders",
+     "start": 152.937,
+     "end": 153.197
+    },
+    {
+     "w": "in",
+     "start": 153.197,
+     "end": 153.757
+    },
+    {
+     "w": "the",
+     "start": 153.757,
+     "end": 153.857
+    },
+    {
+     "w": "Pacific.",
+     "start": 153.857,
+     "end": 154.177
+    }
+   ]
+  },
+  {
+   "scene": 19,
+   "text": "Its first line is blunt. \"This dispatch is to be considered a war warning.\" Japan, it says, is expected to make an aggressive move within days.",
+   "start": 155.218,
+   "end": 165.399,
+   "words": [
+    {
+     "w": "Its",
+     "start": 155.118,
+     "end": 155.358
+    },
+    {
+     "w": "first",
+     "start": 155.358,
+     "end": 155.558
+    },
+    {
+     "w": "line",
+     "start": 155.558,
+     "end": 155.998
+    },
+    {
+     "w": "is",
+     "start": 155.998,
+     "end": 156.238
+    },
+    {
+     "w": "blunt.",
+     "start": 156.238,
+     "end": 156.518
+    },
+    {
+     "w": "\"This",
+     "start": 157.378,
+     "end": 157.398
+    },
+    {
+     "w": "dispatch",
+     "start": 157.398,
+     "end": 157.838
+    },
+    {
+     "w": "is",
+     "start": 157.838,
+     "end": 158.278
+    },
+    {
+     "w": "to",
+     "start": 158.278,
+     "end": 158.418
+    },
+    {
+     "w": "be",
+     "start": 158.418,
+     "end": 158.518
+    },
+    {
+     "w": "considered",
+     "start": 158.518,
+     "end": 158.998
+    },
+    {
+     "w": "a",
+     "start": 158.998,
+     "end": 159.218
+    },
+    {
+     "w": "war",
+     "start": 159.218,
+     "end": 159.478
+    },
+    {
+     "w": "warning.\"",
+     "start": 159.478,
+     "end": 159.938
+    },
+    {
+     "w": "Japan,",
+     "start": 160.698,
+     "end": 160.998
+    },
+    {
+     "w": "it",
+     "start": 161.358,
+     "end": 161.438
+    },
+    {
+     "w": "says,",
+     "start": 161.438,
+     "end": 161.658
+    },
+    {
+     "w": "is",
+     "start": 162.098,
+     "end": 162.238
+    },
+    {
+     "w": "expected",
+     "start": 162.238,
+     "end": 162.658
+    },
+    {
+     "w": "to",
+     "start": 162.658,
+     "end": 162.998
+    },
+    {
+     "w": "make",
+     "start": 162.998,
+     "end": 163.218
+    },
+    {
+     "w": "an",
+     "start": 163.218,
+     "end": 163.378
+    },
+    {
+     "w": "aggressive",
+     "start": 163.378,
+     "end": 163.578
+    },
+    {
+     "w": "move",
+     "start": 163.578,
+     "end": 164.218
+    },
+    {
+     "w": "within",
+     "start": 164.218,
+     "end": 164.578
+    },
+    {
+     "w": "days.",
+     "start": 164.578,
+     "end": 164.918
+    }
+   ]
+  },
+  {
+   "scene": 20,
+   "text": "But it did not name Pearl Harbor as a target.",
+   "start": 166.039,
+   "end": 168.814,
+   "words": [
+    {
+     "w": "But",
+     "start": 165.939,
+     "end": 166.119
+    },
+    {
+     "w": "it",
+     "start": 166.119,
+     "end": 166.199
+    },
+    {
+     "w": "did",
+     "start": 166.199,
+     "end": 166.319
+    },
+    {
+     "w": "not",
+     "start": 166.319,
+     "end": 166.559
+    },
+    {
+     "w": "name",
+     "start": 166.559,
+     "end": 166.899
+    },
+    {
+     "w": "Pearl",
+     "start": 166.899,
+     "end": 167.259
+    },
+    {
+     "w": "Harbor",
+     "start": 167.259,
+     "end": 167.699
+    },
+    {
+     "w": "as",
+     "start": 167.699,
+     "end": 168.059
+    },
+    {
+     "w": "a",
+     "start": 168.059,
+     "end": 168.139
+    },
+    {
+     "w": "target.",
+     "start": 168.139,
+     "end": 168.479
+    }
+   ]
+  },
+  {
+   "scene": 21,
+   "text": "In Hawaii, General Short set an alert against sabotage only. He feared saboteurs on the island, not bombers from the sea.",
+   "start": 169.454,
+   "end": 178.216,
+   "words": [
+    {
+     "w": "In",
+     "start": 169.354,
+     "end": 169.554
+    },
+    {
+     "w": "Hawaii,",
+     "start": 169.554,
+     "end": 169.874
+    },
+    {
+     "w": "General",
+     "start": 170.434,
+     "end": 170.634
+    },
+    {
+     "w": "Short",
+     "start": 170.634,
+     "end": 170.994
+    },
+    {
+     "w": "set",
+     "start": 170.994,
+     "end": 171.454
+    },
+    {
+     "w": "an",
+     "start": 171.454,
+     "end": 171.574
+    },
+    {
+     "w": "alert",
+     "start": 171.574,
+     "end": 171.834
+    },
+    {
+     "w": "against",
+     "start": 171.834,
+     "end": 172.194
+    },
+    {
+     "w": "sabotage",
+     "start": 172.194,
+     "end": 172.574
+    },
+    {
+     "w": "only.",
+     "start": 172.574,
+     "end": 173.234
+    },
+    {
+     "w": "He",
+     "start": 174.134,
+     "end": 174.214
+    },
+    {
+     "w": "feared",
+     "start": 174.214,
+     "end": 174.554
+    },
+    {
+     "w": "saboteurs",
+     "start": 174.554,
+     "end": 175.294
+    },
+    {
+     "w": "on",
+     "start": 175.294,
+     "end": 175.514
+    },
+    {
+     "w": "the",
+     "start": 175.514,
+     "end": 175.654
+    },
+    {
+     "w": "island,",
+     "start": 175.654,
+     "end": 175.954
+    },
+    {
+     "w": "not",
+     "start": 176.534,
+     "end": 176.674
+    },
+    {
+     "w": "bombers",
+     "start": 176.674,
+     "end": 177.074
+    },
+    {
+     "w": "from",
+     "start": 177.074,
+     "end": 177.494
+    },
+    {
+     "w": "the",
+     "start": 177.494,
+     "end": 177.634
+    },
+    {
+     "w": "sea.",
+     "start": 177.634,
+     "end": 177.874
+    }
+   ]
+  },
+  {
+   "scene": 22,
+   "text": "So the Army's planes were parked close together, near the center of the airfields, easy to guard. And, from the air, easy to hit.",
+   "start": 178.856,
+   "end": 187.098,
+   "words": [
+    {
+     "w": "So",
+     "start": 178.756,
+     "end": 178.996
+    },
+    {
+     "w": "the",
+     "start": 178.996,
+     "end": 179.116
+    },
+    {
+     "w": "Army's",
+     "start": 179.116,
+     "end": 179.576
+    },
+    {
+     "w": "planes",
+     "start": 179.576,
+     "end": 179.836
+    },
+    {
+     "w": "were",
+     "start": 179.836,
+     "end": 180.236
+    },
+    {
+     "w": "parked",
+     "start": 180.236,
+     "end": 180.416
+    },
+    {
+     "w": "close",
+     "start": 180.416,
+     "end": 180.816
+    },
+    {
+     "w": "together,",
+     "start": 180.816,
+     "end": 181.156
+    },
+    {
+     "w": "near",
+     "start": 181.676,
+     "end": 181.916
+    },
+    {
+     "w": "the",
+     "start": 181.916,
+     "end": 182.076
+    },
+    {
+     "w": "center",
+     "start": 182.076,
+     "end": 182.376
+    },
+    {
+     "w": "of",
+     "start": 182.376,
+     "end": 182.536
+    },
+    {
+     "w": "the",
+     "start": 182.536,
+     "end": 182.636
+    },
+    {
+     "w": "airfields,",
+     "start": 182.636,
+     "end": 183.216
+    },
+    {
+     "w": "easy",
+     "start": 183.536,
+     "end": 183.736
+    },
+    {
+     "w": "to",
+     "start": 183.736,
+     "end": 183.936
+    },
+    {
+     "w": "guard.",
+     "start": 183.936,
+     "end": 184.136
+    },
+    {
+     "w": "And,",
+     "start": 185.016,
+     "end": 185.176
+    },
+    {
+     "w": "from",
+     "start": 185.176,
+     "end": 185.356
+    },
+    {
+     "w": "the",
+     "start": 185.356,
+     "end": 185.496
+    },
+    {
+     "w": "air,",
+     "start": 185.496,
+     "end": 185.796
+    },
+    {
+     "w": "easy",
+     "start": 186.216,
+     "end": 186.416
+    },
+    {
+     "w": "to",
+     "start": 186.416,
+     "end": 186.576
+    },
+    {
+     "w": "hit.",
+     "start": 186.576,
+     "end": 186.816
+    }
+   ]
+  },
+  {
+   "scene": 23,
+   "text": "What no one in Hawaii knew was that, the day before, a Japanese fleet had already sailed from Hitokappu Bay.",
+   "start": 188.218,
+   "end": 195.672,
+   "words": [
+    {
+     "w": "What",
+     "start": 188.118,
+     "end": 188.358
+    },
+    {
+     "w": "no",
+     "start": 188.358,
+     "end": 188.558
+    },
+    {
+     "w": "one",
+     "start": 188.558,
+     "end": 188.858
+    },
+    {
+     "w": "in",
+     "start": 188.858,
+     "end": 188.998
+    },
+    {
+     "w": "Hawaii",
+     "start": 188.998,
+     "end": 189.178
+    },
+    {
+     "w": "knew",
+     "start": 189.178,
+     "end": 189.798
+    },
+    {
+     "w": "was",
+     "start": 189.798,
+     "end": 190.118
+    },
+    {
+     "w": "that,",
+     "start": 190.118,
+     "end": 190.418
+    },
+    {
+     "w": "the",
+     "start": 190.858,
+     "end": 191.018
+    },
+    {
+     "w": "day",
+     "start": 191.018,
+     "end": 191.178
+    },
+    {
+     "w": "before,",
+     "start": 191.178,
+     "end": 191.538
+    },
+    {
+     "w": "a",
+     "start": 192.078,
+     "end": 192.338
+    },
+    {
+     "w": "Japanese",
+     "start": 192.338,
+     "end": 192.838
+    },
+    {
+     "w": "fleet",
+     "start": 192.838,
+     "end": 193.238
+    },
+    {
+     "w": "had",
+     "start": 193.238,
+     "end": 193.518
+    },
+    {
+     "w": "already",
+     "start": 193.518,
+     "end": 193.858
+    },
+    {
+     "w": "sailed",
+     "start": 193.858,
+     "end": 194.258
+    },
+    {
+     "w": "from",
+     "start": 194.258,
+     "end": 194.598
+    },
+    {
+     "w": "Hitokappu",
+     "start": 194.598,
+     "end": 195.198
+    },
+    {
+     "w": "Bay.",
+     "start": 195.198,
+     "end": 195.438
+    }
+   ]
+  },
+  {
+   "scene": 24,
+   "text": "Six aircraft carriers, Japan's six largest, carrying 414 aircraft, under Vice Admiral Chuichi Nagumo. They were heading for Hawaii.",
+   "start": 196.312,
+   "end": 207.069,
+   "words": [
+    {
+     "w": "Six",
+     "start": 196.212,
+     "end": 196.532
+    },
+    {
+     "w": "aircraft",
+     "start": 196.532,
+     "end": 197.072
+    },
+    {
+     "w": "carriers,",
+     "start": 197.072,
+     "end": 197.612
+    },
+    {
+     "w": "Japan's",
+     "start": 198.052,
+     "end": 198.592
+    },
+    {
+     "w": "six",
+     "start": 198.592,
+     "end": 198.792
+    },
+    {
+     "w": "largest,",
+     "start": 198.792,
+     "end": 199.412
+    },
+    {
+     "w": "carrying",
+     "start": 199.912,
+     "end": 200.292
+    },
+    {
+     "w": "414",
+     "start": 200.292,
+     "end": 200.792
+    },
+    {
+     "w": "aircraft,",
+     "start": 200.792,
+     "end": 202.132
+    },
+    {
+     "w": "under",
+     "start": 202.132,
+     "end": 202.792
+    },
+    {
+     "w": "Vice",
+     "start": 202.792,
+     "end": 203.112
+    },
+    {
+     "w": "Admiral",
+     "start": 203.112,
+     "end": 203.672
+    },
+    {
+     "w": "Chuichi",
+     "start": 203.672,
+     "end": 204.252
+    },
+    {
+     "w": "Nagumo.",
+     "start": 204.252,
+     "end": 204.792
+    },
+    {
+     "w": "They",
+     "start": 205.432,
+     "end": 205.672
+    },
+    {
+     "w": "were",
+     "start": 205.672,
+     "end": 205.772
+    },
+    {
+     "w": "heading",
+     "start": 205.772,
+     "end": 205.992
+    },
+    {
+     "w": "for",
+     "start": 205.992,
+     "end": 206.272
+    },
+    {
+     "w": "Hawaii.",
+     "start": 206.272,
+     "end": 206.512
+    }
+   ]
+  },
+  {
+   "scene": 25,
+   "text": "Warning number four. December 7, 3:42 in the morning. The minesweeper Condor spots a periscope near the entrance to Pearl Harbor, and alerts the destroyer USS Ward.",
+   "start": 208.189,
+   "end": 221.058,
+   "words": [
+    {
+     "w": "Warning",
+     "start": 208.089,
+     "end": 208.429
+    },
+    {
+     "w": "number",
+     "start": 208.429,
+     "end": 208.749
+    },
+    {
+     "w": "four.",
+     "start": 208.749,
+     "end": 209.229
+    },
+    {
+     "w": "December",
+     "start": 210.029,
+     "end": 210.129
+    },
+    {
+     "w": "7,",
+     "start": 210.129,
+     "end": 210.969
+    },
+    {
+     "w": "3:42",
+     "start": 210.969,
+     "end": 211.809
+    },
+    {
+     "w": "in",
+     "start": 211.809,
+     "end": 212.089
+    },
+    {
+     "w": "the",
+     "start": 212.089,
+     "end": 212.169
+    },
+    {
+     "w": "morning.",
+     "start": 212.169,
+     "end": 212.489
+    },
+    {
+     "w": "The",
+     "start": 213.289,
+     "end": 213.309
+    },
+    {
+     "w": "minesweeper",
+     "start": 213.309,
+     "end": 213.929
+    },
+    {
+     "w": "Condor",
+     "start": 213.929,
+     "end": 214.449
+    },
+    {
+     "w": "spots",
+     "start": 214.449,
+     "end": 214.729
+    },
+    {
+     "w": "a",
+     "start": 214.729,
+     "end": 215.029
+    },
+    {
+     "w": "periscope",
+     "start": 215.029,
+     "end": 215.609
+    },
+    {
+     "w": "near",
+     "start": 215.609,
+     "end": 215.849
+    },
+    {
+     "w": "the",
+     "start": 215.849,
+     "end": 216.009
+    },
+    {
+     "w": "entrance",
+     "start": 216.009,
+     "end": 216.289
+    },
+    {
+     "w": "to",
+     "start": 216.289,
+     "end": 216.529
+    },
+    {
+     "w": "Pearl",
+     "start": 216.529,
+     "end": 216.709
+    },
+    {
+     "w": "Harbor,",
+     "start": 216.709,
+     "end": 217.109
+    },
+    {
+     "w": "and",
+     "start": 217.109,
+     "end": 217.749
+    },
+    {
+     "w": "alerts",
+     "start": 217.749,
+     "end": 217.989
+    },
+    {
+     "w": "the",
+     "start": 217.989,
+     "end": 218.289
+    },
+    {
+     "w": "destroyer",
+     "start": 218.289,
+     "end": 218.669
+    },
+    {
+     "w": "USS",
+     "start": 218.669,
+     "end": 220.649
+    },
+    {
+     "w": "Ward.",
+     "start": 220.649,
+     "end": 220.709
+    }
+   ]
+  },
+  {
+   "scene": 26,
+   "text": "At 6:37, under Lieutenant Commander William Outerbridge, the Ward opens fire on a Japanese midget submarine, and sinks it.",
+   "start": 221.698,
+   "end": 230.906,
+   "words": [
+    {
+     "w": "At",
+     "start": 221.598,
+     "end": 221.818
+    },
+    {
+     "w": "6:37,",
+     "start": 221.818,
+     "end": 222.558
+    },
+    {
+     "w": "under",
+     "start": 223.278,
+     "end": 223.558
+    },
+    {
+     "w": "Lieutenant",
+     "start": 223.558,
+     "end": 223.858
+    },
+    {
+     "w": "Commander",
+     "start": 223.858,
+     "end": 224.338
+    },
+    {
+     "w": "William",
+     "start": 224.338,
+     "end": 224.898
+    },
+    {
+     "w": "Outerbridge,",
+     "start": 224.898,
+     "end": 225.538
+    },
+    {
+     "w": "the",
+     "start": 226.178,
+     "end": 226.338
+    },
+    {
+     "w": "Ward",
+     "start": 226.338,
+     "end": 226.578
+    },
+    {
+     "w": "opens",
+     "start": 226.578,
+     "end": 227.118
+    },
+    {
+     "w": "fire",
+     "start": 227.118,
+     "end": 227.578
+    },
+    {
+     "w": "on",
+     "start": 227.578,
+     "end": 227.938
+    },
+    {
+     "w": "a",
+     "start": 227.938,
+     "end": 228.018
+    },
+    {
+     "w": "Japanese",
+     "start": 228.018,
+     "end": 228.378
+    },
+    {
+     "w": "midget",
+     "start": 228.378,
+     "end": 229.038
+    },
+    {
+     "w": "submarine,",
+     "start": 229.038,
+     "end": 229.638
+    },
+    {
+     "w": "and",
+     "start": 229.638,
+     "end": 230.238
+    },
+    {
+     "w": "sinks",
+     "start": 230.238,
+     "end": 230.478
+    },
+    {
+     "w": "it.",
+     "start": 230.478,
+     "end": 230.838
+    }
+   ]
+  },
+  {
+   "scene": 27,
+   "text": "These are the first American shots of the Pacific War. More than an hour before the bombs fall.",
+   "start": 231.546,
+   "end": 237.704,
+   "words": [
+    {
+     "w": "These",
+     "start": 231.446,
+     "end": 231.726
+    },
+    {
+     "w": "are",
+     "start": 231.726,
+     "end": 231.986
+    },
+    {
+     "w": "the",
+     "start": 231.986,
+     "end": 232.106
+    },
+    {
+     "w": "first",
+     "start": 232.106,
+     "end": 232.446
+    },
+    {
+     "w": "American",
+     "start": 232.446,
+     "end": 232.926
+    },
+    {
+     "w": "shots",
+     "start": 232.926,
+     "end": 233.306
+    },
+    {
+     "w": "of",
+     "start": 233.306,
+     "end": 233.666
+    },
+    {
+     "w": "the",
+     "start": 233.666,
+     "end": 233.766
+    },
+    {
+     "w": "Pacific",
+     "start": 233.766,
+     "end": 234.086
+    },
+    {
+     "w": "War.",
+     "start": 234.086,
+     "end": 234.526
+    },
+    {
+     "w": "More",
+     "start": 235.106,
+     "end": 235.406
+    },
+    {
+     "w": "than",
+     "start": 235.406,
+     "end": 235.686
+    },
+    {
+     "w": "an",
+     "start": 235.686,
+     "end": 235.766
+    },
+    {
+     "w": "hour",
+     "start": 235.766,
+     "end": 236.186
+    },
+    {
+     "w": "before",
+     "start": 236.186,
+     "end": 236.546
+    },
+    {
+     "w": "the",
+     "start": 236.546,
+     "end": 236.746
+    },
+    {
+     "w": "bombs",
+     "start": 236.746,
+     "end": 236.966
+    },
+    {
+     "w": "fall.",
+     "start": 236.966,
+     "end": 237.386
+    }
+   ]
+  },
+  {
+   "scene": 28,
+   "text": "The Ward reports it. But the kill cannot be confirmed, and the report is still being processed when the attack begins.",
+   "start": 238.344,
+   "end": 245.946,
+   "words": [
+    {
+     "w": "The",
+     "start": 238.244,
+     "end": 238.444
+    },
+    {
+     "w": "Ward",
+     "start": 238.444,
+     "end": 238.724
+    },
+    {
+     "w": "reports",
+     "start": 238.724,
+     "end": 239.144
+    },
+    {
+     "w": "it.",
+     "start": 239.144,
+     "end": 239.564
+    },
+    {
+     "w": "But",
+     "start": 239.904,
+     "end": 240.204
+    },
+    {
+     "w": "the",
+     "start": 240.204,
+     "end": 240.324
+    },
+    {
+     "w": "kill",
+     "start": 240.324,
+     "end": 240.604
+    },
+    {
+     "w": "cannot",
+     "start": 240.604,
+     "end": 241.044
+    },
+    {
+     "w": "be",
+     "start": 241.044,
+     "end": 241.304
+    },
+    {
+     "w": "confirmed,",
+     "start": 241.304,
+     "end": 241.764
+    },
+    {
+     "w": "and",
+     "start": 241.764,
+     "end": 242.524
+    },
+    {
+     "w": "the",
+     "start": 242.524,
+     "end": 242.624
+    },
+    {
+     "w": "report",
+     "start": 242.624,
+     "end": 242.904
+    },
+    {
+     "w": "is",
+     "start": 242.904,
+     "end": 243.264
+    },
+    {
+     "w": "still",
+     "start": 243.264,
+     "end": 243.504
+    },
+    {
+     "w": "being",
+     "start": 243.504,
+     "end": 243.724
+    },
+    {
+     "w": "processed",
+     "start": 243.724,
+     "end": 244.084
+    },
+    {
+     "w": "when",
+     "start": 244.084,
+     "end": 244.644
+    },
+    {
+     "w": "the",
+     "start": 244.644,
+     "end": 244.744
+    },
+    {
+     "w": "attack",
+     "start": 244.744,
+     "end": 245.004
+    },
+    {
+     "w": "begins.",
+     "start": 245.004,
+     "end": 245.444
+    }
+   ]
+  },
+  {
+   "scene": 29,
+   "text": "For decades, many doubted the Ward had hit anything at all.",
+   "start": 246.586,
+   "end": 250.241,
+   "words": [
+    {
+     "w": "For",
+     "start": 246.486,
+     "end": 246.726
+    },
+    {
+     "w": "decades,",
+     "start": 246.726,
+     "end": 247.146
+    },
+    {
+     "w": "many",
+     "start": 247.686,
+     "end": 247.806
+    },
+    {
+     "w": "doubted",
+     "start": 247.806,
+     "end": 248.146
+    },
+    {
+     "w": "the",
+     "start": 248.146,
+     "end": 248.406
+    },
+    {
+     "w": "Ward",
+     "start": 248.406,
+     "end": 248.636
+    },
+    {
+     "w": "had",
+     "start": 248.636,
+     "end": 248.866
+    },
+    {
+     "w": "hit",
+     "start": 248.866,
+     "end": 249.046
+    },
+    {
+     "w": "anything",
+     "start": 249.046,
+     "end": 249.446
+    },
+    {
+     "w": "at",
+     "start": 249.446,
+     "end": 249.786
+    },
+    {
+     "w": "all.",
+     "start": 249.786,
+     "end": 250.006
+    }
+   ]
+  },
+  {
+   "scene": 30,
+   "text": "Proof only came in 2002, when the wreck of that submarine was found on the seabed.",
+   "start": 250.881,
+   "end": 257.037,
+   "words": [
+    {
+     "w": "Proof",
+     "start": 250.781,
+     "end": 250.981
+    },
+    {
+     "w": "only",
+     "start": 250.981,
+     "end": 251.341
+    },
+    {
+     "w": "came",
+     "start": 251.341,
+     "end": 251.781
+    },
+    {
+     "w": "in",
+     "start": 251.781,
+     "end": 251.981
+    },
+    {
+     "w": "2002,",
+     "start": 251.981,
+     "end": 252.361
+    },
+    {
+     "w": "when",
+     "start": 253.261,
+     "end": 254.121
+    },
+    {
+     "w": "the",
+     "start": 254.121,
+     "end": 254.221
+    },
+    {
+     "w": "wreck",
+     "start": 254.221,
+     "end": 254.421
+    },
+    {
+     "w": "of",
+     "start": 254.421,
+     "end": 254.581
+    },
+    {
+     "w": "that",
+     "start": 254.581,
+     "end": 254.721
+    },
+    {
+     "w": "submarine",
+     "start": 254.721,
+     "end": 255.241
+    },
+    {
+     "w": "was",
+     "start": 255.241,
+     "end": 255.641
+    },
+    {
+     "w": "found",
+     "start": 255.641,
+     "end": 255.901
+    },
+    {
+     "w": "on",
+     "start": 255.901,
+     "end": 256.241
+    },
+    {
+     "w": "the",
+     "start": 256.241,
+     "end": 256.361
+    },
+    {
+     "w": "seabed.",
+     "start": 256.361,
+     "end": 256.881
+    }
+   ]
+  },
+  {
+   "scene": 31,
+   "text": "Warning number five. 7:02 in the morning. At Opana Point, on Oahu's northern tip, two Army privates are running a mobile radar.",
+   "start": 258.157,
+   "end": 268.255,
+   "words": [
+    {
+     "w": "Warning",
+     "start": 258.057,
+     "end": 258.397
+    },
+    {
+     "w": "number",
+     "start": 258.397,
+     "end": 258.657
+    },
+    {
+     "w": "five.",
+     "start": 258.657,
+     "end": 259.677
+    },
+    {
+     "w": "7:02",
+     "start": 259.677,
+     "end": 260.197
+    },
+    {
+     "w": "in",
+     "start": 260.197,
+     "end": 260.737
+    },
+    {
+     "w": "the",
+     "start": 260.737,
+     "end": 260.817
+    },
+    {
+     "w": "morning.",
+     "start": 260.817,
+     "end": 261.217
+    },
+    {
+     "w": "At",
+     "start": 261.997,
+     "end": 262.217
+    },
+    {
+     "w": "Opana",
+     "start": 262.217,
+     "end": 262.617
+    },
+    {
+     "w": "Point,",
+     "start": 262.617,
+     "end": 263.037
+    },
+    {
+     "w": "on",
+     "start": 263.037,
+     "end": 263.357
+    },
+    {
+     "w": "Oahu's",
+     "start": 263.357,
+     "end": 264.057
+    },
+    {
+     "w": "northern",
+     "start": 264.057,
+     "end": 264.277
+    },
+    {
+     "w": "tip,",
+     "start": 264.277,
+     "end": 264.737
+    },
+    {
+     "w": "two",
+     "start": 265.157,
+     "end": 265.377
+    },
+    {
+     "w": "Army",
+     "start": 265.377,
+     "end": 265.777
+    },
+    {
+     "w": "privates",
+     "start": 265.777,
+     "end": 266.437
+    },
+    {
+     "w": "are",
+     "start": 266.437,
+     "end": 266.557
+    },
+    {
+     "w": "running",
+     "start": 266.557,
+     "end": 266.837
+    },
+    {
+     "w": "a",
+     "start": 266.837,
+     "end": 267.077
+    },
+    {
+     "w": "mobile",
+     "start": 267.077,
+     "end": 267.317
+    },
+    {
+     "w": "radar.",
+     "start": 267.317,
+     "end": 267.757
+    }
+   ]
+  },
+  {
+   "scene": 32,
+   "text": "By General Short's own order, the radar was only allowed to run four hours a day, and it was due to shut down at 7.",
+   "start": 268.895,
+   "end": 277.148,
+   "words": [
+    {
+     "w": "By",
+     "start": 268.795,
+     "end": 269.015
+    },
+    {
+     "w": "General",
+     "start": 269.015,
+     "end": 269.375
+    },
+    {
+     "w": "Short's",
+     "start": 269.375,
+     "end": 269.955
+    },
+    {
+     "w": "own",
+     "start": 269.955,
+     "end": 270.215
+    },
+    {
+     "w": "order,",
+     "start": 270.215,
+     "end": 270.595
+    },
+    {
+     "w": "the",
+     "start": 271.175,
+     "end": 271.235
+    },
+    {
+     "w": "radar",
+     "start": 271.235,
+     "end": 271.475
+    },
+    {
+     "w": "was",
+     "start": 271.475,
+     "end": 271.895
+    },
+    {
+     "w": "only",
+     "start": 271.895,
+     "end": 272.255
+    },
+    {
+     "w": "allowed",
+     "start": 272.255,
+     "end": 272.615
+    },
+    {
+     "w": "to",
+     "start": 272.615,
+     "end": 272.875
+    },
+    {
+     "w": "run",
+     "start": 272.875,
+     "end": 273.075
+    },
+    {
+     "w": "four",
+     "start": 273.075,
+     "end": 273.475
+    },
+    {
+     "w": "hours",
+     "start": 273.475,
+     "end": 273.955
+    },
+    {
+     "w": "a",
+     "start": 273.955,
+     "end": 274.155
+    },
+    {
+     "w": "day,",
+     "start": 274.155,
+     "end": 274.375
+    },
+    {
+     "w": "and",
+     "start": 274.955,
+     "end": 275.135
+    },
+    {
+     "w": "it",
+     "start": 275.135,
+     "end": 275.215
+    },
+    {
+     "w": "was",
+     "start": 275.215,
+     "end": 275.315
+    },
+    {
+     "w": "due",
+     "start": 275.315,
+     "end": 275.535
+    },
+    {
+     "w": "to",
+     "start": 275.535,
+     "end": 275.715
+    },
+    {
+     "w": "shut",
+     "start": 275.715,
+     "end": 275.955
+    },
+    {
+     "w": "down",
+     "start": 275.955,
+     "end": 276.375
+    },
+    {
+     "w": "at",
+     "start": 276.375,
+     "end": 276.535
+    },
+    {
+     "w": "7.",
+     "start": 276.535,
+     "end": 277.148
+    }
+   ]
+  },
+  {
+   "scene": 33,
+   "text": "But the truck taking the two men to breakfast was late. So they kept practicing.",
+   "start": 277.788,
+   "end": 282.576,
+   "words": [
+    {
+     "w": "But",
+     "start": 277.688,
+     "end": 277.888
+    },
+    {
+     "w": "the",
+     "start": 277.888,
+     "end": 278.008
+    },
+    {
+     "w": "truck",
+     "start": 278.008,
+     "end": 278.268
+    },
+    {
+     "w": "taking",
+     "start": 278.268,
+     "end": 278.588
+    },
+    {
+     "w": "the",
+     "start": 278.588,
+     "end": 278.948
+    },
+    {
+     "w": "two",
+     "start": 278.948,
+     "end": 279.128
+    },
+    {
+     "w": "men",
+     "start": 279.128,
+     "end": 279.388
+    },
+    {
+     "w": "to",
+     "start": 279.388,
+     "end": 279.608
+    },
+    {
+     "w": "breakfast",
+     "start": 279.608,
+     "end": 279.868
+    },
+    {
+     "w": "was",
+     "start": 279.868,
+     "end": 280.288
+    },
+    {
+     "w": "late.",
+     "start": 280.288,
+     "end": 280.608
+    },
+    {
+     "w": "So",
+     "start": 281.008,
+     "end": 281.288
+    },
+    {
+     "w": "they",
+     "start": 281.288,
+     "end": 281.408
+    },
+    {
+     "w": "kept",
+     "start": 281.408,
+     "end": 281.628
+    },
+    {
+     "w": "practicing.",
+     "start": 281.628,
+     "end": 282.108
+    }
+   ]
+  },
+  {
+   "scene": 34,
+   "text": "Joseph Lockard and George Elliott see the biggest echo they have ever seen. Planes, about 130 miles out, coming in from the north.",
+   "start": 283.216,
+   "end": 293.078,
+   "words": [
+    {
+     "w": "Joseph",
+     "start": 283.116,
+     "end": 283.596
+    },
+    {
+     "w": "Lockard",
+     "start": 283.596,
+     "end": 284.156
+    },
+    {
+     "w": "and",
+     "start": 284.156,
+     "end": 284.336
+    },
+    {
+     "w": "George",
+     "start": 284.336,
+     "end": 284.556
+    },
+    {
+     "w": "Elliott",
+     "start": 284.556,
+     "end": 284.956
+    },
+    {
+     "w": "see",
+     "start": 284.956,
+     "end": 285.376
+    },
+    {
+     "w": "the",
+     "start": 285.376,
+     "end": 285.516
+    },
+    {
+     "w": "biggest",
+     "start": 285.516,
+     "end": 285.816
+    },
+    {
+     "w": "echo",
+     "start": 285.816,
+     "end": 286.156
+    },
+    {
+     "w": "they",
+     "start": 286.156,
+     "end": 286.556
+    },
+    {
+     "w": "have",
+     "start": 286.556,
+     "end": 286.676
+    },
+    {
+     "w": "ever",
+     "start": 286.676,
+     "end": 286.956
+    },
+    {
+     "w": "seen.",
+     "start": 286.956,
+     "end": 287.336
+    },
+    {
+     "w": "Planes,",
+     "start": 288.076,
+     "end": 288.416
+    },
+    {
+     "w": "about",
+     "start": 289.176,
+     "end": 289.576
+    },
+    {
+     "w": "130",
+     "start": 289.576,
+     "end": 290.136
+    },
+    {
+     "w": "miles",
+     "start": 290.136,
+     "end": 291.016
+    },
+    {
+     "w": "out,",
+     "start": 291.016,
+     "end": 291.496
+    },
+    {
+     "w": "coming",
+     "start": 291.716,
+     "end": 291.956
+    },
+    {
+     "w": "in",
+     "start": 291.956,
+     "end": 292.136
+    },
+    {
+     "w": "from",
+     "start": 292.136,
+     "end": 292.316
+    },
+    {
+     "w": "the",
+     "start": 292.316,
+     "end": 292.456
+    },
+    {
+     "w": "north.",
+     "start": 292.456,
+     "end": 292.716
+    }
+   ]
+  },
+  {
+   "scene": 35,
+   "text": "Most of the staff at the information center have gone to breakfast. Private Joseph McDonald takes the call, and finds the only officer there.",
+   "start": 293.718,
+   "end": 303.202,
+   "words": [
+    {
+     "w": "Most",
+     "start": 293.618,
+     "end": 293.918
+    },
+    {
+     "w": "of",
+     "start": 293.918,
+     "end": 294.078
+    },
+    {
+     "w": "the",
+     "start": 294.078,
+     "end": 294.158
+    },
+    {
+     "w": "staff",
+     "start": 294.158,
+     "end": 294.518
+    },
+    {
+     "w": "at",
+     "start": 294.518,
+     "end": 294.738
+    },
+    {
+     "w": "the",
+     "start": 294.738,
+     "end": 294.838
+    },
+    {
+     "w": "information",
+     "start": 294.838,
+     "end": 294.998
+    },
+    {
+     "w": "center",
+     "start": 294.998,
+     "end": 295.878
+    },
+    {
+     "w": "have",
+     "start": 295.878,
+     "end": 296.178
+    },
+    {
+     "w": "gone",
+     "start": 296.178,
+     "end": 296.418
+    },
+    {
+     "w": "to",
+     "start": 296.418,
+     "end": 296.758
+    },
+    {
+     "w": "breakfast.",
+     "start": 296.758,
+     "end": 297.058
+    },
+    {
+     "w": "Private",
+     "start": 298.138,
+     "end": 298.358
+    },
+    {
+     "w": "Joseph",
+     "start": 298.358,
+     "end": 298.818
+    },
+    {
+     "w": "McDonald",
+     "start": 298.818,
+     "end": 299.178
+    },
+    {
+     "w": "takes",
+     "start": 299.178,
+     "end": 299.938
+    },
+    {
+     "w": "the",
+     "start": 299.938,
+     "end": 300.218
+    },
+    {
+     "w": "call,",
+     "start": 300.218,
+     "end": 300.478
+    },
+    {
+     "w": "and",
+     "start": 300.478,
+     "end": 301.098
+    },
+    {
+     "w": "finds",
+     "start": 301.098,
+     "end": 301.398
+    },
+    {
+     "w": "the",
+     "start": 301.398,
+     "end": 301.738
+    },
+    {
+     "w": "only",
+     "start": 301.738,
+     "end": 302.018
+    },
+    {
+     "w": "officer",
+     "start": 302.018,
+     "end": 302.518
+    },
+    {
+     "w": "there.",
+     "start": 302.518,
+     "end": 302.978
+    }
+   ]
+  },
+  {
+   "scene": 36,
+   "text": "They phone the information center. The officer on duty, Lieutenant Kermit Tyler, is new and barely trained, and he is expecting American B-17 bombers from the mainland.",
+   "start": 303.842,
+   "end": 316.098,
+   "words": [
+    {
+     "w": "They",
+     "start": 303.742,
+     "end": 303.962
+    },
+    {
+     "w": "phone",
+     "start": 303.962,
+     "end": 304.382
+    },
+    {
+     "w": "the",
+     "start": 304.382,
+     "end": 304.542
+    },
+    {
+     "w": "information",
+     "start": 304.542,
+     "end": 304.682
+    },
+    {
+     "w": "center.",
+     "start": 304.682,
+     "end": 305.562
+    },
+    {
+     "w": "The",
+     "start": 306.402,
+     "end": 306.462
+    },
+    {
+     "w": "officer",
+     "start": 306.462,
+     "end": 306.822
+    },
+    {
+     "w": "on",
+     "start": 306.822,
+     "end": 307.162
+    },
+    {
+     "w": "duty,",
+     "start": 307.162,
+     "end": 307.462
+    },
+    {
+     "w": "Lieutenant",
+     "start": 307.962,
+     "end": 308.322
+    },
+    {
+     "w": "Kermit",
+     "start": 308.322,
+     "end": 308.762
+    },
+    {
+     "w": "Tyler,",
+     "start": 308.762,
+     "end": 309.002
+    },
+    {
+     "w": "is",
+     "start": 309.562,
+     "end": 309.862
+    },
+    {
+     "w": "new",
+     "start": 309.862,
+     "end": 310.122
+    },
+    {
+     "w": "and",
+     "start": 310.122,
+     "end": 310.482
+    },
+    {
+     "w": "barely",
+     "start": 310.482,
+     "end": 310.762
+    },
+    {
+     "w": "trained,",
+     "start": 310.762,
+     "end": 311.242
+    },
+    {
+     "w": "and",
+     "start": 312.142,
+     "end": 312.162
+    },
+    {
+     "w": "he",
+     "start": 312.162,
+     "end": 312.282
+    },
+    {
+     "w": "is",
+     "start": 312.282,
+     "end": 312.382
+    },
+    {
+     "w": "expecting",
+     "start": 312.382,
+     "end": 312.782
+    },
+    {
+     "w": "American",
+     "start": 312.782,
+     "end": 313.422
+    },
+    {
+     "w": "B-17",
+     "start": 313.422,
+     "end": 314.222
+    },
+    {
+     "w": "bombers",
+     "start": 314.222,
+     "end": 314.742
+    },
+    {
+     "w": "from",
+     "start": 314.742,
+     "end": 315.242
+    },
+    {
+     "w": "the",
+     "start": 315.242,
+     "end": 315.362
+    },
+    {
+     "w": "mainland.",
+     "start": 315.362,
+     "end": 315.582
+    }
+   ]
+  },
+  {
+   "scene": 37,
+   "text": "Tyler says it is nothing. McDonald calls the radar back, then insists that Tyler talk to Lockard himself.",
+   "start": 316.738,
+   "end": 324.139,
+   "words": [
+    {
+     "w": "Tyler",
+     "start": 316.638,
+     "end": 316.958
+    },
+    {
+     "w": "says",
+     "start": 316.958,
+     "end": 317.358
+    },
+    {
+     "w": "it",
+     "start": 317.358,
+     "end": 317.558
+    },
+    {
+     "w": "is",
+     "start": 317.558,
+     "end": 317.658
+    },
+    {
+     "w": "nothing.",
+     "start": 317.658,
+     "end": 318.018
+    },
+    {
+     "w": "McDonald",
+     "start": 318.878,
+     "end": 318.918
+    },
+    {
+     "w": "calls",
+     "start": 318.918,
+     "end": 319.538
+    },
+    {
+     "w": "the",
+     "start": 319.538,
+     "end": 319.778
+    },
+    {
+     "w": "radar",
+     "start": 319.778,
+     "end": 319.958
+    },
+    {
+     "w": "back,",
+     "start": 319.958,
+     "end": 320.478
+    },
+    {
+     "w": "then",
+     "start": 321.038,
+     "end": 321.158
+    },
+    {
+     "w": "insists",
+     "start": 321.158,
+     "end": 321.518
+    },
+    {
+     "w": "that",
+     "start": 321.518,
+     "end": 321.958
+    },
+    {
+     "w": "Tyler",
+     "start": 321.958,
+     "end": 322.358
+    },
+    {
+     "w": "talk",
+     "start": 322.358,
+     "end": 322.758
+    },
+    {
+     "w": "to",
+     "start": 322.758,
+     "end": 322.978
+    },
+    {
+     "w": "Lockard",
+     "start": 322.978,
+     "end": 323.418
+    },
+    {
+     "w": "himself.",
+     "start": 323.418,
+     "end": 323.678
+    }
+   ]
+  },
+  {
+   "scene": 38,
+   "text": "He tells them not to worry. They keep tracking the planes until 7:40, when they lose contact.",
+   "start": 324.779,
+   "end": 331.304,
+   "words": [
+    {
+     "w": "He",
+     "start": 324.679,
+     "end": 324.879
+    },
+    {
+     "w": "tells",
+     "start": 324.879,
+     "end": 325.119
+    },
+    {
+     "w": "them",
+     "start": 325.119,
+     "end": 325.399
+    },
+    {
+     "w": "not",
+     "start": 325.399,
+     "end": 325.659
+    },
+    {
+     "w": "to",
+     "start": 325.659,
+     "end": 325.859
+    },
+    {
+     "w": "worry.",
+     "start": 325.859,
+     "end": 326.219
+    },
+    {
+     "w": "They",
+     "start": 326.979,
+     "end": 327.039
+    },
+    {
+     "w": "keep",
+     "start": 327.039,
+     "end": 327.239
+    },
+    {
+     "w": "tracking",
+     "start": 327.239,
+     "end": 327.599
+    },
+    {
+     "w": "the",
+     "start": 327.599,
+     "end": 327.859
+    },
+    {
+     "w": "planes",
+     "start": 327.859,
+     "end": 328.079
+    },
+    {
+     "w": "until",
+     "start": 328.079,
+     "end": 328.639
+    },
+    {
+     "w": "7:40,",
+     "start": 328.639,
+     "end": 329.479
+    },
+    {
+     "w": "when",
+     "start": 329.479,
+     "end": 329.919
+    },
+    {
+     "w": "they",
+     "start": 329.919,
+     "end": 330.039
+    },
+    {
+     "w": "lose",
+     "start": 330.039,
+     "end": 330.259
+    },
+    {
+     "w": "contact.",
+     "start": 330.259,
+     "end": 330.699
+    }
+   ]
+  },
+  {
+   "scene": 39,
+   "text": "The plot they drew that morning, the attack coming in from the north, still survives.",
+   "start": 331.944,
+   "end": 336.918,
+   "words": [
+    {
+     "w": "The",
+     "start": 331.844,
+     "end": 332.044
+    },
+    {
+     "w": "plot",
+     "start": 332.044,
+     "end": 332.324
+    },
+    {
+     "w": "they",
+     "start": 332.324,
+     "end": 332.564
+    },
+    {
+     "w": "drew",
+     "start": 332.564,
+     "end": 332.784
+    },
+    {
+     "w": "that",
+     "start": 332.784,
+     "end": 332.984
+    },
+    {
+     "w": "morning,",
+     "start": 332.984,
+     "end": 333.404
+    },
+    {
+     "w": "the",
+     "start": 333.844,
+     "end": 333.964
+    },
+    {
+     "w": "attack",
+     "start": 333.964,
+     "end": 334.244
+    },
+    {
+     "w": "coming",
+     "start": 334.244,
+     "end": 334.664
+    },
+    {
+     "w": "in",
+     "start": 334.664,
+     "end": 334.824
+    },
+    {
+     "w": "from",
+     "start": 334.824,
+     "end": 335.004
+    },
+    {
+     "w": "the",
+     "start": 335.004,
+     "end": 335.144
+    },
+    {
+     "w": "north,",
+     "start": 335.144,
+     "end": 335.424
+    },
+    {
+     "w": "still",
+     "start": 335.424,
+     "end": 335.904
+    },
+    {
+     "w": "survives.",
+     "start": 335.904,
+     "end": 336.324
+    }
+   ]
+  },
+  {
+   "scene": 40,
+   "text": "A Navy board later found that Tyler had been given little or no training, no supervision, and no staff. He was cleared.",
+   "start": 337.558,
+   "end": 345.618,
+   "words": [
+    {
+     "w": "A",
+     "start": 337.458,
+     "end": 337.638
+    },
+    {
+     "w": "Navy",
+     "start": 337.638,
+     "end": 337.818
+    },
+    {
+     "w": "board",
+     "start": 337.818,
+     "end": 338.318
+    },
+    {
+     "w": "later",
+     "start": 338.318,
+     "end": 338.578
+    },
+    {
+     "w": "found",
+     "start": 338.578,
+     "end": 339.018
+    },
+    {
+     "w": "that",
+     "start": 339.018,
+     "end": 339.218
+    },
+    {
+     "w": "Tyler",
+     "start": 339.218,
+     "end": 339.538
+    },
+    {
+     "w": "had",
+     "start": 339.538,
+     "end": 339.938
+    },
+    {
+     "w": "been",
+     "start": 339.938,
+     "end": 340.118
+    },
+    {
+     "w": "given",
+     "start": 340.118,
+     "end": 340.338
+    },
+    {
+     "w": "little",
+     "start": 340.338,
+     "end": 340.698
+    },
+    {
+     "w": "or",
+     "start": 340.698,
+     "end": 340.938
+    },
+    {
+     "w": "no",
+     "start": 340.938,
+     "end": 341.158
+    },
+    {
+     "w": "training,",
+     "start": 341.158,
+     "end": 341.498
+    },
+    {
+     "w": "no",
+     "start": 342.158,
+     "end": 342.298
+    },
+    {
+     "w": "supervision,",
+     "start": 342.298,
+     "end": 342.738
+    },
+    {
+     "w": "and",
+     "start": 343.238,
+     "end": 343.258
+    },
+    {
+     "w": "no",
+     "start": 343.258,
+     "end": 343.478
+    },
+    {
+     "w": "staff.",
+     "start": 343.478,
+     "end": 343.918
+    },
+    {
+     "w": "He",
+     "start": 344.658,
+     "end": 344.738
+    },
+    {
+     "w": "was",
+     "start": 344.738,
+     "end": 344.858
+    },
+    {
+     "w": "cleared.",
+     "start": 344.858,
+     "end": 345.138
+    }
+   ]
+  },
+  {
+   "scene": 41,
+   "text": "Those planes were the first wave. 183 Japanese aircraft, led by Commander Mitsuo Fuchida.",
+   "start": 346.258,
+   "end": 354.107,
+   "words": [
+    {
+     "w": "Those",
+     "start": 346.158,
+     "end": 346.458
+    },
+    {
+     "w": "planes",
+     "start": 346.458,
+     "end": 346.738
+    },
+    {
+     "w": "were",
+     "start": 346.738,
+     "end": 347.238
+    },
+    {
+     "w": "the",
+     "start": 347.238,
+     "end": 347.358
+    },
+    {
+     "w": "first",
+     "start": 347.358,
+     "end": 347.658
+    },
+    {
+     "w": "wave.",
+     "start": 347.658,
+     "end": 347.998
+    },
+    {
+     "w": "183",
+     "start": 349.398,
+     "end": 349.398
+    },
+    {
+     "w": "Japanese",
+     "start": 349.398,
+     "end": 350.478
+    },
+    {
+     "w": "aircraft,",
+     "start": 350.478,
+     "end": 351.018
+    },
+    {
+     "w": "led",
+     "start": 351.018,
+     "end": 351.958
+    },
+    {
+     "w": "by",
+     "start": 351.958,
+     "end": 352.258
+    },
+    {
+     "w": "Commander",
+     "start": 352.258,
+     "end": 352.718
+    },
+    {
+     "w": "Mitsuo",
+     "start": 352.718,
+     "end": 353.358
+    },
+    {
+     "w": "Fuchida.",
+     "start": 353.358,
+     "end": 354.107
+    }
+   ]
+  },
+  {
+   "scene": 42,
+   "text": "And there was one more warning. In Washington, codebreakers had decoded a long Japanese message, ordered to be delivered at 1 PM Washington time. Dawn, in Hawaii.",
+   "start": 355.227,
+   "end": 367.576,
+   "words": [
+    {
+     "w": "And",
+     "start": 355.127,
+     "end": 355.327
+    },
+    {
+     "w": "there",
+     "start": 355.327,
+     "end": 355.447
+    },
+    {
+     "w": "was",
+     "start": 355.447,
+     "end": 355.607
+    },
+    {
+     "w": "one",
+     "start": 355.607,
+     "end": 355.847
+    },
+    {
+     "w": "more",
+     "start": 355.847,
+     "end": 356.047
+    },
+    {
+     "w": "warning.",
+     "start": 356.047,
+     "end": 356.547
+    },
+    {
+     "w": "In",
+     "start": 357.427,
+     "end": 357.447
+    },
+    {
+     "w": "Washington,",
+     "start": 357.447,
+     "end": 357.967
+    },
+    {
+     "w": "codebreakers",
+     "start": 357.967,
+     "end": 359.127
+    },
+    {
+     "w": "had",
+     "start": 359.127,
+     "end": 359.247
+    },
+    {
+     "w": "decoded",
+     "start": 359.247,
+     "end": 359.627
+    },
+    {
+     "w": "a",
+     "start": 359.627,
+     "end": 359.847
+    },
+    {
+     "w": "long",
+     "start": 359.847,
+     "end": 360.067
+    },
+    {
+     "w": "Japanese",
+     "start": 360.067,
+     "end": 360.707
+    },
+    {
+     "w": "message,",
+     "start": 360.707,
+     "end": 361.427
+    },
+    {
+     "w": "ordered",
+     "start": 361.427,
+     "end": 362.187
+    },
+    {
+     "w": "to",
+     "start": 362.187,
+     "end": 362.427
+    },
+    {
+     "w": "be",
+     "start": 362.427,
+     "end": 362.527
+    },
+    {
+     "w": "delivered",
+     "start": 362.527,
+     "end": 362.907
+    },
+    {
+     "w": "at",
+     "start": 362.907,
+     "end": 363.167
+    },
+    {
+     "w": "1",
+     "start": 363.167,
+     "end": 363.517
+    },
+    {
+     "w": "PM",
+     "start": 363.517,
+     "end": 363.867
+    },
+    {
+     "w": "Washington",
+     "start": 363.867,
+     "end": 364.547
+    },
+    {
+     "w": "time.",
+     "start": 364.547,
+     "end": 365.247
+    },
+    {
+     "w": "Dawn,",
+     "start": 366.007,
+     "end": 366.127
+    },
+    {
+     "w": "in",
+     "start": 366.127,
+     "end": 366.767
+    },
+    {
+     "w": "Hawaii.",
+     "start": 366.767,
+     "end": 367.047
+    }
+   ]
+  },
+  {
+   "scene": 43,
+   "text": "The Japanese code was called Purple, and American codebreakers, in a program called Magic, could read it.",
+   "start": 368.216,
+   "end": 375.127,
+   "words": [
+    {
+     "w": "The",
+     "start": 368.116,
+     "end": 368.316
+    },
+    {
+     "w": "Japanese",
+     "start": 368.316,
+     "end": 368.776
+    },
+    {
+     "w": "code",
+     "start": 368.776,
+     "end": 369.216
+    },
+    {
+     "w": "was",
+     "start": 369.216,
+     "end": 369.596
+    },
+    {
+     "w": "called",
+     "start": 369.596,
+     "end": 369.896
+    },
+    {
+     "w": "Purple,",
+     "start": 369.896,
+     "end": 370.196
+    },
+    {
+     "w": "and",
+     "start": 370.816,
+     "end": 371.156
+    },
+    {
+     "w": "American",
+     "start": 371.156,
+     "end": 371.516
+    },
+    {
+     "w": "codebreakers,",
+     "start": 371.516,
+     "end": 372.536
+    },
+    {
+     "w": "in",
+     "start": 372.536,
+     "end": 372.676
+    },
+    {
+     "w": "a",
+     "start": 372.676,
+     "end": 372.736
+    },
+    {
+     "w": "program",
+     "start": 372.736,
+     "end": 373.056
+    },
+    {
+     "w": "called",
+     "start": 373.056,
+     "end": 373.496
+    },
+    {
+     "w": "Magic,",
+     "start": 373.496,
+     "end": 373.916
+    },
+    {
+     "w": "could",
+     "start": 373.916,
+     "end": 374.556
+    },
+    {
+     "w": "read",
+     "start": 374.556,
+     "end": 374.816
+    },
+    {
+     "w": "it.",
+     "start": 374.816,
+     "end": 375.036
+    }
+   ]
+  },
+  {
+   "scene": 44,
+   "text": "The message came in fourteen parts. The first thirteen were decoded on December 6. The fourteenth was not decoded until it was too late.",
+   "start": 375.767,
+   "end": 385.387,
+   "words": [
+    {
+     "w": "The",
+     "start": 375.667,
+     "end": 375.867
+    },
+    {
+     "w": "message",
+     "start": 375.867,
+     "end": 376.147
+    },
+    {
+     "w": "came",
+     "start": 376.147,
+     "end": 376.547
+    },
+    {
+     "w": "in",
+     "start": 376.547,
+     "end": 376.767
+    },
+    {
+     "w": "fourteen",
+     "start": 376.767,
+     "end": 377.087
+    },
+    {
+     "w": "parts.",
+     "start": 377.087,
+     "end": 377.707
+    },
+    {
+     "w": "The",
+     "start": 378.587,
+     "end": 378.607
+    },
+    {
+     "w": "first",
+     "start": 378.607,
+     "end": 378.867
+    },
+    {
+     "w": "thirteen",
+     "start": 378.867,
+     "end": 379.287
+    },
+    {
+     "w": "were",
+     "start": 379.287,
+     "end": 379.647
+    },
+    {
+     "w": "decoded",
+     "start": 379.647,
+     "end": 380.107
+    },
+    {
+     "w": "on",
+     "start": 380.107,
+     "end": 380.387
+    },
+    {
+     "w": "December",
+     "start": 380.387,
+     "end": 380.687
+    },
+    {
+     "w": "6.",
+     "start": 380.687,
+     "end": 382.067
+    },
+    {
+     "w": "The",
+     "start": 382.067,
+     "end": 382.087
+    },
+    {
+     "w": "fourteenth",
+     "start": 382.087,
+     "end": 382.847
+    },
+    {
+     "w": "was",
+     "start": 382.847,
+     "end": 382.967
+    },
+    {
+     "w": "not",
+     "start": 382.967,
+     "end": 383.187
+    },
+    {
+     "w": "decoded",
+     "start": 383.187,
+     "end": 383.807
+    },
+    {
+     "w": "until",
+     "start": 383.807,
+     "end": 384.307
+    },
+    {
+     "w": "it",
+     "start": 384.307,
+     "end": 384.447
+    },
+    {
+     "w": "was",
+     "start": 384.447,
+     "end": 384.567
+    },
+    {
+     "w": "too",
+     "start": 384.567,
+     "end": 384.767
+    },
+    {
+     "w": "late.",
+     "start": 384.767,
+     "end": 385.067
+    }
+   ]
+  },
+  {
+   "scene": 45,
+   "text": "That morning, General George Marshall, the Army's chief of staff, ordered a warning sent to American bases.",
+   "start": 386.027,
+   "end": 393.098,
+   "words": [
+    {
+     "w": "That",
+     "start": 385.927,
+     "end": 386.167
+    },
+    {
+     "w": "morning,",
+     "start": 386.167,
+     "end": 386.507
+    },
+    {
+     "w": "General",
+     "start": 386.787,
+     "end": 387.027
+    },
+    {
+     "w": "George",
+     "start": 387.027,
+     "end": 387.507
+    },
+    {
+     "w": "Marshall,",
+     "start": 387.507,
+     "end": 387.767
+    },
+    {
+     "w": "the",
+     "start": 388.487,
+     "end": 388.567
+    },
+    {
+     "w": "Army's",
+     "start": 388.567,
+     "end": 389.007
+    },
+    {
+     "w": "chief",
+     "start": 389.007,
+     "end": 389.187
+    },
+    {
+     "w": "of",
+     "start": 389.187,
+     "end": 389.387
+    },
+    {
+     "w": "staff,",
+     "start": 389.387,
+     "end": 389.727
+    },
+    {
+     "w": "ordered",
+     "start": 390.367,
+     "end": 390.707
+    },
+    {
+     "w": "a",
+     "start": 390.707,
+     "end": 390.807
+    },
+    {
+     "w": "warning",
+     "start": 390.807,
+     "end": 391.147
+    },
+    {
+     "w": "sent",
+     "start": 391.147,
+     "end": 391.507
+    },
+    {
+     "w": "to",
+     "start": 391.507,
+     "end": 391.787
+    },
+    {
+     "w": "American",
+     "start": 391.787,
+     "end": 392.127
+    },
+    {
+     "w": "bases.",
+     "start": 392.127,
+     "end": 392.587
+    }
+   ]
+  },
+  {
+   "scene": 46,
+   "text": "But because of atmospheric conditions, the message to Hawaii went by Western Union, over the undersea cable, not by military radio.",
+   "start": 393.738,
+   "end": 403.731,
+   "words": [
+    {
+     "w": "But",
+     "start": 393.638,
+     "end": 393.818
+    },
+    {
+     "w": "because",
+     "start": 393.818,
+     "end": 394.098
+    },
+    {
+     "w": "of",
+     "start": 394.098,
+     "end": 394.338
+    },
+    {
+     "w": "atmospheric",
+     "start": 394.338,
+     "end": 394.778
+    },
+    {
+     "w": "conditions,",
+     "start": 394.778,
+     "end": 395.578
+    },
+    {
+     "w": "the",
+     "start": 396.538,
+     "end": 396.558
+    },
+    {
+     "w": "message",
+     "start": 396.558,
+     "end": 396.938
+    },
+    {
+     "w": "to",
+     "start": 396.938,
+     "end": 397.218
+    },
+    {
+     "w": "Hawaii",
+     "start": 397.218,
+     "end": 397.578
+    },
+    {
+     "w": "went",
+     "start": 397.578,
+     "end": 398.078
+    },
+    {
+     "w": "by",
+     "start": 398.078,
+     "end": 398.358
+    },
+    {
+     "w": "Western",
+     "start": 398.358,
+     "end": 398.778
+    },
+    {
+     "w": "Union,",
+     "start": 398.778,
+     "end": 399.178
+    },
+    {
+     "w": "over",
+     "start": 399.178,
+     "end": 400.118
+    },
+    {
+     "w": "the",
+     "start": 400.118,
+     "end": 400.298
+    },
+    {
+     "w": "undersea",
+     "start": 400.298,
+     "end": 400.838
+    },
+    {
+     "w": "cable,",
+     "start": 400.838,
+     "end": 401.298
+    },
+    {
+     "w": "not",
+     "start": 401.838,
+     "end": 401.958
+    },
+    {
+     "w": "by",
+     "start": 401.958,
+     "end": 402.218
+    },
+    {
+     "w": "military",
+     "start": 402.218,
+     "end": 402.618
+    },
+    {
+     "w": "radio.",
+     "start": 402.618,
+     "end": 403.398
+    }
+   ]
+  },
+  {
+   "scene": 47,
+   "text": "The telegram messenger was on his way to deliver it, when the attack began.",
+   "start": 404.371,
+   "end": 409.208,
+   "words": [
+    {
+     "w": "The",
+     "start": 404.271,
+     "end": 404.451
+    },
+    {
+     "w": "telegram",
+     "start": 404.451,
+     "end": 404.891
+    },
+    {
+     "w": "messenger",
+     "start": 404.891,
+     "end": 405.371
+    },
+    {
+     "w": "was",
+     "start": 405.371,
+     "end": 405.871
+    },
+    {
+     "w": "on",
+     "start": 405.871,
+     "end": 406.091
+    },
+    {
+     "w": "his",
+     "start": 406.091,
+     "end": 406.311
+    },
+    {
+     "w": "way",
+     "start": 406.311,
+     "end": 406.531
+    },
+    {
+     "w": "to",
+     "start": 406.531,
+     "end": 406.731
+    },
+    {
+     "w": "deliver",
+     "start": 406.731,
+     "end": 407.051
+    },
+    {
+     "w": "it,",
+     "start": 407.051,
+     "end": 407.391
+    },
+    {
+     "w": "when",
+     "start": 407.391,
+     "end": 407.931
+    },
+    {
+     "w": "the",
+     "start": 407.931,
+     "end": 408.071
+    },
+    {
+     "w": "attack",
+     "start": 408.071,
+     "end": 408.351
+    },
+    {
+     "w": "began.",
+     "start": 408.351,
+     "end": 408.831
+    }
+   ]
+  },
+  {
+   "scene": 48,
+   "text": "At 7:48, the first wave struck. In all, 353 Japanese planes came in two waves.",
+   "start": 410.488,
+   "end": 418.421,
+   "words": [
+    {
+     "w": "At",
+     "start": 410.388,
+     "end": 410.628
+    },
+    {
+     "w": "7:48,",
+     "start": 410.628,
+     "end": 411.468
+    },
+    {
+     "w": "the",
+     "start": 411.928,
+     "end": 411.988
+    },
+    {
+     "w": "first",
+     "start": 411.988,
+     "end": 412.208
+    },
+    {
+     "w": "wave",
+     "start": 412.208,
+     "end": 412.528
+    },
+    {
+     "w": "struck.",
+     "start": 412.528,
+     "end": 412.948
+    },
+    {
+     "w": "In",
+     "start": 413.908,
+     "end": 413.928
+    },
+    {
+     "w": "all,",
+     "start": 413.928,
+     "end": 414.128
+    },
+    {
+     "w": "353",
+     "start": 414.688,
+     "end": 415.308
+    },
+    {
+     "w": "Japanese",
+     "start": 415.308,
+     "end": 416.248
+    },
+    {
+     "w": "planes",
+     "start": 416.248,
+     "end": 416.648
+    },
+    {
+     "w": "came",
+     "start": 416.648,
+     "end": 417.168
+    },
+    {
+     "w": "in",
+     "start": 417.168,
+     "end": 417.388
+    },
+    {
+     "w": "two",
+     "start": 417.388,
+     "end": 417.608
+    },
+    {
+     "w": "waves.",
+     "start": 417.608,
+     "end": 417.948
+    }
+   ]
+  },
+  {
+   "scene": 49,
+   "text": "A second wave of 171 planes followed, led by Lieutenant Commander Shigekazu Shimazaki.",
+   "start": 419.061,
+   "end": 426.706,
+   "words": [
+    {
+     "w": "A",
+     "start": 418.961,
+     "end": 419.121
+    },
+    {
+     "w": "second",
+     "start": 419.121,
+     "end": 419.441
+    },
+    {
+     "w": "wave",
+     "start": 419.441,
+     "end": 419.801
+    },
+    {
+     "w": "of",
+     "start": 419.801,
+     "end": 420.101
+    },
+    {
+     "w": "171",
+     "start": 420.101,
+     "end": 421.161
+    },
+    {
+     "w": "planes",
+     "start": 421.161,
+     "end": 421.821
+    },
+    {
+     "w": "followed,",
+     "start": 421.821,
+     "end": 422.541
+    },
+    {
+     "w": "led",
+     "start": 422.981,
+     "end": 423.401
+    },
+    {
+     "w": "by",
+     "start": 423.401,
+     "end": 423.641
+    },
+    {
+     "w": "Lieutenant",
+     "start": 423.641,
+     "end": 424.021
+    },
+    {
+     "w": "Commander",
+     "start": 424.021,
+     "end": 424.601
+    },
+    {
+     "w": "Shigekazu",
+     "start": 424.601,
+     "end": 425.761
+    },
+    {
+     "w": "Shimazaki.",
+     "start": 425.761,
+     "end": 426.381
+    }
+   ]
+  },
+  {
+   "scene": 50,
+   "text": "On Battleship Row, every battleship was damaged. Four were sunk.",
+   "start": 427.346,
+   "end": 431.576,
+   "words": [
+    {
+     "w": "On",
+     "start": 427.246,
+     "end": 427.466
+    },
+    {
+     "w": "Battleship",
+     "start": 427.466,
+     "end": 427.986
+    },
+    {
+     "w": "Row,",
+     "start": 427.986,
+     "end": 428.186
+    },
+    {
+     "w": "every",
+     "start": 428.506,
+     "end": 428.646
+    },
+    {
+     "w": "battleship",
+     "start": 428.646,
+     "end": 429.266
+    },
+    {
+     "w": "was",
+     "start": 429.266,
+     "end": 429.446
+    },
+    {
+     "w": "damaged.",
+     "start": 429.446,
+     "end": 429.786
+    },
+    {
+     "w": "Four",
+     "start": 430.446,
+     "end": 430.686
+    },
+    {
+     "w": "were",
+     "start": 430.686,
+     "end": 430.966
+    },
+    {
+     "w": "sunk.",
+     "start": 430.966,
+     "end": 431.286
+    }
+   ]
+  },
+  {
+   "scene": 51,
+   "text": "The USS Arizona exploded and sank. 1,177 men died aboard her.",
+   "start": 432.216,
+   "end": 439.99,
+   "words": [
+    {
+     "w": "The",
+     "start": 432.116,
+     "end": 432.316
+    },
+    {
+     "w": "USS",
+     "start": 432.316,
+     "end": 433.576
+    },
+    {
+     "w": "Arizona",
+     "start": 433.576,
+     "end": 434.116
+    },
+    {
+     "w": "exploded",
+     "start": 434.116,
+     "end": 434.656
+    },
+    {
+     "w": "and",
+     "start": 434.656,
+     "end": 435.096
+    },
+    {
+     "w": "sank.",
+     "start": 435.096,
+     "end": 435.436
+    },
+    {
+     "w": "1,177",
+     "start": 435.436,
+     "end": 437.236
+    },
+    {
+     "w": "men",
+     "start": 437.236,
+     "end": 438.696
+    },
+    {
+     "w": "died",
+     "start": 438.696,
+     "end": 439.156
+    },
+    {
+     "w": "aboard",
+     "start": 439.156,
+     "end": 439.556
+    },
+    {
+     "w": "her.",
+     "start": 439.556,
+     "end": 439.816
+    }
+   ]
+  },
+  {
+   "scene": 52,
+   "text": "On the airfields, the planes parked together against sabotage were destroyed where they stood. 188 American aircraft were lost.",
+   "start": 440.79,
+   "end": 450.087,
+   "words": [
+    {
+     "w": "On",
+     "start": 440.69,
+     "end": 440.93
+    },
+    {
+     "w": "the",
+     "start": 440.93,
+     "end": 441.05
+    },
+    {
+     "w": "airfields,",
+     "start": 441.05,
+     "end": 441.63
+    },
+    {
+     "w": "the",
+     "start": 442.01,
+     "end": 442.11
+    },
+    {
+     "w": "planes",
+     "start": 442.11,
+     "end": 442.41
+    },
+    {
+     "w": "parked",
+     "start": 442.41,
+     "end": 442.75
+    },
+    {
+     "w": "together",
+     "start": 442.75,
+     "end": 443.25
+    },
+    {
+     "w": "against",
+     "start": 443.25,
+     "end": 443.71
+    },
+    {
+     "w": "sabotage",
+     "start": 443.71,
+     "end": 444.03
+    },
+    {
+     "w": "were",
+     "start": 444.03,
+     "end": 444.67
+    },
+    {
+     "w": "destroyed",
+     "start": 444.67,
+     "end": 445.01
+    },
+    {
+     "w": "where",
+     "start": 445.01,
+     "end": 445.55
+    },
+    {
+     "w": "they",
+     "start": 445.55,
+     "end": 445.73
+    },
+    {
+     "w": "stood.",
+     "start": 445.73,
+     "end": 446.13
+    },
+    {
+     "w": "188",
+     "start": 447.45,
+     "end": 447.45
+    },
+    {
+     "w": "American",
+     "start": 447.45,
+     "end": 448.51
+    },
+    {
+     "w": "aircraft",
+     "start": 448.51,
+     "end": 448.87
+    },
+    {
+     "w": "were",
+     "start": 448.87,
+     "end": 449.39
+    },
+    {
+     "w": "lost.",
+     "start": 449.39,
+     "end": 449.71
+    }
+   ]
+  },
+  {
+   "scene": 53,
+   "text": "By the end of the morning, 2,403 Americans were dead, including 68 civilians.",
+   "start": 450.727,
+   "end": 457.876,
+   "words": [
+    {
+     "w": "By",
+     "start": 450.627,
+     "end": 450.807
+    },
+    {
+     "w": "the",
+     "start": 450.807,
+     "end": 450.927
+    },
+    {
+     "w": "end",
+     "start": 450.927,
+     "end": 451.127
+    },
+    {
+     "w": "of",
+     "start": 451.127,
+     "end": 451.227
+    },
+    {
+     "w": "the",
+     "start": 451.227,
+     "end": 451.347
+    },
+    {
+     "w": "morning,",
+     "start": 451.347,
+     "end": 451.727
+    },
+    {
+     "w": "2,403",
+     "start": 451.727,
+     "end": 452.967
+    },
+    {
+     "w": "Americans",
+     "start": 452.967,
+     "end": 454.347
+    },
+    {
+     "w": "were",
+     "start": 454.347,
+     "end": 454.727
+    },
+    {
+     "w": "dead,",
+     "start": 454.727,
+     "end": 454.967
+    },
+    {
+     "w": "including",
+     "start": 455.947,
+     "end": 455.947
+    },
+    {
+     "w": "68",
+     "start": 455.947,
+     "end": 456.587
+    },
+    {
+     "w": "civilians.",
+     "start": 456.587,
+     "end": 457.287
+    }
+   ]
+  },
+  {
+   "scene": 54,
+   "text": "2,008 sailors. 218 soldiers and airmen. 109 Marines. 1,178 more were wounded.",
+   "start": 458.676,
+   "end": 469.3,
+   "words": [
+    {
+     "w": "2,008",
+     "start": 458.676,
+     "end": 459.816
+    },
+    {
+     "w": "sailors.",
+     "start": 459.816,
+     "end": 460.436
+    },
+    {
+     "w": "218",
+     "start": 460.956,
+     "end": 461.456
+    },
+    {
+     "w": "soldiers",
+     "start": 461.456,
+     "end": 462.496
+    },
+    {
+     "w": "and",
+     "start": 462.836,
+     "end": 462.836
+    },
+    {
+     "w": "airmen.",
+     "start": 462.836,
+     "end": 463.296
+    },
+    {
+     "w": "109",
+     "start": 464.316,
+     "end": 464.316
+    },
+    {
+     "w": "Marines.",
+     "start": 464.316,
+     "end": 464.996
+    },
+    {
+     "w": "1,178",
+     "start": 464.996,
+     "end": 467.436
+    },
+    {
+     "w": "more",
+     "start": 467.436,
+     "end": 468.476
+    },
+    {
+     "w": "were",
+     "start": 468.476,
+     "end": 468.676
+    },
+    {
+     "w": "wounded.",
+     "start": 468.676,
+     "end": 469.036
+    }
+   ]
+  },
+  {
+   "scene": 55,
+   "text": "Japan lost 29 aircraft and five midget submarines.",
+   "start": 470.1,
+   "end": 474.428,
+   "words": [
+    {
+     "w": "Japan",
+     "start": 470.0,
+     "end": 470.42
+    },
+    {
+     "w": "lost",
+     "start": 470.42,
+     "end": 470.72
+    },
+    {
+     "w": "29",
+     "start": 470.72,
+     "end": 471.22
+    },
+    {
+     "w": "aircraft",
+     "start": 471.22,
+     "end": 471.86
+    },
+    {
+     "w": "and",
+     "start": 471.86,
+     "end": 472.62
+    },
+    {
+     "w": "five",
+     "start": 472.62,
+     "end": 473.04
+    },
+    {
+     "w": "midget",
+     "start": 473.04,
+     "end": 473.4
+    },
+    {
+     "w": "submarines.",
+     "start": 473.4,
+     "end": 474.04
+    }
+   ]
+  },
+  {
+   "scene": 56,
+   "text": "And Admiral Yamamoto, who planned the attack, later called the decision not to launch a third strike \"a great mistake.\"",
+   "start": 475.228,
+   "end": 483.369,
+   "words": [
+    {
+     "w": "And",
+     "start": 475.228,
+     "end": 475.348
+    },
+    {
+     "w": "Admiral",
+     "start": 475.328,
+     "end": 475.888
+    },
+    {
+     "w": "Yamamoto,",
+     "start": 475.888,
+     "end": 476.548
+    },
+    {
+     "w": "who",
+     "start": 476.548,
+     "end": 477.008
+    },
+    {
+     "w": "planned",
+     "start": 477.008,
+     "end": 477.288
+    },
+    {
+     "w": "the",
+     "start": 477.288,
+     "end": 477.528
+    },
+    {
+     "w": "attack,",
+     "start": 477.528,
+     "end": 477.928
+    },
+    {
+     "w": "later",
+     "start": 477.928,
+     "end": 478.748
+    },
+    {
+     "w": "called",
+     "start": 478.748,
+     "end": 479.048
+    },
+    {
+     "w": "the",
+     "start": 479.048,
+     "end": 479.308
+    },
+    {
+     "w": "decision",
+     "start": 479.308,
+     "end": 479.628
+    },
+    {
+     "w": "not",
+     "start": 479.628,
+     "end": 480.008
+    },
+    {
+     "w": "to",
+     "start": 480.008,
+     "end": 480.208
+    },
+    {
+     "w": "launch",
+     "start": 480.208,
+     "end": 480.468
+    },
+    {
+     "w": "a",
+     "start": 480.468,
+     "end": 480.688
+    },
+    {
+     "w": "third",
+     "start": 480.688,
+     "end": 481.008
+    },
+    {
+     "w": "strike",
+     "start": 481.008,
+     "end": 481.388
+    },
+    {
+     "w": "\"a",
+     "start": 482.188,
+     "end": 482.208
+    },
+    {
+     "w": "great",
+     "start": 482.208,
+     "end": 482.428
+    },
+    {
+     "w": "mistake.\"",
+     "start": 482.428,
+     "end": 482.928
+    }
+   ]
+  },
+  {
+   "scene": 57,
+   "text": "Japan's formal message to Washington was delivered more than an hour after the attack had begun.",
+   "start": 484.329,
+   "end": 490.741,
+   "words": [
+    {
+     "w": "Japan's",
+     "start": 484.229,
+     "end": 484.909
+    },
+    {
+     "w": "formal",
+     "start": 484.909,
+     "end": 485.129
+    },
+    {
+     "w": "message",
+     "start": 485.129,
+     "end": 485.669
+    },
+    {
+     "w": "to",
+     "start": 485.669,
+     "end": 485.949
+    },
+    {
+     "w": "Washington",
+     "start": 485.949,
+     "end": 486.649
+    },
+    {
+     "w": "was",
+     "start": 486.649,
+     "end": 487.269
+    },
+    {
+     "w": "delivered",
+     "start": 487.269,
+     "end": 487.649
+    },
+    {
+     "w": "more",
+     "start": 487.649,
+     "end": 488.189
+    },
+    {
+     "w": "than",
+     "start": 488.189,
+     "end": 488.469
+    },
+    {
+     "w": "an",
+     "start": 488.469,
+     "end": 488.569
+    },
+    {
+     "w": "hour",
+     "start": 488.569,
+     "end": 488.969
+    },
+    {
+     "w": "after",
+     "start": 488.969,
+     "end": 489.409
+    },
+    {
+     "w": "the",
+     "start": 489.409,
+     "end": 489.569
+    },
+    {
+     "w": "attack",
+     "start": 489.569,
+     "end": 489.929
+    },
+    {
+     "w": "had",
+     "start": 489.929,
+     "end": 490.109
+    },
+    {
+     "w": "begun.",
+     "start": 490.109,
+     "end": 490.449
+    }
+   ]
+  },
+  {
+   "scene": 58,
+   "text": "The next day, President Roosevelt called December 7 \"a date which will live in infamy.\" America declared war on Japan.",
+   "start": 491.861,
+   "end": 500.553,
+   "words": [
+    {
+     "w": "The",
+     "start": 491.761,
+     "end": 491.941
+    },
+    {
+     "w": "next",
+     "start": 491.941,
+     "end": 492.081
+    },
+    {
+     "w": "day,",
+     "start": 492.081,
+     "end": 492.441
+    },
+    {
+     "w": "President",
+     "start": 492.661,
+     "end": 493.021
+    },
+    {
+     "w": "Roosevelt",
+     "start": 493.021,
+     "end": 493.481
+    },
+    {
+     "w": "called",
+     "start": 493.481,
+     "end": 493.901
+    },
+    {
+     "w": "December",
+     "start": 493.901,
+     "end": 494.361
+    },
+    {
+     "w": "7",
+     "start": 494.361,
+     "end": 495.541
+    },
+    {
+     "w": "\"a",
+     "start": 495.541,
+     "end": 495.601
+    },
+    {
+     "w": "date",
+     "start": 495.601,
+     "end": 495.801
+    },
+    {
+     "w": "which",
+     "start": 495.801,
+     "end": 496.141
+    },
+    {
+     "w": "will",
+     "start": 496.141,
+     "end": 496.341
+    },
+    {
+     "w": "live",
+     "start": 496.341,
+     "end": 496.661
+    },
+    {
+     "w": "in",
+     "start": 496.661,
+     "end": 496.861
+    },
+    {
+     "w": "infamy.\"",
+     "start": 496.861,
+     "end": 497.361
+    },
+    {
+     "w": "America",
+     "start": 498.541,
+     "end": 498.541
+    },
+    {
+     "w": "declared",
+     "start": 498.541,
+     "end": 498.841
+    },
+    {
+     "w": "war",
+     "start": 498.841,
+     "end": 499.441
+    },
+    {
+     "w": "on",
+     "start": 499.441,
+     "end": 499.801
+    },
+    {
+     "w": "Japan.",
+     "start": 499.801,
+     "end": 500.101
+    }
+   ]
+  },
+  {
+   "scene": 59,
+   "text": "Three days later, Germany and Italy declared war on the United States. The war was now global.",
+   "start": 501.353,
+   "end": 508.147,
+   "words": [
+    {
+     "w": "Three",
+     "start": 501.253,
+     "end": 501.573
+    },
+    {
+     "w": "days",
+     "start": 501.573,
+     "end": 501.833
+    },
+    {
+     "w": "later,",
+     "start": 501.833,
+     "end": 502.273
+    },
+    {
+     "w": "Germany",
+     "start": 502.473,
+     "end": 502.873
+    },
+    {
+     "w": "and",
+     "start": 502.873,
+     "end": 503.153
+    },
+    {
+     "w": "Italy",
+     "start": 503.153,
+     "end": 503.453
+    },
+    {
+     "w": "declared",
+     "start": 503.453,
+     "end": 504.013
+    },
+    {
+     "w": "war",
+     "start": 504.013,
+     "end": 504.353
+    },
+    {
+     "w": "on",
+     "start": 504.353,
+     "end": 504.813
+    },
+    {
+     "w": "the",
+     "start": 504.813,
+     "end": 504.913
+    },
+    {
+     "w": "United",
+     "start": 504.913,
+     "end": 505.073
+    },
+    {
+     "w": "States.",
+     "start": 505.073,
+     "end": 505.653
+    },
+    {
+     "w": "The",
+     "start": 506.493,
+     "end": 506.533
+    },
+    {
+     "w": "war",
+     "start": 506.533,
+     "end": 506.773
+    },
+    {
+     "w": "was",
+     "start": 506.773,
+     "end": 507.113
+    },
+    {
+     "w": "now",
+     "start": 507.113,
+     "end": 507.413
+    },
+    {
+     "w": "global.",
+     "start": 507.413,
+     "end": 507.733
+    }
+   ]
+  },
+  {
+   "scene": 60,
+   "text": "Ten days after the attack, Admiral Kimmel and General Short were relieved of command.",
+   "start": 509.107,
+   "end": 514.572,
+   "words": [
+    {
+     "w": "Ten",
+     "start": 509.007,
+     "end": 509.247
+    },
+    {
+     "w": "days",
+     "start": 509.247,
+     "end": 509.527
+    },
+    {
+     "w": "after",
+     "start": 509.527,
+     "end": 509.887
+    },
+    {
+     "w": "the",
+     "start": 509.887,
+     "end": 510.047
+    },
+    {
+     "w": "attack,",
+     "start": 510.047,
+     "end": 510.447
+    },
+    {
+     "w": "Admiral",
+     "start": 511.147,
+     "end": 511.407
+    },
+    {
+     "w": "Kimmel",
+     "start": 511.407,
+     "end": 511.767
+    },
+    {
+     "w": "and",
+     "start": 511.767,
+     "end": 512.147
+    },
+    {
+     "w": "General",
+     "start": 512.147,
+     "end": 512.347
+    },
+    {
+     "w": "Short",
+     "start": 512.347,
+     "end": 512.827
+    },
+    {
+     "w": "were",
+     "start": 512.827,
+     "end": 513.187
+    },
+    {
+     "w": "relieved",
+     "start": 513.187,
+     "end": 513.447
+    },
+    {
+     "w": "of",
+     "start": 513.447,
+     "end": 513.787
+    },
+    {
+     "w": "command.",
+     "start": 513.787,
+     "end": 514.027
+    }
+   ]
+  },
+  {
+   "scene": 61,
+   "text": "A presidential commission found them guilty of errors of judgment, and dereliction of duty. Its findings went to Congress in January 1942.",
+   "start": 515.212,
+   "end": 525.71,
+   "words": [
+    {
+     "w": "A",
+     "start": 515.112,
+     "end": 515.292
+    },
+    {
+     "w": "presidential",
+     "start": 515.292,
+     "end": 515.632
+    },
+    {
+     "w": "commission",
+     "start": 515.632,
+     "end": 516.232
+    },
+    {
+     "w": "found",
+     "start": 516.232,
+     "end": 516.772
+    },
+    {
+     "w": "them",
+     "start": 516.772,
+     "end": 516.992
+    },
+    {
+     "w": "guilty",
+     "start": 516.992,
+     "end": 517.312
+    },
+    {
+     "w": "of",
+     "start": 517.312,
+     "end": 517.772
+    },
+    {
+     "w": "errors",
+     "start": 517.772,
+     "end": 518.152
+    },
+    {
+     "w": "of",
+     "start": 518.152,
+     "end": 518.492
+    },
+    {
+     "w": "judgment,",
+     "start": 518.492,
+     "end": 518.932
+    },
+    {
+     "w": "and",
+     "start": 518.932,
+     "end": 519.712
+    },
+    {
+     "w": "dereliction",
+     "start": 519.712,
+     "end": 520.332
+    },
+    {
+     "w": "of",
+     "start": 520.332,
+     "end": 520.632
+    },
+    {
+     "w": "duty.",
+     "start": 520.632,
+     "end": 520.872
+    },
+    {
+     "w": "Its",
+     "start": 521.932,
+     "end": 521.992
+    },
+    {
+     "w": "findings",
+     "start": 521.992,
+     "end": 522.372
+    },
+    {
+     "w": "went",
+     "start": 522.372,
+     "end": 522.792
+    },
+    {
+     "w": "to",
+     "start": 522.792,
+     "end": 522.972
+    },
+    {
+     "w": "Congress",
+     "start": 522.972,
+     "end": 523.332
+    },
+    {
+     "w": "in",
+     "start": 523.332,
+     "end": 523.692
+    },
+    {
+     "w": "January",
+     "start": 523.692,
+     "end": 523.912
+    },
+    {
+     "w": "1942.",
+     "start": 523.912,
+     "end": 525.152
+    }
+   ]
+  },
+  {
+   "scene": 62,
+   "text": "Decades later, in 1999, the U.S. Senate voted 52 to 47 for a non-binding resolution exonerating them. No president ever acted on it.",
+   "start": 526.35,
+   "end": 538.564,
+   "words": [
+    {
+     "w": "Decades",
+     "start": 526.25,
+     "end": 526.79
+    },
+    {
+     "w": "later,",
+     "start": 526.79,
+     "end": 527.01
+    },
+    {
+     "w": "in",
+     "start": 527.01,
+     "end": 527.33
+    },
+    {
+     "w": "1999,",
+     "start": 527.33,
+     "end": 528.37
+    },
+    {
+     "w": "the",
+     "start": 529.07,
+     "end": 529.17
+    },
+    {
+     "w": "U.S.",
+     "start": 529.17,
+     "end": 529.57
+    },
+    {
+     "w": "Senate",
+     "start": 529.57,
+     "end": 530.55
+    },
+    {
+     "w": "voted",
+     "start": 530.55,
+     "end": 530.89
+    },
+    {
+     "w": "52",
+     "start": 530.89,
+     "end": 531.45
+    },
+    {
+     "w": "to",
+     "start": 531.45,
+     "end": 531.57
+    },
+    {
+     "w": "47",
+     "start": 531.45,
+     "end": 532.31
+    },
+    {
+     "w": "for",
+     "start": 532.31,
+     "end": 532.95
+    },
+    {
+     "w": "a",
+     "start": 532.95,
+     "end": 533.05
+    },
+    {
+     "w": "non-binding",
+     "start": 533.05,
+     "end": 533.73
+    },
+    {
+     "w": "resolution",
+     "start": 533.73,
+     "end": 534.65
+    },
+    {
+     "w": "exonerating",
+     "start": 534.65,
+     "end": 535.67
+    },
+    {
+     "w": "them.",
+     "start": 535.67,
+     "end": 535.87
+    },
+    {
+     "w": "No",
+     "start": 536.77,
+     "end": 536.81
+    },
+    {
+     "w": "president",
+     "start": 536.81,
+     "end": 537.21
+    },
+    {
+     "w": "ever",
+     "start": 537.21,
+     "end": 537.65
+    },
+    {
+     "w": "acted",
+     "start": 537.65,
+     "end": 538.01
+    },
+    {
+     "w": "on",
+     "start": 538.01,
+     "end": 538.37
+    },
+    {
+     "w": "it.",
+     "start": 538.37,
+     "end": 538.49
+    }
+   ]
+  },
+  {
+   "scene": 63,
+   "text": "So, did America know? Not in the way the conspiracy theories claim. Most historians reject the idea that Washington knew, and let it happen.",
+   "start": 539.684,
+   "end": 549.128,
+   "words": [
+    {
+     "w": "So,",
+     "start": 539.584,
+     "end": 539.904
+    },
+    {
+     "w": "did",
+     "start": 539.904,
+     "end": 540.184
+    },
+    {
+     "w": "America",
+     "start": 540.184,
+     "end": 540.424
+    },
+    {
+     "w": "know?",
+     "start": 540.424,
+     "end": 540.984
+    },
+    {
+     "w": "Not",
+     "start": 541.804,
+     "end": 541.804
+    },
+    {
+     "w": "in",
+     "start": 541.804,
+     "end": 541.924
+    },
+    {
+     "w": "the",
+     "start": 541.924,
+     "end": 542.044
+    },
+    {
+     "w": "way",
+     "start": 542.044,
+     "end": 542.244
+    },
+    {
+     "w": "the",
+     "start": 542.244,
+     "end": 542.424
+    },
+    {
+     "w": "conspiracy",
+     "start": 542.424,
+     "end": 542.724
+    },
+    {
+     "w": "theories",
+     "start": 542.724,
+     "end": 543.524
+    },
+    {
+     "w": "claim.",
+     "start": 543.524,
+     "end": 543.924
+    },
+    {
+     "w": "Most",
+     "start": 544.784,
+     "end": 544.884
+    },
+    {
+     "w": "historians",
+     "start": 544.884,
+     "end": 545.344
+    },
+    {
+     "w": "reject",
+     "start": 545.344,
+     "end": 546.004
+    },
+    {
+     "w": "the",
+     "start": 546.004,
+     "end": 546.324
+    },
+    {
+     "w": "idea",
+     "start": 546.324,
+     "end": 546.584
+    },
+    {
+     "w": "that",
+     "start": 546.584,
+     "end": 546.964
+    },
+    {
+     "w": "Washington",
+     "start": 546.964,
+     "end": 547.404
+    },
+    {
+     "w": "knew,",
+     "start": 547.404,
+     "end": 547.924
+    },
+    {
+     "w": "and",
+     "start": 547.924,
+     "end": 548.324
+    },
+    {
+     "w": "let",
+     "start": 548.324,
+     "end": 548.484
+    },
+    {
+     "w": "it",
+     "start": 548.484,
+     "end": 548.584
+    },
+    {
+     "w": "happen.",
+     "start": 548.584,
+     "end": 548.944
+    }
+   ]
+  },
+  {
+   "scene": 64,
+   "text": "Even the codebreakers who read Japan's secret messages later found no hint in them of the attack on Pearl Harbor.",
+   "start": 549.928,
+   "end": 557.551,
+   "words": [
+    {
+     "w": "Even",
+     "start": 549.828,
+     "end": 550.128
+    },
+    {
+     "w": "the",
+     "start": 550.128,
+     "end": 550.288
+    },
+    {
+     "w": "codebreakers",
+     "start": 550.288,
+     "end": 551.168
+    },
+    {
+     "w": "who",
+     "start": 551.168,
+     "end": 551.288
+    },
+    {
+     "w": "read",
+     "start": 551.288,
+     "end": 551.548
+    },
+    {
+     "w": "Japan's",
+     "start": 551.548,
+     "end": 552.348
+    },
+    {
+     "w": "secret",
+     "start": 552.348,
+     "end": 552.668
+    },
+    {
+     "w": "messages",
+     "start": 552.668,
+     "end": 553.208
+    },
+    {
+     "w": "later",
+     "start": 553.208,
+     "end": 554.148
+    },
+    {
+     "w": "found",
+     "start": 554.148,
+     "end": 554.528
+    },
+    {
+     "w": "no",
+     "start": 554.528,
+     "end": 554.888
+    },
+    {
+     "w": "hint",
+     "start": 554.888,
+     "end": 555.208
+    },
+    {
+     "w": "in",
+     "start": 555.208,
+     "end": 555.448
+    },
+    {
+     "w": "them",
+     "start": 555.448,
+     "end": 555.608
+    },
+    {
+     "w": "of",
+     "start": 555.608,
+     "end": 555.828
+    },
+    {
+     "w": "the",
+     "start": 555.828,
+     "end": 555.948
+    },
+    {
+     "w": "attack",
+     "start": 555.948,
+     "end": 556.328
+    },
+    {
+     "w": "on",
+     "start": 556.328,
+     "end": 556.588
+    },
+    {
+     "w": "Pearl",
+     "start": 556.588,
+     "end": 556.808
+    },
+    {
+     "w": "Harbor.",
+     "start": 556.808,
+     "end": 557.268
+    }
+   ]
+  },
+  {
+   "scene": 65,
+   "text": "Historians agree on something else. The United States was unprepared for the attack, at every level.",
+   "start": 558.191,
+   "end": 564.946,
+   "words": [
+    {
+     "w": "Historians",
+     "start": 558.091,
+     "end": 558.811
+    },
+    {
+     "w": "agree",
+     "start": 558.811,
+     "end": 559.171
+    },
+    {
+     "w": "on",
+     "start": 559.171,
+     "end": 559.431
+    },
+    {
+     "w": "something",
+     "start": 559.431,
+     "end": 559.831
+    },
+    {
+     "w": "else.",
+     "start": 559.831,
+     "end": 560.131
+    },
+    {
+     "w": "The",
+     "start": 561.011,
+     "end": 561.051
+    },
+    {
+     "w": "United",
+     "start": 561.051,
+     "end": 561.271
+    },
+    {
+     "w": "States",
+     "start": 561.271,
+     "end": 561.791
+    },
+    {
+     "w": "was",
+     "start": 561.791,
+     "end": 562.071
+    },
+    {
+     "w": "unprepared",
+     "start": 562.071,
+     "end": 562.571
+    },
+    {
+     "w": "for",
+     "start": 562.571,
+     "end": 563.091
+    },
+    {
+     "w": "the",
+     "start": 563.091,
+     "end": 563.231
+    },
+    {
+     "w": "attack,",
+     "start": 563.231,
+     "end": 563.611
+    },
+    {
+     "w": "at",
+     "start": 563.611,
+     "end": 564.111
+    },
+    {
+     "w": "every",
+     "start": 564.111,
+     "end": 564.351
+    },
+    {
+     "w": "level.",
+     "start": 564.351,
+     "end": 564.791
+    }
+   ]
+  },
+  {
+   "scene": 66,
+   "text": "What America had, was pieces. A rumor in January. A ship grid in September. A war warning in November. A submarine and a radar echo on the morning itself.",
+   "start": 565.746,
+   "end": 577.711,
+   "words": [
+    {
+     "w": "What",
+     "start": 565.646,
+     "end": 565.866
+    },
+    {
+     "w": "America",
+     "start": 565.866,
+     "end": 566.126
+    },
+    {
+     "w": "had,",
+     "start": 566.126,
+     "end": 566.606
+    },
+    {
+     "w": "was",
+     "start": 566.606,
+     "end": 566.986
+    },
+    {
+     "w": "pieces.",
+     "start": 566.986,
+     "end": 567.206
+    },
+    {
+     "w": "A",
+     "start": 568.126,
+     "end": 568.126
+    },
+    {
+     "w": "rumor",
+     "start": 568.126,
+     "end": 568.406
+    },
+    {
+     "w": "in",
+     "start": 568.406,
+     "end": 568.726
+    },
+    {
+     "w": "January.",
+     "start": 568.726,
+     "end": 569.186
+    },
+    {
+     "w": "A",
+     "start": 569.906,
+     "end": 569.946
+    },
+    {
+     "w": "ship",
+     "start": 569.946,
+     "end": 570.206
+    },
+    {
+     "w": "grid",
+     "start": 570.206,
+     "end": 570.446
+    },
+    {
+     "w": "in",
+     "start": 570.446,
+     "end": 570.786
+    },
+    {
+     "w": "September.",
+     "start": 570.786,
+     "end": 571.226
+    },
+    {
+     "w": "A",
+     "start": 571.966,
+     "end": 572.026
+    },
+    {
+     "w": "war",
+     "start": 572.026,
+     "end": 572.326
+    },
+    {
+     "w": "warning",
+     "start": 572.326,
+     "end": 572.846
+    },
+    {
+     "w": "in",
+     "start": 572.846,
+     "end": 573.086
+    },
+    {
+     "w": "November.",
+     "start": 573.086,
+     "end": 573.366
+    },
+    {
+     "w": "A",
+     "start": 574.166,
+     "end": 574.306
+    },
+    {
+     "w": "submarine",
+     "start": 574.306,
+     "end": 574.686
+    },
+    {
+     "w": "and",
+     "start": 574.686,
+     "end": 575.186
+    },
+    {
+     "w": "a",
+     "start": 575.186,
+     "end": 575.246
+    },
+    {
+     "w": "radar",
+     "start": 575.246,
+     "end": 575.586
+    },
+    {
+     "w": "echo",
+     "start": 575.586,
+     "end": 576.086
+    },
+    {
+     "w": "on",
+     "start": 576.086,
+     "end": 576.406
+    },
+    {
+     "w": "the",
+     "start": 576.406,
+     "end": 576.506
+    },
+    {
+     "w": "morning",
+     "start": 576.506,
+     "end": 576.786
+    },
+    {
+     "w": "itself.",
+     "start": 576.786,
+     "end": 577.246
+    }
+   ]
+  },
+  {
+   "scene": 67,
+   "text": "Each warning reached someone. But no one had the whole picture, and the system was not built to put it together.",
+   "start": 578.511,
+   "end": 585.099,
+   "words": [
+    {
+     "w": "Each",
+     "start": 578.411,
+     "end": 578.691
+    },
+    {
+     "w": "warning",
+     "start": 578.691,
+     "end": 579.031
+    },
+    {
+     "w": "reached",
+     "start": 579.031,
+     "end": 579.291
+    },
+    {
+     "w": "someone.",
+     "start": 579.291,
+     "end": 579.671
+    },
+    {
+     "w": "But",
+     "start": 580.351,
+     "end": 580.591
+    },
+    {
+     "w": "no",
+     "start": 580.591,
+     "end": 580.791
+    },
+    {
+     "w": "one",
+     "start": 580.791,
+     "end": 581.051
+    },
+    {
+     "w": "had",
+     "start": 581.051,
+     "end": 581.271
+    },
+    {
+     "w": "the",
+     "start": 581.271,
+     "end": 581.391
+    },
+    {
+     "w": "whole",
+     "start": 581.391,
+     "end": 581.571
+    },
+    {
+     "w": "picture,",
+     "start": 581.571,
+     "end": 582.051
+    },
+    {
+     "w": "and",
+     "start": 582.051,
+     "end": 582.651
+    },
+    {
+     "w": "the",
+     "start": 582.651,
+     "end": 582.771
+    },
+    {
+     "w": "system",
+     "start": 582.771,
+     "end": 583.071
+    },
+    {
+     "w": "was",
+     "start": 583.071,
+     "end": 583.391
+    },
+    {
+     "w": "not",
+     "start": 583.391,
+     "end": 583.611
+    },
+    {
+     "w": "built",
+     "start": 583.611,
+     "end": 583.931
+    },
+    {
+     "w": "to",
+     "start": 583.931,
+     "end": 584.171
+    },
+    {
+     "w": "put",
+     "start": 584.171,
+     "end": 584.371
+    },
+    {
+     "w": "it",
+     "start": 584.371,
+     "end": 584.451
+    },
+    {
+     "w": "together.",
+     "start": 584.451,
+     "end": 584.831
+    }
+   ]
+  },
+  {
+   "scene": 68,
+   "text": "2,403 people paid for that.",
+   "start": 586.059,
+   "end": 589.565,
+   "words": [
+    {
+     "w": "2,403",
+     "start": 586.059,
+     "end": 588.119
+    },
+    {
+     "w": "people",
+     "start": 588.119,
+     "end": 588.579
+    },
+    {
+     "w": "paid",
+     "start": 588.579,
+     "end": 588.839
+    },
+    {
+     "w": "for",
+     "start": 588.839,
+     "end": 589.079
+    },
+    {
+     "w": "that.",
+     "start": 589.079,
+     "end": 589.359
+    }
+   ]
+  },
+  {
+   "scene": 69,
+   "text": "Which warning should have changed everything? Tell me in the comments. And follow Buried Chronicles for the stories behind the history.",
+   "start": 590.845,
+   "end": 598.8,
+   "words": [
+    {
+     "w": "Which",
+     "start": 590.745,
+     "end": 590.985
+    },
+    {
+     "w": "warning",
+     "start": 590.985,
+     "end": 591.385
+    },
+    {
+     "w": "should",
+     "start": 591.385,
+     "end": 591.625
+    },
+    {
+     "w": "have",
+     "start": 591.625,
+     "end": 591.725
+    },
+    {
+     "w": "changed",
+     "start": 591.725,
+     "end": 592.045
+    },
+    {
+     "w": "everything?",
+     "start": 592.045,
+     "end": 592.665
+    },
+    {
+     "w": "Tell",
+     "start": 593.525,
+     "end": 593.565
+    },
+    {
+     "w": "me",
+     "start": 593.565,
+     "end": 593.765
+    },
+    {
+     "w": "in",
+     "start": 593.765,
+     "end": 593.905
+    },
+    {
+     "w": "the",
+     "start": 593.905,
+     "end": 594.005
+    },
+    {
+     "w": "comments.",
+     "start": 594.005,
+     "end": 594.425
+    },
+    {
+     "w": "And",
+     "start": 595.025,
+     "end": 595.265
+    },
+    {
+     "w": "follow",
+     "start": 595.265,
+     "end": 595.705
+    },
+    {
+     "w": "Buried",
+     "start": 595.705,
+     "end": 596.105
+    },
+    {
+     "w": "Chronicles",
+     "start": 596.105,
+     "end": 596.745
+    },
+    {
+     "w": "for",
+     "start": 596.745,
+     "end": 596.965
+    },
+    {
+     "w": "the",
+     "start": 596.965,
+     "end": 597.065
+    },
+    {
+     "w": "stories",
+     "start": 597.065,
+     "end": 597.385
+    },
+    {
+     "w": "behind",
+     "start": 597.385,
+     "end": 597.825
+    },
+    {
+     "w": "the",
+     "start": 597.825,
+     "end": 598.165
+    },
+    {
+     "w": "history.",
+     "start": 598.165,
+     "end": 598.485
+    }
+   ]
+  }
+ ]
+}
