@@ -23,7 +23,7 @@ export const ShotInner: React.FC<{ id: string; dur: number; fadeIn: number }> = 
   return (
     <AbsoluteFill style={{ opacity: fadeIn ? lin(f, 0, fadeIn) : 1 }}>
       <OffthreadVideo src={staticFile(`assets/clips/${id}.mp4`)} playbackRate={rate} muted style={{ width: W, height: H, objectFit: 'cover', filter: GRADE }} />
-      <div style={{ position: 'absolute', right: 40, bottom: 26, fontFamily: TYPE, fontWeight: 700, fontSize: 16, letterSpacing: 3, color: 'rgba(246,236,212,0.5)' }}>DRAMATIZED RECONSTRUCTION</div>
+      <div style={{ position: 'absolute', right: 36, bottom: 24, fontFamily: TYPE, fontWeight: 700, fontSize: 20, letterSpacing: 3, color: 'rgba(246,236,212,0.9)', background: 'rgba(14,10,6,0.55)', padding: '4px 12px' }}>DRAMATIZED RECONSTRUCTION</div>
     </AbsoluteFill>
   );
 };
