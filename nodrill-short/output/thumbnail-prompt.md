@@ -27,7 +27,7 @@ second plane, formation of planes, squadron, jet, modern aircraft, helicopter, s
 
 ---
 
-## ⭐ Concept A: "THIS IS NO DRILL" (recommended)
+## ⭐ Concept A: "IT'S REAL. SEND IT." (recommended)
 
 **Why:** the exact words of the message are the hook. It matches the title and the video's typed message card. It also differs from the current cover ("ONE LINE"), so you can A/B test it.
 
@@ -40,12 +40,12 @@ Vertical 9:16 cinematic photograph, December 1941 US Navy radio room at dawn, a 
 text, letters, words, watermark, logo, signature, readable face, modern equipment, computer screens, mushroom cloud, nuclear explosion, modern ships, aircraft carrier, second plane, formation of planes, jet, modern aircraft, helicopter, swept wings, twin engines, distorted propeller, numbers on the plane, color photo look, cartoon, painting, blood, gore, extra fingers, deformed hands
 ```
 **Text overlay:**
-- **Line 1:** `THIS IS` in white, Oswald Bold, about 130 px, with a black shadow.
-- **Line 2:** `NO DRILL` in white letters inside a deep red box (#8e1b16) with a gold border (#f0c96a), about 190 px. This is the biggest element.
+- **Line 1:** `IT'S REAL.` in white, Oswald Bold, about 150 px, with a black shadow.
+- **Line 2:** `SEND IT.` in white letters inside a deep red box (#8e1b16) with a gold border (#f0c96a), about 190 px. This is the biggest element.
 - **Small tag** under it: `PEARL HARBOR · 1941` in gold Courier Prime, about 46 px, letter-spaced. Don't put a send time on it: the exact time is disputed.
-- **Position:** centre of the upper half (y ≈ 300–900), over the dark part of the window. **Don't cover the diving plane:** if it sits in the upper middle, move the text box just below it, so the plane points down at `NO DRILL`.
+- **Position:** centre of the upper half (y ≈ 300–900), over the dark part of the window. **Don't cover the diving plane:** if it sits in the upper middle, move the text box just below it, so the plane points down at `SEND IT.`
 
-**16:9 version:** same scene. Radioman on the left third; smoke column and the diving plane in the window on the right. Put `NO DRILL` big on the right, just under the plane, and `PEARL HARBOR 1941` small underneath.
+**16:9 version:** same scene. Radioman on the left third; smoke column and the diving plane in the window on the right. Put `IT'S REAL. SEND IT.` big on the right, just under the plane, and `PEARL HARBOR 1941` small underneath.
 
 ---
 
@@ -64,9 +64,9 @@ Vertical 9:16 close-up, an aged cream-colored 1941 naval message form lying on a
 **Text overlay:**
 - Type it **on the paper** in Courier Prime Bold, black: `AIR RAID`, then `PEARL HARBOR.`, then `THIS IS NO DRILL.`
 - Add a red rubber stamp across the corner: `URGENT`.
-- Top band, white Oswald: `THE MESSAGE`.
+- Top band, white Oswald: `8 WORDS. ONE CHANCE.`
 
-**Note:** use "NO DRILL" on the thumbnail to match the title. The video already explains that some copies say "NOT DRILL".
+**Top band text:** use `8 WORDS. ONE CHANCE.` instead of `THE MESSAGE`. The message is exactly 8 words, and the title already carries "No Drill".
 
 ---
 
@@ -86,7 +86,7 @@ Vertical 9:16 dramatic split composition, top half: a single 1941 Japanese Nakaj
 - Top, under the plane: red ✕ mark with `RADAR · 7:02` in white.
 - Middle: red ✕ mark with `DESTROYER · BEFORE 7`, matching the video.
 - Middle box, red with a gold border: `IGNORED`.
-- Bottom of the safe zone, white: `THEN: NO DRILL`.
+- Bottom of the safe zone, white: `THEN: SEND IT.`
 
 ---
 
@@ -98,4 +98,15 @@ Vertical 9:16 dramatic split composition, top half: a single 1941 Japanese Nakaj
 
 **Title + thumbnail pairing:**
 - **Title:** "Air Raid Pearl Harbor. This Is No Drill (December 7, 1941)".
-- **Thumbnail A:** "THIS IS NO DRILL". It repeats the title on purpose: the exact quote is what people search for. If you'd rather not repeat it, use Concept C and keep the title unchanged.
+- **Thumbnail A:** "IT'S REAL. SEND IT." (title lint 98/100). The thumbnail says what the title doesn't: the title gives the quote, and the thumbnail gives the urgency and the decision.
+
+### Thumbnail text options (all lint-checked against the title)
+| # | Thumbnail text | Lint | Best with | Why |
+|---|---|---|---|---|
+| 1 ⭐ | **IT'S REAL. SEND IT.** | 98 | Concept A | The decision in the moment; fits the "POV" hook |
+| 2 | **8 WORDS. ONE CHANCE.** | 98 | Concept B | Curiosity: the message is exactly 8 words |
+| 3 | **FORGET THE CODES** | 98 | Concept A or B | The twist: plain English, not code |
+| 4 | **WARN THE FLEET** | 98 | Concept A | Matches the first line of the video |
+| 5 | **THEY'RE HERE** | 98 | Concept A, plane diving | Shortest, most urgent; works with the plane |
+| 6 | **THE FIRST WARNING** | 98 | Concept C | Teases the Ward and radar section |
+| ✕ | ~~THIS IS NO DRILL / NOT A DRILL~~ | 80 | – | Repeats the title, so the lint flags it as a duplicate |
