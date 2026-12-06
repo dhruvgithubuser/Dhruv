@@ -25,21 +25,26 @@ from scipy.signal import resample_poly, butter, sosfilt
 ROOT = Path(__file__).resolve().parent.parent
 KDIR = Path(sys.argv[1])
 SR = 48000
-SPEED = 1.12
-PAUSE_SCALE = 0.8
+SPEED = 1.06
+PAUSE_SCALE = 0.95
 LEAD = 0.08  # the hook starts almost on frame 0
 
 # (scene, spoken text (what the TTS reads), caption text (exact script wording), pause after in s)
 PHRASES = [
     (1, "P.O.V. your battleship is the only one moving.", "POV: Your battleship is the only one moving.", 0.15, 1.42),
-    (2, "December seventh, nineteen forty-one. Eight battleships sit at Pearl Harbor. Only one gets underway: the U.S.S. Nevada.", "December 7, 1941. 8 battleships sit at Pearl Harbor. Only one gets underway: the USS Nevada.", 0.3),
-    (3, "At eight forty, already hit by a torpedo, she backs away from Battleship Row, her gunners still firing.", "At 8:40, already hit by a torpedo, she backs away from Battleship Row, her gunners still firing.", 0.3),
-    (4, "Japanese dive bombers swarm her. They want to sink her in the channel, and trap the fleet inside.", "Japanese dive bombers swarm her. They want to sink her in the channel, and trap the fleet inside.", 0.3),
-    (5, "She's hit by at least six bombs.", "She's hit by at least six bombs.", 0.25),
-    (6, "So her crew runs her aground at Hospital Point, clear of the channel.", "So her crew runs her aground at Hospital Point, clear of the channel.", 0.3),
-    (7, "Sixty of her men are killed. One hundred nine are wounded.", "60 of her men are killed. 109 are wounded.", 0.3),
-    (8, "She was raised and repaired. And on D-Day, her guns fired on Utah Beach.", "She was raised and repaired. And on D-Day, her guns fired on Utah Beach.", 0.3),
-    (9, "The only battleship at both Pearl Harbor and D-Day. All because that morning,", "The only battleship at both Pearl Harbor and D-Day. All because that morning,", 0.0),
+    (2, "December seventh, nineteen forty-one. Eight battleships at Pearl Harbor. Nevada sits at the end of Battleship Row, with no ship tied alongside.", "December 7, 1941. 8 battleships at Pearl Harbor. Nevada sits at the end of Battleship Row, with no ship tied alongside.", 0.35),
+    (3, "Her captain is ashore. But a young ensign has already lit a second boiler.", "Her captain is ashore. But a young ensign has already lit a second boiler.", 0.3),
+    (4, "At eight ten, a torpedo tears into her. Her gunners shoot down the plane that dropped it.", "At 8:10, a torpedo tears into her. Her gunners shoot down the plane that dropped it.", 0.35),
+    (5, "At eight forty, she gets underway. Chief Boatswain Edwin Hill casts off her lines, then swims back aboard.", "At 8:40, she gets underway. Chief Boatswain Edwin Hill casts off her lines, then swims back aboard.", 0.3),
+    (6, "Below, machinist Donald Ross keeps her power running, until he's blinded and unconscious.", "Below, machinist Donald Ross keeps her power running, until he's blinded and unconscious.", 0.3),
+    (7, "She steams past the burning Arizona.", "She steams past the burning Arizona.", 0.25),
+    (8, "Then the dive bombers come. They want to sink her in the channel, and trap the fleet.", "Then the dive bombers come. They want to sink her in the channel, and trap the fleet.", 0.3),
+    (9, "At least six bombs hit her.", "At least six bombs hit her.", 0.3),
+    (10, "Rather than sink in the channel, she's run aground at Hospital Point.", "Rather than sink in the channel, she's run aground at Hospital Point.", 0.3),
+    (11, "Hill dies at the bow, trying to drop anchor. Sixty of her men are killed. One hundred nine, wounded.", "Hill dies at the bow, trying to drop anchor. 60 of her men are killed. 109, wounded.", 0.35),
+    (12, "She was raised, and sent back to war.", "She was raised, and sent back to war.", 0.3),
+    (13, "On D-Day, her guns fired on Utah Beach. The only battleship at both Pearl Harbor and D-Day.", "On D-Day, her guns fired on Utah Beach. The only battleship at both Pearl Harbor and D-Day.", 0.35),
+    (14, "All because, that morning, she was the one ship that moved.", "All because, that morning, she was the one ship that moved.", 0.0),
 ]
 TAIL = 0.15  # the last line runs straight back into the first (replay loop)
 

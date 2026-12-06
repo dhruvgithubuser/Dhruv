@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 41.166,
+ "duration": 65.859,
  "voice": "kokoro am_michael/am_onyx blend (en-us)",
  "phrases": [
   {
@@ -53,600 +53,980 @@
   },
   {
    "scene": 2,
-   "text": "December 7, 1941. 8 battleships sit at Pearl Harbor. Only one gets underway: the USS Nevada.",
-   "start": 2.458,
-   "end": 10.002,
+   "text": "December 7, 1941. 8 battleships at Pearl Harbor. Nevada sits at the end of Battleship Row, with no ship tied alongside.",
+   "start": 2.48,
+   "end": 11.464,
    "words": [
     {
      "w": "December",
-     "start": 2.358,
-     "end": 2.678
+     "start": 2.38,
+     "end": 2.72
     },
     {
      "w": "7,",
-     "start": 2.678,
-     "end": 3.078
+     "start": 2.72,
+     "end": 3.14
     },
     {
      "w": "1941.",
-     "start": 3.298,
-     "end": 3.878
+     "start": 3.42,
+     "end": 4.06
     },
     {
      "w": "8",
-     "start": 4.718,
-     "end": 4.718
+     "start": 4.06,
+     "end": 5.02
     },
     {
      "w": "battleships",
-     "start": 4.718,
-     "end": 5.298
-    },
-    {
-     "w": "sit",
-     "start": 5.298,
-     "end": 5.518
+     "start": 5.02,
+     "end": 5.62
     },
     {
      "w": "at",
-     "start": 5.518,
-     "end": 5.618
+     "start": 5.62,
+     "end": 5.84
     },
     {
      "w": "Pearl",
-     "start": 5.618,
-     "end": 5.778
+     "start": 5.84,
+     "end": 6.02
     },
     {
      "w": "Harbor.",
-     "start": 5.778,
-     "end": 6.118
+     "start": 6.02,
+     "end": 6.44
     },
     {
-     "w": "Only",
-     "start": 6.878,
-     "end": 6.878
+     "w": "Nevada",
+     "start": 7.26,
+     "end": 7.26
     },
     {
-     "w": "one",
-     "start": 6.878,
-     "end": 7.098
+     "w": "sits",
+     "start": 7.26,
+     "end": 7.74
     },
     {
-     "w": "gets",
-     "start": 7.098,
-     "end": 7.318
-    },
-    {
-     "w": "underway:",
-     "start": 7.318,
-     "end": 7.678
+     "w": "at",
+     "start": 7.74,
+     "end": 7.94
     },
     {
      "w": "the",
-     "start": 8.158,
-     "end": 8.158
+     "start": 7.94,
+     "end": 8.04
     },
     {
-     "w": "USS",
-     "start": 8.158,
-     "end": 8.738
+     "w": "end",
+     "start": 8.04,
+     "end": 8.26
     },
     {
-     "w": "Nevada.",
-     "start": 8.738,
-     "end": 9.558
+     "w": "of",
+     "start": 8.26,
+     "end": 8.4
+    },
+    {
+     "w": "Battleship",
+     "start": 8.4,
+     "end": 8.96
+    },
+    {
+     "w": "Row,",
+     "start": 8.96,
+     "end": 9.18
+    },
+    {
+     "w": "with",
+     "start": 9.18,
+     "end": 9.62
+    },
+    {
+     "w": "no",
+     "start": 9.62,
+     "end": 9.82
+    },
+    {
+     "w": "ship",
+     "start": 9.82,
+     "end": 10.1
+    },
+    {
+     "w": "tied",
+     "start": 10.1,
+     "end": 10.48
+    },
+    {
+     "w": "alongside.",
+     "start": 10.48,
+     "end": 10.9
     }
    ]
   },
   {
    "scene": 3,
-   "text": "At 8:40, already hit by a torpedo, she backs away from Battleship Row, her gunners still firing.",
-   "start": 10.242,
-   "end": 16.414,
+   "text": "Her captain is ashore. But a young ensign has already lit a second boiler.",
+   "start": 11.797,
+   "end": 16.319,
    "words": [
     {
-     "w": "At",
-     "start": 10.142,
-     "end": 10.322
+     "w": "Her",
+     "start": 11.697,
+     "end": 11.877
     },
     {
-     "w": "8:40,",
-     "start": 10.322,
-     "end": 10.822
+     "w": "captain",
+     "start": 11.877,
+     "end": 12.157
     },
     {
-     "w": "already",
-     "start": 10.822,
-     "end": 11.282
+     "w": "is",
+     "start": 12.157,
+     "end": 12.417
     },
     {
-     "w": "hit",
-     "start": 11.282,
-     "end": 11.542
+     "w": "ashore.",
+     "start": 12.417,
+     "end": 12.737
     },
     {
-     "w": "by",
-     "start": 11.542,
-     "end": 11.762
+     "w": "But",
+     "start": 13.437,
+     "end": 13.517
     },
     {
      "w": "a",
-     "start": 11.762,
-     "end": 11.862
+     "start": 13.517,
+     "end": 13.597
     },
     {
-     "w": "torpedo,",
-     "start": 11.862,
-     "end": 12.082
+     "w": "young",
+     "start": 13.597,
+     "end": 13.817
     },
     {
-     "w": "she",
-     "start": 12.862,
-     "end": 12.922
+     "w": "ensign",
+     "start": 13.817,
+     "end": 14.437
     },
     {
-     "w": "backs",
-     "start": 12.922,
-     "end": 13.102
+     "w": "has",
+     "start": 14.437,
+     "end": 14.597
     },
     {
-     "w": "away",
-     "start": 13.102,
-     "end": 13.402
+     "w": "already",
+     "start": 14.597,
+     "end": 14.837
     },
     {
-     "w": "from",
-     "start": 13.402,
-     "end": 13.742
+     "w": "lit",
+     "start": 14.837,
+     "end": 15.197
     },
     {
-     "w": "Battleship",
-     "start": 13.742,
-     "end": 14.262
+     "w": "a",
+     "start": 15.197,
+     "end": 15.377
     },
     {
-     "w": "Row,",
-     "start": 14.262,
-     "end": 14.422
+     "w": "second",
+     "start": 15.377,
+     "end": 15.677
     },
     {
-     "w": "her",
-     "start": 14.942,
-     "end": 15.022
-    },
-    {
-     "w": "gunners",
-     "start": 15.022,
-     "end": 15.402
-    },
-    {
-     "w": "still",
-     "start": 15.402,
-     "end": 15.682
-    },
-    {
-     "w": "firing.",
-     "start": 15.682,
-     "end": 16.102
+     "w": "boiler.",
+     "start": 15.677,
+     "end": 15.937
     }
    ]
   },
   {
    "scene": 4,
-   "text": "Japanese dive bombers swarm her. They want to sink her in the channel, and trap the fleet inside.",
-   "start": 16.654,
-   "end": 22.02,
+   "text": "At 8:10, a torpedo tears into her. Her gunners shoot down the plane that dropped it.",
+   "start": 16.604,
+   "end": 21.556,
    "words": [
     {
-     "w": "Japanese",
-     "start": 16.554,
-     "end": 17.074
+     "w": "At",
+     "start": 16.504,
+     "end": 16.704
     },
     {
-     "w": "dive",
-     "start": 17.074,
-     "end": 17.434
+     "w": "8:10,",
+     "start": 16.704,
+     "end": 17.464
     },
     {
-     "w": "bombers",
-     "start": 17.434,
-     "end": 17.854
+     "w": "a",
+     "start": 17.464,
+     "end": 17.484
     },
     {
-     "w": "swarm",
-     "start": 17.854,
-     "end": 18.294
+     "w": "torpedo",
+     "start": 17.484,
+     "end": 17.644
+    },
+    {
+     "w": "tears",
+     "start": 17.644,
+     "end": 18.184
+    },
+    {
+     "w": "into",
+     "start": 18.184,
+     "end": 18.564
     },
     {
      "w": "her.",
-     "start": 18.294,
-     "end": 18.634
+     "start": 18.564,
+     "end": 18.744
     },
     {
-     "w": "They",
-     "start": 19.174,
-     "end": 19.194
+     "w": "Her",
+     "start": 19.264,
+     "end": 19.284
     },
     {
-     "w": "want",
-     "start": 19.194,
-     "end": 19.354
+     "w": "gunners",
+     "start": 19.284,
+     "end": 19.624
     },
     {
-     "w": "to",
-     "start": 19.354,
-     "end": 19.527
+     "w": "shoot",
+     "start": 19.624,
+     "end": 19.924
     },
     {
-     "w": "sink",
-     "start": 19.527,
-     "end": 19.701
-    },
-    {
-     "w": "her",
-     "start": 19.701,
-     "end": 19.874
-    },
-    {
-     "w": "in",
-     "start": 19.874,
-     "end": 19.994
+     "w": "down",
+     "start": 19.924,
+     "end": 20.184
     },
     {
      "w": "the",
-     "start": 19.994,
-     "end": 20.074
+     "start": 20.184,
+     "end": 20.324
     },
     {
-     "w": "channel,",
-     "start": 20.074,
-     "end": 20.374
+     "w": "plane",
+     "start": 20.324,
+     "end": 20.604
     },
     {
-     "w": "and",
-     "start": 20.374,
-     "end": 20.654
+     "w": "that",
+     "start": 20.604,
+     "end": 20.924
     },
     {
-     "w": "trap",
-     "start": 20.654,
-     "end": 20.854
+     "w": "dropped",
+     "start": 20.924,
+     "end": 21.184
     },
     {
-     "w": "the",
-     "start": 20.854,
-     "end": 21.054
-    },
-    {
-     "w": "fleet",
-     "start": 21.054,
-     "end": 21.234
-    },
-    {
-     "w": "inside.",
-     "start": 21.234,
-     "end": 21.594
+     "w": "it.",
+     "start": 21.184,
+     "end": 21.464
     }
    ]
   },
   {
    "scene": 5,
-   "text": "She's hit by at least six bombs.",
-   "start": 22.26,
-   "end": 23.988,
+   "text": "At 8:40, she gets underway. Chief Boatswain Edwin Hill casts off her lines, then swims back aboard.",
+   "start": 21.889,
+   "end": 28.631,
    "words": [
     {
-     "w": "She's",
-     "start": 22.16,
-     "end": 22.46
+     "w": "At",
+     "start": 21.789,
+     "end": 21.989
     },
     {
-     "w": "hit",
-     "start": 22.46,
-     "end": 22.6
+     "w": "8:40,",
+     "start": 21.989,
+     "end": 22.469
     },
     {
-     "w": "by",
-     "start": 22.6,
-     "end": 22.8
+     "w": "she",
+     "start": 22.469,
+     "end": 22.829
     },
     {
-     "w": "at",
-     "start": 22.8,
-     "end": 22.94
+     "w": "gets",
+     "start": 22.829,
+     "end": 23.009
     },
     {
-     "w": "least",
-     "start": 22.94,
-     "end": 23.06
+     "w": "underway.",
+     "start": 23.009,
+     "end": 23.329
     },
     {
-     "w": "six",
-     "start": 23.06,
-     "end": 23.28
+     "w": "Chief",
+     "start": 24.429,
+     "end": 24.429
     },
     {
-     "w": "bombs.",
-     "start": 23.28,
-     "end": 23.6
+     "w": "Boatswain",
+     "start": 24.429,
+     "end": 25.009
+    },
+    {
+     "w": "Edwin",
+     "start": 25.009,
+     "end": 25.249
+    },
+    {
+     "w": "Hill",
+     "start": 25.249,
+     "end": 25.629
+    },
+    {
+     "w": "casts",
+     "start": 25.629,
+     "end": 25.989
+    },
+    {
+     "w": "off",
+     "start": 25.989,
+     "end": 26.309
+    },
+    {
+     "w": "her",
+     "start": 26.309,
+     "end": 26.429
+    },
+    {
+     "w": "lines,",
+     "start": 26.429,
+     "end": 26.769
+    },
+    {
+     "w": "then",
+     "start": 27.249,
+     "end": 27.349
+    },
+    {
+     "w": "swims",
+     "start": 27.349,
+     "end": 27.769
+    },
+    {
+     "w": "back",
+     "start": 27.769,
+     "end": 27.949
+    },
+    {
+     "w": "aboard.",
+     "start": 27.949,
+     "end": 28.209
     }
    ]
   },
   {
    "scene": 6,
-   "text": "So her crew runs her aground at Hospital Point, clear of the channel.",
-   "start": 24.188,
-   "end": 27.889,
+   "text": "Below, machinist Donald Ross keeps her power running, until he's blinded and unconscious.",
+   "start": 28.916,
+   "end": 34.207,
    "words": [
     {
-     "w": "So",
-     "start": 24.088,
-     "end": 24.308
+     "w": "Below,",
+     "start": 28.816,
+     "end": 29.136
+    },
+    {
+     "w": "machinist",
+     "start": 29.436,
+     "end": 29.836
+    },
+    {
+     "w": "Donald",
+     "start": 29.836,
+     "end": 30.096
+    },
+    {
+     "w": "Ross",
+     "start": 30.096,
+     "end": 30.496
+    },
+    {
+     "w": "keeps",
+     "start": 30.496,
+     "end": 30.816
     },
     {
      "w": "her",
-     "start": 24.308,
-     "end": 24.428
+     "start": 30.816,
+     "end": 31.036
     },
     {
-     "w": "crew",
-     "start": 24.428,
-     "end": 24.688
+     "w": "power",
+     "start": 31.036,
+     "end": 31.336
     },
     {
-     "w": "runs",
-     "start": 24.688,
-     "end": 24.988
+     "w": "running,",
+     "start": 31.336,
+     "end": 31.696
     },
     {
-     "w": "her",
-     "start": 24.988,
-     "end": 25.148
+     "w": "until",
+     "start": 31.696,
+     "end": 32.316
     },
     {
-     "w": "aground",
-     "start": 25.148,
-     "end": 25.468
+     "w": "he's",
+     "start": 32.316,
+     "end": 32.536
     },
     {
-     "w": "at",
-     "start": 25.468,
-     "end": 25.648
+     "w": "blinded",
+     "start": 32.536,
+     "end": 32.956
     },
     {
-     "w": "Hospital",
-     "start": 25.648,
-     "end": 25.848
+     "w": "and",
+     "start": 32.956,
+     "end": 33.216
     },
     {
-     "w": "Point,",
-     "start": 25.848,
-     "end": 26.448
-    },
-    {
-     "w": "clear",
-     "start": 26.888,
-     "end": 26.988
-    },
-    {
-     "w": "of",
-     "start": 26.988,
-     "end": 27.248
-    },
-    {
-     "w": "the",
-     "start": 27.248,
-     "end": 27.348
-    },
-    {
-     "w": "channel.",
-     "start": 27.348,
-     "end": 27.648
+     "w": "unconscious.",
+     "start": 33.216,
+     "end": 33.716
     }
    ]
   },
   {
    "scene": 7,
-   "text": "60 of her men are killed. 109 are wounded.",
-   "start": 28.129,
-   "end": 31.564,
+   "text": "She steams past the burning Arizona.",
+   "start": 34.492,
+   "end": 36.662,
    "words": [
     {
-     "w": "60",
-     "start": 28.029,
-     "end": 28.329
+     "w": "She",
+     "start": 34.392,
+     "end": 34.612
     },
     {
-     "w": "of",
-     "start": 28.329,
-     "end": 28.629
+     "w": "steams",
+     "start": 34.612,
+     "end": 34.972
     },
     {
-     "w": "her",
-     "start": 28.629,
-     "end": 28.689
+     "w": "past",
+     "start": 34.972,
+     "end": 35.272
     },
     {
-     "w": "men",
-     "start": 28.689,
-     "end": 28.909
+     "w": "the",
+     "start": 35.272,
+     "end": 35.512
     },
     {
-     "w": "are",
-     "start": 28.909,
-     "end": 29.069
+     "w": "burning",
+     "start": 35.512,
+     "end": 35.732
     },
     {
-     "w": "killed.",
-     "start": 29.069,
-     "end": 29.369
-    },
-    {
-     "w": "109",
-     "start": 30.329,
-     "end": 30.329
-    },
-    {
-     "w": "are",
-     "start": 30.329,
-     "end": 30.949
-    },
-    {
-     "w": "wounded.",
-     "start": 30.949,
-     "end": 31.249
+     "w": "Arizona.",
+     "start": 35.732,
+     "end": 36.152
     }
    ]
   },
   {
    "scene": 8,
-   "text": "She was raised and repaired. And on D-Day, her guns fired on Utah Beach.",
-   "start": 31.804,
-   "end": 36.276,
+   "text": "Then the dive bombers come. They want to sink her in the channel, and trap the fleet.",
+   "start": 36.9,
+   "end": 41.329,
    "words": [
     {
-     "w": "She",
-     "start": 31.704,
-     "end": 31.924
+     "w": "Then",
+     "start": 36.8,
+     "end": 37.02
     },
     {
-     "w": "was",
-     "start": 31.924,
-     "end": 32.024
+     "w": "the",
+     "start": 37.02,
+     "end": 37.14
     },
     {
-     "w": "raised",
-     "start": 32.024,
-     "end": 32.324
+     "w": "dive",
+     "start": 37.14,
+     "end": 37.4
     },
     {
-     "w": "and",
-     "start": 32.324,
-     "end": 32.624
+     "w": "bombers",
+     "start": 37.4,
+     "end": 37.7
     },
     {
-     "w": "repaired.",
-     "start": 32.624,
-     "end": 33.104
+     "w": "come.",
+     "start": 37.7,
+     "end": 38.16
     },
     {
-     "w": "And",
-     "start": 33.544,
-     "end": 33.664
+     "w": "They",
+     "start": 38.84,
+     "end": 38.88
     },
     {
-     "w": "on",
-     "start": 33.664,
-     "end": 33.764
+     "w": "want",
+     "start": 38.88,
+     "end": 39.04
     },
     {
-     "w": "D-Day,",
-     "start": 33.764,
-     "end": 34.224
+     "w": "to",
+     "start": 39.04,
+     "end": 39.22
+    },
+    {
+     "w": "sink",
+     "start": 39.22,
+     "end": 39.4
     },
     {
      "w": "her",
-     "start": 34.224,
-     "end": 34.444
+     "start": 39.4,
+     "end": 39.58
     },
     {
-     "w": "guns",
-     "start": 34.444,
-     "end": 34.704
+     "w": "in",
+     "start": 39.58,
+     "end": 39.68
     },
     {
-     "w": "fired",
-     "start": 34.704,
-     "end": 35.104
+     "w": "the",
+     "start": 39.68,
+     "end": 39.78
     },
     {
-     "w": "on",
-     "start": 35.104,
-     "end": 35.384
+     "w": "channel,",
+     "start": 39.78,
+     "end": 40.12
     },
     {
-     "w": "Utah",
-     "start": 35.384,
-     "end": 35.524
+     "w": "and",
+     "start": 40.12,
+     "end": 40.36
     },
     {
-     "w": "Beach.",
-     "start": 35.524,
-     "end": 35.904
+     "w": "trap",
+     "start": 40.36,
+     "end": 40.58
+    },
+    {
+     "w": "the",
+     "start": 40.58,
+     "end": 40.84
+    },
+    {
+     "w": "fleet.",
+     "start": 40.84,
+     "end": 41.04
     }
    ]
   },
   {
    "scene": 9,
-   "text": "The only battleship at both Pearl Harbor and D-Day. All because that morning,",
-   "start": 36.517,
-   "end": 41.016,
+   "text": "At least six bombs hit her.",
+   "start": 41.614,
+   "end": 43.126,
    "words": [
     {
-     "w": "The",
-     "start": 36.417,
-     "end": 36.597
+     "w": "At",
+     "start": 41.514,
+     "end": 41.694
     },
     {
-     "w": "only",
-     "start": 36.597,
-     "end": 36.777
+     "w": "least",
+     "start": 41.694,
+     "end": 41.814
     },
     {
-     "w": "battleship",
-     "start": 36.777,
-     "end": 37.477
+     "w": "six",
+     "start": 41.814,
+     "end": 42.074
+    },
+    {
+     "w": "bombs",
+     "start": 42.074,
+     "end": 42.414
+    },
+    {
+     "w": "hit",
+     "start": 42.414,
+     "end": 42.734
+    },
+    {
+     "w": "her.",
+     "start": 42.734,
+     "end": 42.934
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "Rather than sink in the channel, she's run aground at Hospital Point.",
+   "start": 43.411,
+   "end": 47.292,
+   "words": [
+    {
+     "w": "Rather",
+     "start": 43.311,
+     "end": 43.531
+    },
+    {
+     "w": "than",
+     "start": 43.531,
+     "end": 43.851
+    },
+    {
+     "w": "sink",
+     "start": 43.851,
+     "end": 44.071
+    },
+    {
+     "w": "in",
+     "start": 44.071,
+     "end": 44.291
+    },
+    {
+     "w": "the",
+     "start": 44.291,
+     "end": 44.391
+    },
+    {
+     "w": "channel,",
+     "start": 44.391,
+     "end": 44.771
+    },
+    {
+     "w": "she's",
+     "start": 45.191,
+     "end": 45.411
+    },
+    {
+     "w": "run",
+     "start": 45.411,
+     "end": 45.591
+    },
+    {
+     "w": "aground",
+     "start": 45.591,
+     "end": 46.011
     },
     {
      "w": "at",
-     "start": 37.477,
-     "end": 37.597
+     "start": 46.011,
+     "end": 46.231
     },
     {
-     "w": "both",
-     "start": 37.597,
-     "end": 37.757
+     "w": "Hospital",
+     "start": 46.231,
+     "end": 46.431
     },
     {
-     "w": "Pearl",
-     "start": 37.757,
-     "end": 37.997
+     "w": "Point.",
+     "start": 46.431,
+     "end": 47.051
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "Hill dies at the bow, trying to drop anchor. 60 of her men are killed. 109, wounded.",
+   "start": 47.577,
+   "end": 53.395,
+   "words": [
+    {
+     "w": "Hill",
+     "start": 47.477,
+     "end": 47.677
     },
     {
-     "w": "Harbor",
-     "start": 37.997,
-     "end": 38.397
+     "w": "dies",
+     "start": 47.677,
+     "end": 47.957
+    },
+    {
+     "w": "at",
+     "start": 47.957,
+     "end": 48.217
+    },
+    {
+     "w": "the",
+     "start": 48.217,
+     "end": 48.277
+    },
+    {
+     "w": "bow,",
+     "start": 48.277,
+     "end": 48.477
+    },
+    {
+     "w": "trying",
+     "start": 48.477,
+     "end": 48.857
+    },
+    {
+     "w": "to",
+     "start": 48.857,
+     "end": 49.017
+    },
+    {
+     "w": "drop",
+     "start": 49.017,
+     "end": 49.257
+    },
+    {
+     "w": "anchor.",
+     "start": 49.257,
+     "end": 49.497
+    },
+    {
+     "w": "60",
+     "start": 50.037,
+     "end": 50.257
+    },
+    {
+     "w": "of",
+     "start": 50.257,
+     "end": 50.517
+    },
+    {
+     "w": "her",
+     "start": 50.517,
+     "end": 50.577
+    },
+    {
+     "w": "men",
+     "start": 50.577,
+     "end": 50.817
+    },
+    {
+     "w": "are",
+     "start": 50.817,
+     "end": 50.937
+    },
+    {
+     "w": "killed.",
+     "start": 50.937,
+     "end": 51.257
+    },
+    {
+     "w": "109,",
+     "start": 52.257,
+     "end": 52.257
+    },
+    {
+     "w": "wounded.",
+     "start": 52.257,
+     "end": 53.077
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "She was raised, and sent back to war.",
+   "start": 53.727,
+   "end": 55.838,
+   "words": [
+    {
+     "w": "She",
+     "start": 53.627,
+     "end": 53.847
+    },
+    {
+     "w": "was",
+     "start": 53.847,
+     "end": 53.947
+    },
+    {
+     "w": "raised,",
+     "start": 53.947,
+     "end": 54.267
     },
     {
      "w": "and",
-     "start": 38.397,
-     "end": 38.757
+     "start": 54.267,
+     "end": 54.667
+    },
+    {
+     "w": "sent",
+     "start": 54.667,
+     "end": 54.847
+    },
+    {
+     "w": "back",
+     "start": 54.847,
+     "end": 55.087
+    },
+    {
+     "w": "to",
+     "start": 55.087,
+     "end": 55.307
+    },
+    {
+     "w": "war.",
+     "start": 55.307,
+     "end": 55.587
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "text": "On D-Day, her guns fired on Utah Beach. The only battleship at both Pearl Harbor and D-Day.",
+   "start": 56.123,
+   "end": 62.196,
+   "words": [
+    {
+     "w": "On",
+     "start": 56.023,
+     "end": 56.243
+    },
+    {
+     "w": "D-Day,",
+     "start": 56.243,
+     "end": 56.843
+    },
+    {
+     "w": "her",
+     "start": 56.843,
+     "end": 56.903
+    },
+    {
+     "w": "guns",
+     "start": 56.903,
+     "end": 57.183
+    },
+    {
+     "w": "fired",
+     "start": 57.183,
+     "end": 57.603
+    },
+    {
+     "w": "on",
+     "start": 57.603,
+     "end": 57.883
+    },
+    {
+     "w": "Utah",
+     "start": 57.883,
+     "end": 58.003
+    },
+    {
+     "w": "Beach.",
+     "start": 58.003,
+     "end": 58.403
+    },
+    {
+     "w": "The",
+     "start": 59.163,
+     "end": 59.223
+    },
+    {
+     "w": "only",
+     "start": 59.223,
+     "end": 59.423
+    },
+    {
+     "w": "battleship",
+     "start": 59.423,
+     "end": 60.123
+    },
+    {
+     "w": "at",
+     "start": 60.123,
+     "end": 60.303
+    },
+    {
+     "w": "both",
+     "start": 60.303,
+     "end": 60.483
+    },
+    {
+     "w": "Pearl",
+     "start": 60.483,
+     "end": 60.763
+    },
+    {
+     "w": "Harbor",
+     "start": 60.763,
+     "end": 61.143
+    },
+    {
+     "w": "and",
+     "start": 61.143,
+     "end": 61.603
     },
     {
      "w": "D-Day.",
-     "start": 38.757,
-     "end": 39.617
-    },
+     "start": 61.603,
+     "end": 62.196
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "text": "All because, that morning, she was the one ship that moved.",
+   "start": 62.529,
+   "end": 65.709,
+   "words": [
     {
      "w": "All",
-     "start": 39.617,
-     "end": 39.857
+     "start": 62.429,
+     "end": 62.669
     },
     {
-     "w": "because",
-     "start": 39.857,
-     "end": 40.197
+     "w": "because,",
+     "start": 62.669,
+     "end": 62.909
     },
     {
      "w": "that",
-     "start": 40.197,
-     "end": 40.477
+     "start": 62.909,
+     "end": 63.249
     },
     {
      "w": "morning,",
-     "start": 40.477,
-     "end": 40.797
+     "start": 63.249,
+     "end": 63.589
+    },
+    {
+     "w": "she",
+     "start": 63.849,
+     "end": 64.069
+    },
+    {
+     "w": "was",
+     "start": 64.069,
+     "end": 64.169
+    },
+    {
+     "w": "the",
+     "start": 64.169,
+     "end": 64.309
+    },
+    {
+     "w": "one",
+     "start": 64.309,
+     "end": 64.489
+    },
+    {
+     "w": "ship",
+     "start": 64.489,
+     "end": 64.789
+    },
+    {
+     "w": "that",
+     "start": 64.789,
+     "end": 65.009
+    },
+    {
+     "w": "moved.",
+     "start": 65.009,
+     "end": 65.469
     }
    ]
   }

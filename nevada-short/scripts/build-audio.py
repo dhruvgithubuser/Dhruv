@@ -31,6 +31,7 @@ for n in range(2, max(p["scene"] for p in PH) + 1):
 def word_t(scene, word, nth=0):
     ws = [w for p in ph(scene) for w in p.get("words", [])]
     hits = [w for w in ws if "".join(c for c in w["w"].lower() if c.isalnum()) == word]
+    if not hits: print("MISSING WORD", scene, word)
     return hits[min(nth, len(hits) - 1)]["start"] if hits else S[scene]
 
 
@@ -589,14 +590,20 @@ def main():
     for k, v in files.items():
         save(k, v)
     w = word_t
-    cues = [("explosion.wav", 0.0, 0.45), ("rumble.wav", 0.0, 0.35), ("stamp.wav", w(1, "moving"), 0.35),
-            ("paper.wav", S[2] + 0.1, 0.3), ("ticks.wav", w(2, "8"), 0.3), ("stamp.wav", w(2, "underway"), 0.4),
-            ("rumble.wav", S[3], 0.4), ("paper.wav", w(3, "840"), 0.3), ("explosion.wav", w(3, "torpedo"), 0.4), ("musket.wav", w(3, "firing"), 0.4), ("musket.wav", w(3, "firing") + 0.3, 0.35),
-            ("plane.wav", w(4, "swarm") - 0.6, 0.55), ("explosion.wav", w(4, "swarm"), 0.45), ("stamp.wav", w(4, "channel"), 0.4),
-            ("explosion.wav", w(5, "six") - 0.33, 0.5), ("explosion.wav", w(5, "six"), 0.55), ("explosion.wav", w(5, "six") + 0.27, 0.5), ("explosion.wav", w(5, "six") + 0.54, 0.45),
-            ("rumble.wav", S[6], 0.35), ("stamp.wav", w(6, "aground"), 0.45), ("wind.wav", S[7], 0.3), ("ticks.wav", w(7, "60"), 0.3), ("ticks.wav", w(7, "109"), 0.25),
-            ("explosion.wav", w(8, "guns"), 0.5), ("impact.wav", w(8, "guns") + 0.6, 0.45), ("paper.wav", w(8, "dday"), 0.3),
-            ("stamp.wav", w(9, "only"), 0.4), ("rumble.wav", w(9, "morning"), 0.35)]
+    cues = [("explosion.wav", 0.07, 0.4), ("rumble.wav", 0.0, 0.35), ("explosion.wav", 1.0, 0.35), ("stamp.wav", w(1, "moving"), 0.3),
+            ("paper.wav", S[2] + 0.1, 0.3), ("whoosh.wav", w(2, "8") - 0.3, 0.3), ("ticks.wav", w(2, "8"), 0.3), ("paper.wav", w(2, "nevada"), 0.25), ("stamp.wav", w(2, "no"), 0.3),
+            ("paper.wav", S[3] + 0.1, 0.3), ("stamp.wav", w(3, "ashore"), 0.4), ("hiss.wav", w(3, "second"), 0.45),
+            ("stamp.wav", S[4] + 0.1, 0.35), ("plane.wav", w(4, "torpedo") - 1.8, 0.55), ("explosion.wav", w(4, "tears"), 0.55), ("mg.wav", w(4, "shoot"), 0.45), ("impact.wav", w(4, "shoot") + 1.3, 0.35), ("paper.wav", w(4, "plane"), 0.25),
+            ("stamp.wav", S[5] + 0.1, 0.35), ("engine.wav", w(5, "underway"), 0.25), ("paper.wav", w(5, "chief"), 0.3), ("whoosh.wav", w(5, "swims"), 0.3),
+            ("paper.wav", w(6, "ross") - 0.3, 0.3), ("hiss.wav", w(6, "power"), 0.35), ("rumble.wav", w(6, "blinded"), 0.35),
+            ("rumble.wav", S[7], 0.35), ("explosion.wav", w(7, "burning"), 0.3),
+            ("plane.wav", w(8, "dive") - 0.5, 0.55), ("explosion.wav", w(8, "dive") + 0.6, 0.45), ("explosion.wav", w(8, "come") + 0.5, 0.4), ("stamp.wav", w(8, "channel"), 0.35), ("stamp.wav", w(8, "trap"), 0.4),
+            ("explosion.wav", w(9, "six") - 0.27, 0.5), ("explosion.wav", w(9, "six") - 0.1, 0.45), ("explosion.wav", w(9, "six") + 0.07, 0.5), ("explosion.wav", w(9, "six") + 0.24, 0.45), ("explosion.wav", w(9, "six") + 0.4, 0.45), ("explosion.wav", w(9, "six") + 0.57, 0.45),
+            ("rumble.wav", S[10], 0.35), ("stamp.wav", w(10, "aground"), 0.4), ("paper.wav", w(10, "hospital") + 0.2, 0.3),
+            ("paper.wav", S[11] + 0.1, 0.25), ("wind.wav", w(11, "60") - 0.2, 0.3), ("ticks.wav", w(11, "60"), 0.3), ("ticks.wav", w(11, "109"), 0.25),
+            ("whoosh.wav", S[12] + 0.1, 0.3), ("stamp.wav", w(12, "war"), 0.45),
+            ("explosion.wav", w(13, "guns"), 0.5), ("impact.wav", w(13, "fired"), 0.45), ("paper.wav", w(13, "only"), 0.3), ("stamp.wav", w(13, "both"), 0.4),
+            ("whoosh.wav", S[14] + 0.1, 0.3), ("stamp.wav", w(14, "one"), 0.4), ("rumble.wav", w(14, "morning"), 0.3)]
     cues = [c for c in cues if c[2] > 0]
     (ROOT / "src" / "data" / "sfx-cues.json").write_text(json.dumps([{"file": f, "at": round(a, 3), "volume": v} for f, a, v in cues], indent=1))
     print("sfx", len(files), "cues", len(cues), "(music: creator's own track, untouched)")

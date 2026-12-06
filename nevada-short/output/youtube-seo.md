@@ -1,38 +1,46 @@
-# USS Nevada at Pearl Harbor — YouTube Short SEO package
+# USS Nevada at Pearl Harbor: YouTube Short SEO package (v2)
 
-- **Video:** `output/uss-nevada-only-battleship-that-moved-pearl-harbor.mp4` (9:16, about 41 s, −14 LUFS). Built to the playbook:
-  - a "POV:" hook on a real photo of Nevada underway, with a zoom-in from frame 0;
-  - an ending that loops back to the start;
-  - no spoken call to action.
-- **Cover:** `output/cover-9x16.jpg` (SHE MOVED · 60 KILLED).
+- **Video:** `output/uss-nevada-only-battleship-that-moved-pearl-harbor.mp4` (9:16, 1080×1920, about 66 s, −14 LUFS).
+- **Style:** a parchment documentary.
+  - A hand-inked schematic map of Pearl Harbor shows Nevada's run in red ink: Battleship Row, then the channel, then Hospital Point.
+  - Torn-paper real photos.
+  - Typed Medal of Honor citation clippings, quoted word for word.
+  - An ink side profile of the ship for the hits.
+- **Structure:**
+  - It opens with a "POV:" hook.
+  - The last line loops back to the first.
+  - There's no spoken call to action.
+- **Cover:** `output/cover-9x16.jpg` ("SHE MOVED · 60 KILLED", real photo).
+- **Captions:** `output/uss-nevada-only-battleship-that-moved-pearl-harbor.srt`.
+- **Research, script and scene plan:** `output/research-script-sceneplan.md`.
 - **Post:** Mon 7 Dec 2026 (85th anniversary), 10:30 PM IST (12:00 PM ET / 5:00 PM UK).
 
-## Fact check (Wikipedia "USS Nevada (BB-36)", citing Wallin 1968, Prange, NHHC)
-- **8 battleships:** eight were at Pearl Harbor, and Nevada was the only one to get underway during the attack.
-- **The run:** after a torpedo hit (corrected by counter-flooding), she got underway at 0840, her gunners already firing.
-- **The channel:** Japanese pilots tried to sink her in the channel to block the harbor.
-- **Damage:** hit by one torpedo and at least six bombs. She was ordered beached by Hospital Point (later grounded off Waipio Point).
-- **Casualties:** 60 killed and 109 wounded.
-- **Afterwards:** refloated on 12 Feb 1942 and repaired. Her guns fired on positions ashore at Utah Beach on 6 June 1944 (NARA photo caption). She was the only battleship present at both Pearl Harbor and the Normandy landings.
-
-## Titles (title-linted with the cover)
+## Titles (title-linted against the cover text "SHE MOVED")
 | # | Title | Chars | Lint |
 |---|---|---|---|
-| 1 ⭐ | **Pearl Harbor's Bravest Battleship?** (question title: the Mon/Wed/Fri A/B test) | 34 | 98 |
-| 2 | USS Nevada 1941: The Battleship That Ran for the Channel (keyword backup) | 56 | 100 |
-| 3 | 8 Battleships at Pearl Harbor. Only 1 Got Moving (1941) | 55 | 98 |
-| 4 | The Pearl Harbor Battleship That Fought Again on D-Day | 54 | 80 |
+| 1 ⭐ | **Pearl Harbor's Bravest Battleship?** (question title, A/B lead) | 34 | 98 |
+| 2 | USS Nevada: The Only Battleship That Ran (Pearl Harbor 1941) | 60 | 100 |
+| 3 | USS Nevada: The Battleship That Ran at Pearl Harbor (1941) | 58 | 100 |
+| 4 | USS Nevada at Pearl Harbor, December 7, 1941 (search / keyword) | 44 | 100 |
+| 5 | 8 Battleships at Pearl Harbor. Only 1 Got Underway | 50 | 98 |
+| 6 | The Pearl Harbor Battleship That Fired on D-Day (1944) | 54 | 98 |
 
-## Description (click to copy)
+**Use:** #1 at upload. If "Viewed vs swiped away" is below 60% after 48 h, switch to #2.
+
+## Description (copy)
 ```
-December 7, 1941: eight battleships sit at Pearl Harbor. Only one gets underway, the USS Nevada. Already hit by a torpedo, she backs away from Battleship Row at 8:40 with her gunners still firing. Japanese dive bombers try to sink her in the channel and trap the fleet inside. She takes at least six bombs, so her crew runs her aground at Hospital Point, clear of the channel. 60 of her men are killed and 109 wounded.
+December 7, 1941. Eight battleships at Pearl Harbor, and only one got underway: the USS Nevada.
 
-She was raised and repaired, and on D-Day her guns fired on Utah Beach. She was the only battleship at both Pearl Harbor and D-Day.
+Her captain was ashore, but a young ensign had already lit a second boiler. At 8:10 a torpedo hit her, and her gunners shot down the plane that dropped it. At 8:40 she got moving. Chief Boatswain Edwin Hill led his men to the quays, cast off the lines and swam back to his ship. Below decks, machinist Donald Ross kept her power running until he was blinded and unconscious.
 
-Would you have made the run, or stayed at the mooring? Tell me below.
+She steamed past the burning Arizona. Japanese dive bombers tried to sink her in the channel and trap the fleet. She took at least six bombs, and rather than sink in the channel she was run aground at Hospital Point. Hill was killed at the bow trying to let go the anchors. 60 of her crew were killed and 109 wounded.
 
-Sources: Naval History and Heritage Command (USS Nevada at Pearl Harbor, action report); Wallin, "Pearl Harbor: Why, How, Fleet Salvage and Final Appraisal" (1968); Wikipedia, "USS Nevada (BB-36)".
-Photos: U.S. Navy / National Archives (public domain). Dramatized scenes are labelled.
+She was refloated on 12 February 1942, rebuilt, and on D-Day her guns fired on Utah Beach: the only battleship at both Pearl Harbor and the Normandy landings.
+
+Would you have made the run? Tell me below.
+
+Sources: Naval History and Heritage Command (DANFS, USS Nevada); Medal of Honor citations of Edwin J. Hill and Donald K. Ross; Wallin, "Pearl Harbor: Why, How, Fleet Salvage and Final Appraisal" (1968); Prange, Goldstein & Dillon, "December 7, 1941" (1988); Wikipedia, "USS Nevada (BB-36)".
+Photos: U.S. Navy / National Archives (public domain). The harbour map is a schematic, not to scale.
 Music: "War Trailer" by Yevhen Astafiev.
 
 #PearlHarbor #USSNevada #WW2 #History #Shorts
@@ -40,23 +48,32 @@ Music: "War Trailer" by Yevhen Astafiev.
 
 ## Tags
 ```
-uss nevada,uss nevada pearl harbor,pearl harbor,pearl harbor 1941,december 7 1941,battleship row,uss nevada d-day,pearl harbor battleship,ww2 history,ww2 shorts,world war 2,history shorts,buried chronicles
+uss nevada,uss nevada pearl harbor,pearl harbor,pearl harbor 1941,december 7 1941,battleship row,edwin hill,donald ross,medal of honor,uss nevada d-day,utah beach,pearl harbor battleship,ww2 history,ww2 shorts,history shorts,buried chronicles
 ```
 
 ## Pinned comment
 ```
-85 years ago today: only one battleship got moving at Pearl Harbor, and the same ship fired on Utah Beach on D-Day. Would you have made the run? A) Run for it B) Stay and fight at the mooring 👇
+85 years ago today, one battleship got moving at Pearl Harbor. Chief Boatswain Edwin Hill swam back to her after casting off the lines, and machinist Donald Ross kept her power on until he collapsed. Both received the Medal of Honor. Would you have made the run? A) Run for the sea B) Stay and fight at the mooring 👇
 ```
 
 ## Upload settings
 - **Audience:** Not made for kids.
 - **Category:** Education.
-- **Altered or synthetic content:** **Yes**. The battleship-steaming shot is AI-generated and labelled. Every other image is a real 1941–44 photo.
+- **Altered or synthetic content:** **No**. v2 contains no AI-generated imagery. Every photo is a real, unaltered 1941–44 photo, and the maps and ship profile are clearly drawn graphics. (v1's AI steaming shot was removed.)
 - **Related video:** "Pearl Harbor Attack: 5 Warnings America Ignored | WW2".
-- **Captions:** upload the `.srt` file.
+- **Captions:** upload the `.srt`.
+- **Playlist:** "Pearl Harbor 1941".
 
-## Playlist and series
-- **Playlist:** "Pearl Harbor 1941" (add the radar, Niihau and Arizona Shorts and the long video).
-- **Title rule:** no hashtags in the title; hashtags only at the end of the description.
-- **First hour:** post the pinned comment within 5 minutes; reply to the first comments.
-- **48 hours:** log views, "Viewed vs swiped away", average % viewed and subscribers in the KPI Tracker (week-plan workbook).
+## Fact check (what changed from v1)
+- **v1 said:** "she backs away from Battleship Row".
+  - **Problem:** no source supports it.
+  - **v2:** removed.
+- **v1 said:** "only one is moored alone".
+  - **Problem:** wrong. USS California was also moored singly.
+  - **v2:** "with no ship tied alongside", which is true of Nevada (Wikipedia's mooring note, citing DANFS).
+- **v2 says:** "Rather than sink in the channel, she's run aground at Hospital Point."
+  - **Basis:** the NARA photo caption ("beached at Hospital Point") and DANFS.
+  - **Note:** she was later moved and grounded off Waipio Point (Wallin). The video doesn't mention this.
+- **v2 says:** "At least six bombs".
+  - **Basis:** Wallin.
+  - **Note:** he adds that it "is possible that as many as ten" hit. The figure is shown as "6+".

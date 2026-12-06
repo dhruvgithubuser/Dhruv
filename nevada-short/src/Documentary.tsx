@@ -13,7 +13,7 @@ const Fade: React.FC<{ first: boolean; children: React.ReactNode }> = ({ first, 
   return <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>;
 };
 
-const KEY = new Set(["pov", "battleship", "only", "moving", "december", "7", "1941", "8", "battleships", "underway", "nevada", "840", "torpedo", "firing", "dive", "bombers", "channel", "trap", "six", "bombs", "aground", "hospital", "point", "60", "killed", "109", "wounded", "dday", "utah", "beach"]);
+const KEY = new Set(["december", "7", "1941", "8", "battleships", "nevada", "alongside", "ashore", "second", "boiler", "810", "torpedo", "840", "underway", "edwin", "hill", "swims", "donald", "ross", "blinded", "unconscious", "arizona", "dive", "bombers", "channel", "trap", "six", "bombs", "aground", "hospital", "point", "anchor", "60", "killed", "109", "war", "dday", "utah", "beach", "both", "moved"]);
 const CHUNKS = (() => {
   const out: { words: { w: string; start: number; end: number }[]; start: number; end: number }[] = [];
   for (const p of PHRASES) {

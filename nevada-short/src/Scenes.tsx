@@ -1,354 +1,310 @@
 import React from 'react';
-import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig, spring } from 'remotion';
-import { Particles } from './kit';
-import { Shake } from './vfx';
-import { C, H, HEAD, SANS, SCENES, SERIF, TYPE, W, ease, hash01, lin, pf, wf } from './theme';
+import { AbsoluteFill, useCurrentFrame } from 'remotion';
+import { Counter, Stamp } from './kit';
+import { ARIZONA, Cam2, ClockStamp, DRYDOCK, Doc, FULL, HarborMap, INK, NEV0, Paper, PlaneIcon, Pin, Profile, ROW, Slate, Strip, Tag, TornPhoto, camMix, routeAt } from './ink';
+import { Explosion, Shake } from './vfx';
+import { C, HEAD, SCENES, TYPE, ease, hash01, lin, wf } from './theme';
 
 /*
- * "The Only Battleship That Got Moving: USS Nevada at Pearl Harbor": documentary Short with motion-still graphics.
- * v* shots are dramatized reconstructions (labelled); real photos (Nevada underway, beached at Hospital Point, firing
- * at Utah Beach on D-Day, the Japanese aerial photo) are full-frame with a REAL PHOTO label.
+ * "Pearl Harbor's Bravest Battleship? USS Nevada" (v2): parchment documentary Short, 9:16.
+ * One hand-inked schematic harbour map carries the story (Nevada's route in red ink), cut with torn-paper real photos,
+ * typed Medal of Honor citation clippings (verbatim), and an ink side-profile of the ship for the hits.
+ * Every photo is a real 1941-44 photo; nothing is AI-generated.
  */
+const end = (n: number) => SCENES[n - 1].frames + 12;
+const ROWCAM: Cam2 = { z: 1.75, x: 560, y: 500 };
+const follow = (p: number, z = 1.7, dy = 0): Cam2 => { const r = routeAt(p); return { z, x: r.x, y: r.y + dy }; };
 
-// length (s) of each parallax clip, as rendered by scripts/parallax.py
-const CLIP_S: Record<string, number> = { v01_bridge: 8, v02_steaming: 8 };
-const GRADE = 'saturate(0.55) sepia(0.28) contrast(1.1) brightness(0.95)';
-
-/** One moving shot, from scene-local frame `from` to `to`; stretched to fit, with a short dissolve in. */
-const Shot: React.FC<{ name: string; from: number; to: number; fadeIn?: number }> = ({ name, from, to, fadeIn = 8 }) => {
-  const dur = Math.max(1, to - from);
-  const rate = Math.min(1.6, Math.max(0.45, ((CLIP_S[name] ?? 5) * 30) / dur));
+/* 1 · Hook: your battleship is the only one moving */
+const S01: React.FC = () => {
+  const f = useCurrentFrame();
+  const nev = 0.05 * ease(f, 6, 70);
   return (
-    <Sequence from={from} durationInFrames={dur} layout="none">
-      <ShotInner name={name} rate={rate} fadeIn={fadeIn} />
-    </Sequence>
+    <Shake hits={[2, 30]} amp={10}>
+      <HarborMap nev={nev} burn={0} cam={{ z: 2.0, x: 610, y: 500 }}>
+        <Explosion at={2} x={ROW[1].out![0]} y={ROW[1].out![1]} s={0.45} seed={3} />
+        <Explosion at={30} x={ROW[2].out![0]} y={ROW[2].out![1]} s={0.4} seed={6} />
+        <Tag at={10} p={[NEV0[0] + 20, NEV0[1] - 30]} to={[800, 330]} text="YOU" size={34} />
+      </HarborMap>
+      <Strip at={0} y={1280} kicker="POV" title="Your battleship is the only one moving" size={80} />
+    </Shake>
   );
 };
-const ShotInner: React.FC<{ name: string; rate: number; fadeIn: number }> = ({ name, rate, fadeIn }) => {
+
+/* 2 · 7 Dec 1941: eight battleships; Nevada at the end of the row, nothing alongside */
+const S02: React.FC = () => {
   const f = useCurrentFrame();
-  const arch = name.startsWith('archival_'); // a* shots are AI stills: always labelled DRAMATIZED RECONSTRUCTION
+  const t8 = wf(2, '8'), tRow = wf(2, 'battleship'), tNev = wf(2, 'nevada'), tNo = wf(2, 'no');
+  const cam = camMix(FULL, ROWCAM, ease(f, tRow - 10, tRow + 20));
   return (
-    <AbsoluteFill style={{ opacity: fadeIn ? lin(f, 0, fadeIn) : 1 }}>
-      <OffthreadVideo src={staticFile(`assets/clips/${name}.mp4`)} playbackRate={rate} muted style={{ width: W, height: H, objectFit: 'cover', filter: arch ? 'contrast(1.08)' : GRADE }} />
-      <Label text={arch ? 'PERIOD IMAGE' : 'DRAMATIZED RECONSTRUCTION'} />
+    <AbsoluteFill>
+      {f >= t8 - 6 && <HarborMap draw={t8 - 6} ships={t8 + 6} labels={t8 + 20} cam={cam} nevColor={f >= tNev ? C.red : '#4a4a4a'}>
+        <Pin p={DRYDOCK} label="Pennsylvania (dry dock)" at={t8 + 30} anchor="middle" dx={0} dy={62} size={26} color={INK} />
+        <Tag at={tNev} out={tNo - 14} p={NEV0} to={[NEV0[0] + 90, NEV0[1] + 110]} text="NEVADA" size={30} />
+        {ROW.slice(0, 3).map((s, i) => <Tag key={s.name} at={tNo - 14 + i * 4} p={s.out!} to={[s.out![0] + 120, s.out![1] + 45]} text="SHIP ALONGSIDE" size={20} color={INK} />)}
+        <Tag at={tNo + 4} p={NEV0} to={[NEV0[0] - 160, NEV0[1] - 140]} text="NOTHING ALONGSIDE" size={24} />
+      </HarborMap>}
+      <TornPhoto src="assets/archival/harbor41.jpg" at={2} out={t8 + 4} x={44} y={300} w={960} h={740} rot={-1.5} caption="REAL PHOTO · PEARL HARBOR FROM THE AIR · OCT 1941" />
+      <Slate at={4} out={t8 + 2} a="7 DECEMBER 1941" b="SUNDAY · PEARL HARBOR" y={160} />
+      <ClockStamp at={t8} out={tRow - 4} t="8" label="BATTLESHIPS" x={900} y={150} size={120} rot={4} />
     </AbsoluteFill>
   );
 };
-const Label: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: 'absolute', left: 40, bottom: 330, fontFamily: TYPE, fontWeight: 700, fontSize: 20, letterSpacing: 3, color: 'rgba(246,236,212,0.55)' }}>{text}</div>
-);
 
-/** Location / date slate, typed on, top-left. */
-const Slate: React.FC<{ at: number; place: string; date: string; out?: number }> = ({ at, place, date, out }) => {
-  const f = useCurrentFrame();
-  const o = lin(f, at, at + 6) * (out ? 1 - lin(f, out - 8, out) : 1);
-  if (o <= 0) return null;
-  const n = Math.floor(lin(f, at, at + 18) * place.length);
+/** Steam gauge (pressure dial) for the second boiler. */
+const Gauge: React.FC<{ at: number; rise: number; x: number; y: number }> = ({ at, rise, x, y }) => {
+  const f = useCurrentFrame(); const k = ease(f, at, at + 14);
+  if (k <= 0) return null;
+  const v = 0.12 + 0.7 * ease(f, rise, rise + 40) + 0.015 * Math.sin(f / 2.3);
+  const a = -220 + 260 * v;
   return (
-    <div style={{ position: 'absolute', left: 56, top: 190, opacity: o }}>
-      <div style={{ width: 70, height: 6, background: C.redHi, marginBottom: 14, transform: `scaleX(${lin(f, at, at + 10)})`, transformOrigin: 'left' }} />
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 64, letterSpacing: 2, color: '#f6ecd4', textShadow: '0 4px 16px rgba(0,0,0,0.9)' }}>{place.slice(0, n)}</div>
-      <div style={{ fontFamily: TYPE, fontWeight: 700, fontSize: 34, letterSpacing: 4, color: C.gold, textShadow: '0 3px 10px #000', opacity: lin(f, at + 14, at + 22) }}>{date}</div>
-    </div>
-  );
-};
-
-/** Bright muzzle flashes / distant gunfire twinkles at fixed points. */
-const Flashes: React.FC<{ pts: [number, number][]; seed?: number; every?: number }> = ({ pts, seed = 3, every = 23 }) => {
-  const f = useCurrentFrame();
-  return (
-    <svg width={W} height={H} style={{ position: 'absolute', inset: 0, mixBlendMode: 'screen' }}>
-      {pts.map(([x, y], i) => {
-        const ph = (f + Math.floor(hash01(i, seed) * every)) % every;
-        const o = ph < 3 ? 1 - ph / 3 : 0;
-        return <circle key={i} cx={x} cy={y} r={26 + 20 * hash01(i, seed + 1)} fill="url(#muzzle)" opacity={o} />;
-      })}
-      <defs><radialGradient id="muzzle"><stop offset="0" stopColor="#fff7d6" /><stop offset="0.4" stopColor="#ffc35a" /><stop offset="1" stopColor="#ff7a1a" stopOpacity="0" /></radialGradient></defs>
+    <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0, opacity: k }}>
+      <g transform={`translate(${x},${y}) scale(${0.8 + 0.2 * k})`}>
+        <circle r={230} fill="#e9dfc6" stroke={INK} strokeWidth={14} /><circle r={200} fill="none" stroke={INK} strokeWidth={3} />
+        {Array.from({ length: 14 }, (_, i) => { const t = ((-220 + i * 20) * Math.PI) / 180; return <line key={i} x1={Math.cos(t) * 170} y1={Math.sin(t) * 170} x2={Math.cos(t) * (i % 2 ? 188 : 196)} y2={Math.sin(t) * (i % 2 ? 188 : 196)} stroke={INK} strokeWidth={i % 2 ? 3 : 6} />; })}
+        <path d={`M${Math.cos((-20 * Math.PI) / 180) * 180},${Math.sin((-20 * Math.PI) / 180) * 180} A180,180 0 0 1 ${Math.cos((40 * Math.PI) / 180) * 180},${Math.sin((40 * Math.PI) / 180) * 180}`} fill="none" stroke={C.red} strokeWidth={14} />
+        <text y={-70} textAnchor="middle" fontFamily={TYPE} fontWeight={700} fontSize={34} letterSpacing={4} fill={INK}>STEAM</text>
+        <g transform={`rotate(${a})`}><path d="M-12,0 L0,-8 L165,0 L0,8 Z" fill={C.red} /></g>
+        <circle r={22} fill={INK} />
+        <text y={110} textAnchor="middle" fontFamily={HEAD} fontWeight={700} fontSize={46} fill={f >= rise ? C.red : INK}>{f >= rise ? 'BOILER 2: LIT' : 'BOILER 1'}</text>
+      </g>
+      {f >= rise && Array.from({ length: 8 }, (_, i) => { const kk = ((f - rise) * 1.2 + i * 12) % 90 / 90; return <circle key={i} cx={x + 150 + kk * 120} cy={y - 200 - kk * 160} r={18 + kk * 50} fill="#f6f1e6" opacity={0.7 * (1 - kk)} />; })}
     </svg>
   );
 };
 
-/** Drifting smoke / dust haze. */
-const Haze: React.FC<{ color?: string; o?: number; y?: number }> = ({ color = '200,190,170', o = 0.35, y = 1100 }) => {
+/* 3 · Captain ashore; a young ensign has already lit a second boiler */
+const S03: React.FC = () => {
   const f = useCurrentFrame();
+  const tAsh = wf(3, 'ashore'), tEns = wf(3, 'ensign'), tSec = wf(3, 'second');
   return (
-    <AbsoluteFill style={{ pointerEvents: 'none', opacity: o }}>
-      {[0, 1, 2].map((i) => (
-        <div key={i} style={{ position: 'absolute', left: -400 + ((f * (0.8 + i * 0.4) + i * 500) % 1900), top: y - 300 + i * 220, width: 1100, height: 520, borderRadius: '50%', background: `radial-gradient(ellipse, rgba(${color},0.55), rgba(${color},0) 70%)`, filter: 'blur(20px)' }} />
-      ))}
+    <AbsoluteFill>
+      <HarborMap nev={0} burn={0} cam={{ z: 2.2, x: 640, y: 430 }} dim={0.45} />
+      <Doc at={2} x={60} y={170} w={960} head="USS NEVADA · 7 DEC 1941 · MORNING" lines={['CAPTAIN ......... ASHORE', 'ON DECK ...... ENS. JOE TAUSSIG', 'BOILERS ........ 1 → 2']} size={42} stamp={{ at: tAsh, t: 'ABSENT' }} />
+      <Gauge at={tEns - 8} rise={tSec} x={540} y={900} />
+      <div style={{ position: 'absolute', left: 60, top: 1180, fontFamily: TYPE, fontWeight: 700, fontSize: 22, letterSpacing: 2, color: 'rgba(42,33,23,0.75)', opacity: lin(f, tSec, tSec + 10) }}>A SECOND BOILER WAS ALREADY LIT (DANFS · WIKIPEDIA)</div>
     </AbsoluteFill>
   );
 };
 
-/** Full-frame flash (shell burst). */
-const Flash: React.FC<{ at: number; color?: string }> = ({ at, color = '255,214,150' }) => {
-  const f = useCurrentFrame(); const t = f - at;
-  if (t < 0 || t > 16) return null;
-  return <AbsoluteFill style={{ background: `rgba(${color},${0.75 * (1 - t / 16)})`, mixBlendMode: 'screen' }} />;
-};
-
-const Dim: React.FC<{ top?: number; bottom?: number }> = ({ top = 0.55, bottom = 0.65 }) => (
-  <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(0,0,0,${top}) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 55%, rgba(0,0,0,${bottom}) 100%)` }} />
-);
-
-const end = (n: number) => SCENES[n - 1].frames + 12;
-
-/** Rubber stamp verdict (LEGEND / DISPUTED / TRUE). */
-const Verdict: React.FC<{ at: number; text: string; color?: string; x?: number; y?: number; rot?: number; out?: number }> = ({ at, text, color = C.redHi, x = 540, y = 330, rot = -8, out }) => {
-  const f = useCurrentFrame();
-  if (f < at || (out !== undefined && f >= out)) return null;
-  const k = ease(f, at, at + 7);
-  return (
-    <div style={{ position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${1.6 - 0.6 * k})`, opacity: Math.min(1, k * 1.6), border: `9px solid ${color}`, padding: '6px 34px', fontFamily: HEAD, fontWeight: 700, fontSize: 92, letterSpacing: 6, color, background: 'rgba(14,10,6,0.55)', boxShadow: '0 10px 30px rgba(0,0,0,0.6)', whiteSpace: 'nowrap' }}>{text}</div>
-  );
-};
-
-/** Kit list chips that slide in on spoken words, right side. */
-const Chips: React.FC<{ items: { at: number; t: string }[]; top?: number; out?: number }> = ({ items, top = 190, out }) => {
-  const f = useCurrentFrame();
-  if (out !== undefined && f >= out) return null;
-  return (
-    <div style={{ position: 'absolute', right: 50, top, opacity: out !== undefined ? 1 - lin(f, out - 6, out) : 1, display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 14 }}>
-      {items.map((x, i) => f < x.at ? null : (
-        <div key={i} style={{ background: 'rgba(14,10,6,0.82)', border: `3px solid ${C.gold}`, padding: '6px 18px', fontFamily: HEAD, fontWeight: 700, fontSize: 44, color: '#f6ecd4', letterSpacing: 2, transform: `translateX(${40 * (1 - lin(f, x.at, x.at + 6))}px)`, opacity: lin(f, x.at, x.at + 6) }}>{x.t}</div>
-      ))}
-    </div>
-  );
-};
-
-/** Big number that counts up. */
-const Count: React.FC<{ at: number; to: number; label: string; dur?: number; suffix?: string }> = ({ at, to, label, dur = 40, suffix = '' }) => {
-  const f = useCurrentFrame();
-  if (f < at) return null;
-  const v = Math.round(to * ease(f, at, at + dur));
-  return (
-    <div style={{ position: 'absolute', right: 50, top: 190, textAlign: 'right', opacity: lin(f, at, at + 6) }}>
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 170, lineHeight: 1, color: '#fff', textShadow: '0 8px 24px #000' }}>{v.toLocaleString('en-US')}{suffix}</div>
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 50, color: C.gold, letterSpacing: 4, textShadow: '0 4px 12px #000' }}>{label}</div>
-    </div>
-  );
-};
-
-/** A small typed document card (newspaper / warrant). */
-const Doc: React.FC<{ at: number; title: string; lines: string[]; stamp?: { at: number; t: string }; y?: number }> = ({ at, title, lines, stamp, y = 230 }) => {
-  const f = useCurrentFrame();
-  if (f < at) return null;
-  const k = ease(f, at, at + 10);
-  return (
-    <div style={{ position: 'absolute', left: 90, right: 90, top: y, transform: `translateY(${40 * (1 - k)}px) rotate(-2deg)`, opacity: k, background: '#efe4c8', padding: '26px 34px', boxShadow: '0 18px 40px rgba(0,0,0,0.7)' }}>
-      <div style={{ fontFamily: SERIF, fontWeight: 900, fontSize: 46, color: '#2a2117', borderBottom: '3px double #2a2117', paddingBottom: 8 }}>{title}</div>
-      {lines.map((l, i) => <div key={i} style={{ fontFamily: TYPE, fontSize: 28, color: '#3a2c1c', marginTop: 10, lineHeight: 1.35, opacity: lin(f, at + 8 + i * 6, at + 14 + i * 6) }}>{l}</div>)}
-      {stamp && f >= stamp.at && <div style={{ position: 'absolute', right: 26, bottom: 18, transform: `rotate(-10deg) scale(${1.5 - 0.5 * ease(f, stamp.at, stamp.at + 7)})`, border: `7px solid ${C.redHi}`, color: C.redHi, fontFamily: HEAD, fontWeight: 700, fontSize: 56, padding: '0 18px', letterSpacing: 4 }}>{stamp.t}</div>}
-    </div>
-  );
-};
-
-/* ───────────── scenes ───────────── */
-
-/** A real archival photograph as a framed print. */
-const Print: React.FC<{ src: string; at: number; out?: number; y?: number; w?: number; h?: number; rot?: number; label: string; pos?: string; tag?: string; fit?: 'cover' | 'contain' }> = ({ src, at, out, y = 520, w = 560, h = 660, rot = -3, label, pos = '50% 30%', tag = 'REAL PHOTO', fit = 'cover' }) => {
-  const f = useCurrentFrame(); const { fps } = useVideoConfig();
-  if (f < at || (out !== undefined && f >= out)) return null;
-  const k = spring({ frame: f - at, fps, config: { damping: 14, stiffness: 160 } });
-  const o = Math.min(1, k * 1.5) * (out !== undefined ? 1 - lin(f, out - 6, out) : 1);
-  return (
-    <div style={{ position: 'absolute', left: (W - w) / 2, top: y, width: w, opacity: o, transform: `rotate(${rot + (1 - k) * 8}deg) scale(${1.15 - 0.15 * k})`, background: '#f4eedf', padding: 16, paddingBottom: 70, boxShadow: '0 30px 60px rgba(0,0,0,0.8)' }}>
-      <div style={{ width: w - 32, height: h, overflow: 'hidden', background: '#111' }}>
-        <Img src={staticFile(src)} style={{ width: '100%', height: '100%', objectFit: fit, objectPosition: pos, filter: fit === 'contain' ? 'sepia(0.15)' : 'grayscale(1) sepia(0.2) contrast(1.08)', transform: `scale(${1 + 0.05 * lin(f, at, at + 150)})` }} />
-      </div>
-      <div style={{ position: 'absolute', left: 22, right: 18, bottom: 20, fontFamily: TYPE, fontWeight: 700, fontSize: 28, color: C.ink, textAlign: 'center' }}>{label}</div>
-      <div style={{ position: 'absolute', right: -14, top: -18, background: C.red, color: '#fff', fontFamily: HEAD, fontWeight: 700, fontSize: 30, padding: '4px 16px', letterSpacing: 2, transform: 'rotate(6deg)' }}>{tag}</div>
-    </div>
-  );
-};
-
-
-// POV hook headline: [line, red box, line font size, box font size]
-const HOOK: [string, string, number?, number?] = ['YOUR BATTLESHIP IS', 'THE ONLY ONE MOVING', 86, 88];
-
-/** The hook as a headline, fully visible on frame 0 ("POV:" format), with a punch-in. */
-const HookTitle: React.FC<{ out?: number; at?: number; still?: boolean }> = ({ out = 1e9, at = -99, still }) => {
-  const f = useCurrentFrame();
-  if (f >= out || f < at) return null;
-  const o = (at > 0 ? lin(f, at, at + 4) : 1) * (1 - lin(f, out - 6, out));
-  const k = still ? 1.1 : 1.1 - 0.1 * ease(f, 0, 10); // the loop ends on 1.1, the same as frame 0
-  return (
-    <div style={{ position: 'absolute', left: 20, right: 20, top: 640, opacity: o, textAlign: 'center', transform: `scale(${k})` }}>
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 84, letterSpacing: 6, color: C.gold, textShadow: '0 6px 0 #000, 0 10px 28px rgba(0,0,0,0.95)' }}>POV:</div>
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: HOOK[2] ?? 76, lineHeight: 1, color: '#fff', textShadow: '0 8px 0 #000, 0 12px 34px rgba(0,0,0,0.95)', whiteSpace: 'nowrap' }}>{HOOK[0]}</div>
-      <div style={{ display: 'inline-block', marginTop: 18, background: 'rgba(142,27,22,0.94)', border: `6px solid ${C.gold}`, padding: '6px 30px', fontFamily: HEAD, fontWeight: 700, fontSize: HOOK[3] ?? 92, color: '#fff', whiteSpace: 'nowrap' }}>{HOOK[1]}</div>
-    </div>
-  );
-};
-
-/** A typed telegram/dispatch card (code-drawn, so the text is exact). */
-const Telegram: React.FC<{ at: number; lines: string[]; head?: string; out?: number; y?: number; rot?: number; x?: number; w?: number; size?: number }> = ({ at, lines, head = 'NAVAL MESSAGE · 7 DEC 1941', out, y = 360, rot = -2, x = 70, w = 940, size = 64 }) => {
-  const f = useCurrentFrame();
-  if (f < at || (out !== undefined && f >= out)) return null;
-  const k = ease(f, at, at + 8); const total = lines.join('').length;
-  let left = Math.ceil(total * lin(f, at + 4, at + 4 + total * 1.1));
-  return (
-    <div style={{ position: 'absolute', left: x, width: w, top: y, opacity: k * (out !== undefined ? 1 - lin(f, out - 6, out) : 1), transform: `translateY(${30 * (1 - k)}px) rotate(${rot}deg)`, background: 'linear-gradient(170deg,#f3ead4,#e2d3ae)', padding: '26px 36px 34px', boxShadow: '0 20px 50px rgba(0,0,0,0.75)' }}>
-      <div style={{ fontFamily: TYPE, fontWeight: 700, fontSize: 26, letterSpacing: 4, color: C.red, borderBottom: '3px solid #2a2117', paddingBottom: 8 }}>{head}</div>
-      {lines.map((l, i) => { const n = Math.max(0, Math.min(l.length, left)); left -= l.length; return <div key={i} style={{ fontFamily: TYPE, fontWeight: 700, fontSize: size, lineHeight: 1.15, color: '#2a2117', marginTop: 14, minHeight: size * 1.15 }}>{l.slice(0, n)}</div>; })}
-    </div>
-  );
-};
-
-/** A real photograph, full frame, with a slow push and a REAL PHOTO label. */
-const FullPhoto: React.FC<{ src: string; label: string; pos?: string; from?: number; zoom?: number; grade?: string; z?: [number, number, number] }> = ({ src, label, pos = '50% 50%', from = 0, zoom = 0.07, grade = 'grayscale(1) sepia(0.25) contrast(1.15)', z }) => {
-  const f = useCurrentFrame();
-  const sc = z ? z[0] + (z[1] - z[0]) * ease(f, 0, z[2]) : 1.06 + zoom * lin(f, from, from + 240);
-  return (
-    <AbsoluteFill style={{ background: '#000' }}>
-      <Img src={staticFile(src)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, filter: grade, transform: `scale(${sc})` }} />
-      <div style={{ position: 'absolute', left: 40, bottom: 330, fontFamily: TYPE, fontWeight: 700, fontSize: 24, letterSpacing: 3, color: 'rgba(246,236,212,0.85)', textShadow: '0 2px 8px #000' }}>{label}</div>
-    </AbsoluteFill>
-  );
-};
-
-/** The real photo of the USS Arizona burning: first and last frame. */
-// The hook opens wide (1.0) and zooms in hard; the loop ending zooms back out to exactly 1.0, so the last frame matches frame 0.
-const Arizona: React.FC<{ z?: [number, number, number] }> = ({ z = [1.0, 1.32, 60] }) => <FullPhoto src="assets/archival/arizona.jpg" label="REAL PHOTO · USS ARIZONA · 7 DEC 1941" pos="42% 50%" z={z} />;
-
-/** Big date card, typed on. */
-const DateCard: React.FC<{ at: number; text: string; sub?: string; out?: number; y?: number }> = ({ at, text, sub, out, y = 200 }) => {
-  const f = useCurrentFrame();
-  if (f < at || (out !== undefined && f >= out)) return null;
-  const n = Math.ceil(text.length * lin(f, at, at + 12));
-  const o = out !== undefined ? 1 - lin(f, out - 6, out) : 1;
-  return (
-    <div style={{ position: 'absolute', left: 0, right: 0, top: y, textAlign: 'center', opacity: o }}>
-      <div style={{ display: 'inline-block', background: 'rgba(239,230,210,0.95)', padding: '10px 36px', transform: 'rotate(-2deg)', boxShadow: '0 16px 40px rgba(0,0,0,0.7)' }}>
-        <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 96, letterSpacing: 4, color: C.ink, whiteSpace: 'nowrap' }}>{text.slice(0, n)}</div>
-        {sub && <div style={{ fontFamily: TYPE, fontWeight: 700, fontSize: 30, letterSpacing: 4, color: C.red, opacity: lin(f, at + 10, at + 16) }}>{sub}</div>}
-      </div>
-    </div>
-  );
-};
-
-/** Side-view diagram of a battleship with four triple turrets; Turret No. 4 (aft) highlighted. Schematic. */
-const ShipDiagram: React.FC<{ at: number; y?: number }> = ({ at, y = 330 }) => {
-  const f = useCurrentFrame();
-  if (f < at) return null;
-  const k = ease(f, at, at + 14), h = lin(f, at + 12, at + 20), pulse = 0.6 + 0.4 * Math.sin(f / 5);
-  const T = [[300, 'No. 1'], [390, 'No. 2'], [690, 'No. 3'], [780, 'No. 4']] as const;
-  return (
-    <div style={{ position: 'absolute', left: 40, right: 40, top: y, opacity: k, background: 'rgba(14,10,6,0.82)', border: `3px solid ${C.gold}`, padding: '18px 10px 12px' }}>
-      <svg width={1000} height={300} viewBox="0 0 1000 300">
-        <path d="M40,170 L960,170 L930,215 L90,215 Z" fill="#5a5a5a" stroke="#d8c9a6" strokeWidth={3} />
-        <rect x={470} y={95} width={120} height={75} fill="#5a5a5a" stroke="#d8c9a6" strokeWidth={3} />
-        <rect x={500} y={40} width={14} height={60} fill="#d8c9a6" /><rect x={555} y={55} width={10} height={45} fill="#d8c9a6" />
-        {T.map(([x, l], i) => <g key={l}><rect x={x - 32} y={140} width={64} height={30} rx={6} fill={i === 3 ? C.gold : '#7a7a7a'} stroke="#d8c9a6" strokeWidth={2} opacity={i === 3 ? 0.6 + 0.4 * pulse * h + (1 - h) * 0.4 : 1} />
-          {[0, 1, 2].map((j) => <line key={j} x1={i < 2 ? x + 30 : x - 30} y1={148 + j * 7} x2={i < 2 ? x + 95 : x - 95} y2={148 + j * 7} stroke="#d8c9a6" strokeWidth={3} />)}
-          <text x={x} y={250} textAnchor="middle" fontFamily={HEAD} fontWeight={700} fontSize={28} fill={i === 3 ? C.gold : '#d8c9a6'}>{l}</text></g>)}
-        <path d="M780,130 L780,70" stroke={C.gold} strokeWidth={4} opacity={h} /><circle cx={780} cy={60} r={10} fill={C.gold} opacity={h} />
-        <text x={500} y={290} textAnchor="middle" fontFamily={TYPE} fontWeight={700} fontSize={24} fill="#f6ecd4" opacity={h}>ASHES PLACED IN THE BARBETTE OF TURRET NO. 4</text>
-      </svg>
-      <div style={{ position: 'absolute', right: 14, top: 8, fontFamily: TYPE, fontWeight: 700, fontSize: 18, letterSpacing: 2, color: 'rgba(246,236,212,0.6)' }}>SCHEMATIC</div>
-    </div>
-  );
-};
-
-
-/* ───────────── scenes ───────────── */
-const HOOK_IMG = 'assets/archival/nevada_hook.jpg', HOOK_LABEL = 'REAL PHOTO · USS NEVADA, 7 DEC 1941';
-const HookPhoto: React.FC<{ z?: [number, number, number] }> = ({ z = [1.0, 1.32, 60] }) => <FullPhoto src={HOOK_IMG} label={HOOK_LABEL} pos="50% 50%" z={z} />;
-
-// S01 hook: USS Nevada (real photo), hard zoom-in from frame 0, POV headline.
-const S01: React.FC = () => (
-  <AbsoluteFill style={{ background: '#000' }}><HookPhoto /><Dim top={0.5} bottom={0.6} /><HookTitle /></AbsoluteFill>
-);
-
-// S02 eight battleships; only one gets underway.
-const S02: React.FC = () => (
-  <AbsoluteFill style={{ background: '#000' }}>
-    <FullPhoto src="assets/archival/jpview.jpg" label="REAL PHOTO · TAKEN FROM A JAPANESE PLANE · 7 DEC 1941" pos="55% 50%" />
-    <Dim />
-    <DateCard at={0} out={wf(2, '8') - 2} text="7 DECEMBER 1941" sub="PEARL HARBOR" />
-    <Count at={wf(2, '8') - 2} to={8} label="BATTLESHIPS IN PORT" dur={12} />
-    <Verdict at={wf(2, 'underway') - 2} text="ONLY 1 MOVES" color={C.gold} y={1060} rot={-6} />
-  </AbsoluteFill>
-);
-
-// S03 8:40, already torpedoed, she gets underway past burning Battleship Row (real photo).
-const S03: React.FC = () => (
-  <AbsoluteFill style={{ background: '#000' }}>
-    <FullPhoto src="assets/archival/westvirginia.jpg" label="REAL PHOTO · USS WEST VIRGINIA BURNING · 7 DEC 1941" pos="45% 50%" z={[1.05, 1.3, 220]} />
-    <Flashes pts={[[200, 400], [880, 360], [560, 300]]} every={17} />
-    <Dim />
-    <DateCard at={wf(3, '840') - 4} out={wf(3, 'torpedo')} text="8:40 AM" sub="NEVADA GETS UNDERWAY" />
-    <Chips top={470} items={[{ at: wf(3, 'torpedo') - 2, t: 'ALREADY HIT BY A TORPEDO' }, { at: wf(3, 'firing') - 2, t: 'GUNNERS STILL FIRING' }]} />
-  </AbsoluteFill>
-);
-
-// S04 dive bombers want to sink her in the channel.
+/* 4 · 8:10, a torpedo; her gunners shoot the plane down */
 const S04: React.FC = () => {
-  const s = wf(4, 'swarm');
+  const f = useCurrentFrame();
+  const tT = wf(4, 'torpedo'), tHit = wf(4, 'tears'), tShoot = wf(4, 'shoot'), tPl = wf(4, 'plane');
+  // Kate: low run in from the south-east, drops at ~tT, passes over Nevada, hit at tShoot, falls into the loch
+  const run = ease(f, tT - 40, tShoot + 4);
+  const px = 900 - 380 * run, py = 640 - 330 * run;
+  const fall = lin(f, tShoot + 4, tShoot + 40);
+  const tor = lin(f, tT, tHit);
+  const drop: [number, number] = [800, 560];
   return (
-    <AbsoluteFill style={{ background: '#000' }}>
-      <Shake hits={[s, s + 10]} amp={18}><Shot name="v02_steaming" from={0} to={end(4) + 60} /></Shake>
-      <Flash at={s} />
-      <Dim />
-      <Verdict at={wf(4, 'channel') - 2} text="SINK HER IN THE CHANNEL" y={1060} rot={-6} />
-    </AbsoluteFill>
+    <Shake hits={[tHit]} amp={24}>
+      <HarborMap nev={0} burn={0} cam={{ z: 2.05, x: 650, y: 470 }}>
+        {f >= tT && <line x1={drop[0]} y1={drop[1]} x2={drop[0] + (NEV0[0] + 14 - drop[0]) * tor} y2={drop[1] + (NEV0[1] + 18 - drop[1]) * tor} stroke="#f6f1e6" strokeWidth={8} strokeDasharray="10 8" />}
+        {f >= tShoot && f < tShoot + 30 && Array.from({ length: 5 }, (_, i) => { const t = ((f - tShoot) * 0.12 + i * 0.2) % 1; return <line key={i} x1={NEV0[0] + (px - NEV0[0]) * t} y1={NEV0[1] + (py - NEV0[1]) * t} x2={NEV0[0] + (px - NEV0[0]) * (t + 0.08)} y2={NEV0[1] + (py - NEV0[1]) * (t + 0.08)} stroke="#ffb13b" strokeWidth={4} />; })}
+        {fall > 0 && Array.from({ length: 8 }, (_, i) => <circle key={i} cx={px - i * 10 * fall} cy={py + 60 * fall - i * 14 * fall} r={8 + i * 3} fill="#2e2924" opacity={0.5 * (1 - i / 8)} />)}
+        {f < tShoot + 40 && <PlaneIcon x={px - 40 * fall} y={py + 80 * fall} s={1.2 - 0.5 * fall} rot={-140 + 200 * fall} />}
+        {f >= tShoot + 40 && <Explosion at={tShoot + 40} x={px - 40} y={py + 80} s={0.25} seed={9} />}
+        <Explosion at={tHit} x={NEV0[0] + 10} y={NEV0[1] + 14} s={0.5} seed={2} />
+        <Tag at={tHit + 8} p={[NEV0[0] + 16, NEV0[1] + 20]} to={[NEV0[0] + 120, NEV0[1] + 175]} text="TORPEDO HIT" size={28} />
+        <Tag at={tShoot + 14} p={[px - 40, py + 80]} to={[px - 40, py - 40]} text="SHOT DOWN" size={28} />
+      </HarborMap>
+      <ClockStamp at={0} t="8:10 AM" x={540} y={150} size={120} />
+      <TornPhoto src="assets/archival/kate.jpg" at={tPl - 6} x={500} y={820} w={480} h={330} rot={3} pos="30% 30%" caption="REAL PHOTO · A B5N 'KATE' · 7 DEC 1941" seed={8} />
+    </Shake>
   );
 };
 
-// S05 at least six bombs.
+/* 5 · 8:40 underway; Chief Boatswain Edwin Hill casts off the lines and swims back */
 const S05: React.FC = () => {
-  const b = wf(5, 'six');
+  const f = useCurrentFrame();
+  const tU = wf(5, 'underway'), tChief = wf(5, 'chief'), tSwim = wf(5, 'swims');
+  const nev = 0.1 * ease(f, tU - 10, tU + 120);
   return (
-    <AbsoluteFill style={{ background: '#000' }}>
-      <Shake hits={[b - 10, b, b + 8, b + 16]} amp={24}><Shot name="v02_steaming" from={-60} to={end(5)} fadeIn={0} /></Shake>
-      <Flash at={b - 10} /><Flash at={b} /><Flash at={b + 8} /><Flash at={b + 16} />
-      <Dim />
-      <Count at={b - 2} to={6} label="BOMBS, AT LEAST" dur={12} />
+    <AbsoluteFill>
+      <HarborMap nev={nev} burn={0} cam={follow(nev, 1.9, 40)} dim={0.35 * lin(f, tChief - 6, tChief + 6)}>
+        <Tag at={tU} out={tChief} p={[routeAt(nev).x, routeAt(nev).y]} to={[routeAt(nev).x + 120, routeAt(nev).y + 170]} text="UNDERWAY" size={30} />
+      </HarborMap>
+      <ClockStamp at={0} out={tChief + 4} t="8:40 AM" label="SHE MOVES" x={540} y={150} size={120} />
+      <TornPhoto src="assets/archival/hill.jpg" at={tChief - 4} x={50} y={170} w={400} h={560} rot={-3} pos="50% 30%" caption="REAL PHOTO · EDWIN J. HILL" seed={12} />
+      <Doc at={tChief + 6} x={470} y={250} w={570} head="MEDAL OF HONOR · CHIEF BOATSWAIN HILL" quote="...led his men of the linehandling details of the U.S.S. Nevada to the quays, cast off the lines and swam back to his ship." size={36} rot={2} foot="CITATION (POSTHUMOUS)" />
+      {f >= tSwim && <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
+        <path d="M120,1050 C260,980 380,1120 520,1040 S760,980 940,1060" fill="none" stroke={C.red} strokeWidth={7} strokeLinecap="round" pathLength={1} strokeDasharray={`${ease(f, tSwim, tSwim + 30)} 1`} />
+        <text x={540} y={1130} textAnchor="middle" fontFamily={HEAD} fontWeight={700} fontSize={44} letterSpacing={3} fill={C.red} opacity={lin(f, tSwim + 10, tSwim + 20)}>QUAY → SWIM → SHIP</text>
+      </svg>}
     </AbsoluteFill>
   );
 };
 
-// S06 run aground at Hospital Point (real photo).
-const S06: React.FC = () => (
-  <AbsoluteFill style={{ background: '#000' }}>
-    <FullPhoto src="assets/archival/nevada_beached.jpg" label="REAL PHOTO · NEVADA BEACHED AT HOSPITAL POINT" pos="50% 50%" zoom={0.12} />
-    <Dim />
-    <Verdict at={wf(6, 'aground') - 2} text="RUN AGROUND" y={1060} rot={-6} />
-    <Chips top={190} items={[{ at: wf(6, 'clear') - 2, t: 'THE CHANNEL STAYS OPEN' }]} />
-  </AbsoluteFill>
-);
+/* 6 · Below decks: Donald Ross in the forward dynamo room */
+const S06: React.FC = () => {
+  const f = useCurrentFrame();
+  const tRoss = wf(6, 'ross'), tPow = wf(6, 'power'), tBl = wf(6, 'blinded');
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ background: `rgba(29,27,25,${0.25 + 0.2 * lin(f, tBl, tBl + 20)})` }} />
+      <TornPhoto src="assets/archival/ross.jpg" at={tRoss - 10} x={600} y={150} w={400} h={470} rot={3} pos="50% 25%" caption="REAL PHOTO · DONALD K. ROSS" seed={15} />
+      <Doc at={tPow + 4} x={40} y={190} w={560} head="MEDAL OF HONOR · MACHINIST ROSS" quote="...performed all the duties himself until blinded and unconscious." size={38} rot={-2} foot="THE FIRST MEDAL OF HONOR OF WWII" />
+      <Profile at={0} y={900} room={{ at: tPow - 6, label: 'FORWARD DYNAMO ROOM' }} smoke={tBl} />
+      <AbsoluteFill style={{ background: `radial-gradient(circle at 70% 55%, rgba(0,0,0,0) 10%, rgba(10,8,6,${0.55 * lin(f, tBl + 6, tBl + 30)}) 60%)` }} />
+    </AbsoluteFill>
+  );
+};
 
-// S07 60 killed, 109 wounded.
-const S07: React.FC = () => (
-  <AbsoluteFill style={{ background: '#000' }}>
-    <FullPhoto src="assets/archival/nevada_beached.jpg" label="REAL PHOTO · NEVADA BEACHED AT HOSPITAL POINT" pos="35% 50%" zoom={0.08} grade="grayscale(1) sepia(0.25) contrast(1.15) brightness(0.7)" />
-    <Dim />
-    <Count at={wf(7, '60') - 2} to={60} label="KILLED" dur={16} />
-    <Chips top={470} items={[{ at: wf(7, '109') - 2, t: '109 WOUNDED' }]} />
-  </AbsoluteFill>
-);
+/* 7 · Past the burning Arizona */
+const S07: React.FC = () => {
+  const f = useCurrentFrame();
+  const nev = 0.1 + 0.22 * ease(f, 0, end(7));
+  return (
+    <HarborMap nev={nev} burn={0} cam={follow(nev, 1.8, -20)}>
+      <Pin p={ARIZONA} label="Arizona" at={wf(7, 'burning') - 6} dx={-28} anchor="end" dy={-10} size={40} />
+      <Tag at={wf(7, 'arizona')} p={ARIZONA} to={[ARIZONA[0] - 150, ARIZONA[1] + 120]} text="BURNING" size={28} />
+    </HarborMap>
+  );
+};
 
-// S08 raised, repaired; D-Day, Utah Beach (real photo).
-const S08: React.FC = () => (
-  <AbsoluteFill style={{ background: '#000' }}>
-    <FullPhoto src="assets/archival/nevada_normandy.jpg" label="REAL PHOTO · NEVADA'S GUNS FIRE AT UTAH BEACH, 6 JUNE 1944" pos="50% 50%" zoom={0.1} />
-    <Dim />
-    <Chips top={190} items={[{ at: wf(8, 'raised') - 2, t: 'RAISED · REPAIRED' }]} out={wf(8, 'dday') - 2} />
-    <DateCard at={wf(8, 'dday') - 4} text="6 JUNE 1944" sub="D-DAY · UTAH BEACH" y={200} />
-  </AbsoluteFill>
-);
+/* 8 · The dive bombers; plan: sink her in the channel and trap the fleet */
+const S08: React.FC = () => {
+  const f = useCurrentFrame();
+  const tDive = wf(8, 'dive'), tCh = wf(8, 'channel'), tTrap = wf(8, 'trap');
+  const nev = 0.32 + 0.26 * ease(f, 0, end(8));
+  const N = routeAt(nev);
+  const cam = camMix(follow(nev, 1.6), { z: 1.15, x: 560, y: 760 }, ease(f, tCh - 16, tCh + 10));
+  return (
+    <Shake hits={[tDive + 18, tDive + 44]} amp={12}>
+      <HarborMap nev={nev} burn={0} labels={0} cam={cam}>
+        {Array.from({ length: 6 }, (_, i) => {
+          const k = lin(f, tDive - 10 + i * 5, tDive + 10 + i * 5); if (k <= 0) return null;
+          const a = (f * 3 + i * 60) * Math.PI / 180; const r = 170 - 30 * Math.sin(f / 9 + i);
+          const x = N.x + Math.cos(a) * r, y = N.y + Math.sin(a) * r * 0.8;
+          return <g key={i} opacity={k}><PlaneIcon x={x} y={y} s={0.95} rot={(a * 180) / Math.PI + 90} /></g>;
+        })}
+        {[0, 1, 2, 3].map((i) => <Explosion key={i} at={tDive + 18 + i * 13} x={N.x + (hash01(i, 4) - 0.5) * 110} y={N.y + (hash01(i, 7) - 0.5) * 90} s={0.28} seed={i + 11} />)}
+        {f >= tCh && <path d="M520,900 C510,1000 500,1100 495,1240 L632,1240 C640,1100 660,980 680,880 Z" fill="rgba(192,57,43,0.18)" stroke={C.red} strokeWidth={5} strokeDasharray="16 10" opacity={lin(f, tCh, tCh + 8)} />}
+        <Tag at={tCh + 2} p={[580, 1010]} to={[300, 960]} text="PLAN: SINK HER HERE" size={30} />
+        {f >= tTrap && <g opacity={lin(f, tTrap, tTrap + 6)}><path d="M470,1110 L660,1170 M470,1170 L660,1110" stroke={C.red} strokeWidth={14} strokeLinecap="round" /></g>}
+        <Tag at={tTrap + 4} p={[565, 1140]} to={[840, 1100]} text="FLEET TRAPPED" size={30} />
+      </HarborMap>
+    </Shake>
+  );
+};
 
-// S09 only battleship at both; loop back.
+/* 9 · At least six bombs (and one torpedo) */
 const S09: React.FC = () => {
-  const l = wf(9, 'morning');
+  const f = useCurrentFrame();
+  const t6 = wf(9, 'six') - 8;
+  const H6 = [[900, 64], [850, 58], [800, 40], [560, 66], [520, -12], [612, -120]];
   return (
-    <AbsoluteFill style={{ background: '#000' }}>
-      <FullPhoto src="assets/archival/nevada_normandy.jpg" label="REAL PHOTO · UTAH BEACH, 6 JUNE 1944" pos="40% 50%" zoom={0.06} />
-      <Dim />
-      <Verdict at={wf(9, 'only') - 2} out={l + 8} text="PEARL HARBOR + D-DAY" color={C.gold} y={1060} rot={-6} />
-      <Sequence from={l + 8} layout="none"><HookPhoto z={[1.2, 1.0, Math.max(6, end(9) - 12 - l - 8)]} /><Dim top={0.5} bottom={0.6} /><HookTitle at={4} still /></Sequence>
+    <Shake hits={H6.map((_, i) => t6 + i * 5)} amp={14}>
+      <AbsoluteFill style={{ background: 'rgba(29,27,25,0.12)' }} />
+      <Profile at={-30} y={840} torp={{ at: 0 }} hits={H6.map(([x, y], i) => ({ at: t6 + i * 5, x, y }))} smoke={t6 + 4} />
+      <Counter to={6} at={t6} dur={28} x={540} y={170} size={240} suffix="+" label="BOMB HITS" color={C.red} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 500, textAlign: 'center', fontFamily: HEAD, fontWeight: 700, fontSize: 56, color: INK, opacity: lin(f, t6 + 20, t6 + 30) }}>+ 1 TORPEDO</div>
+    </Shake>
+  );
+};
+
+/* 10 · Run aground at Hospital Point, clear of the channel */
+const S10: React.FC = () => {
+  const f = useCurrentFrame();
+  const tAg = wf(10, 'aground'), tHosp = wf(10, 'hospital');
+  const nev = 0.58 + 0.42 * ease(f, 0, tAg + 4);
+  return (
+    <AbsoluteFill>
+      <HarborMap nev={nev} burn={0} labels={0} cam={camMix(follow(nev, 1.6), { z: 1.6, x: 600, y: 930 }, ease(f, 0, tAg))}>
+        <Pin p={[656, 972]} label="Hospital Point" at={tHosp - 4} size={36} dy={-26} />
+        <Tag at={tAg + 4} p={[640, 972]} to={[470, 1070]} text="RUN AGROUND" size={30} />
+      </HarborMap>
+      <TornPhoto src="assets/archival/nevada_beached.jpg" at={tHosp + 6} x={110} y={140} w={820} h={450} rot={-2} pos="50% 45%" caption="REAL PHOTO · NEVADA AGROUND AT HOSPITAL POINT · 7 DEC 1941" seed={21} />
     </AbsoluteFill>
   );
 };
 
-export const SCENE_COMPS = [S01, S02, S03, S04, S05, S06, S07, S08, S09];
+/** Grid of ink crosses (one per man killed). */
+const Crosses: React.FC<{ n: number; at: number; x: number; y: number; cols: number; gap: number; color?: string }> = ({ n, at, x, y, cols, gap, color = INK }) => {
+  const f = useCurrentFrame();
+  return (
+    <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
+      {Array.from({ length: n }, (_, i) => { const k = lin(f, at + i * 0.6, at + i * 0.6 + 6); if (k <= 0) return null; const cx = x + (i % cols) * gap, cy = y + Math.floor(i / cols) * gap;
+        return <g key={i} opacity={k} transform={`translate(${cx},${cy}) scale(${0.6 + 0.4 * k})`}><rect x={-4} y={-22} width={8} height={44} fill={color} /><rect x={-16} y={-12} width={32} height={8} fill={color} /></g>; })}
+    </svg>
+  );
+};
+
+/* 11 · Hill dies at the bow; 60 killed, 109 wounded */
+const S11: React.FC = () => {
+  const f = useCurrentFrame();
+  const t60 = wf(11, '60'), t109 = wf(11, '109');
+  return (
+    <AbsoluteFill>
+      <TornPhoto src="assets/archival/hill.jpg" at={0} out={t60 - 2} x={60} y={190} w={380} h={520} rot={-2} pos="50% 30%" caption="EDWIN J. HILL · 1894–1941" seed={12} />
+      <Doc at={6} out={t60 - 2} x={480} y={270} w={560} head="MEDAL OF HONOR CITATION" quote="...while on the forecastle, attempting to let go the anchors, he was blown overboard and killed..." size={36} rot={2} />
+      {f >= t60 - 4 && <>
+        <Crosses n={60} at={t60 - 4} x={150} y={220} cols={10} gap={86} />
+        <Counter to={60} at={t60} dur={24} x={300} y={790} size={190} label="KILLED" color={C.red} />
+        <Counter to={109} at={t109} dur={24} x={780} y={790} size={190} label="WOUNDED" color={INK} />
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 1150, textAlign: 'center', fontFamily: TYPE, fontWeight: 700, fontSize: 24, letterSpacing: 3, color: 'rgba(42,33,23,0.75)', opacity: lin(f, t109 + 10, t109 + 20) }}>USS NEVADA · 7 DECEMBER 1941 (DANFS)</div>
+      </>}
+    </AbsoluteFill>
+  );
+};
+
+/* 12 · Raised, and sent back to war */
+const S12: React.FC = () => {
+  const f = useCurrentFrame();
+  const STOPS: [string, string][] = [['7 DEC 1941', 'AGROUND'], ['12 FEB 1942', 'REFLOATED'], ['1942', 'PUGET SOUND REBUILD'], ['MAY 1943', 'BACK IN ACTION · ATTU']];
+  const p = ease(f, 0, 56);
+  return (
+    <AbsoluteFill>
+      <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
+        <line x1={200} y1={220} x2={200} y2={220 + 900 * p} stroke={C.red} strokeWidth={10} strokeLinecap="round" />
+        {STOPS.map(([d, t], i) => { const k = lin(f, i * 14, i * 14 + 8); return <g key={i} opacity={k} transform={`translate(0 ${260 + i * 260})`}>
+          <circle cx={200} cy={0} r={26} fill={i === 3 ? C.red : '#efe6d2'} stroke={INK} strokeWidth={6} />
+          <text x={260} y={-12} fontFamily={TYPE} fontWeight={700} fontSize={36} letterSpacing={3} fill={C.red}>{d}</text>
+          <text x={260} y={46} fontFamily={HEAD} fontWeight={700} fontSize={64} fill={INK}>{t}</text>
+        </g>; })}
+      </svg>
+      <Stamp text="BACK TO WAR" at={wf(12, 'war')} x={640} y={1150} size={84} rot={-6} />
+    </AbsoluteFill>
+  );
+};
+
+/* 13 · D-Day: her guns fired on Utah Beach; the only battleship at both */
+const S13: React.FC = () => {
+  const f = useCurrentFrame();
+  const tOnly = wf(13, 'only'), tBoth = wf(13, 'both');
+  const card = (x: number, at: number, a: string, b: string, rot: number) => {
+    const k = ease(f, at, at + 12); if (k <= 0) return null;
+    return <div style={{ position: 'absolute', left: x, top: 600, width: 440, transform: `translateY(${(1 - k) * 80}px) rotate(${rot}deg)`, opacity: k, background: '#efe6d2', padding: '40px 30px', boxShadow: '0 18px 30px rgba(20,12,4,0.5)', borderTop: `12px solid ${C.red}`, textAlign: 'center' }}>
+      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 70, lineHeight: 1, color: INK }}>{a}</div>
+      <div style={{ fontFamily: TYPE, fontWeight: 700, fontSize: 34, letterSpacing: 3, color: C.red, marginTop: 14 }}>{b}</div>
+      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 110, color: C.red, lineHeight: 1, marginTop: 16, opacity: lin(f, tBoth, tBoth + 6) }}>✓</div>
+    </div>;
+  };
+  return (
+    <AbsoluteFill>
+      <TornPhoto src="assets/archival/nevada_normandy.jpg" at={0} out={tOnly} x={50} y={250} w={950} h={760} rot={-1.5} pos="50% 50%" caption="REAL PHOTO · NEVADA FIRES ON UTAH BEACH · 6 JUNE 1944" seed={25} />
+      <Slate at={4} out={tOnly} a="6 JUNE 1944" b="D-DAY · NORMANDY" y={120} />
+      {card(60, tOnly - 4, 'PEARL HARBOR', '7 DEC 1941', -3)}
+      {card(580, tOnly + 6, 'D-DAY', '6 JUNE 1944', 3)}
+      {f >= tOnly + 10 && <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}><path d="M300,610 Q540,500 800,610" fill="none" stroke={C.redHi} strokeWidth={7} pathLength={1} strokeDasharray={`${ease(f, tOnly + 10, tOnly + 30)} 1`} /></svg>}
+      <Strip at={tOnly + 2} y={180} title="The only battleship at both" size={74} />
+    </AbsoluteFill>
+  );
+};
+
+/* 14 · The one ship that moved (recap of the whole route) */
+const S14: React.FC = () => {
+  const f = useCurrentFrame();
+  const nev = ease(f, 0, 70);
+  return (
+    <AbsoluteFill>
+      <HarborMap nev={nev} burn={0} labels={0} cam={camMix({ z: 1.3, x: 560, y: 600 }, { z: 1.0, x: 540, y: 640 }, ease(f, 0, 70))} />
+      <Strip at={wf(14, 'one') - 4} y={150} kicker="USS NEVADA · 7 DEC 1941" title="The one ship that moved" size={86} from="right" rot={1.5} />
+    </AbsoluteFill>
+  );
+};
+
+const wrap = (C0: React.FC, n: number): React.FC => () => <AbsoluteFill><PaperBG n={n} /><C0 /></AbsoluteFill>;
+const PaperBG: React.FC<{ n: number }> = ({ n }) => <Paper dark={n === 6 ? 0.2 : 0} />;
+export const SCENE_COMPS: React.FC[] = [S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14].map((c, i) => wrap(c, i + 1));
