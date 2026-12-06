@@ -47,3 +47,23 @@ T = {
 
 def tok(*keys):
     return "; ".join(T[k] for k in keys)
+
+# ---- W2 Benz / Mercedes cast and assets (06_CHARACTER_BIBLES/w2_benz_cast.md) ----
+T.update({
+ 'KB_K1': "German engineer Karl Benz in his early 40s, dark hair combed back, full dark beard and moustache, serious thoughtful eyes, slim, dark 1880s three-piece suit with high white collar, sleeves pushed up",
+ 'KB_K2': "elderly German inventor Karl Benz in his 80s, white hair, full white beard and moustache, dark 1920s suit, calm dignified expression",
+ 'BERTHA': "German woman Bertha Benz aged about 39, dark hair parted in the middle and pinned back, determined calm face, high-collared dark 1880s travelling dress with long skirt, small hat with a hat pin",
+ 'EUGEN': "German teenage boy Eugen, about 15, short dark hair, 1880s jacket and cap, sleeves rolled",
+ 'RICHARD': "German boy Richard, about 13, short light-brown hair, 1880s short jacket and cap",
+ 'DAIMLER': "German engineer Gottlieb Daimler in his early 50s, receding grey hair, full grey beard, dark 1880s suit",
+ 'MAYBACH': "German engineer Wilhelm Maybach in his mid 50s, short grey hair, full trimmed beard, focused eyes, dark 1900 suit with waistcoat",
+ 'JELLINEK': "Austrian businessman Emil Jellinek in his late 40s, elegant and well-fed, dark hair with receding hairline, thick moustache, light 1900 Riviera summer suit, confident smile",
+ 'MERCEDES_GIRL': "young girl Mercedes Jellinek about 10, long dark hair with a ribbon, white 1900 summer dress, quiet shy expression",
+ 'MOTORWAGEN': "1880s three-wheeled motor carriage with a single front wheel, two large spoked rear wheels, a bench seat, a horizontal flywheel and a single-cylinder engine at the back, belt drive, a steering tiller, dark lacquer and brass, no badge",
+ 'MERC35': "1901 early racing touring car, long and low for its time, honeycomb radiator at the front, wooden spoked wheels with pneumatic tyres, open two-seat body, white paint, no badge or text",
+ 'MANNHEIM_WS': "1880s German brick workshop with gas lamps, belts and pulleys on the ceiling, engine parts on benches",
+ 'WIESLOCH': "1880s small-town German pharmacy, shelves of glass bottles and wooden drawers, a counter with brass scales, on a cobbled street corner",
+ 'NICE1900': "1900 French Riviera promenade with palm trees, a blue sea, belle-epoque villas and horse carriages",
+})
+
+ERA_PRE1930 = "Era palette: pushed toward cream and sepia, blues desaturated about 30%, same line style"

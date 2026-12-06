@@ -20,12 +20,15 @@ A Hindi-first, 2D hand-drawn illustrated business documentary channel. Nothing i
 ## After stage 10
 | Stage | Output | Status |
 |---|---|---|
-| Shorts Days 1–4 (Lamborghini week) | `05_SHORTS/DAY_01…04/short.md`, `05_SHORTS/shorts_days01-04_scenes.csv` (built by `05_SHORTS/build_shorts.py`) | ✅ awaiting review |
+| Shorts Days 1–4 (Lamborghini week) | `05_SHORTS/DAY_01…04/short.md` | ✅ approved |
+| Shorts Days 5–8 (Mercedes-Benz week) | `05_SHORTS/DAY_05…08/short.md`; research `04_LONG_DOCUMENTARIES/WEEK_02_MERCEDES/research_brief_shorts.md`; cast `06_CHARACTER_BIBLES/w2_benz_cast.md`; sources `13_SOURCE_ARCHIVE/mercedes/` | ✅ awaiting review |
+
+All Shorts scenes are in one sheet, `05_SHORTS/shorts_scenes.csv`, built by `05_SHORTS/build_shorts.py`.
 
 Shared prompt blocks and character tokens live in `07_VISUAL_ASSETS/prompt_blocks.py`, used by both the long-form and Shorts builders.
 
 ## Not done yet (next stages, after your review)
-- Shorts scripts for Days 5–30.
+- Shorts scripts for Days 9–30.
 - SEO packages and thumbnails.
 - Character reference sheets and scene images (prompts are ready).
 - Voiceover, animation and edit.

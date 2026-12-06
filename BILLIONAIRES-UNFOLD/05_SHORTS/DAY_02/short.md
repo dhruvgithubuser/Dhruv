@@ -2,6 +2,7 @@
 
 **Publish (proposed):** Tue 15 Dec 2026, 18:30 IST · **Format:** 1080×1920, 9:16, 30 fps · **Status:** v1 draft for G3/G4
 **Words:** 123 · **Estimated length:** 0:51 (target 35–60 s, 90–130 words) · **Linked long video:** W1: एक ट्रैक्टर बनाने वाले ने Ferrari को कैसे चुनौती दी? / How a Tractor Maker Built Lamborghini (publishes Sat 19 Dec 2026, 19:00 IST)
+**Fact IDs refer to:** 04_LONG_DOCUMENTARIES/WEEK_01_LAMBORGHINI/research_dossier.md
 
 ## Story check
 | Part | Content |

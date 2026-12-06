@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
-"""Shorts builder (Days 1-4: the Lamborghini week).
+"""Shorts builder (Days 1-8: Lamborghini and Mercedes-Benz weeks).
 
 Edit SHORTS below and run:  python3 build_shorts.py
-Writes 05_SHORTS/DAY_0X/short.md for each day plus 05_SHORTS/shorts_days01-04_scenes.csv.
-Facts are IDs from 04_LONG_DOCUMENTARIES/WEEK_01_LAMBORGHINI/research_dossier.md.
+Writes 05_SHORTS/DAY_XX/short.md for each day plus 05_SHORTS/shorts_scenes.csv.
+Fact IDs: F#/C#/L# -> WEEK_01_LAMBORGHINI/research_dossier.md; M# -> WEEK_02_MERCEDES/research_brief_shorts.md.
 Durations are estimates (~2.4 Hindi words/s); re-time to the real voiceover.
 """
 import csv, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '07_VISUAL_ASSETS'))
-from prompt_blocks import PREFIX, TAIL, NEG, ANIM, STORY, T, tok  # noqa: E402
+from prompt_blocks import PREFIX, TAIL, NEG, ANIM, STORY, T, tok, ERA_PRE1930  # noqa: E402
 
 VERTICAL = ("Vertical 9:16 portrait composition designed for a phone screen, main subject in the middle third, "
             "clear empty space in the top 15% and bottom 20% for captions")
+LONG2 = "W2: जिस आदमी ने दुनिया को पहली कार दी / The Man Who Invented the First Automobile (publishes Sat 26 Dec 2026, 19:00 IST)"
 LONG = "W1: एक ट्रैक्टर बनाने वाले ने Ferrari को कैसे चुनौती दी? / How a Tractor Maker Built Lamborghini (publishes Sat 19 Dec 2026, 19:00 IST)"
 
 def scene(nar, visual, img, toks, anim, cam, sfx, facts, story=False, onscreen=''):
@@ -188,6 +189,178 @@ dict(day=4, date='Thu 17 Dec 2026', slug='first_lamborghini_supercar',
          'A dry sunlit Andalusian ranch with black fighting bulls grazing behind a white fence, one bull lifting its head toward the viewer',
          [], 'X-ray wipe on the car, then whip to the bull lifting its head', 'Whip pan', 'Comic thunk, then bull snort', 'L3, F16', story=True),
   ]),
+dict(day=5, date='Fri 18 Dec 2026', slug='how_mercedes_benz_began', long=LONG2, era=ERA_PRE1930,
+  facts_doc='04_LONG_DOCUMENTARIES/WEEK_02_MERCEDES/research_brief_shorts.md',
+  title='Mercedes-Benz की शुरुआत कैसे हुई? / How Mercedes-Benz Began',
+  hook='Mercedes-Benz असल में एक company नहीं… दो rival companies का नाम है।',
+  central='Two rival pioneers (Benz in Mannheim; Daimler and Maybach in Cannstatt) end up in one company',
+  hard_fact='Merger on 28 June 1926 as Daimler-Benz; the cars were named Mercedes-Benz [M19]',
+  turning='1924 agreement → 1926 merger',
+  ending='Daimler never saw the merger; and where did "Mercedes" come from? (teases Day 8)',
+  music='Late-19th-century chamber strings, two alternating motifs (one per company) that merge into one theme at the turning point',
+  primary_kw='mercedes benz history hindi', secondary_kw=['mercedes benz ki kahani', 'karl benz gottlieb daimler', 'mercedes benz kaise bani'],
+  hashtags=['#Shorts', '#MercedesBenz', '#KarlBenz', '#BusinessHistory', '#BillionairesUnfold'],
+  cover=['दो दुश्मन, एक नाम', 'Benz + Daimler'],
+  description='Mercedes-Benz दो अलग companies से बनी: Mannheim में Karl Benz की Benz & Cie., और Cannstatt में Gottlieb Daimler और Wilhelm Maybach की Daimler company। दोनों ने 1886 में अपनी-अपनी गाड़ी बनाई, और 1926 में merge होकर Daimler-Benz बनीं। पूरी कहानी Saturday, 26 दिसंबर, शाम 7 बजे।\n\nSources: Wikipedia (Karl Benz, Gottlieb Daimler, Daimler-Benz, Mercedes-Benz).\nIllustrations are 2D artwork, not photographs. Brand names are used for identification only.',
+  scenes=[
+   scene('Mercedes-Benz असल में एक company नहीं… दो rival companies का नाम है।',
+         'Two halves of one frame: Benz\'s brick workshop (left) and Daimler\'s garden workshop (right), a crimson split line down the middle',
+         'Vertical split illustration: top half an 1880s brick workshop in a city with a three-wheeled motor carriage inside, bottom half an 1880s garden greenhouse workshop with a stagecoach and an engine on a bench, divided by a thin crimson line',
+         ['MANNHEIM_WS', 'MOTORWAGEN'], 'Both halves light up in turn', 'Punch-in on "दो"', 'Two different engine coughs, one per half', 'M1'),
+   scene('1880 के दशक में Mannheim में Karl Benz, और क़रीब 100 किलोमीटर दूर Cannstatt में Gottlieb Daimler और Wilhelm Maybach, अलग-अलग गाड़ियाँ बना रहे थे।',
+         'Cream map of south-west Germany: two pins, Mannheim and Cannstatt, about 100 km apart; small portraits pop next to each pin',
+         'Vertical illustrated vintage map of south-west Germany with the Rhine and Neckar rivers in desaturated blue, two crimson pins about a hand-width apart, small framed portraits beside each pin, no text',
+         ['KB_K1', 'DAIMLER', 'MAYBACH'], 'Pins drop; portraits slide in; a dotted line measures the gap', 'Push-in between the pins', 'Map pin pops, paper rustle', 'M1, M22', onscreen='Mannheim · ~100 km · Cannstatt'),
+   scene('और इसका कोई सबूत नहीं कि Benz और Daimler एक-दूसरे को जानते भी थे।',
+         'Benz and Daimler each at a workbench, back to back, in two separate rooms divided by a wall',
+         'Two 1880s engineers working at separate workbenches with their backs to each other, separated by a brick wall down the middle of the frame, each absorbed in an engine',
+         ['KB_K1', 'DAIMLER'], 'Both look up at the same moment, then back down', 'Static', 'Ticking clock in both rooms, slightly out of sync', 'M1'),
+   scene('दोनों companies rivals बन गईं। Daimler की सबसे मशहूर car का नाम था Mercedes.',
+         'Two factory buildings grow side by side; a white early racing car drives out of the Daimler side',
+         'Two growing early-1900s German factories side by side in vertical composition, a long low white early racing car driving out of the gate of the right-hand factory',
+         ['MERC35'], 'Factories rise; car drives out', 'Pull-out reveal', 'Factory hum, early engine rasp', 'M15, M19'),
+   scene('1924 में दोनों ने साथ काम करने का समझौता किया, और 1926 में merge होकर बनी Daimler-Benz.',
+         'Two hands in 1920s cuffs shaking over a contract; the crimson split line from scene 1 disappears',
+         'Close-up of two businessmen\'s hands in 1920s suit cuffs shaking over a signed contract on a dark wooden desk, a fountain pen beside it',
+         [], 'Handshake; the split line wipes away', 'Static macro', 'Paper slide, handshake thump', 'M19', onscreen='1924 → 1926'),
+   scene('Cars का नाम रखा गया: Mercedes-Benz.',
+         'Two name cards (plain text, added in edit) slide together into one; no star logo',
+         'Two blank cream name plates on a dark background sliding toward each other and joining into one long plate',
+         [], 'Plates join with a click', 'Static', 'Metal click, theme hit', 'M19', onscreen='MERCEDES + BENZ'),
+   scene('Gottlieb Daimler ये देखने के लिए ज़िंदा नहीं थे; उनकी मौत 1900 में हो चुकी थी। पर Karl Benz 1929 तक company के board में रहे। और Mercedes नाम? वो एक छोटी बच्ची का था… कहानी सोमवार को।',
+         'Elderly Karl Benz at a 1920s boardroom table; the frame fades to a small girl\'s silhouette in a white dress',
+         'Elderly white-bearded man in a dark 1920s suit sitting at the end of a long boardroom table by a tall window, then a small girl in a white 1900 dress seen in silhouette in the window light',
+         ['KB_K2'], 'He looks up; window light grows; girl silhouette appears', 'Slow push-in, then dissolve', 'Clock tick, soft music-box note', 'M20, M18'),
+  ]),
+dict(day=6, date='Sat 19 Dec 2026', slug='who_built_the_first_car', long=LONG2, era=ERA_PRE1930,
+  facts_doc='04_LONG_DOCUMENTARIES/WEEK_02_MERCEDES/research_brief_shorts.md',
+  title='दुनिया की पहली कार किसने बनाई? / Who Built the First Car?',
+  hook='पहली car किसने बनाई? जवाब इतना आसान नहीं।',
+  central="Karl Benz's patent DRP 37435, filed 29 Jan 1886",
+  hard_fact='Patent DRP 37435 (29 Jan 1886), called the "birth certificate of the automobile" by the German patent office [M2]',
+  turning='Benz builds a car as one integral design, while others put engines into coaches [M22]',
+  ending='Few buyers at first… until his wife took the car (teases Day 7)',
+  music='Curious pizzicato building to a confident brass-and-strings hit on "37435"',
+  primary_kw='duniya ki pehli car kisne banayi', secondary_kw=['first car in the world', 'karl benz first car', 'benz patent motorwagen', 'pehli car kisne banai'],
+  hashtags=['#Shorts', '#FirstCar', '#KarlBenz', '#Inventions', '#BillionairesUnfold'],
+  cover=['पहली car किसकी?', '1886: पहली car'],
+  description='दुनिया की पहली car किसने बनाई? 1769 में France में भाप से चलने वाली गाड़ी बन चुकी थी। पर 29 जनवरी 1886 को Karl Benz ने petrol इंजन वाली अपनी car का patent (DRP 37435) file किया, जिसे Germany का patent office "automobile का जन्म प्रमाणपत्र" कहता है। पूरी कहानी Saturday, 26 दिसंबर, शाम 7 बजे।\n\nSources: Wikipedia (Benz Patent-Motorwagen, Karl Benz, Gottlieb Daimler, Nicolas-Joseph Cugnot); DPMA (German Patent and Trade Mark Office); Mercedes-Benz Group heritage; EBSCO Research Starters.\nIllustrations are 2D artwork, not photographs.',
+  scenes=[
+   scene('पहली car किसने बनाई? जवाब इतना आसान नहीं।',
+         'A row of mysterious early vehicles in silhouette, a crimson question mark above them',
+         'Vertical illustration of three early vehicles in dark silhouette on a cream background, a steam wagon, a motorised coach and a three-wheeled motor carriage, a large crimson ink question mark above them',
+         [], 'Silhouettes light up one by one', 'Punch-in on the question mark', 'Three quick hits', 'MC5'),
+   scene('1769 में France में Nicolas-Joseph Cugnot ने सेना के लिए भाप से चलने वाली एक भारी गाड़ी बनाई थी।',
+         'A heavy steam wagon with a big boiler at the front, soldiers watching in 18th-century uniforms',
+         'Heavy 18th-century French steam-powered three-wheeled wagon with a large copper boiler hanging over the single front wheel, soldiers in 18th-century uniforms watching in a courtyard, steam rising',
+         [], 'Steam puffs; wagon lurches forward slowly', 'Slow pan with wagon', 'Steam hiss, heavy creak', 'M5', onscreen='1769 · steam'),
+   scene('फिर सौ साल तक कई लोग कोशिश करते रहे।',
+         'Montage of 19th-century inventors\' workshops, sketches flying across the frame',
+         'Collage of several 19th-century inventors\' workshop benches with engine drawings, gears and sketches, warm lamp light, no faces in focus',
+         [], 'Sketches fly past; calendar pages flip', 'Fast vertical pan', 'Paper whooshes, ticking', 'MC5'),
+   scene('फिर 29 जनवरी 1886 को Karl Benz ने patent नंबर 37435 file किया: petrol इंजन से चलने वाली गाड़ी।',
+         'Karl Benz at a desk signing patent papers; a patent document with a seal (text added in edit)',
+         'A focused bearded 1880s engineer at a wooden desk signing an official patent document with a wax seal, technical drawings of a three-wheeled carriage beside it, lamp light',
+         ['KB_K1', 'MANNHEIM_WS'], 'Pen signs; seal stamps', 'Push-in on the document', 'Pen scratch, seal stamp', 'M2', onscreen='DRP 37435 · 29.01.1886'),
+   scene('तीन पहिए, पीछे एक cylinder का इंजन, belt से घूमते पहिए। Benz ने इसे पूरी car के तौर पर design किया, जबकि उसी साल Daimler और Maybach ने एक घोड़ागाड़ी में इंजन लगाया।',
+         '2D cut-away of the Motorwagen (engine, belt, flywheel highlighted), then a quick look at a coach with an engine fitted',
+         'Clean vertical technical cut-away illustration of an 1880s three-wheeled motor carriage on cream blueprint paper, engine, flywheel and drive belt highlighted in royal blue',
+         ['MOTORWAGEN'], 'Belt and flywheel animate; a small inset shows a coach with an engine', 'Static diagram, zoom to engine', 'Single-cylinder putt-putt', 'M3, M22, M4'),
+   scene("Germany का patent office इस patent को 'automobile का जन्म प्रमाणपत्र' कहता है।",
+         'The patent document framed on a museum wall, visitors looking at it',
+         'An old framed patent document with technical drawings hanging on a museum wall, two modern visitors looking at it, soft gallery lighting',
+         [], 'Visitors lean in; light glints on the glass', 'Slow push-in', 'Gallery ambience', 'M2'),
+   scene('तो पहली practical petrol car: Karl Benz की। पर ख़रीदार मुश्किल से मिले… फिर उनकी पत्नी ने चुपके से वो car उठा ली। कहानी कल।',
+         'Night: the Motorwagen in a shed; a woman\'s silhouette at the door with two boys',
+         'Night in an 1880s brick shed, a three-wheeled motor carriage under moonlight from an open door, the silhouette of a woman in a long dress and a small hat with two boys at the doorway',
+         ['MOTORWAGEN', 'BERTHA'], 'Door creaks open; silhouettes step in', 'Slow push-in, hold', 'Door creak, hushed footsteps', 'M23, M6'),
+  ]),
+dict(day=7, date='Sun 20 Dec 2026', slug='bertha_benz_journey', long=LONG2, era=ERA_PRE1930,
+  facts_doc='04_LONG_DOCUMENTARIES/WEEK_02_MERCEDES/research_brief_shorts.md',
+  title='Bertha Benz का ऐतिहासिक सफ़र / Bertha Benz\'s Historic Journey',
+  hook='अगस्त 1888. एक औरत पति को बताए बिना उनकी car लेकर निकल पड़ी।',
+  central="Bertha Benz's 1888 drive from Mannheim to Pforzheim",
+  hard_fact='Fuel came from the Wiesloch pharmacy, now called the world\'s first filling station [M8]',
+  turning='She arrives after dusk, telegraphs Karl and suggests an extra gear for hills [M10]',
+  ending='The route is now the Bertha Benz Memorial Route; and where did the name Mercedes come from? (teases Day 8)',
+  music='Adventurous light strings with a road rhythm; a small comic sting at the hat-pin fix; warm resolve on arrival',
+  primary_kw='bertha benz story hindi', secondary_kw=['bertha benz first road trip', 'first car journey in the world', 'bertha benz memorial route'],
+  hashtags=['#Shorts', '#BerthaBenz', '#FirstRoadTrip', '#CarHistory', '#BillionairesUnfold'],
+  cover=['पहली Road Trip', 'पति को बताए बिना'],
+  description='अगस्त 1888 में Bertha Benz अपने दो बेटों के साथ, पति Karl को बताए बिना, उनकी Patent-Motorwagen लेकर Mannheim से Pforzheim निकल पड़ीं, 100 किलोमीटर से ज़्यादा। ईंधन एक pharmacy से ख़रीदा, hat pin से fuel line साफ़ की, और मोची से brakes पर चमड़ा लगवाया। पूरी कहानी Saturday, 26 दिसंबर, शाम 7 बजे।\n\nSources: Wikipedia (Bertha Benz, Bertha Benz Memorial Route); DPMA (German Patent and Trade Mark Office); Atlas Obscura (Stadtapotheke Wiesloch). Sources give 104–106 km for the distance.\nIllustrations are 2D artwork, not photographs.',
+  scenes=[
+   scene('अगस्त 1888. एक औरत पति को बताए बिना उनकी car लेकर निकल पड़ी।',
+         'Early light: Bertha and two boys pushing the three-wheeled car quietly out of a workshop yard',
+         'Early morning in an 1880s German town, a determined woman in a long dark travelling dress and small hat and two teenage boys quietly pushing a three-wheeled motor carriage out of a workshop yard',
+         ['BERTHA', 'EUGEN', 'RICHARD', 'MOTORWAGEN'], 'They push; the woman glances back at a dark window', 'Slow push-in', 'Gravel crunch, a rooster, hushed breath', 'M6'),
+   scene('नाम: Bertha Benz. साथ में दो किशोर बेटे। मंज़िल: 100 किलोमीटर से ज़्यादा दूर Pforzheim, उनकी माँ का घर।',
+         'Cream map: route line Mannheim → Pforzheim draws on with a tiny car at its head',
+         'Vertical illustrated vintage map of the Baden region in sepia tones with a winding road from a northern town to a southern town, a tiny three-wheeled car at the start, no text',
+         ['MOTORWAGEN'], 'Route line draws as the car moves', 'Map push-in following the line', 'Map paper, tiny engine putt', 'M6, M7, M11', onscreen='Mannheim → Pforzheim · 100+ km'),
+   scene('तब petrol pump नहीं थे; ईंधन दवा की दुकानों पर बिकता था। तो वो रुकीं Wiesloch की pharmacy पर, जो आज दुनिया का पहला filling station कहलाता है।',
+         'Bertha at a pharmacy counter as the pharmacist fills a bottle; the car outside the window',
+         'Interior of an 1880s small-town German pharmacy with shelves of glass bottles and wooden drawers, a pharmacist pouring clear liquid into a bottle for a woman in a dark travelling dress, a three-wheeled motor carriage visible through the window',
+         ['BERTHA', 'WIESLOCH', 'MOTORWAGEN'], 'Liquid pours; bell over the door jingles', 'Static, slight push-in', 'Shop bell, liquid pouring', 'M8'),
+   scene('Fuel line बंद हुई, तो hat pin से साफ़ की। Brakes घिसे, तो मोची से चमड़ा लगवाया।',
+         'Two quick beats: hat pin pulled from her hat into the fuel line; a cobbler hammering leather onto a wooden brake block',
+         'Close-up of a woman\'s hand using a long hat pin to clear a thin fuel pipe on an 1880s engine, and below it a village cobbler hammering a strip of leather onto a wooden brake block',
+         ['BERTHA', 'MOTORWAGEN'], 'Pin slides in; cobbler hammer hits', 'Two-panel vertical split', 'Tiny metallic poke, cobbler hammer taps', 'M9'),
+   scene('चढ़ाई पर बेटों ने धक्का लगाया।',
+         'The two boys pushing the car up a steep country hill, Bertha steering',
+         'Two teenage boys in 1880s caps pushing a three-wheeled motor carriage up a steep country road between fields, a woman in a long dark dress steering with a tiller, late afternoon light',
+         ['EUGEN', 'RICHARD', 'BERTHA', 'MOTORWAGEN'], 'Boys strain; car inches uphill', 'Tilt up the hill', 'Strained engine, boots on gravel', 'M10'),
+   scene('शाम ढलने के बाद वो Pforzheim पहुँचीं और Karl को telegram भेजा। बाद में सुझाव दिया: चढ़ाई के लिए एक और gear.',
+         'Dusk in Pforzheim: lamps lit, the car parked; a telegraph key tapping; Karl in Mannheim reading the telegram',
+         'Dusk in an 1880s German town square with gas lamps being lit, a dusty three-wheeled motor carriage parked, a telegraph office window glowing',
+         ['MOTORWAGEN', 'KB_K1'], 'Lamps light up; telegraph key taps; cut to Karl reading', 'Pull-out, then hard cut', 'Telegraph clicks, evening bells', 'M10', onscreen='Pforzheim · after dusk'),
+   scene('इस सफ़र ने साबित किया कि car काम की चीज़ है। आज ये रास्ता Bertha Benz Memorial Route कहलाता है। और Mercedes नाम? कहानी कल।',
+         'A modern road with a plain brown route sign (blank, text in edit), a vintage car silhouette in the distance',
+         'A modern German country road through vineyards with a blank brown tourist route sign in the foreground and the faint silhouette of an 1880s three-wheeled motor carriage far down the road',
+         [], 'Silhouette fades away down the road', 'Static, slow push-in', 'Modern car passes, then quiet', 'M12'),
+  ]),
+dict(day=8, date='Mon 21 Dec 2026', slug='mercedes_name_story', long=LONG2, era=ERA_PRE1930,
+  facts_doc='04_LONG_DOCUMENTARIES/WEEK_02_MERCEDES/research_brief_shorts.md',
+  title='Mercedes नाम के पीछे की कहानी / The Story Behind the Mercedes Name',
+  hook='दुनिया के सबसे मशहूर car brands में से एक… एक छोटी बच्ची के नाम पर है।',
+  central="Emil Jellinek's 1900 order for 36 cars named Mercedes",
+  hard_fact='First Mercedes 35 hp delivered in December 1900; regarded as the first modern car [M14, M15]',
+  turning="1902 trademark; 1903 Jellinek takes his daughter's name [M16, M17]",
+  ending='Mercédès herself reportedly never owned a car [M18, single source → "कहते हैं"]',
+  music='Belle-époque Riviera waltz, light and elegant; a soft music-box ending',
+  primary_kw='mercedes name story', secondary_kw=['mercedes naam kaise pada', 'mercedes jellinek', 'emil jellinek', 'mercedes benz history hindi'],
+  hashtags=['#Shorts', '#Mercedes', '#BrandStory', '#BusinessHistory', '#BillionairesUnfold'],
+  cover=['एक बच्ची का नाम', 'Mercedes = ?'],
+  description='Mercedes नाम कहाँ से आया? Nice में रहने वाले अमीर businessman Emil Jellinek अपनी cars और racing team को अपनी बेटी Mercédès के नाम से बुलाते थे। 1900 में उन्होंने Daimler की company से 36 cars का order दिया, इस शर्त पर कि Wilhelm Maybach एक नई car बनाएँ, नाम Mercedes. पूरी कहानी Saturday, 26 दिसंबर, शाम 7 बजे।\n\nSources: Wikipedia (Emil Jellinek, Mercédès Jellinek, Mercedes 35 hp); Mercedes-Benz Group heritage ("120 years of the Mercedes brand name"; "Emil Jellinek").\nIllustrations are 2D artwork, not photographs. Brand names are used for identification only.',
+  scenes=[
+   scene('दुनिया के सबसे मशहूर car brands में से एक… एक छोटी बच्ची के नाम पर है।',
+         'A little girl in a white dress on a Riviera balcony looking at a white early car below',
+         'A young girl in a white 1900 summer dress with a ribbon in her long dark hair standing on a balcony of a belle-epoque villa, looking down at a long low white early motor car in the driveway, palm trees and blue sea behind',
+         ['MERCEDES_GIRL', 'MERC35', 'NICE1900'], 'Girl tilts her head; palm leaves sway', 'Slow pull-out', 'Sea breeze, music-box note', 'M18, M13'),
+   scene('Emil Jellinek: France के Nice शहर में रहने वाले एक अमीर Austrian businessman, जो रईसों को cars बेचते थे।',
+         'Jellinek on the Promenade showing a car to aristocratic customers',
+         'An elegant moustached businessman in a light summer suit showing an early motor car to well-dressed aristocratic customers on a palm-lined Riviera promenade in 1900',
+         ['JELLINEK', 'NICE1900'], 'He gestures to the car; customers nod', 'Lateral pan', 'Promenade chatter, horse hooves', 'M13'),
+   scene('Daimler की cars से वो races लड़ते थे, team का नाम: Mercedes, उनकी बेटी का नाम।',
+         'Early race car climbing a Riviera hill road with spectators; a blank pennant (text in edit)',
+         'An early 1900 racing motor car climbing a winding coastal hill road above the sea, spectators in hats along the stone wall, dust behind the car, a blank pennant on the car',
+         ['NICE1900'], 'Car climbs; dust trails', 'Pan up the hill', 'Early engine rasp, crowd cheer', 'M13', onscreen='Team: Mercedes'),
+   scene('1900 में उन्होंने शर्त रखी: अगर Wilhelm Maybach एक नई, नीची और तेज़ car बनाएँ, तो वो 36 cars ख़रीदेंगे, नाम Mercedes.',
+         'Maybach at a drafting table drawing a long low car; Jellinek leaning over with a contract',
+         'A bearded engineer at a drafting table drawing a long low early motor car while an elegant moustached businessman in a light suit leans over the table holding a contract, an engineering office with tall windows',
+         ['MAYBACH', 'JELLINEK'], 'Pencil draws a lower car outline over a tall old one', 'Push-in on the drawing', 'Pencil, paper, contract slap', 'M14', onscreen='36 cars'),
+   scene('दिसंबर 1900 में आई Mercedes 35 hp, जिसे पहली modern car माना जाता है।',
+         'Reveal of the white Mercedes 35 hp in a workshop; side-by-side with a tall coach-like older car for contrast',
+         'A long low white early motor car with a honeycomb radiator revealed under a lifted sheet in a workshop, next to a taller older coach-like motor car, workers admiring it',
+         ['MERC35'], 'Sheet lifts; comparison lines show the lower height', 'Pull-out reveal', 'Sheet whoosh, engine start', 'M14, M15', onscreen='Dec 1900'),
+   scene("1902 में Mercedes trademark बना, और 1903 में Jellinek ने अपना नाम ही कर लिया: Jellinek-Mercedes.",
+         'A trademark ledger stamped; then a nameplate on a villa door changes (text in edit)',
+         'An official 1900s ledger page being stamped with a rubber stamp on a wooden desk, then a brass nameplate on an elegant villa door',
+         ['JELLINEK'], 'Stamp hits; nameplate shines', 'Two quick cuts', 'Stamp thud, brass ding', 'M16, M17', onscreen='1902 ™ · 1903 Jellinek-Mercedes'),
+   scene("और Mercédès? Spanish में इसका मतलब है 'दया'। पर कहते हैं, उन्हें cars का शौक़ नहीं था, और उनके पास कभी अपनी car नहीं रही।",
+         'Mercédès as a young girl walking away along the sea promenade, a car passing her by unnoticed',
+         'A young girl in a white dress walking away along a palm-lined seaside promenade, seen from behind, a white early motor car passing on the road, she does not look at it, soft golden light',
+         ['MERCEDES_GIRL', 'NICE1900'], 'She keeps walking; car passes', 'Static, hold', 'Waves, music-box fade', 'M18', onscreen='Mercedes = mercy (Spanish)'),
+  ]),
 ]
 
 def words(t): return len(re.findall(r'\S+', t))
@@ -195,11 +368,11 @@ def dur(t): return round(max(3.0, words(t) / 2.4) * 2) / 2
 def fmt(t):
     m, s = divmod(int(round(t)), 60); return f'{m}:{s:02d}'
 
-def img_prompt(s):
+def img_prompt(s, era=''):
     body = s['img']
     if s['toks']:
         body += '. Characters/assets: ' + tok(*s['toks'])
-    p = f'{PREFIX}. {body}. {VERTICAL}. {TAIL}'
+    p = f'{PREFIX}. {body}. {VERTICAL}. {TAIL}' + (f'. {era}' if era else '')
     return p + ('.' + STORY if s['story'] else '')
 
 csv_rows = []
@@ -215,13 +388,14 @@ for sh in SHORTS:
         du = dur(s['nar'])
         rows.append((i, fmt(t), du, s)); t += du
         csv_rows.append(dict(day=sh['day'], scene=i, start=fmt(t - du), duration_s=du, narration=s['nar'],
-                             onscreen_text=s['onscreen'], visual=s['visual'], image_prompt_2d=img_prompt(s),
+                             onscreen_text=s['onscreen'], visual=s['visual'], image_prompt_2d=img_prompt(s, sh.get('era', '')),
                              negative_prompt=NEG, animation_prompt_2d=f"{ANIM} {s['anim']}.", camera=s['cam'],
                              sfx=s['sfx'], fact_ids=s['facts'], story_frame='yes' if s['story'] else 'no', status='draft'))
     chars = sorted({k for s in sh['scenes'] for k in s['toks']})
     md = [f"# Short Day {sh['day']:02d}: {sh['title']}", '',
           f"**Publish (proposed):** {sh['date']}, 18:30 IST · **Format:** 1080×1920, 9:16, 30 fps · **Status:** v1 draft for G3/G4",
-          f"**Words:** {wc} · **Estimated length:** {fmt(t)} (target 35–60 s, 90–130 words) · **Linked long video:** {LONG}",
+          f"**Words:** {wc} · **Estimated length:** {fmt(t)} (target 35–60 s, 90–130 words) · **Linked long video:** {sh.get('long', LONG)}",
+          f"**Fact IDs refer to:** {sh.get('facts_doc', '04_LONG_DOCUMENTARIES/WEEK_01_LAMBORGHINI/research_dossier.md')}",
           '', '## Story check', '| Part | Content |', '|---|---|',
           f"| Hook (first 2 s) | {sh['hook']} |", f"| Central event | {sh['central']} |", f"| Hard fact | {sh['hard_fact']} |",
           f"| Turning point | {sh['turning']} |", f"| Curiosity ending | {sh['ending']} |",
@@ -237,7 +411,7 @@ for sh in SHORTS:
         md.append('- No recurring characters.')
     md += ['', '## 2D image and animation prompts', '**Negative prompt (all scenes):**', '```', NEG, '```', '']
     for i, st, du, s in rows:
-        md += [f"**Scene {i}: image**", '```', img_prompt(s), '```', f"**Scene {i}: animation**", '```', f"{ANIM} {s['anim']}.", '```', '']
+        md += [f"**Scene {i}: image**", '```', img_prompt(s, sh.get('era', '')), '```', f"**Scene {i}: animation**", '```', f"{ANIM} {s['anim']}.", '```', '']
     md += ['## Sound design', f"- **Music:** {sh['music']}. Duck under the voice by about −12 dB.",
            '- **SFX per scene:** see the scene table.', '- **Voice:** calm documentary narrator; the hook line slightly faster, the final question slower.',
            '- **Loudness:** −14 LUFS integrated, true peak −1 dBTP.', '',
@@ -245,7 +419,7 @@ for sh in SHORTS:
            f"| 1 | Title | {sh['title']} |", f"| 2 | Primary keyword | {sh['primary_kw']} |",
            f"| 3 | Secondary keywords | {', '.join(sh['secondary_kw'])} |",
            f"| 4 | Description | see below |", f"| 5 | Hashtags | {' '.join(sh['hashtags'])} |",
-           f"| 6 | One-sentence hook | {sh['hook']} |", f"| 7 | Related long video | {LONG}. Add the link in the description and as the Short's related video once it is live. |",
+           f"| 6 | One-sentence hook | {sh['hook']} |", f"| 7 | Related long video | {sh.get('long', LONG)}. Add the link in the description and as the Short's related video once it is live. |",
            '', 'Keyword volumes and competition: **UNAVAILABLE** (vidIQ 0 credits until 18 Dec 2026). Keywords come from `02_KEYWORD_RESEARCH/keyword_database.csv` and the YouTube scan.', '',
            '**Description (paste):**', '```', sh['description'] + '\n\n' + ' '.join(sh['hashtags']), '```', '',
            '## Cover text', f"- Option A (recommended): **{sh['cover'][0]}**", f"- Option B: **{sh['cover'][1]}**",
@@ -256,7 +430,7 @@ for sh in SHORTS:
     open(os.path.join(d, 'short.md'), 'w', encoding='utf-8').write('\n'.join(md))
     report.append((sh['day'], wc, fmt(t), len(rows)))
 
-with open(os.path.join(HERE, 'shorts_days01-04_scenes.csv'), 'w', newline='', encoding='utf-8') as f:
+with open(os.path.join(HERE, 'shorts_scenes.csv'), 'w', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, fieldnames=list(csv_rows[0].keys())); w.writeheader(); w.writerows(csv_rows)
 
 for day, wc, ln, n in report:
