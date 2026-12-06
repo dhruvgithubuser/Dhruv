@@ -32,6 +32,7 @@ def credit_of(key):
 REAL = {k: v['path'] for k, v in CRED.items()}
 MAPS = None
 MISSING = set()
+ALIAS = {}
 RT = None
 
 # ================================================================= custom cards
@@ -312,7 +313,14 @@ def ov(f): OV.append(f); return f
 
 def build():
     global MGIRL
-    if MGIRL not in IMG: MGIRL = 'mercedes_adult' if 'mercedes_adult' in IMG else 'jellinek'
+    if MGIRL in MISSING:
+        if 'mercedes_adult' not in MISSING: MGIRL = 'mercedes_adult'
+        else:   # no photo of her: a plain name card, never someone else's photo
+            im = Image.new('RGB', (900, 1200), '#E9DDC4'); d = ImageDraw.Draw(im)
+            fb = ImageFont.truetype(FD2 + 'Montserrat-Black.ttf', 92); fs = ImageFont.truetype(FD2 + 'Poppins-Bold.ttf', 54)
+            for y_, s_, f_ in ((470, 'MERCÉDÈS', fb), (580, 'JELLINEK', fb), (720, '1889 – 1929', fs)):
+                w_ = d.textlength(s_, font=f_); d.text(((900 - w_) / 2, y_), s_, fill='#3b2a12', font=f_)
+            im.save(os.path.join(D, 'media/real/_mcard.png')); prep('mcard', 'media/real/_mcard.png', 'photo', bw=True); MGIRL = 'mcard'
     m = MAPS
     global RT
     RT = [S(42) + .8, S(43) + 2.0, S(45) + 3.0, Wd(46, 'लोहार', 8), E(47) - 3.6, S(49) + .5]
@@ -407,7 +415,7 @@ def build():
     split(39, [(1, 'full', 'zoom', dict(key='empty_showroom', z0=1.08, z1=1.0, drain=(S(39) + 1, E(39) - 1)))])
     split(40, [(1, 'framed', 'whip', dict(key='bertha', side='center', z0=1.0, z1=1.25, maxh=900))])
     # ---------------- PART 7: Bertha's drive
-    split(41, [(1, 'full', 'flash', dict(key='dawn_departure', z0=1.03, z1=1.16, dx=-40))]); FL.append(S(41))
+    split(41, [(1, 'full', 'flash', dict(key='dawn_departure', z0=2.3, z1=2.45, fx=.335, fy=.58))]); FL.append(S(41))
     ov(lambda c, t: datecard(c, t, S(41) + .2, S(41) + 5, '5 AUGUST 1888', sub='सुबह-सुबह · Karl को बताए बिना'))
     split(42, [(1, 'map', 'zoom', dict(v0=V['BADEN'], v1=V['ROUTE'], hi=('Germany',), route=(BERTHA_ROUTE, RT, None),
                pins=[('Mannheim', S(42) + .2, 'MANNHEIM', 'सुबह'), ('Pforzheim', S(42) + 2.2, 'PFORZHEIM', 'Bertha की माँ का घर')]))])
@@ -550,7 +558,7 @@ def tag_for(sh):
     key = kw.get('key')
     if kind in ('full', 'framed') and key:
         if key in AI: return 'AI ILLUSTRATION · चित्रण'
-        return credit_of(key)
+        return credit_of(ALIAS.get(key, key))
     return None
 
 def frame(c, t):
@@ -597,7 +605,7 @@ def setup():
     for k in AI + list(REAL):   # QA fallback: alias anything not yet available
         if k not in IMG:
             src = 'motorwagen_ill' if k in REAL else 'crowd1885'
-            IMG[k] = IMG[src]; BG[k] = BG[src]; BW[k] = BW.get(src, IMG[src]); MISSING.add(k)
+            IMG[k] = IMG[src]; BG[k] = BG[src]; BW[k] = BW.get(src, IMG[src]); MISSING.add(k); ALIAS[k] = src
     if MISSING: print('MISSING (aliased):', sorted(MISSING), flush=True)
     MAPS = Map(); build()
 
