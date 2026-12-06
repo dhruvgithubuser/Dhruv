@@ -13,15 +13,15 @@
 ## Title (pick one)
 | # | Title | Characters | Score |
 |---|---|---|---|
-| ⭐ 1 | **Why Coca-Cola Killed Gold Spot in 2000 🍊** | 40 | 100 |
+| 1 | Why Coca-Cola Killed Gold Spot in 2000 🍊 | 40 | 100 |
 | 2 | Gold Spot की वापसी: 26 साल बाद 🍊 | 32 | 100 |
 | 3 | Gold Spot is Back After 26 Years 🍊 | 34 | 100 |
-| 4 | **How Coca-Cola Killed Gold Spot! 🤫** | 35 | reference style |
+| ⭐ 4 | **How Coca-Cola Killed Gold Spot! 🤫** | 35 | reference style · **CHOSEN** |
 | 5 | **Gold Spot's Secret Comeback! 🤫** | 31 | reference style |
 
 **Reference channel (@Shivanshu.Agrawal, 2.01M subs) title style:** 2–5 English words, ending in "!" or "?", often 🤫 😲 🤯, over Hindi audio. Examples: "Japan's Secret Kitkat 😮", "Ferrero Rocher Secrets! 🤫", "Reality of Samsung! 🤫". Titles 4 and 5 copy that pattern. They have no number, so yt-package's number rule is dropped on purpose.
 
-Title 1 matches the hook ("Coca-Cola ने बंद किया था"). Put title 2 in Studio → Languages → Hindi title, so Hindi-language viewers see it.
+**Chosen: title 4** (the user picked the reference channel's style). It matches the hook ("Coca-Cola ने बंद किया था"). Title 1 is the backup. Put title 2 in Studio → Languages → Hindi title, so Hindi-language viewers see it.
 
 ## Cover frame (Shorts thumbnail)
 Pick the frame at **0:48.5**: big orange **2026** + "26 साल बाद · वापस!". It doesn't repeat the title (rule: the cover says something different) and it's 3 words.
