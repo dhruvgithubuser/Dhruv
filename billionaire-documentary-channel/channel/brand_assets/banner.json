@@ -1,0 +1,4 @@
+[
+ {"id": "banner_a", "prompt": "luxury penthouse terrace at sunset over a glittering city skyline, unbranded black sports car on the left, elegant businessman and businesswoman seen from behind, premium sneakers on a lit glass pedestal on the right", "seed": 301, "steps": 7, "w": 1536, "h": 864},
+ {"id": "banner_b", "prompt": "wealthy man in a tailored suit seen from behind beside an unbranded luxury sports car in front of a modern glass mansion at golden hour, designer shoes on a lit shelf, city skyline", "seed": 302, "steps": 7, "w": 1536, "h": 864}
+]

@@ -1,0 +1,156 @@
+{
+ "karl": {
+  "file": "File:Carl Benz circa 1920.jpg",
+  "license": "Public domain",
+  "artist": "Unknown",
+  "path": "media/real/karl.jpg"
+ },
+ "karl_car": {
+  "file": "File:Carl Benz on 1895 rebuild of Patent-Motorwagen Nr 1 – Munich 12 July 1925.jpg",
+  "license": "Public domain",
+  "artist": "Unknown author",
+  "path": "media/real/karl_car.jpg"
+ },
+ "bertha": {
+  "file": "File:Berthabenzportrait.jpg",
+  "license": "Public domain",
+  "artist": "Bühler, Mannheim",
+  "path": "media/real/bertha.jpg"
+ },
+ "bertha18": {
+  "file": "File:Bertha Benz at the age of 18.jpg",
+  "license": "Public domain",
+  "artist": "Unidentified photographer",
+  "path": "media/real/bertha18.jpg"
+ },
+ "bertha95": {
+  "file": "File:Bertha Benz kurz nach Vollendung ihres 95. Lebensjahres im Jahre 1944.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Unknown photographer",
+  "path": "media/real/bertha95.jpg"
+ },
+ "motorwagen": {
+  "file": "File:Benz Patent-Motorwagen Nr 2.jpg",
+  "license": "Public domain",
+  "artist": "supplied by Carl Benz to William Worby Beaumont",
+  "path": "media/real/motorwagen.jpg"
+ },
+ "motorwagen_ill": {
+  "file": "File:Benz-Patent-Motorwagen - Illustrirte Zeitung 1888.jpg",
+  "license": "Public domain",
+  "artist": "G. Franz",
+  "path": "media/real/motorwagen_ill.jpg"
+ },
+ "motorwagen3": {
+  "file": "File:Benz Patent-Motorwagen Model 3.jpg",
+  "license": "Public domain",
+  "artist": "William Worby Beaumont",
+  "path": "media/real/motorwagen3.jpg"
+ },
+ "patent": {
+  "file": "File:BenzPatent37345.png",
+  "license": "CC0",
+  "artist": "",
+  "path": "media/real/patent.png"
+ },
+ "daimler": {
+  "file": "File:Gottlieb Daimler 1890s2.jpg",
+  "license": "Public domain",
+  "artist": "Unknown author",
+  "path": "media/real/daimler.jpg"
+ },
+ "maybach": {
+  "file": "File:Wilhelm-maybach-1900.jpg",
+  "license": "Public domain",
+  "artist": "Unknown",
+  "path": "media/real/maybach.jpg"
+ },
+ "jellinek": {
+  "file": "File:Emil jellinek businessman.jpg",
+  "license": "Public domain",
+  "artist": "Henri de Rothschild",
+  "path": "media/real/jellinek.jpg"
+ },
+ "jellinek_girl": {
+  "file": "File:Emil and mercedes jellinek.jpg",
+  "license": "Public domain",
+  "artist": "Unknown",
+  "path": "media/real/jellinek_girl.jpg",
+  "orig": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Emil_and_mercedes_jellinek.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb1000": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Emil_and_mercedes_jellinek.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "mercedes_adult": {
+  "file": "File:Mercedes jellinek adult.jpg",
+  "license": "Public domain",
+  "artist": "Unknown",
+  "path": "media/real/mercedes_adult.jpg",
+  "orig": "https://upload.wikimedia.org/wikipedia/commons/0/08/Mercedes_jellinek_adult.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb1000": "https://upload.wikimedia.org/wikipedia/commons/0/08/Mercedes_jellinek_adult.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "mercedes35": {
+  "file": "File:Mercedes 35hp by Wilhelm Maybach.jpg",
+  "license": "Public domain",
+  "artist": "Mercedes-Benz-Werkphoto",
+  "path": "media/real/mercedes35.jpg"
+ },
+ "blitzen": {
+  "file": "File:1909 Benz 200 'Blitzen Benz' (19786031611).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Edvvc from London, UK",
+  "path": "media/real/blitzen.jpg"
+ },
+ "apotheke": {
+  "file": "File:Wiesloch Stadtapotheke Erste Tankstelle 20100620.jpg",
+  "license": "Attribution",
+  "artist": "Rudolf Stricker",
+  "path": "media/real/apotheke.jpg"
+ },
+ "daimler_carriage": {
+  "file": "File:Daimler Motorized Carriage IMG 0848.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Alexander Migl",
+  "path": "media/real/daimler_carriage.jpg"
+ },
+ "route_sign": {
+  "file": "File:Berthabenzmemorialrouteschild.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "SHolzhüter",
+  "path": "media/real/route_sign.jpg"
+ },
+ "share": {
+  "file": "File:Benz & Cie 1912 1000 Mk.jpg",
+  "license": "Public domain",
+  "artist": "Edhac-Edham",
+  "path": "media/real/share.jpg"
+ },
+ "daughters": {
+  "file": "File:Benz-Patent-Motorwagen-mit-Thilde,-Clara-und-Ellen-Benz.png",
+  "license": "Public domain",
+  "artist": "Unknown author",
+  "path": "media/real/daughters.png"
+ },
+ "velo": {
+  "file": "File:Benz Velo 1894.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "path": "media/real/velo.jpg"
+ },
+ "licence": {
+  "file": "File:Karl Benz Führerschein.jpg",
+  "license": "Public domain",
+  "artist": "An official of the Großherzoglich Badisches Bezirksamt.",
+  "path": "media/real/licence.jpg"
+ },
+ "db1934": {
+  "file": "File:Daimler-Benz AG 1934.jpg",
+  "license": "Public domain",
+  "artist": "Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V.",
+  "path": "media/real/db1934.jpg"
+ },
+ "engine": {
+  "file": "File:Engine of Benz Patent Motorwagen in Deutsches Museum.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Deutsches Museum, Munich",
+  "path": "media/real/engine.jpg"
+ }
+}
