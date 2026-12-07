@@ -126,8 +126,11 @@ c0 = wt(19, 'restaurant'); mg[(tt > c0) & (tt < c0 + 1.4)] = .05          # musi
 mg = A.lp(mg, 3, 1); music *= mg[:, None]; music *= np.clip((END - tt) / 2.0, 0, 1)[:, None]
 sf.write(os.path.join(WD, 'music.wav'), (music * .9).astype(np.float32), SR)
 
-ev = [('paper', SCT[s][0]) for s in (4, 7, 12, 22, 31, 45, 53)]
-ev += [('whoosh', SCT[s][0]) for s in ORDER if s not in (4, 7, 12, 22, 31, 45, 53, 1)]
+V2 = os.path.join(WD, 'events_v2.json')          # v2 picture (long02.py): transition, kinetic-card and flip-date cues
+if os.path.exists(V2): ev = [tuple(e) for e in json.load(open(V2))]
+else:
+    ev = [('paper', SCT[s][0]) for s in (4, 7, 12, 22, 31, 45, 53)]
+    ev += [('whoosh', SCT[s][0]) for s in ORDER if s not in (4, 7, 12, 22, 31, 45, 53, 1)]
 ev += [('thud', wt(4, '28')), ('thud', wt(9, '1946')), ('thud', wt(18, '1948')), ('boom', wt(19, 'restaurant') + .2),
        ('thud', wt(30, '1963')), ('thud', wt(38, '13')), ('hit', SCT[42][0]), ('thud', wt(47, 'cancel')), ('thud', wt(52, 'Countach')),
        ('type', wt(56, '10,747')), ('pop', wt(7, 'Rhodes')), ('pop', wt(31, 'Maranello')), ('pop', wt(31, 'Factory')),
