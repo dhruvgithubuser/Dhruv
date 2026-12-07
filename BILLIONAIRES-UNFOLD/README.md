@@ -22,6 +22,7 @@ A Hindi-first, 2D hand-drawn illustrated business documentary channel. Nothing i
 |---|---|---|
 | Shorts Days 1–4 (Lamborghini week) | `05_SHORTS/DAY_01…04/short.md` | ✅ approved |
 | Shorts Days 5–8 (Mercedes-Benz week) | `05_SHORTS/DAY_05…08/short.md`; research `04_LONG_DOCUMENTARIES/WEEK_02_MERCEDES/research_brief_shorts.md`; cast `06_CHARACTER_BIBLES/w2_benz_cast.md`; sources `13_SOURCE_ARCHIVE/mercedes/` | ✅ awaiting review |
+| W1 long film video | `09_EDITING/LONG_W1/` build scripts, render script and plates; video v1 (13.5 min, 1920×1080) kept outside git | ✅ v1 rendered, awaiting review. Not published |
 | Short 01 video (Day 1) | `09_EDITING/SHORT_01/` build scripts and plates; video v1 (58 s, 1080×1920) kept outside git | ✅ v1 rendered, awaiting review. Not published |
 
 All Shorts scenes are in one sheet, `05_SHORTS/shorts_scenes.csv`, built by `05_SHORTS/build_shorts.py`.
@@ -32,7 +33,7 @@ Shared prompt blocks and character tokens live in `07_VISUAL_ASSETS/prompt_block
 - Shorts scripts for Days 9–30.
 - SEO packages and thumbnails.
 - Character reference sheets and scene images (prompts are ready).
-- Voiceover, animation and edit for Shorts 02–30 and the W1 long film (Short 01 v1 is done).
+- Voiceover, animation and edit for Shorts 02–30 (Short 01 v1 and the W1 long film v1 are done).
 
 ## How to edit the W1 script and scenes
 Edit `WEEK_01_LAMBORGHINI/build_scenes.py` and run `python3 build_scenes.py`. This regenerates the script, the CSV and the scene markdown together, so they never drift apart.

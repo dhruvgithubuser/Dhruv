@@ -40,3 +40,17 @@ ffmpeg -f concat -i list.txt -i $W/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac 
 - On screen for the first seconds and on the end card: "2D illustration · AI-assisted · synthetic voice".
 - When uploading, also tick YouTube's **Altered or synthetic content** box.
 - People are drawn as 2D editorial illustrations, not realistic likenesses.
+
+## v1 choices (7 Dec 2026)
+- **Plates:** 47 local plates, plus two Short 01 plates (`s1`, `s7`) in scene 2. Every plate was checked on contact sheets and redrawn where it broke the era, the facts or the style.
+- **Second variants used:** p08, p09 and p14 (first drafts had a modern truck, a modern backpack, and a vintage car instead of a tractor); p20, p23 and p39 (first drafts had modern skyscrapers); p34 (first draft had five engineers, but the script names three); p52 and p53 (first drafts had six wheels).
+- **Scene 38:** reuses p40 with a different crop, because both p38 drafts drew a car with six wheels.
+- **Scene 19 (the crash):** neither draft showed a crash, so the renderer adds an impact flash, a punch-in and a shake on the word "restaurant", and the score drops out.
+- **Colour:** the model leans to neon cyan and pink, so the renderer pulls saturation down by 16% toward the BU palette.
+
+### Weakest plates, worth replacing in a better image tool before publishing
+- **p01 / scene 1 and scene 36:** labelled as the 1963 Turin prototype, but drawn as a long generic sedan, not a low coupé.
+- **p14 / scene 14 ("Carioca · 1948"):** an odd hybrid vehicle with too many wheels. It reads as "built from surplus parts", but it isn't a faithful tractor.
+- **p35 / scene 35 ("350 GTV · Turin 1963") and p42 / p43 (Miura):** generic period sports cars, not the real models.
+- **p51 / scene 51:** two men walking; the scene is about Ferruccio alone.
+- **Car shapes:** no plate shows a real Lamborghini model, and none carries a badge or logo. This is deliberate: exact assets aren't available, and logos are never invented.
