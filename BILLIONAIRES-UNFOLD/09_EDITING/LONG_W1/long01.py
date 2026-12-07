@@ -102,7 +102,7 @@ def prep(key, path, up=1.5):
     if not os.path.exists(path) and os.environ.get('PLACEHOLDER'):
         im = Image.new('RGB', (1344, 768), '#7A8EA0'); ImageDraw.Draw(im).text((40, 40), os.path.basename(path), fill='white')
     else: im = Image.open(path).convert('RGB')
-    im = ImageEnhance.Contrast(im).enhance(1.03)
+    im = ImageEnhance.Color(ImageEnhance.Contrast(im).enhance(1.03)).enhance(.84)   # calm the model's neon cyan/pink toward the BU palette
     im = im.resize((int(im.width * up), int(im.height * up)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 50, 2))
     IMG[key] = to_sk(im)
     soft = im.resize((max(1, im.width // 10), max(1, im.height // 10))).filter(ImageFilter.GaussianBlur(2))
@@ -119,7 +119,11 @@ def plate(c, key, t, a, b, z0=1.02, z1=1.10, fx=.5, fy=.5, dx=0, sf=False, punch
     k = max(W / im.width(), H / im.height()) * z; w, h = im.width() * k, im.height() * k
     x = W * fx - w * fx + dx * (u - .5) * 2; y = H * fy - h * fy
     x = min(0, max(W - w, x)); y = min(0, max(H - h, y))
+    if punch is not None and 0 <= t - punch < .8:                      # impact shake
+        d = t - punch; x += 16 * math.sin(d * 70) * math.exp(-d * 6); y += 9 * math.cos(d * 55) * math.exp(-d * 6)
+        x = min(0, max(W - w, x)); y = min(0, max(H - h, y))
     c.drawImageRect(im, skia.Rect(x, y, x + w, y + h), LIN)
+    if punch is not None and 0 <= t - punch < .18: c.drawRect(skia.Rect(0, 0, W, H), fp(CREAM, 170 * (1 - (t - punch) / .18)))
 def framed(c, key, cx, cy, hh, a=1.0, rot=0):
     """a 9:16 Short plate shown as a framed card"""
     im = IMG[key]; k = hh / im.height(); w = im.width() * k
@@ -552,7 +556,9 @@ def draw_scene(c, s, t, a, b):
     if ce and t < ce: chapter_card(c, t, a, ce, s); return
     a2 = ce or a
     if kind == 'plate':
-        k = dict(kw); key = k.pop('key'); plate(c, key, t, a2, b, **k)
+        k = dict(kw); key = k.pop('key')
+        if s == 19: k['punch'] = wt(19, 'restaurant') + .2
+        plate(c, key, t, a2, b, **k)
     elif kind == 'split': sc_split(c, t, a2, b)
     elif kind == 'triptych': sc_triptych(c, t, a2, b)
     elif kind == 'rhodes': sc_rhodes(c, t, a2, b)
@@ -572,10 +578,10 @@ def scene_overlays(c, s, t, a, b):
     if s == 1: stamp(c, 'TURIN · 1963', t, a + .4, a + 4.0)
     elif s == 4: stamp(c, '28 अप्रैल 1916', t, wt(4, '28') - .1, b - .2, sub='Renazzo, उत्तर इटली', face='Mukta-ExtraBold.ttf')
     elif s == 6: tag(c, 'Fratelli Taddia · technical school', t, wt(6, 'Fratelli') - .2, b - .2)
-    elif s == 8: tag(c, 'Rhodes · 1941–43', t, a + .3, a + 4)
+    elif s == 8: tag(c, 'Rhodes · Italian Air Force', t, a + .3, a + 4)
     elif s == 9: stamp(c, '1946', t, wt(9, '1946') - .1, b - .2, sub='घर वापसी')
     elif s == 10: tag(c, 'Pieve di Cento', t, wt(10, 'Pieve') - .2, b - .2)
-    elif s == 13: tag(c, 'युद्ध के बाद बची military गाड़ियाँ', t, wt(13, 'युद्ध') - .2, b - .2, bg=CHAR)
+    elif s == 13: tag(c, 'युद्ध के बाद बची military गाड़ियाँ', t, wt(13, 'युद्ध') - .2, b - .2, x=400, y=110, bg=CHAR)
     elif s == 14:
         tag(c, 'CARIOCA · 1948', t, a + .2, b - .2, y=120, bg=CRIMSON)
         tag(c, 'British Morris इंजन', t, wt(14, 'British') - .2, b - .2, x=560, y=280)
@@ -591,8 +597,8 @@ def scene_overlays(c, s, t, a, b):
     elif s == 18: stamp(c, 'MILLE MIGLIA · 1948', t, wt(18, '1948') - .1, b - .2, size=100)
     elif s == 19: tag(c, '~1,100 km बाद · Fano', t, a + .2, b - .2, bg=CRIMSON)
     elif s == 20:
-        tag(c, 'Lamborghini Bruciatori · 1959', t, wt(20, '1959') - .1, b - .2, y=120)
-        tag(c, 'oil burners, फिर air conditioning', t, wt(20, 'oil') - .1, b - .2, y=230, bg=CHAR)
+        tag(c, 'Lamborghini Bruciatori · 1959', t, wt(20, '1959') - .1, b - .2, y=800)
+        tag(c, 'oil burners, फिर air conditioning', t, wt(20, 'oil') - .1, b - .2, y=885, bg=CHAR)
     elif s == 21:
         days = ['सोम', 'मंगल', 'बुध', 'गुरु', 'शुक्र', 'शनि', 'रवि']; t0 = wt(21, 'एक')
         for i, d in enumerate(days):
@@ -678,7 +684,7 @@ def setup():
     GRAIN = [_grain() for _ in range(4)]; CHUNKS = chunks(); NOCAP.append((wt(59, 'Billionaires') - .05, END))
     GEOJ = json.load(open(GEO))
     MAPS['med'] = make_map(4.0, 33.0, 32.5, 48.0, hi=('Italy',))
-    MAPS['world'] = make_map(-20.0, 60.0, -55.0, 55.0, hi=('Italy', 'South Africa'))
+    MAPS['world'] = make_map(-20.0, 60.0, -45.0, 62.0, hi=('Italy', 'South Africa'))
     MAPS['emilia'] = make_emilia()
 
 def render(out, t0=0, t1=None, stills=None):
