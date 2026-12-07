@@ -11,30 +11,30 @@ STYLE = 'flat 2D editorial illustration, clean ink outlines, cel shading, '
 TAIL = ', muted sky blue, cream and crimson palette, paper texture'
 NEG = ('photo, photograph, photorealistic, realistic skin, 3d render, cgi, octane, unreal engine, live action, '
        'anime, manga, chibi, caricature, text, letters, words, logo, badge, emblem, watermark, signature, '
-       'deformed hands, extra fingers, distorted face, blurry, bokeh, lens flare, frame, border, beard')
+       'deformed hands, extra fingers, distorted face, blurry, bokeh, lens flare, frame, border, beard, skyscraper, city skyline, backpack, modern car')
 F5 = 'a stocky Italian businessman in his late 40s, slicked-back dark hair, receding hairline, charcoal grey suit'
 F4 = 'a stocky Italian man in his 30s, slicked-back dark hair, rolled-up work shirt'
 P = {
- 'p01': 'a 1963 motor show stand under spotlights, a pale blue-grey low prototype coupe with its bonnet shut, well-dressed 1960s visitors leaning in',
+ 'p01': 'a 1963 motor show stand under spotlights, one low sleek two-door pale silver-blue sports coupe, short and wide, well-dressed 1960s visitors',
  'p04': 'an old farmhouse among vineyard rows in flat north Italian countryside at dawn, early 1900s, warm sepia cream tones',
  'p05': 'a teenage Italian farm boy in 1930s work clothes crouching beside old farm machinery in a barn, studying an engine, vines through the open door',
  'p06': 'a young Italian man in blue overalls at a workbench in a 1930s technical school workshop, students at lathes, engine diagram on the wall',
- 'p08': 'a young Italian mechanic in a 1940s work uniform repairing a 1940s military truck engine in a sunlit stone-walled depot by the sea',
- 'p09': 'a young man with a small bag sitting on the deck of a 1946 ship, looking toward a distant coastline, calm sea, quiet mood',
+ 'p08': 'a young Italian mechanic in 1940s overalls repairing the engine of an old 1940s olive army lorry, stone-walled depot by the sea',
+ 'p09': 'a young man in a 1940s jacket and cap sitting alone at the rail of an old 1946 steamship, looking at a distant coastline, calm sea',
  'p10': 'a small 1946 Italian village garage with an open wooden door and a blank sign board, ' + F4 + ' wiping his hands, a woman silhouette in the doorway',
  'p11': 'an empty wooden chair by a window with a shawl draped on it, a baby cradle in soft light, quiet 1940s room, no people',
  'p12': 'a wide post-war Italian countryside, fields ploughed by oxen and farmers by hand, a single old tractor in the distance',
  'p13': F4 + ' walking through a yard of old surplus army trucks and stacked engines, choosing parts',
- 'p14': 'a small 1948 Italian farm tractor with an exposed engine standing in a simple workshop, side view, tools on the wall',
+ 'p14': 'a small boxy 1948 farm tractor with big rear wheels, small front wheels and an exposed engine, side view, in a simple stone workshop, tools on the wall',
  'p15': 'a 1950s tractor workshop with a long line of new red tractors, workers hammering and assembling',
  'p16': 'a proud farmer driving a new red 1950s tractor across a ploughed field, sunny day, poplar trees',
  'p17': 'a small 1950s office, a woman seen from behind at a desk with ledgers, ' + F4 + ' at the door holding blueprints',
  'p18': 'a tiny 1930s Italian small two-seat car racing along a country road, spectators waving at the roadside',
- 'p19': 'a tiny 1930s small car crashed nose-first into a restaurant wall, steam rising, diners staring through the window, the driver climbing out unhurt',
- 'p20': F5 + ' standing in front of two modern 1950s factories, confident pose',
+ 'p19': 'a tiny round 1930s two-seat car crashed nose-first through the front window of a small village restaurant, broken glass, steam, startled diners',
+ 'p20': F5 + ' standing confidently in front of two low 1950s factory buildings in flat Italian countryside, no skyscrapers',
  'p21': 'a long private garage with seven different 1950s sports cars in a row, ' + F5 + ' walking past with keys',
  'p22': F5 + ' receiving car keys beside a deep red 1950s grand touring coupe outside a factory gate',
- 'p23': F5 + ' waiting impatiently on a bench checking his wristwatch, a red 1950s coupe on a lift behind a glass partition',
+ 'p23': F5 + ' sitting on a bench checking his wristwatch in a 1950s car workshop, a red 1950s coupe on a lift behind him',
  'p24': 'a long quiet 1960s office corridor leading to a closed wooden door, a man in a charcoal suit walking toward it, seen from behind',
  'p25': 'a 1960s office, an older Italian man in dark glasses sitting behind a large desk, unmoved, a stocky man in a charcoal suit standing opposite',
  'p26': 'two round metal clutch plates side by side on a workbench in a mechanic workshop, close-up, tools around',
@@ -42,7 +42,7 @@ P = {
  'p29': F5 + ' leaning over a drafting table covered with rough sports car sketches, pencil in hand',
  'p30': 'a lone man in a charcoal suit standing in an empty flat field with poplar trees, a surveyor stake at his feet, wide shot, small figure',
  'p32': 'a slim Italian engineer, dark hair, white shirt with rolled sleeves, drawing a V12 engine at a drafting table, 1960s design office',
- 'p34': 'three young Italian engineers in 1960s shirts standing side by side next to a bare car chassis in a new factory',
+ 'p34': 'exactly three young Italian engineers in 1960s white shirts standing beside a bare car chassis in an empty new factory hall',
  'p35': 'craftsmen hand-finishing a pale blue-grey 1960s sports car body in a coachbuilder workshop, hammers and panels',
  'p37': 'a dry Andalusian ranch with black fighting bulls grazing, a man in a suit leaning on a wooden fence, hot afternoon',
  'p38': 'a silver grey 1960s Italian grand tourer coupe on a motor show stand under spotlights, visitors around, three-quarter view',
