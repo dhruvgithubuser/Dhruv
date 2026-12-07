@@ -386,7 +386,7 @@ sc(C7, "एक brand अपने founder से बड़ा हो सकत�
    "L0 ice blue · L3 bull · L5 dust", "Hard cut", "Hooves, low boom", "Theme final hit", "F16")
 
 # ---------------- ENDING ----------------
-sc(END, "Ferrari वाले किस्से में आप किस पर भरोसा करते हैं: Balboni पर या Bob Wallace पर? Comment में बताइए। अगले हफ़्ते की कहानी उस आदमी की है जिसने दुनिया को पहली car दी: Karl Benz. Billionaires Unfold. Before the billions, there was a story.",
+sc(END, "Ferrari वाले किस्से में आप किस पर भरोसा करते हैं: Balboni पर या Bob Wallace पर? Comment में बताइए। अगले हफ़्ते की कहानी उस आदमी की है जिसने दुनिया को पहली practical petrol car दी: Karl Benz. Billionaires Unfold. Before the billions, there was a story.",
    "none", "End screen", "—",
    "End card: ice-blue background, two vote cards (Balboni / Wallace), next-week teaser silhouette of an 1880s three-wheeled motor car, subscribe area",
    "Ice-blue end screen background with a small illustrated silhouette of an 1880s three-wheeled motor carriage at the right, two blank cream cards on the left, generous empty space for end-screen elements",

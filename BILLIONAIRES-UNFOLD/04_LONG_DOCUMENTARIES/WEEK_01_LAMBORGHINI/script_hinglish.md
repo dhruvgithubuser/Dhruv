@@ -1,7 +1,7 @@
 # Script (Hindi-first Hinglish): W1 Lamborghini
 
 **Title:** एक ट्रैक्टर बनाने वाले ने Ferrari को कैसे चुनौती दी? / How a Tractor Maker Built Lamborghini
-**Version:** v1 draft for gate G3 · **Words:** 1773 · **Estimated length:** 12:18 (at ~2.4 words/s; re-time to the real voiceover)
+**Version:** v1 draft for gate G3 · **Words:** 1775 · **Estimated length:** 12:19 (at ~2.4 words/s; re-time to the real voiceover)
 **Sources:** every line is tied to fact IDs in `research_dossier.md`. Lines in *italics* below the narration mark disputed or legend material and how it is labelled.
 **Voice:** calm, curious documentary narrator. No shouting, no motivational tone. Pause briefly after each chapter title.
 
@@ -152,7 +152,7 @@
 
 ## Ending
 
-**[59 · 12:00]** Ferrari वाले किस्से में आप किस पर भरोसा करते हैं: Balboni पर या Bob Wallace पर? Comment में बताइए। अगले हफ़्ते की कहानी उस आदमी की है जिसने दुनिया को पहली car दी: Karl Benz. Billionaires Unfold. Before the billions, there was a story.
+**[59 · 12:00]** Ferrari वाले किस्से में आप किस पर भरोसा करते हैं: Balboni पर या Bob Wallace पर? Comment में बताइए। अगले हफ़्ते की कहानी उस आदमी की है जिसने दुनिया को पहली practical petrol car दी: Karl Benz. Billionaires Unfold. Before the billions, there was a story.
 
 
 ---
