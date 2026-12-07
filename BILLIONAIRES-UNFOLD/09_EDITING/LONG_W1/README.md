@@ -22,8 +22,7 @@ W=/root/FinanceStudio/bu_long01
 /root/sdvenv/bin/python gen_plates.py $W/media/ai           # plates -> pNN_0.png (copy the chosen variant to pNN.png)
 /root/.finance-studio/venv/bin/python vo_long.py $W          # voice + timings
 /root/.finance-studio/venv/bin/python mix_long.py $W         # score + mix
-/root/.finance-studio/venv/bin/python long01.py $W 0 300 $W/seg0.mp4   # ...segments in parallel, then concat
-ffmpeg -f concat -i list.txt -i $W/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest lamborghini_w1_v1.mp4
+bash render_long.sh $W                                       # video: 16 resumable chunks, 4 at a time, joined and muxed
 ```
 
 ## How facts are kept safe on screen
@@ -42,6 +41,7 @@ ffmpeg -f concat -i list.txt -i $W/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac 
 - People are drawn as 2D editorial illustrations, not realistic likenesses.
 
 ## v1 choices (7 Dec 2026)
+- **Output:** `lamborghini_w1_v1.mp4`, 13 min 32 s (812 s), 1920×1080, 30 fps, −14.0 LUFS, 469 MB. It is not committed to git; rebuild it with `bash render_long.sh $W`.
 - **Plates:** 47 local plates, plus two Short 01 plates (`s1`, `s7`) in scene 2. Every plate was checked on contact sheets and redrawn where it broke the era, the facts or the style.
 - **Second variants used:** p08, p09 and p14 (first drafts had a modern truck, a modern backpack, and a vintage car instead of a tractor); p20, p23 and p39 (first drafts had modern skyscrapers); p34 (first draft had five engineers, but the script names three); p52 and p53 (first drafts had six wheels).
 - **Scene 38:** reuses p40 with a different crop, because both p38 drafts drew a car with six wheels.
