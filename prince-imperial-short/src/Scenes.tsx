@@ -204,7 +204,7 @@ const S07: React.FC = () => (
 /* 8 · Five shots, all miss; a spear in the shoulder */
 const S08: React.FC = () => { const f = useCurrentFrame(); return (
   <AbsoluteFill>
-    <Clip id="p08_revolver" to={end(8)} fadeIn={4} />
+    <Clip id="i26_warriors_ground" to={end(8)} fadeIn={4} />
     <AbsoluteFill style={{ background: 'rgba(0,0,0,0.35)' }} />
     <Label />
     <div style={{ position: 'absolute', left: 0, right: 0, top: 230, textAlign: 'center', fontFamily: HEAD, fontWeight: 700, fontSize: 96, color: '#fff', textShadow: '0 4px 14px #000', opacity: lin(f, wf(8, 'five') - 4, wf(8, 'five') + 4) }}>5 SHOTS</div>

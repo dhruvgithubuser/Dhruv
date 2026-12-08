@@ -54,7 +54,7 @@ Every fact is from Wikipedia's "Louis-Napoléon, Prince Imperial" (which draws o
 | 5 | 0:24 | June 1. You ride out with a small scouting party. At noon, you rest at an empty homestead. No lookout is posted. | AI clip `i19_patrol` (riders, labelled), then `p05_homestead` (empty ring of huts, horses grazing); slate 1 JUNE 1879; note AN EMPTY HOMESTEAD; clock stamp NOON; stamp NO LOOKOUT |
 | 6 | 0:32 | About 40 Zulus open fire, and charge. | AI clip `i29_chest_charge` (labelled); counter ~40 ZULUS OPEN FIRE; rifle shots |
 | 7 | 0:35 | Your horse bolts. You cling to the saddle. The strap breaks, and you fall. | AI clip `p07_horse` (riderless horse, labelled); stamps HIS HORSE BOLTS · THE STRAP BREAKS · HE FALLS; note HE HAD GRABBED THE SADDLE HOLSTER |
-| 8 | 0:39 | You fire five shots. All miss. A spear hits your shoulder. | AI clip `p08_revolver` (revolver in the grass, smoke, labelled); 5 SHOTS: five drawn revolver rounds, each crossed out; stamps ALL MISS, SPEAR · LEFT SHOULDER |
+| 8 | 0:39 | You fire five shots. All miss. A spear hits your shoulder. | AI clip `i26_warriors_ground` (warriors in the grass, labelled); 5 SHOTS: five drawn revolver rounds, each crossed out; stamps ALL MISS, SPEAR · LEFT SHOULDER |
 | 9 | 0:43 | You fight on, a Zulu spear in one hand, your revolver in the other, until you go down. | Real painting: The Death of the Prince Imperial, Paul Jamin, 1882; note A ZULU SPEAR IN ONE HAND · REVOLVER IN THE OTHER. Music drops out |
 | 10 | 0:49 | One Zulu said you "fought like a lion." So they honour you the way hunters honour a lion. Every man stabs the body. | Quote card "He fought like a lion." (Langalibalele); note HLOMULA: EVERY HUNTER STABS A LION HE HAS KILLED; counter 18 WOUNDS · THE SURGEON'S COUNT |
 | 11 | 0:56 | Napoleon's heir is dead at 23. Europe is stunned. | AI clip `i40_london` (London street crowd, labelled); strip NAPOLEON'S HEIR, DEAD AT 23; stamp EUROPE STUNNED |
@@ -65,7 +65,7 @@ _179 words; recorded length 64.7 s, inside your 60–70 s range for Shorts._
 ## 4. Assets
 - **Real image:** *The Death of the Prince Imperial*, Paul Jamin, 1882 (public domain).
 - **Portrait:** real photograph of the Prince Imperial, 1878 (Bibliothèque nationale de France, via Wikimedia Commons, public domain), shown as a torn photo in scene 2 with the caption "REAL PHOTO · THE PRINCE IMPERIAL, 1878".
-- **AI reconstruction clips, all labelled DRAMATIZED RECONSTRUCTION:** warriors running, seen from behind; troops crossing a river; riders on patrol; cadets drilling; an empty homestead; a riderless horse; a revolver in the grass; the warriors' charge; a London street crowd; a memorial cross at sunset. Five were made for this Short (`p03`, `p05`, `p07`, `p08`, `p12`, prompts in `scripts/generate-stills.py`). **None shows the prince or any other real person.**
+- **AI reconstruction clips, all labelled DRAMATIZED RECONSTRUCTION:** warriors running, seen from behind; troops crossing a river; riders on patrol; cadets drilling; an empty homestead; a riderless horse; warriors in the grass; the warriors' charge; a London street crowd; a memorial cross at sunset. Four were made for this Short (`p03`, `p05`, `p07`, `p12`, prompts in `scripts/generate-stills.py`). **None shows the prince or any other real person.**
 - **Drawn graphics:** the exile route and the five rounds.
 - **Audio:** AI narration (Kokoro, the same voice as your other Shorts); your "War Trailer" (Yevhen Astafiev), which drops out for his last stand and the quote; 42 sound-effect cues.
 
