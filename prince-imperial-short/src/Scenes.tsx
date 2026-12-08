@@ -139,7 +139,9 @@ const S03: React.FC = () => {
         {r > 0.95 && <path d="M720,860 l-46,-8 l28,-34 z" fill={C.red} />}
       </svg>
       <Note text="EXILE · ENGLAND" at={tE} x={400} y={900} size={58} />
-      <Note text="ROYAL MILITARY ACADEMY, WOOLWICH" at={tT} x={110} y={1060} size={34} />
+      <Clip id="p03_academy" from={tT - 8} to={end(3)} fadeIn={8} />
+      <Sequence from={tT - 8} layout="none"><Dim /><Label /></Sequence>
+      <Note text="ROYAL MILITARY ACADEMY, WOOLWICH" at={tT} x={70} y={200} size={34} dark />
     </Paper>
   );
 };
@@ -149,7 +151,7 @@ const S04: React.FC = () => {
   const tM = wf(4, 'mother'), tV = wf(4, 'victoria');
   return (
     <AbsoluteFill>
-      <Clip id="i11_march" to={end(4)} />
+      <Clip id="i06_crossing" to={end(4)} />
       <Dim />
       <Slate at={4} a="1879" b="BRITAIN INVADES ZULULAND" y={160} />
       <Note text="HELPED BY: EMPRESS EUGÉNIE, HIS MOTHER" at={tM - 2} x={60} y={430} size={34} dark />
@@ -163,12 +165,16 @@ const S04: React.FC = () => {
 const S05: React.FC = () => {
   const tN = wf(5, 'noon'), tE = wf(5, 'empty'), tL = wf(5, 'lookout');
   return (
-    <Paper>
+    <AbsoluteFill>
+      <Clip id="i19_patrol" to={tN - 4} fadeIn={0} />
+      <Clip id="p05_homestead" from={tN - 4} to={end(5)} fadeIn={8} />
+      <Dim />
       <Slate at={2} a="1 JUNE 1879" b="A SMALL SCOUTING PARTY" y={150} />
-      <Homestead at={tE - 10} horses={tE} />
-      <ClockStamp at={tN - 4} t="NOON" x={820} y={380} size={90} rot={5} />
-      <Stamp text="NO LOOKOUT" at={tL - 2} x={540} y={1150} size={96} rot={-5} />
-    </Paper>
+      <Note text="AN EMPTY HOMESTEAD" at={tE - 2} x={60} y={430} size={40} dark />
+      <ClockStamp at={tN - 4} t="NOON" x={820} y={600} size={90} rot={5} />
+      <Stamp text="NO LOOKOUT" at={tL - 2} x={540} y={1000} size={96} rot={-5} />
+      <Label />
+    </AbsoluteFill>
   );
 };
 
@@ -184,22 +190,28 @@ const S06: React.FC = () => (
 
 /* 7 · The horse bolts, the strap breaks, he falls */
 const S07: React.FC = () => (
-  <Paper dark={0.08}>
+  <AbsoluteFill>
+    <Clip id="p07_horse" to={end(7)} fadeIn={4} />
+    <Dim top={0.5} bottom={0.5} />
+    <Label />
     <Stamp text="HIS HORSE BOLTS" at={wf(7, 'bolts') - 2} x={540} y={400} size={92} rot={-5} />
     <Stamp text="THE STRAP BREAKS" at={wf(7, 'breaks') - 2} x={540} y={680} size={92} rot={4} />
     <Stamp text="HE FALLS" at={wf(7, 'fall') - 2} x={540} y={960} size={110} rot={-3} />
-    <Note text="HE HAD GRABBED THE SADDLE HOLSTER" at={wf(7, 'cling') - 2} x={120} y={200} size={30} />
-  </Paper>
+    <Note text="HE HAD GRABBED THE SADDLE HOLSTER" at={wf(7, 'cling') - 2} x={120} y={200} size={30} dark />
+  </AbsoluteFill>
 );
 
 /* 8 · Five shots, all miss; a spear in the shoulder */
 const S08: React.FC = () => { const f = useCurrentFrame(); return (
-  <Paper>
-    <div style={{ position: 'absolute', left: 0, right: 0, top: 230, textAlign: 'center', fontFamily: HEAD, fontWeight: 700, fontSize: 96, color: INK, opacity: lin(f, wf(8, 'five') - 4, wf(8, 'five') + 4) }}>5 SHOTS</div>
+  <AbsoluteFill>
+    <Clip id="p08_revolver" to={end(8)} fadeIn={4} />
+    <AbsoluteFill style={{ background: 'rgba(0,0,0,0.35)' }} />
+    <Label />
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 230, textAlign: 'center', fontFamily: HEAD, fontWeight: 700, fontSize: 96, color: '#fff', textShadow: '0 4px 14px #000', opacity: lin(f, wf(8, 'five') - 4, wf(8, 'five') + 4) }}>5 SHOTS</div>
     <Shots at={wf(8, 'five') - 2} miss={wf(8, 'miss') - 4} />
     <Stamp text="ALL MISS" at={wf(8, 'miss') + 6} x={540} y={820} size={96} rot={-4} />
     <Stamp text="SPEAR · LEFT SHOULDER" at={wf(8, 'spear') - 2} x={540} y={1060} size={70} rot={3} />
-  </Paper>
+  </AbsoluteFill>
 ); };
 
 /* 9 · He fights on, until he goes down (the real 1882 painting) */
@@ -238,8 +250,9 @@ const S12: React.FC = () => {
   const f = useCurrentFrame(); const tK = wf(12, 'known');
   return (
     <AbsoluteFill>
-      <Paper dark={0.1} />
-      <Cipher at={-30} x={540} y={540} s={1} />
+      <Clip id="p12_cross" to={end(12) - 20} fadeIn={6} />
+      <Dim />
+      <Label />
       <Strip at={tK - 6} y={880} kicker="THE ZULUS, LATER" title="If we had known who he was…" size={84} rot={1.5} from="right" />
       <AbsoluteFill style={{ opacity: ease(f, end(12) - 34, end(12) - 6) }}>
         <Clip id="i22_horns_run" from={end(12) - 34} to={end(12)} fadeIn={0} />
