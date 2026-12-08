@@ -13,7 +13,7 @@ import { C, HEAD, SCENES, SERIF, TYPE, ease, hash01, lin, wf } from './theme';
 const end = (n: number) => SCENES[n - 1].frames + 12;
 const GRADE = 'saturate(0.7) sepia(0.22) contrast(1.1) brightness(0.95)';
 /** Set to true once the real 1878 photograph (BnF / Wikimedia Commons) is in public/assets/archival/prince1878.jpg. */
-const PORTRAIT = false;
+const PORTRAIT = true;
 
 const ClipInner: React.FC<{ id: string; dur: number; fadeIn: number; pos: string }> = ({ id, dur, fadeIn, pos }) => {
   const f = useCurrentFrame();

@@ -64,7 +64,7 @@ _179 words; recorded length 64.7 s, inside your 60–70 s range for Shorts._
 
 ## 4. Assets
 - **Real image:** *The Death of the Prince Imperial*, Paul Jamin, 1882 (public domain).
-- **Portrait:** the 1878 photograph of the prince (BnF, via Wikimedia Commons) could not be downloaded; Wikimedia rate-limited every attempt, as it did last week. The drawn cipher card is used instead, and the photo can be added in place if it comes through (`PORTRAIT` in `src/Scenes.tsx`).
+- **Portrait:** real photograph of the Prince Imperial, 1878 (Bibliothèque nationale de France, via Wikimedia Commons, public domain), shown as a torn photo in scene 2 with the caption "REAL PHOTO · THE PRINCE IMPERIAL, 1878".
 - **AI reconstruction clips, all labelled DRAMATIZED RECONSTRUCTION:** warriors running, seen from behind; the column on the march; the warriors' charge; a London street crowd. **None shows the prince or any other real person.**
 - **Drawn graphics:** the Napoleonic cipher, the exile route, the homestead diagram (marked schematic) and the five rounds.
 - **Audio:** AI narration (Kokoro, the same voice as your other Shorts); your "War Trailer" (Yevhen Astafiev), which drops out for his last stand and the quote; 42 sound-effect cues.

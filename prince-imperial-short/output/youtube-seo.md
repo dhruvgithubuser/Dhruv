@@ -26,7 +26,7 @@ On 1 June 1879, his scouting party stopped at a deserted homestead with no looko
 The full Anglo-Zulu War is on the channel this Saturday.
 
 Sources: Wikipedia, "Louis-Napoléon, Prince Imperial" (with the Zulu participants' testimony and the surgeon's report), and the works it cites; Ian Knight, The Anglo-Zulu War (Osprey, 2003); John Laband, Kingdom in Crisis (1992).
-Images: The Death of the Prince Imperial, Paul Jamin, 1882 (public domain). Scenes marked "dramatized reconstruction" are AI-generated and show no real person. Diagrams are schematic. Music: "War Trailer" by Yevhen Astafiev. Narration: AI voice.
+Images: photograph of the Prince Imperial, 1878 (BnF, public domain); The Death of the Prince Imperial, Paul Jamin, 1882 (public domain). Scenes marked "dramatized reconstruction" are AI-generated and show no real person. Diagrams are schematic. Music: "War Trailer" by Yevhen Astafiev. Narration: AI voice.
 
 #PrinceImperial #ZuluWar #History
 ```
