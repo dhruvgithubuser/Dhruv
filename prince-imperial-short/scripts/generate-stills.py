@@ -19,10 +19,7 @@ NEG = ("car, jet, modern building, modern clothing, smartphone, text, letters, n
 SHOTS = {
     "p03_academy": ("victorian military cadets in dark blue uniforms marching in formation on a parade ground in front of a grand red brick academy building in england, 1870s, misty grey morning, seen from a distance, wide shot", 9301),
     "p05_homestead": ("a traditional zulu kraal village of round domed thatched grass huts with small dark doorways, arranged in a circle around a central cattle enclosure of wooden poles, on a green hillside in kwazulu-natal, empty, no people, bright midday sun, wide shot", 9312),
-    "p07_horse": ("a single riderless brown horse wearing an empty leather saddle with loose stirrups galloping across dusty grassland, side view, dust kicked up, motion blur, dramatic", 9313),
-    "p08_revolver": ("close-up of an antique six-shot revolver with a wooden grip and a long steel barrel lying on dry grass and dirt, gun smoke rising, cinematic, shallow depth of field", 9314),
-    "p07b_horse": ("wide landscape shot of vast empty dry grassland in south africa, far away in the middle distance one lone riderless horse with an empty saddle galloping away, dust trail, hills on the horizon, dramatic sky", 9323),
-    "p07c_horse": ("vast empty golden grassland under a stormy sky, one small lone riderless saddled horse running away in the distance, dust, wide shot", 9333),
+    "p07_horse": ("vast empty golden grassland under a stormy sky, one small lone riderless saddled horse running away in the distance, dust, wide shot", 9333),
     "p12_cross": ("a single tall white stone cross memorial standing alone on an empty grassy hilltop at sunset, wild open veld, no buildings, no town, golden light, long shadows, wide shot", 9315),
 }
 

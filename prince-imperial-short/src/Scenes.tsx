@@ -210,7 +210,7 @@ const S08: React.FC = () => { const f = useCurrentFrame(); return (
     <div style={{ position: 'absolute', left: 0, right: 0, top: 230, textAlign: 'center', fontFamily: HEAD, fontWeight: 700, fontSize: 96, color: '#fff', textShadow: '0 4px 14px #000', opacity: lin(f, wf(8, 'five') - 4, wf(8, 'five') + 4) }}>5 SHOTS</div>
     <Shots at={wf(8, 'five') - 2} miss={wf(8, 'miss') - 4} />
     <Stamp text="ALL MISS" at={wf(8, 'miss') + 6} x={540} y={820} size={96} rot={-4} />
-    <Stamp text="SPEAR · LEFT SHOULDER" at={wf(8, 'spear') - 2} x={540} y={1060} size={70} rot={3} />
+    <Stamp text="SPEAR · LEFT SHOULDER" at={wf(8, 'spear') - 2} x={540} y={1060} size={54} rot={3} />
   </AbsoluteFill>
 ); };
 
