@@ -96,3 +96,9 @@ Tags count for little in ranking. YouTube mainly uses the title, description and
 - **Cards:** 6:00 → Isandlwana long video; 9:49 → Rorke's Drift Short.
 - **Category:** Education. **Audience:** not made for kids.
 - **First 48 hours:** share only in US/UK history communities, if anywhere.
+
+## New thumbnail concepts (8 Dec, for Test & Compare)
+- **A ★ "Two endings, one sky":** a partial eclipse over the Isandlwana crag, Zulu shields raised on the ridge, and a dented British white helmet in the grass. On the right edge, red smoke from burning huts (oNdini, July 1879). Text: **THE SUN WENT DARK**.
+- **B "The cracked shield":** a Zulu war shield split down the middle. The left half is golden daylight; the right half is charred and burning. Text: **6 MONTHS LATER**.
+- **C (made):** `thumbnail.jpg`, "SPEARS VS RIFLES" over Fripp's painting.
+- The prompts are in the chat reply of 8 December. Run all three in YouTube Test & Compare.
