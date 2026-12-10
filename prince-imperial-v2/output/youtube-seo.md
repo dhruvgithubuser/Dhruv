@@ -6,10 +6,21 @@
 - **Research, script and scene plan:** `research-script-sceneplan.md`.
 - **Post:** **Thursday 10 December 2026, 10:30 PM IST** (12:00 PM New York, 5:00 PM UK).
 
-## Title
-**Napoleon's Heir Was Killed by Zulus?** (36 characters, lint 98). The alternatives are unchanged from v1:
-- The Prince Imperial: Killed by Zulus at 23 (1879)
-- The Last Bonaparte Hope Died in Zululand (1879)
+## Titles (revised 10 Dec: unique, checked on YouTube)
+I collected the 52 existing videos on this story from 8 YouTube searches, then searched each new title in quotes. None matches an existing video. Each title scores 98/100 in the title check against the "18 WOUNDS" cover.
+
+The old title, "Napoleon's Heir Was Killed by Zulus?", is close to "Napoleons Heir killed by Zulu warriors in South Africa" (947 views) and "Killed by the ZULUS: The Tragic Death of Prince Napoleon" (88K), so it is replaced.
+
+| # | Title | Chars | Angle |
+|---|---|---|---|
+| 1 ★ | **Napoleon's Heir Fired Left-Handed. All 5 Missed** | 47 | The most specific moment in the video. The cover adds the result ("18 WOUNDS"). |
+| 2 | Napoleon IV Never Ruled. 40 Zulus Saw to That | 45 | The lost-throne twist, in the name his supporters gave him. |
+| 3 | The Zulus Didn't Know Who They'd Just Killed (1879) | 51 | The ending twist. Strong curiosity, but no name in the title. |
+| 4 | Napoleon's Heir, 23, Died With His Mother's Picture | 51 | Emotional, from the locket. |
+| 5 | The Zulus Said They'd Never Have Killed Him (1879) | 50 | The quote ending. |
+| 6 | A Torn Strap Doomed Napoleon III's Only Son (1879) | 50 | Small cause, big result. |
+
+Every claim in these titles is in the video and verified in `research-script-sceneplan.md`. Avoid coffee-break titles: the coffee is true (Carey's account), but the video never mentions it.
 
 ## Description (copy)
 ```
