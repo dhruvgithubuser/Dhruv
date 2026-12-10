@@ -1,7 +1,7 @@
-# Napoleon's Heir Was Killed by Zulus: YouTube Short SEO package (S2, v2)
+# Napoleon's Heir Was Killed by Zulus: YouTube Short SEO package (S2, v3)
 
-- **Video:** `napoleons-heir-killed-by-zulus-1879-v2.mp4` (9:16, 1080×1920, about 75 s, −14 LUFS). It replaces v1.
-- **Captions:** `napoleons-heir-killed-by-zulus-1879-v2.srt`, also burned in as clear 1–3-word captions.
+- **Video:** `napoleons-heir-killed-by-zulus-1879-v3.mp4` (9:16, 1080×1920, about 75 s, −14 LUFS). It replaces v1 and v2: v2 drew a copyright claim on its music ("War Trailer"), so v3 has an original score composed for this video.
+- **Captions:** `napoleons-heir-killed-by-zulus-1879-v3.srt`, also burned in as clear 1–3-word captions.
 - **Cover:** `cover-9x16.jpg`, **"18 WOUNDS"** over Paul Jamin's 1882 painting.
 - **Research, script and scene plan:** `research-script-sceneplan.md`.
 - **Post:** **Thursday 10 December 2026, 10:30 PM IST** (12:00 PM New York, 5:00 PM UK).
@@ -33,7 +33,7 @@ On patrol with Lt Carey, his party rested at an empty homestead with no lookout.
 The full story of the war, "How the Zulus Beat Britain, and Still Lost the War (1879)", is on the channel this Saturday.
 
 Sources: Wikipedia, "Louis-Napoléon, Prince Imperial" (with the Zulu participants' testimony and the surgeon's report) and "Jahleel Brenton Carey", and the works they cite; Ian Knight, The Anglo-Zulu War (Osprey, 2003); John Laband, Kingdom in Crisis (1992).
-Images (all real and public domain, via Wikimedia Commons): photographs of the Prince Imperial (1878), Napoleon III's family (c.1858) and Empress Eugénie (1880); Zulu warriors (c.1879); "Zulu soldiers and kraal" (1882 engraving); Lt Carey (1879 engraving); military map of Zululand (1879); paintings by Paul Jamin (1882), Wilhelm Camphausen and Pierre Tetar van Elven (1867). Camera motion is added digitally. Music: "War Trailer" by Yevhen Astafiev. Narration: AI voice.
+Images (all real and public domain, via Wikimedia Commons): photographs of the Prince Imperial (1878), Napoleon III's family (c.1858) and Empress Eugénie (1880); Zulu warriors (c.1879); "Zulu soldiers and kraal" (1882 engraving); Lt Carey (1879 engraving); military map of Zululand (1879); paintings by Paul Jamin (1882), Wilhelm Camphausen and Pierre Tetar van Elven (1867). Camera motion is added digitally. Music: original score composed for this video. Narration: AI voice.
 
 #PrinceImperial #ZuluWar #History
 ```
@@ -48,5 +48,5 @@ prince imperial, louis napoleon, napoleon iv, napoleon iii, prince imperial deat
 
 ## Upload settings
 - **Related video:** your Isandlwana long video. After Saturday, switch it to "How the Zulus Beat Britain, and Still Lost the War (1879)".
-- **Altered or synthetic content:** v2 has no AI-generated scenes or people. The pictures are real; only camera motion and graphics are added. YouTube does not require the label for that. The narration is an AI voice reading a factual script. If you want to be cautious, ticking "yes" does no harm.
+- **Altered or synthetic content:** v3 has no AI-generated scenes or people. The pictures are real; only camera motion and graphics are added. YouTube does not require the label for that. The narration is an AI voice reading a factual script. If you want to be cautious, ticking "yes" does no harm.
 - **Video language:** English (United States). **Category:** Education. **Audience:** not made for kids.

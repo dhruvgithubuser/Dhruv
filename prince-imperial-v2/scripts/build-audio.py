@@ -207,10 +207,11 @@ def pipes(start, tune, g=0.2, drone=45, step=0.36):
 
 
 def score():
-    """Score for Nelson's brandy barrel: a heroic naval hook, Trafalgar battle drums and brass, a single shot then a
-    lament, a creaking night-voyage under low strings, a sly plucked tune for the legend, and a funeral march."""
+    """Original war score for the Prince Imperial Short (composed here in code; replaces "War Trailer" after a
+    copyright claim). D minor, 96 BPM: a driving drum-and-cello hook, a quieter backstory under strings, a tense
+    patrol heartbeat, a full battle section for the attack, a lament for the aftermath and a final brass rise."""
     global X
-    n = int(DUR * SR); X = np.zeros(n)
+    n = int((DUR + 1) * SR); X = np.zeros(n)
     def pads(start, end, chords, g=0.16, cutoff=900, step=8 * BEAT):
         tt, k = start, 0
         while tt < end - 0.5:
@@ -218,48 +219,51 @@ def score():
     def drums(start, end, pattern, g=0.6):
         tt = start
         while tt < end - 0.3:
-            for off, acc in pattern: place(X, war_drum(g * acc), tt + off * BEAT)
+            for off, acc in pattern:
+                if tt + off * BEAT < end: place(X, war_drum(g * acc), tt + off * BEAT)
             tt += 4 * BEAT
     def brassline(start, end, chords, g=0.2, step=4 * BEAT, cutoff=1000):
         tt, k = start, 0
         while tt < end - 0.5:
             place(X, brass(chords[k % len(chords)], min(step + 1.0, end - tt + 1), cutoff), tt, g); tt += step; k += 1
-    Dm = [[38, 45, 50, 53], [34, 41, 46, 50], [36, 43, 48, 52], [33, 40, 45, 49]]
+    def heart(start, end, g=0.45):
+        tt = start
+        while tt < end - 0.4: place(X, timpani(26, g, 1.4), tt); place(X, timpani(26, g * 0.6, 1.2), tt + 0.32); tt += 2 * BEAT
+    Dm = [[38, 45, 50, 53], [34, 41, 46, 50], [36, 43, 48, 52], [33, 40, 45, 49]]          # Dm Bb C A
     low = [[26, 33, 38, 41], [22, 29, 34, 38], [24, 31, 36, 40], [21, 28, 33, 37]]
-    Dmaj = [[38, 45, 50, 54], [43, 47, 50, 55], [45, 49, 52, 57], [38, 45, 50, 54]]
+    hi = [[50, 53, 57, 62], [46, 50, 53, 58], [48, 52, 55, 60], [45, 49, 52, 57]]
+    roots = [38, 34, 36, 33]
     w = word_t
-    # S1 hook: heroic but grave
-    pads(0, S[2], Dmaj, 0.2, 1100); drums(0.3, S[2], [(0, 1.0), (0.5, 0.5)], 0.45)
-    place(X, war_drum(1.4), w(1, "brandy")); place(X, timpani(26, 0.9), w(1, "why"))
-    # S2 + S3 Trafalgar: battle drums and brass until the shot
-    sh = w(3, "aim") + 0.66
-    drums(S[2], sh, [(0, 1.0), (1, 0.6), (2, 0.9), (3, 0.6)], 0.55); march(S[2], sh, 0.6)
-    brassline(S[2], sh, [[50, 54, 57], [55, 59, 62], [57, 61, 64], [50, 54, 57, 62]], 0.22, 4 * BEAT, 1200)
-    place(X, war_drum(1.6), sh); place(X, timpani(26, 1.0), sh)
-    pads(sh, S[4], low, 0.22, 650)
-    # S4 death: lament, brass swell on "won"
-    pads(S[4], S[5], [[38, 45, 50, 53, 57], [34, 41, 46, 50, 53]], 0.24, 1000, 4 * BEAT)
-    place(X, brass([50, 53, 57, 62], S[5] - w(4, "won") + 1, 1200), w(4, "won"), 0.22)
-    # S5 + S6 the cask, night voyage: low strings, slow timpani heartbeat
-    pads(S[5], S[7], low, 0.22, 700)
-    tt = S[5]
-    while tt < S[7] - 0.5: place(X, timpani(26, 0.4), tt); tt += 2 * BEAT
-    # S7 legend: sly plucks
-    k = 0
-    while S[7] + 0.4 + k * 0.45 < S[8] - 0.3: place(X, pluck([62, 65, 69, 67, 65, 64, 62, 57][k % 8], 0.4, 0.5), S[7] + 0.4 + k * 0.45, 0.42); k += 1
-    pads(S[7], S[8], Dm, 0.12, 1000); place(X, war_drum(1.2), w(7, "proof"))
-    # S8 coffin: held chord
-    pads(S[8], S[9], [[36, 43, 48, 52], [34, 41, 46, 50]], 0.2, 900, 4 * BEAT)
-    # S9 funeral march
-    tt = S[9]
-    while tt < S[10] - 0.5: place(X, snare(0.3), tt); place(X, snare_roll(0.6, 0.05, 0.25), tt + 1.6); place(X, timpani(26, 0.55), tt); tt += 4 * BEAT
-    brassline(S[9], S[10], [[38, 45, 50, 53], [34, 41, 46, 50], [36, 43, 48, 52], [33, 40, 45, 49]], 0.2, 4 * BEAT, 900)
-    pads(S[9], S[10], Dm, 0.18, 900)
-    # S10 ending
-    drums(S[10], DUR - 1.0, [(0, 1.0), (1, 0.5), (2, 0.9), (3, 0.5)], 0.5); pads(S[10], DUR, Dmaj, 0.2, 1100)
-    place(X, war_drum(1.6), DUR - 2.0); place(X, timpani(26, 1.0), DUR - 2.0)
-    x = reverb(X, 3.0, 1.4, 0.3)
-    fade = int(1.4 * SR); x[-fade:] *= np.linspace(1, 0, fade) ** 1.5
+    # S1 hook: driving war drums, cello ostinato, low brass, hit on "40"
+    drums(0.0, S[2], [(0, 1.0), (1, 0.55), (1.5, 0.5), (2, 0.9), (3, 0.6), (3.5, 0.5)], 0.6)
+    ostinato(0.0, S[2], roots, 0.55); pads(0, S[2], low, 0.2, 800)
+    brassline(w(1, "napoleons") - 0.2, S[2], [[50, 57, 62], [46, 53, 58]], 0.22, 4 * BEAT, 2000)
+    place(X, war_drum(1.6), w(1, "40")); place(X, timpani(26, 1.0), w(1, "40")); place(X, snare_roll(1.2, 0.1, 0.8), w(1, "running") - 0.6)
+    # S2-S5 backstory: strings, light ostinato, timpani on "throne", drums return on "invades"
+    pads(S[2], S[6], Dm, 0.2, 1800); ostinato(S[2], S[5], roots, 0.28)
+    place(X, timpani(26, 0.9), w(3, "throne")); place(X, war_drum(1.0), w(3, "throne"))
+    brassline(w(4, "napoleon"), S[5], [[50, 54, 57], [46, 50, 53]], 0.16, 4 * BEAT, 1100)
+    drums(w(5, "invades") - 0.1, S[6], [(0, 1.0), (2, 0.8)], 0.5); march(w(5, "invades"), S[6], 0.35)
+    # S6 patrol: tension, low strings and a timpani heartbeat
+    pads(S[6], S[7], low, 0.22, 650, 4 * BEAT); heart(S[6], S[7], 0.4)
+    place(X, snare_roll(1.6, 0.05, 0.6), S[7] - 1.6)
+    # S7-S9 the attack: full battle
+    drums(S[7], S[10], [(0, 1.0), (0.5, 0.5), (1, 0.7), (2, 0.95), (2.5, 0.5), (3, 0.7), (3.5, 0.6)], 0.62)
+    march(S[7], S[10], 0.55); ostinato(S[7], S[10], roots, 0.6)
+    brassline(S[7], S[10], hi, 0.24, 4 * BEAT, 2600); pads(S[7], S[10], [[62, 65, 69], [58, 62, 65], [60, 64, 67], [57, 61, 64]], 0.1, 3200, 4 * BEAT); pads(S[7], S[10], low, 0.2, 900, 4 * BEAT)
+    for t0 in (w(7, "fire"), w(7, "tears"), w(8, "miss"), w(9, "spear")): place(X, war_drum(1.4), t0); place(X, timpani(26, 0.8), t0)
+    place(X, war_drum(1.8), w(9, "down")); place(X, timpani(26, 1.1), w(9, "down"))
+    # S10 aftermath: lament
+    pads(S[10], S[11], [[38, 45, 50, 53, 57], [34, 41, 46, 50, 53], [36, 43, 48, 52, 55], [33, 40, 45, 49, 52]], 0.24, 1000, 4 * BEAT)
+    place(X, brass([38, 45, 50, 53], 4.0, 900), w(10, "lion"), 0.18)
+    # S11-S12 Carey, the locket: sombre strings, soft heartbeat
+    pads(S[11], S[13], Dm, 0.2, 850); heart(S[11], S[13], 0.28)
+    # S13 the end: rise to a final hit, ringing into the loop
+    drums(S[13], DUR - 0.6, [(0, 1.0), (1, 0.6), (2, 0.9), (3, 0.6), (3.5, 0.5)], 0.55)
+    brassline(S[13], DUR, [[50, 57, 62, 65], [46, 53, 58, 62], [45, 49, 52, 57]], 0.24, 4 * BEAT, 2400); pads(S[13], DUR + 1, low, 0.22, 900)
+    place(X, snare_roll(1.4, 0.1, 0.9), w(13, "killed") - 1.4); place(X, war_drum(1.8), w(13, "killed") + 0.3); place(X, timpani(26, 1.1), w(13, "killed") + 0.3)
+    x = reverb(X, 3.0, 1.4, 0.3)[: int((DUR + 1) * SR)]
+    fade = int(1.0 * SR); x[-fade:] *= np.linspace(1, 0, fade) ** 1.5
     return x
 
 
@@ -583,11 +587,13 @@ def engine(length=6.0):
 
 
 def main():
-    """Sound effects only. The music bed is the creator's own track (public/assets/music/score.mp3): never generated or overwritten here."""
+    """Sound effects plus the original score (public/assets/music/score.wav, encoded by scripts/make-score.sh)."""
     files = {"paper.wav": paper(), "impact.wav": impact(), "whoosh.wav": whoosh(0.8, 200, 3000), "stamp.wav": stamp(),
              "ticks.wav": ticks(1.0, 14), "wind.wav": wind(6.0), "rumble.wav": rumble(6.0), "musket.wav": musket(), "drum.wav": reverb(war_drum(), 2.5, 1.2, 0.3) / 1.4}
     for k, v in files.items():
         save(k, v)
+    mus = score(); mus = mus / (np.abs(mus).max() + 1e-9) * 0.9
+    sf.write(MUS / "score.wav", np.stack([mus, mus], 1).astype(np.float32), SR)
     w = word_t
     # v2: war-heavy sound design under the creator's War Trailer track (musket volleys, war drums, impacts)
     cues = [("rumble.wav", 0.0, 0.4), ("drum.wav", 0.0, 0.55), ("whoosh.wav", w(1, "napoleons") - 0.3, 0.3), ("musket.wav", w(1, "revolver"), 0.35),
@@ -608,7 +614,7 @@ def main():
             ("drum.wav", w(13, "23"), 0.5), ("whoosh.wav", w(13, "known") - 0.3, 0.3), ("rumble.wav", w(13, "killed"), 0.4)]
     cues = [c for c in cues if c[2] > 0]
     (ROOT / "src" / "data" / "sfx-cues.json").write_text(json.dumps([{"file": f, "at": round(a, 3), "volume": v} for f, a, v in cues], indent=1))
-    print("sfx", len(files), "cues", len(cues), "(music: creator's own track, untouched)")
+    print("sfx", len(files), "cues", len(cues), "+ original score.wav")
 
 
 if __name__ == "__main__":

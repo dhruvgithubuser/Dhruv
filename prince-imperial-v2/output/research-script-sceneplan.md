@@ -4,7 +4,7 @@ This is v2 of Thursday 10 December's Short. It changes four things from v1:
 1. **Script:** a tighter re-research, with every line checked against the source text below.
 2. **Pictures:** every picture is a real period image (photograph, engraving, painting or map), animated with depth-parallax camera moves and slow zooms. v1's AI reconstruction clips are gone.
 3. **Captions:** 1–3 words at a time on a solid dark plate. Every word is full white and the spoken word turns gold. Nothing is faded.
-4. **Music:** your War Trailer track now starts in its full war section (36 s in) instead of the quiet intro. It is mixed louder, at −17 LUFS before ducking, with less ducking under the voice. Musket volleys, war drums and impacts are added at the key words.
+4. **Music (v3):** an original war score composed in code for this video (`scripts/build-audio.py`, `score()`). War Trailer drew a YouTube copyright claim on v2, so it is no longer used. The score is in D minor at 96 BPM: drums and a driving cello figure for the hook, strings for the backstory, a timpani heartbeat on the patrol, the full battle for the attack, a lament after the 18 wounds, and a final brass rise. It is mixed at −17 LUFS before ducking, with musket volleys, war drums and impacts at the key words.
 
 ## Sources
 - **Main:** Wikipedia, "Louis-Napoléon, Prince Imperial", which draws on the Zulu participants' testimony and the surgeon's count.
