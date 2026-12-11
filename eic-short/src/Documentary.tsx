@@ -21,7 +21,8 @@ const CHUNKS = (() => {
     (p.words ?? []).forEach((w, i, all) => {
       cur.push(w);
       const long = cur.map((x) => x.w).join(' ').length;
-      if (cur.length >= 3 || long > 16 || /[,.?!:]["”]?$/.test(w.w) || i === all.length - 1) { out.push({ words: cur, start: cur[0].start, end: cur[cur.length - 1].end }); cur = []; }
+      const glue = /^\d[\d,]*$/.test(w.w) && /^(million|men)/i.test(all[i + 1]?.w ?? '');
+      if (!glue && (cur.length >= 3 || long > 16 || /[,.?!:]["”]?$/.test(w.w) || i === all.length - 1)) { out.push({ words: cur, start: cur[0].start, end: cur[cur.length - 1].end }); cur = []; }
     });
   }
   return out.map((c, i) => ({ ...c, end: Math.min(out[i + 1]?.start ?? c.end + 0.6, c.end + 0.5) }));
@@ -36,7 +37,7 @@ const Captions: React.FC = () => {
     <div style={{ position: 'absolute', left: 0, right: 0, top: 1240, display: 'flex', justifyContent: 'center' }}>
       <div style={{ maxWidth: 980, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 22px', padding: '16px 32px 20px', background: 'rgba(8,6,4,0.78)', borderRadius: 22, transform: `scale(${0.94 + 0.06 * k})`, opacity: Math.min(1, k * 2) }}>
         {ch.words.map((w, i) => (
-          <span key={i} style={{ fontFamily: SANS, fontWeight: 800, fontSize: 80, lineHeight: 1.12, textTransform: 'uppercase', letterSpacing: 0.5, color: i === cur ? C.gold : '#fff', textShadow: '0 3px 0 #000' }}>{w.w.replace(/[".,“”]/g, '')}</span>
+          <span key={i} style={{ fontFamily: SANS, fontWeight: 800, fontSize: 80, lineHeight: 1.12, textTransform: 'uppercase', letterSpacing: 0.5, color: i === cur ? C.gold : '#fff', textShadow: '0 3px 0 #000' }}>{w.w.replace(/[".“”]/g, '').replace(/,(?!\d)/g, '')}</span>
         ))}
       </div>
     </div>
