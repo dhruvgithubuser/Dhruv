@@ -92,14 +92,14 @@ vidIQ had 0 credits today (they refill at about 11:30 PM IST), so no paid vidIQ 
 
 | Short | Best hook | Score | Facts |
 |---|---|---|---|
-| Gallipoli | "You're pulling out of Gallipoli in secret. If the enemy hears the guns stop, the beach becomes a massacre. How do you fool them?" | 62 WORKABLE | ⚑ Anzac and Suvla were evacuated 19–20 Dec 1915 and Helles on 8–9 Jan 1916. The self-firing "drip rifle" was an Australian invention, used at Anzac. Keep the numbers out until checked. |
+| Gallipoli | "You're pulling out of Gallipoli in secret. If the enemy hears the guns stop, the beach becomes a massacre. How do you fool them?" | 62 WORKABLE | ✔ The last troops left Suvla and Anzac before dawn on 20 Dec 1915, and the campaign ended on 9 Jan 1916. Troop numbers were cut gradually from 7 Dec, and William Scurry's self-firing rifle (water dripping into a pan tied to the trigger) disguised the departure. Keep troop totals out until checked. |
 | Desert Storm (teaser) | "You have 8 Apache helicopters and 2 radar sites to destroy. If you fail, the jets behind you fly in blind. Why would you start an air war with helicopters?" | 68 WORKABLE | ✔ 17 Jan 1991, 2:38 AM Baghdad time: Task Force Normandy, eight AH-64 Apaches led by four USAF MH-53 Pave Lows, destroyed Iraqi radar sites. ⚑ The usual figure of "2 sites" needs a second source. |
 | Hawaii | "You're a queen with an army, a palace and a crown. Within hours you lose all three, without a single battle. How?" | 60 WORKABLE | ✔ The coup against Queen Liliʻuokalani was on 17 Jan 1893. US Minister Stevens landed Marines and sailors. In 1993 Congress apologized for the overthrow "with the participation of agents and citizens of the United States". |
 | Zeppelin | "You're asleep in an English town in 1915. If the bombs fall on your street, nobody can stop them. Why can't Britain's guns hit something the size of a ship?" | 67 WORKABLE | ✔ On 19 Jan 1915, two Zeppelins bound for the Humber were blown south and bombed Great Yarmouth, Sheringham, King's Lynn and Norfolk villages. ⚠ It was **not** the first bomb ever dropped on Britain: aeroplanes dropped bombs near Dover in Dec 1914. Say "the first Zeppelin raid". |
 | Khartoum (teaser) | "You've held Khartoum for 10 months. The rescue steamers are days away. If they're late, you die. Why did they arrive 2 days too late?" | **72 STRONG** | ✔ The siege ran from 13 Mar 1884 to 26 Jan 1885, and Khartoum fell on the night of 25–26 Jan. Wilson's party on two steamers (Bordein and Talahawiyeh) arrived in sight of the city two days after it fell. |
 | USS Pueblo | "You have 83 men on a spy ship and machine guns wrapped in tarps. If North Korea boards you, you lose every secret on board. Why did no one come?" | 64 WORKABLE | ✔ 83 crew, one killed in the attack. The machine guns were "wrapped in cold-weather tarpaulins" and unmanned. Since 2013 the ship has been a museum ship in Pyongyang and is still officially a commissioned US Navy vessel. |
 | Iran hostages | "You've been a hostage for 444 days. If the deal fails tonight, you stay in Tehran. Why did your plane wait for a new president?" | 58 WORKABLE | ✔ 52 hostages were held from 4 Nov 1979 to 20 Jan 1981, 444 days. They were released "just minutes following the first inauguration of Ronald Reagan" after the Algiers Accords. ⚑ Say "minutes after", not "the minute". |
-| Charles I (teaser) | "You're the King of England. In 2 hours you'll be beheaded outside your own palace. If you shiver, the crowd will call you a coward. What do you wear?" | 54 (rewrite before scripting) | ⚑ Beheaded on 30 Jan 1649 outside the Banqueting House, Whitehall. The two shirts, so the cold wouldn't make him seem afraid, come from contemporary accounts. Check "2 hours" before using it. |
+| Charles I (teaser) | "You're the King of England. In 2 hours you'll be beheaded outside your own palace. If you shiver, the crowd will call you a coward. What do you wear?" | 54 (rewrite before scripting) | ✔ Executed on 30 Jan 1649 outside the Banqueting House, Whitehall. ✔ He asked Herbert for an extra shirt "so that the crowd gathered would not see him shiver from the cold and mistake it for cowardice". ⚑ Drop "2 hours" from the hook unless it is confirmed. |
 | Tet / US Embassy | "You're guarding the US Embassy in Saigon at 2:45 AM. 19 commandos just blew a hole in the wall. If they get inside, America loses its biggest symbol in Vietnam. Can you hold?" | 48 (rewrite before scripting) | ⚑ 31 Jan 1968; 19 Viet Cong sappers; the hole in the compound wall; the time. All from memory, so check against CMH/Wikipedia before scripting. |
 
 ---
@@ -120,7 +120,7 @@ vidIQ had 0 credits today (they refill at about 11:30 PM IST), so no paid vidIQ 
   - The Highway of Death
   - The ceasefire (28 Feb)
   - Why they didn't go to Baghdad
-- **Facts to check:** the 43-day count (17 Jan to 28 Feb). ⚑ Check the "100 hours" against the Gulf War article.
+- **Facts:** ✔ Desert Storm began with the bombing on 17 Jan and ran to the liberation of Kuwait on 28 Feb (43 days counting both ends). ✔ The ground offensive began on 24 Feb, with a ceasefire "within 100 hours".
 - **2D look:** a desert parallax at night with tracer and AAA over Baghdad. Illustrated Apaches, F-117 silhouettes and Abrams columns. A big sand-table map with the Left Hook arrow. Real DoD photos (public domain) labelled.
 - **Watch out:** The Operations Room's animated "Day 1" has 14M views. Cover the **whole war** in a story-led way, not just the first night.
 
@@ -188,6 +188,7 @@ Building two new kits, **Desert** and **17th-century London**, is the main extra
   - Long videos: about 10–14 h each, so about 30–40 h for 3.
   - The two new 2D kits: about 6 h.
   - In total, **about 70–80 h** over three weeks.
+- **Still to verify:** only the Tet embassy details (the Wikipedia page title didn't match; check against the CMH history before scripting).
 - **Your time:** about 20 min per upload (title, description, thumbnail, pinned comment), about **4 h** in total.
 - **If a week goes wrong:**
   - Drop that week's non-teaser Short first: Zeppelin, Pueblo or Iran.
