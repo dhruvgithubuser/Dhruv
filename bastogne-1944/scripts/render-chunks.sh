@@ -25,7 +25,7 @@ for ((s=0; s<N; s+=STEP)); do
   INS+=(-i "$WORK/part_$s.mkv"); FL="$FL[$n:v][$n:a]"; n=$((n+1)); echo "chunk $s-$e $(date +%H:%M)"
 done
 ffmpeg -loglevel error -y "${INS[@]}" -filter_complex "${FL}concat=n=$n:v=1:a=1[v][a];[a]loudnorm=I=-14:TP=-1:LRA=11[an]" -map "[v]" -map "[an]" -r 30 \
-  -c:v libx264 -preset medium -crf 18 -maxrate 12M -bufsize 24M -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$OUT"
+  -c:v libx264 -preset medium -crf 18 -maxrate 8M -bufsize 16M -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$OUT"
 cp public/assets/sound/voiceover.mp3 output/voiceover.mp3
 node scripts/make-srt.mjs > output/how-22000-americans-held-bastogne-1944.srt
 ffprobe -v error -show_entries stream=codec_name,width,height,avg_frame_rate -show_entries format=duration,size -of compact "$OUT"
