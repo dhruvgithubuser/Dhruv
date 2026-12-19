@@ -39,9 +39,11 @@ This is the siege of Bastogne, day by day: the German gamble in the Ardennes, th
 • U.S. Army Center of Military History: Hugh M. Cole, "The Ardennes: Battle of the Bulge" (United States Army in World War II)
 • Wikipedia: Siege of Bastogne · Battle of the Bulge · Anthony McAuliffe · Renée Lemaire · Augusta Chiwy
 • McAuliffe's Christmas message to the troops, 24 December 1944 (original document)
-• Photos: U.S. Army / U.S. National Archives (public domain)
+• Photos and maps: U.S. Army Signal Corps / U.S. National Archives / U.S. Army Center of Military History (public domain)
+• Bundesarchiv Bild 183-J28589 and Bild 146-1978-024-31 (CC BY-SA 3.0 DE)
+• Present-day photos: Mardasson Memorial by Jean-Pol Grandmont (CC BY 2.0); Bois Jacques foxholes by Geertivp (CC BY-SA 4.0); McAuliffe monument by Stephencdickson (CC BY-SA 4.0)
 
-All photos marked REAL PHOTO are genuine wartime photographs. Scenes marked ILLUSTRATION are drawn reconstructions; no real person is depicted in them.
+Every image is real: wartime photographs (REAL PHOTO), McAuliffe's actual Christmas letter (REAL DOCUMENT), U.S. Army maps (REAL MAP) and a few present-day photos of Bastogne (PHOTO · TODAY). Each one is captioned with where and when it was taken. Some photos come from elsewhere in the Battle of the Bulge, and their captions say so.
 Music: original score composed for this channel.
 
 ▶ NEXT: The Ghost Army: how the U.S. Army fooled the Germans with rubber tanks
@@ -61,7 +63,7 @@ siege of bastogne, battle of bastogne, bastogne 1944, battle of the bulge, battl
 ## Upload settings
 
 - Category: Education · Language: English (US) · Captions: upload the .srt as English
-- Altered or synthetic content: **Yes.** The narration is an AI voice, and the illustrated scenes are reconstructions. The real photos are not altered beyond crop, pan and depth motion.
+- Altered or synthetic content: **Yes**, because the narration is an AI voice. The photos are real, altered only by crop, pan, black-and-white grade and depth motion.
 - End screen (10:34–10:56): add the Ghost Army video plus a Subscribe element. The video shows a "WATCH NEXT" card there.
 - Playlist: WW2 / US history
 - Schedule: Sat 19 Dec 2026, 9:30 PM IST (16:00 UTC)
