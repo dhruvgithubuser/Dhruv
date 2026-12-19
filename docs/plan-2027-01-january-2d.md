@@ -1,3 +1,5 @@
+> **Superseded (19 Dec 2026)** by `plan-30-days-2026-12-20.md` and `buried-chronicles-30-day-plan-2026-12-20.xlsx`.
+
 # Buried Chronicles: January 2027 plan (2D documentary style)
 
 Made on 18 Dec 2026 with the YT skills:
