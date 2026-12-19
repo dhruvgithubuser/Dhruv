@@ -1,0 +1,1116 @@
+{
+ "fps": 30,
+ "duration": 74.618,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "June 1, 1879. Napoleon's last heir is on foot, a revolver in his left hand. 40 Zulu warriors are running at him.",
+   "start": 0.08,
+   "end": 9.025,
+   "words": [
+    {
+     "w": "June",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "w": "1,",
+     "start": 0.26,
+     "end": 0.6
+    },
+    {
+     "w": "1879.",
+     "start": 0.8,
+     "end": 1.7
+    },
+    {
+     "w": "Napoleon's",
+     "start": 3.04,
+     "end": 3.24
+    },
+    {
+     "w": "last",
+     "start": 3.24,
+     "end": 3.4
+    },
+    {
+     "w": "heir",
+     "start": 3.4,
+     "end": 3.84
+    },
+    {
+     "w": "is",
+     "start": 3.84,
+     "end": 4.04
+    },
+    {
+     "w": "on",
+     "start": 4.04,
+     "end": 4.18
+    },
+    {
+     "w": "foot,",
+     "start": 4.18,
+     "end": 4.48
+    },
+    {
+     "w": "a",
+     "start": 4.92,
+     "end": 4.94
+    },
+    {
+     "w": "revolver",
+     "start": 4.94,
+     "end": 5.22
+    },
+    {
+     "w": "in",
+     "start": 5.22,
+     "end": 5.6
+    },
+    {
+     "w": "his",
+     "start": 5.6,
+     "end": 5.7
+    },
+    {
+     "w": "left",
+     "start": 5.7,
+     "end": 5.88
+    },
+    {
+     "w": "hand.",
+     "start": 5.88,
+     "end": 6.32
+    },
+    {
+     "w": "40",
+     "start": 6.9,
+     "end": 7.04
+    },
+    {
+     "w": "Zulu",
+     "start": 7.04,
+     "end": 7.46
+    },
+    {
+     "w": "warriors",
+     "start": 7.46,
+     "end": 7.92
+    },
+    {
+     "w": "are",
+     "start": 7.92,
+     "end": 8.24
+    },
+    {
+     "w": "running",
+     "start": 8.24,
+     "end": 8.48
+    },
+    {
+     "w": "at",
+     "start": 8.48,
+     "end": 8.72
+    },
+    {
+     "w": "him.",
+     "start": 8.72,
+     "end": 8.86
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "He's Louis-Napol\u00e9on, the Prince Imperial. The only child of Emperor Napoleon III.",
+   "start": 9.31,
+   "end": 14.71,
+   "words": [
+    {
+     "w": "He's",
+     "start": 9.21,
+     "end": 9.49
+    },
+    {
+     "w": "Louis-Napol\u00e9on,",
+     "start": 9.49,
+     "end": 10.61
+    },
+    {
+     "w": "the",
+     "start": 10.61,
+     "end": 10.65
+    },
+    {
+     "w": "Prince",
+     "start": 10.65,
+     "end": 10.81
+    },
+    {
+     "w": "Imperial.",
+     "start": 10.81,
+     "end": 11.31
+    },
+    {
+     "w": "The",
+     "start": 12.01,
+     "end": 12.11
+    },
+    {
+     "w": "only",
+     "start": 12.11,
+     "end": 12.29
+    },
+    {
+     "w": "child",
+     "start": 12.29,
+     "end": 12.79
+    },
+    {
+     "w": "of",
+     "start": 12.79,
+     "end": 13.03
+    },
+    {
+     "w": "Emperor",
+     "start": 13.03,
+     "end": 13.29
+    },
+    {
+     "w": "Napoleon",
+     "start": 13.29,
+     "end": 13.87
+    },
+    {
+     "w": "III.",
+     "start": 13.87,
+     "end": 14.37
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "In 1870, his father loses his throne. The family flees to England.",
+   "start": 14.995,
+   "end": 19.736,
+   "words": [
+    {
+     "w": "In",
+     "start": 14.895,
+     "end": 15.075
+    },
+    {
+     "w": "1870,",
+     "start": 15.075,
+     "end": 15.635
+    },
+    {
+     "w": "his",
+     "start": 16.115,
+     "end": 16.195
+    },
+    {
+     "w": "father",
+     "start": 16.195,
+     "end": 16.535
+    },
+    {
+     "w": "loses",
+     "start": 16.535,
+     "end": 16.815
+    },
+    {
+     "w": "his",
+     "start": 16.815,
+     "end": 17.115
+    },
+    {
+     "w": "throne.",
+     "start": 17.115,
+     "end": 17.395
+    },
+    {
+     "w": "The",
+     "start": 18.095,
+     "end": 18.115
+    },
+    {
+     "w": "family",
+     "start": 18.115,
+     "end": 18.455
+    },
+    {
+     "w": "flees",
+     "start": 18.455,
+     "end": 18.995
+    },
+    {
+     "w": "to",
+     "start": 18.995,
+     "end": 19.095
+    },
+    {
+     "w": "England.",
+     "start": 19.095,
+     "end": 19.335
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "Supporters call him Napoleon IV. At Woolwich, he's top of his class in riding and fencing.",
+   "start": 20.021,
+   "end": 25.774,
+   "words": [
+    {
+     "w": "Supporters",
+     "start": 19.921,
+     "end": 20.221
+    },
+    {
+     "w": "call",
+     "start": 20.221,
+     "end": 20.701
+    },
+    {
+     "w": "him",
+     "start": 20.701,
+     "end": 20.921
+    },
+    {
+     "w": "Napoleon",
+     "start": 20.921,
+     "end": 21.081
+    },
+    {
+     "w": "IV.",
+     "start": 21.081,
+     "end": 21.841
+    },
+    {
+     "w": "At",
+     "start": 22.601,
+     "end": 22.661
+    },
+    {
+     "w": "Woolwich,",
+     "start": 22.661,
+     "end": 23.321
+    },
+    {
+     "w": "he's",
+     "start": 23.321,
+     "end": 23.501
+    },
+    {
+     "w": "top",
+     "start": 23.501,
+     "end": 23.681
+    },
+    {
+     "w": "of",
+     "start": 23.681,
+     "end": 23.861
+    },
+    {
+     "w": "his",
+     "start": 23.861,
+     "end": 24.001
+    },
+    {
+     "w": "class",
+     "start": 24.001,
+     "end": 24.241
+    },
+    {
+     "w": "in",
+     "start": 24.241,
+     "end": 24.541
+    },
+    {
+     "w": "riding",
+     "start": 24.541,
+     "end": 24.841
+    },
+    {
+     "w": "and",
+     "start": 24.841,
+     "end": 25.121
+    },
+    {
+     "w": "fencing.",
+     "start": 25.121,
+     "end": 25.461
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "When Britain invades Zululand, his mother and Queen Victoria help him go.",
+   "start": 26.059,
+   "end": 30.393,
+   "words": [
+    {
+     "w": "When",
+     "start": 25.959,
+     "end": 26.139
+    },
+    {
+     "w": "Britain",
+     "start": 26.139,
+     "end": 26.379
+    },
+    {
+     "w": "invades",
+     "start": 26.379,
+     "end": 26.839
+    },
+    {
+     "w": "Zululand,",
+     "start": 26.839,
+     "end": 27.939
+    },
+    {
+     "w": "his",
+     "start": 27.939,
+     "end": 28.039
+    },
+    {
+     "w": "mother",
+     "start": 28.039,
+     "end": 28.339
+    },
+    {
+     "w": "and",
+     "start": 28.339,
+     "end": 28.499
+    },
+    {
+     "w": "Queen",
+     "start": 28.499,
+     "end": 28.779
+    },
+    {
+     "w": "Victoria",
+     "start": 28.779,
+     "end": 29.099
+    },
+    {
+     "w": "help",
+     "start": 29.099,
+     "end": 29.739
+    },
+    {
+     "w": "him",
+     "start": 29.739,
+     "end": 29.899
+    },
+    {
+     "w": "go.",
+     "start": 29.899,
+     "end": 30.159
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "June 1. On patrol with Lieutenant Carey, they rest at an empty homestead. No lookout is posted.",
+   "start": 30.678,
+   "end": 36.938,
+   "words": [
+    {
+     "w": "June",
+     "start": 30.578,
+     "end": 30.858
+    },
+    {
+     "w": "1.",
+     "start": 30.858,
+     "end": 31.778
+    },
+    {
+     "w": "On",
+     "start": 31.778,
+     "end": 31.878
+    },
+    {
+     "w": "patrol",
+     "start": 31.878,
+     "end": 32.178
+    },
+    {
+     "w": "with",
+     "start": 32.178,
+     "end": 32.498
+    },
+    {
+     "w": "Lieutenant",
+     "start": 32.498,
+     "end": 32.758
+    },
+    {
+     "w": "Carey,",
+     "start": 32.758,
+     "end": 33.358
+    },
+    {
+     "w": "they",
+     "start": 33.358,
+     "end": 33.398
+    },
+    {
+     "w": "rest",
+     "start": 33.398,
+     "end": 33.618
+    },
+    {
+     "w": "at",
+     "start": 33.618,
+     "end": 33.918
+    },
+    {
+     "w": "an",
+     "start": 33.918,
+     "end": 34.018
+    },
+    {
+     "w": "empty",
+     "start": 34.018,
+     "end": 34.298
+    },
+    {
+     "w": "homestead.",
+     "start": 34.298,
+     "end": 34.838
+    },
+    {
+     "w": "No",
+     "start": 35.538,
+     "end": 35.598
+    },
+    {
+     "w": "lookout",
+     "start": 35.598,
+     "end": 35.918
+    },
+    {
+     "w": "is",
+     "start": 35.918,
+     "end": 36.258
+    },
+    {
+     "w": "posted.",
+     "start": 36.258,
+     "end": 36.498
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "About 40 Zulus open fire. His horse bolts. He clings to the saddle holster, until the strap tears.",
+   "start": 37.223,
+   "end": 43.593,
+   "words": [
+    {
+     "w": "About",
+     "start": 37.123,
+     "end": 37.383
+    },
+    {
+     "w": "40",
+     "start": 37.383,
+     "end": 37.683
+    },
+    {
+     "w": "Zulus",
+     "start": 37.683,
+     "end": 38.263
+    },
+    {
+     "w": "open",
+     "start": 38.263,
+     "end": 38.443
+    },
+    {
+     "w": "fire.",
+     "start": 38.443,
+     "end": 38.943
+    },
+    {
+     "w": "His",
+     "start": 39.443,
+     "end": 39.543
+    },
+    {
+     "w": "horse",
+     "start": 39.543,
+     "end": 39.783
+    },
+    {
+     "w": "bolts.",
+     "start": 39.783,
+     "end": 40.123
+    },
+    {
+     "w": "He",
+     "start": 40.783,
+     "end": 40.843
+    },
+    {
+     "w": "clings",
+     "start": 40.843,
+     "end": 41.143
+    },
+    {
+     "w": "to",
+     "start": 41.143,
+     "end": 41.323
+    },
+    {
+     "w": "the",
+     "start": 41.323,
+     "end": 41.423
+    },
+    {
+     "w": "saddle",
+     "start": 41.423,
+     "end": 41.683
+    },
+    {
+     "w": "holster,",
+     "start": 41.683,
+     "end": 41.983
+    },
+    {
+     "w": "until",
+     "start": 41.983,
+     "end": 42.503
+    },
+    {
+     "w": "the",
+     "start": 42.503,
+     "end": 42.663
+    },
+    {
+     "w": "strap",
+     "start": 42.663,
+     "end": 42.883
+    },
+    {
+     "w": "tears.",
+     "start": 42.883,
+     "end": 43.183
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "The horse tramples his right arm. So he fires left-handed. Five shots. All miss.",
+   "start": 43.831,
+   "end": 48.695,
+   "words": [
+    {
+     "w": "The",
+     "start": 43.731,
+     "end": 43.891
+    },
+    {
+     "w": "horse",
+     "start": 43.891,
+     "end": 44.071
+    },
+    {
+     "w": "tramples",
+     "start": 44.071,
+     "end": 44.531
+    },
+    {
+     "w": "his",
+     "start": 44.531,
+     "end": 44.691
+    },
+    {
+     "w": "right",
+     "start": 44.691,
+     "end": 44.891
+    },
+    {
+     "w": "arm.",
+     "start": 44.891,
+     "end": 45.271
+    },
+    {
+     "w": "So",
+     "start": 45.491,
+     "end": 45.551
+    },
+    {
+     "w": "he",
+     "start": 45.551,
+     "end": 45.651
+    },
+    {
+     "w": "fires",
+     "start": 45.651,
+     "end": 45.951
+    },
+    {
+     "w": "left-handed.",
+     "start": 45.951,
+     "end": 47.291
+    },
+    {
+     "w": "Five",
+     "start": 47.291,
+     "end": 47.391
+    },
+    {
+     "w": "shots.",
+     "start": 47.391,
+     "end": 47.731
+    },
+    {
+     "w": "All",
+     "start": 47.731,
+     "end": 48.151
+    },
+    {
+     "w": "miss.",
+     "start": 48.151,
+     "end": 48.391
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "A spear hits his shoulder. He grabs another, and fights on, until he goes down.",
+   "start": 48.98,
+   "end": 53.442,
+   "words": [
+    {
+     "w": "A",
+     "start": 48.88,
+     "end": 49.04
+    },
+    {
+     "w": "spear",
+     "start": 49.04,
+     "end": 49.28
+    },
+    {
+     "w": "hits",
+     "start": 49.28,
+     "end": 49.58
+    },
+    {
+     "w": "his",
+     "start": 49.58,
+     "end": 49.74
+    },
+    {
+     "w": "shoulder.",
+     "start": 49.74,
+     "end": 50.12
+    },
+    {
+     "w": "He",
+     "start": 50.74,
+     "end": 50.74
+    },
+    {
+     "w": "grabs",
+     "start": 50.74,
+     "end": 51.0
+    },
+    {
+     "w": "another,",
+     "start": 51.0,
+     "end": 51.34
+    },
+    {
+     "w": "and",
+     "start": 51.34,
+     "end": 51.62
+    },
+    {
+     "w": "fights",
+     "start": 51.62,
+     "end": 51.9
+    },
+    {
+     "w": "on,",
+     "start": 51.9,
+     "end": 52.22
+    },
+    {
+     "w": "until",
+     "start": 52.22,
+     "end": 52.52
+    },
+    {
+     "w": "he",
+     "start": 52.52,
+     "end": 52.64
+    },
+    {
+     "w": "goes",
+     "start": 52.64,
+     "end": 52.8
+    },
+    {
+     "w": "down.",
+     "start": 52.8,
+     "end": 53.2
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "The surgeon counts 18 wounds. One Zulu said he \"fought like a lion.\" So every man stabs him, as hunters do a lion.",
+   "start": 53.822,
+   "end": 61.259,
+   "words": [
+    {
+     "w": "The",
+     "start": 53.722,
+     "end": 53.902
+    },
+    {
+     "w": "surgeon",
+     "start": 53.902,
+     "end": 54.122
+    },
+    {
+     "w": "counts",
+     "start": 54.122,
+     "end": 54.542
+    },
+    {
+     "w": "18",
+     "start": 54.542,
+     "end": 54.982
+    },
+    {
+     "w": "wounds.",
+     "start": 54.982,
+     "end": 55.362
+    },
+    {
+     "w": "One",
+     "start": 56.262,
+     "end": 56.262
+    },
+    {
+     "w": "Zulu",
+     "start": 56.262,
+     "end": 56.542
+    },
+    {
+     "w": "said",
+     "start": 56.542,
+     "end": 56.842
+    },
+    {
+     "w": "he",
+     "start": 56.842,
+     "end": 56.942
+    },
+    {
+     "w": "\"fought",
+     "start": 56.942,
+     "end": 57.142
+    },
+    {
+     "w": "like",
+     "start": 57.142,
+     "end": 57.402
+    },
+    {
+     "w": "a",
+     "start": 57.402,
+     "end": 57.502
+    },
+    {
+     "w": "lion.\"",
+     "start": 57.502,
+     "end": 57.702
+    },
+    {
+     "w": "So",
+     "start": 58.302,
+     "end": 58.422
+    },
+    {
+     "w": "every",
+     "start": 58.422,
+     "end": 58.662
+    },
+    {
+     "w": "man",
+     "start": 58.662,
+     "end": 59.022
+    },
+    {
+     "w": "stabs",
+     "start": 59.022,
+     "end": 59.582
+    },
+    {
+     "w": "him,",
+     "start": 59.582,
+     "end": 59.702
+    },
+    {
+     "w": "as",
+     "start": 59.702,
+     "end": 59.982
+    },
+    {
+     "w": "hunters",
+     "start": 59.982,
+     "end": 60.222
+    },
+    {
+     "w": "do",
+     "start": 60.222,
+     "end": 60.602
+    },
+    {
+     "w": "a",
+     "start": 60.602,
+     "end": 60.702
+    },
+    {
+     "w": "lion.",
+     "start": 60.702,
+     "end": 60.942
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "Carey and the survivors ride away. Carey is court-martialled.",
+   "start": 61.591,
+   "end": 65.17,
+   "words": [
+    {
+     "w": "Carey",
+     "start": 61.591,
+     "end": 61.751
+    },
+    {
+     "w": "and",
+     "start": 61.751,
+     "end": 62.011
+    },
+    {
+     "w": "the",
+     "start": 62.011,
+     "end": 62.091
+    },
+    {
+     "w": "survivors",
+     "start": 62.091,
+     "end": 62.451
+    },
+    {
+     "w": "ride",
+     "start": 62.451,
+     "end": 62.831
+    },
+    {
+     "w": "away.",
+     "start": 62.831,
+     "end": 63.191
+    },
+    {
+     "w": "Carey",
+     "start": 63.191,
+     "end": 63.931
+    },
+    {
+     "w": "is",
+     "start": 63.931,
+     "end": 64.191
+    },
+    {
+     "w": "court-martialled.",
+     "start": 64.191,
+     "end": 65.17
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "Around his neck, they leave a locket, with a picture of his mother.",
+   "start": 65.455,
+   "end": 68.802,
+   "words": [
+    {
+     "w": "Around",
+     "start": 65.355,
+     "end": 65.635
+    },
+    {
+     "w": "his",
+     "start": 65.635,
+     "end": 65.875
+    },
+    {
+     "w": "neck,",
+     "start": 65.875,
+     "end": 66.135
+    },
+    {
+     "w": "they",
+     "start": 66.355,
+     "end": 66.415
+    },
+    {
+     "w": "leave",
+     "start": 66.415,
+     "end": 66.615
+    },
+    {
+     "w": "a",
+     "start": 66.615,
+     "end": 66.735
+    },
+    {
+     "w": "locket,",
+     "start": 66.735,
+     "end": 67.155
+    },
+    {
+     "w": "with",
+     "start": 67.155,
+     "end": 67.575
+    },
+    {
+     "w": "a",
+     "start": 67.575,
+     "end": 67.635
+    },
+    {
+     "w": "picture",
+     "start": 67.635,
+     "end": 68.015
+    },
+    {
+     "w": "of",
+     "start": 68.015,
+     "end": 68.255
+    },
+    {
+     "w": "his",
+     "start": 68.255,
+     "end": 68.335
+    },
+    {
+     "w": "mother.",
+     "start": 68.335,
+     "end": 68.595
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "text": "He's 23. And the Zulus later said, if they'd known who he was, they'd never have killed him.",
+   "start": 69.134,
+   "end": 74.469,
+   "words": [
+    {
+     "w": "He's",
+     "start": 69.034,
+     "end": 69.314
+    },
+    {
+     "w": "23.",
+     "start": 69.314,
+     "end": 69.534
+    },
+    {
+     "w": "And",
+     "start": 70.534,
+     "end": 70.534
+    },
+    {
+     "w": "the",
+     "start": 70.534,
+     "end": 70.614
+    },
+    {
+     "w": "Zulus",
+     "start": 70.614,
+     "end": 71.054
+    },
+    {
+     "w": "later",
+     "start": 71.054,
+     "end": 71.214
+    },
+    {
+     "w": "said,",
+     "start": 71.214,
+     "end": 71.514
+    },
+    {
+     "w": "if",
+     "start": 71.514,
+     "end": 71.774
+    },
+    {
+     "w": "they'd",
+     "start": 71.774,
+     "end": 71.994
+    },
+    {
+     "w": "known",
+     "start": 71.994,
+     "end": 72.194
+    },
+    {
+     "w": "who",
+     "start": 72.194,
+     "end": 72.454
+    },
+    {
+     "w": "he",
+     "start": 72.454,
+     "end": 72.614
+    },
+    {
+     "w": "was,",
+     "start": 72.614,
+     "end": 72.894
+    },
+    {
+     "w": "they'd",
+     "start": 73.254,
+     "end": 73.354
+    },
+    {
+     "w": "never",
+     "start": 73.354,
+     "end": 73.594
+    },
+    {
+     "w": "have",
+     "start": 73.594,
+     "end": 73.774
+    },
+    {
+     "w": "killed",
+     "start": 73.774,
+     "end": 74.014
+    },
+    {
+     "w": "him.",
+     "start": 74.014,
+     "end": 74.294
+    }
+   ]
+  }
+ ]
+}

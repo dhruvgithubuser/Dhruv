@@ -1,0 +1,689 @@
+{
+ "fps": 30,
+ "duration": 44.257,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "POV: You just sank the battleships. Do you go back?",
+   "start": 0.08,
+   "end": 2.455,
+   "words": [
+    {
+     "w": "POV:",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "You",
+     "start": 0.7,
+     "end": 0.74
+    },
+    {
+     "w": "just",
+     "start": 0.74,
+     "end": 0.86
+    },
+    {
+     "w": "sank",
+     "start": 0.86,
+     "end": 1.06
+    },
+    {
+     "w": "the",
+     "start": 1.06,
+     "end": 1.18
+    },
+    {
+     "w": "battleships.",
+     "start": 1.18,
+     "end": 1.56
+    },
+    {
+     "w": "Do",
+     "start": 1.78,
+     "end": 1.82
+    },
+    {
+     "w": "you",
+     "start": 1.82,
+     "end": 1.94
+    },
+    {
+     "w": "go",
+     "start": 1.94,
+     "end": 2.06
+    },
+    {
+     "w": "back?",
+     "start": 2.06,
+     "end": 2.24
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "December 7, 1941. Two waves of Japanese planes have hit Pearl Harbor.",
+   "start": 2.575,
+   "end": 8.225,
+   "words": [
+    {
+     "w": "December",
+     "start": 2.475,
+     "end": 2.795
+    },
+    {
+     "w": "7,",
+     "start": 2.795,
+     "end": 3.235
+    },
+    {
+     "w": "1941.",
+     "start": 3.615,
+     "end": 4.295
+    },
+    {
+     "w": "Two",
+     "start": 5.055,
+     "end": 5.215
+    },
+    {
+     "w": "waves",
+     "start": 5.215,
+     "end": 5.515
+    },
+    {
+     "w": "of",
+     "start": 5.515,
+     "end": 5.775
+    },
+    {
+     "w": "Japanese",
+     "start": 5.775,
+     "end": 6.175
+    },
+    {
+     "w": "planes",
+     "start": 6.175,
+     "end": 6.635
+    },
+    {
+     "w": "have",
+     "start": 6.635,
+     "end": 7.055
+    },
+    {
+     "w": "hit",
+     "start": 7.055,
+     "end": 7.275
+    },
+    {
+     "w": "Pearl",
+     "start": 7.275,
+     "end": 7.555
+    },
+    {
+     "w": "Harbor.",
+     "start": 7.555,
+     "end": 7.975
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "The battleships are burning. But the oil tank farms, the repair yards and the submarine base are untouched.",
+   "start": 8.465,
+   "end": 14.708,
+   "words": [
+    {
+     "w": "The",
+     "start": 8.365,
+     "end": 8.525
+    },
+    {
+     "w": "battleships",
+     "start": 8.525,
+     "end": 9.025
+    },
+    {
+     "w": "are",
+     "start": 9.025,
+     "end": 9.245
+    },
+    {
+     "w": "burning.",
+     "start": 9.245,
+     "end": 9.565
+    },
+    {
+     "w": "But",
+     "start": 10.225,
+     "end": 10.325
+    },
+    {
+     "w": "the",
+     "start": 10.325,
+     "end": 10.445
+    },
+    {
+     "w": "oil",
+     "start": 10.445,
+     "end": 10.605
+    },
+    {
+     "w": "tank",
+     "start": 10.605,
+     "end": 10.985
+    },
+    {
+     "w": "farms,",
+     "start": 10.985,
+     "end": 11.305
+    },
+    {
+     "w": "the",
+     "start": 11.805,
+     "end": 11.845
+    },
+    {
+     "w": "repair",
+     "start": 11.845,
+     "end": 11.985
+    },
+    {
+     "w": "yards",
+     "start": 11.985,
+     "end": 12.465
+    },
+    {
+     "w": "and",
+     "start": 12.585,
+     "end": 12.705
+    },
+    {
+     "w": "the",
+     "start": 12.705,
+     "end": 12.825
+    },
+    {
+     "w": "submarine",
+     "start": 12.825,
+     "end": 13.165
+    },
+    {
+     "w": "base",
+     "start": 13.165,
+     "end": 13.545
+    },
+    {
+     "w": "are",
+     "start": 13.545,
+     "end": 13.845
+    },
+    {
+     "w": "untouched.",
+     "start": 13.845,
+     "end": 14.165
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "According to some accounts, his officers urge Admiral Nagumo to strike again.",
+   "start": 14.948,
+   "end": 19.674,
+   "words": [
+    {
+     "w": "According",
+     "start": 14.848,
+     "end": 15.148
+    },
+    {
+     "w": "to",
+     "start": 15.148,
+     "end": 15.428
+    },
+    {
+     "w": "some",
+     "start": 15.428,
+     "end": 15.628
+    },
+    {
+     "w": "accounts,",
+     "start": 15.628,
+     "end": 15.948
+    },
+    {
+     "w": "his",
+     "start": 16.628,
+     "end": 16.688
+    },
+    {
+     "w": "officers",
+     "start": 16.688,
+     "end": 17.108
+    },
+    {
+     "w": "urge",
+     "start": 17.108,
+     "end": 17.548
+    },
+    {
+     "w": "Admiral",
+     "start": 17.548,
+     "end": 17.928
+    },
+    {
+     "w": "Nagumo",
+     "start": 17.928,
+     "end": 18.548
+    },
+    {
+     "w": "to",
+     "start": 18.548,
+     "end": 18.828
+    },
+    {
+     "w": "strike",
+     "start": 18.828,
+     "end": 19.048
+    },
+    {
+     "w": "again.",
+     "start": 19.048,
+     "end": 19.428
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "Nagumo says no. His fuel is at its limit. Losses rose in the second wave. And returning planes would land in the dark.",
+   "start": 19.914,
+   "end": 27.628,
+   "words": [
+    {
+     "w": "Nagumo",
+     "start": 19.814,
+     "end": 20.214
+    },
+    {
+     "w": "says",
+     "start": 20.214,
+     "end": 20.534
+    },
+    {
+     "w": "no.",
+     "start": 20.534,
+     "end": 20.854
+    },
+    {
+     "w": "His",
+     "start": 21.434,
+     "end": 21.514
+    },
+    {
+     "w": "fuel",
+     "start": 21.514,
+     "end": 21.754
+    },
+    {
+     "w": "is",
+     "start": 21.754,
+     "end": 22.054
+    },
+    {
+     "w": "at",
+     "start": 22.054,
+     "end": 22.214
+    },
+    {
+     "w": "its",
+     "start": 22.214,
+     "end": 22.334
+    },
+    {
+     "w": "limit.",
+     "start": 22.334,
+     "end": 22.634
+    },
+    {
+     "w": "Losses",
+     "start": 23.234,
+     "end": 23.394
+    },
+    {
+     "w": "rose",
+     "start": 23.394,
+     "end": 23.754
+    },
+    {
+     "w": "in",
+     "start": 23.754,
+     "end": 24.134
+    },
+    {
+     "w": "the",
+     "start": 24.134,
+     "end": 24.234
+    },
+    {
+     "w": "second",
+     "start": 24.234,
+     "end": 24.534
+    },
+    {
+     "w": "wave.",
+     "start": 24.534,
+     "end": 24.834
+    },
+    {
+     "w": "And",
+     "start": 25.394,
+     "end": 25.414
+    },
+    {
+     "w": "returning",
+     "start": 25.414,
+     "end": 25.694
+    },
+    {
+     "w": "planes",
+     "start": 25.694,
+     "end": 26.094
+    },
+    {
+     "w": "would",
+     "start": 26.094,
+     "end": 26.514
+    },
+    {
+     "w": "land",
+     "start": 26.514,
+     "end": 26.734
+    },
+    {
+     "w": "in",
+     "start": 26.734,
+     "end": 27.054
+    },
+    {
+     "w": "the",
+     "start": 27.054,
+     "end": 27.114
+    },
+    {
+     "w": "dark.",
+     "start": 27.114,
+     "end": 27.354
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "The carriers turn for home.",
+   "start": 27.868,
+   "end": 29.404,
+   "words": [
+    {
+     "w": "The",
+     "start": 27.768,
+     "end": 27.928
+    },
+    {
+     "w": "carriers",
+     "start": 27.928,
+     "end": 28.228
+    },
+    {
+     "w": "turn",
+     "start": 28.228,
+     "end": 28.588
+    },
+    {
+     "w": "for",
+     "start": 28.588,
+     "end": 28.848
+    },
+    {
+     "w": "home.",
+     "start": 28.848,
+     "end": 29.088
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "The oil and the shipyards that survived kept the Pacific Fleet running, all the way to Midway.",
+   "start": 29.644,
+   "end": 34.833,
+   "words": [
+    {
+     "w": "The",
+     "start": 29.544,
+     "end": 29.724
+    },
+    {
+     "w": "oil",
+     "start": 29.724,
+     "end": 29.964
+    },
+    {
+     "w": "and",
+     "start": 29.964,
+     "end": 30.244
+    },
+    {
+     "w": "the",
+     "start": 30.244,
+     "end": 30.364
+    },
+    {
+     "w": "shipyards",
+     "start": 30.364,
+     "end": 30.804
+    },
+    {
+     "w": "that",
+     "start": 30.804,
+     "end": 31.084
+    },
+    {
+     "w": "survived",
+     "start": 31.084,
+     "end": 31.444
+    },
+    {
+     "w": "kept",
+     "start": 31.444,
+     "end": 31.884
+    },
+    {
+     "w": "the",
+     "start": 31.884,
+     "end": 32.124
+    },
+    {
+     "w": "Pacific",
+     "start": 32.124,
+     "end": 32.384
+    },
+    {
+     "w": "Fleet",
+     "start": 32.384,
+     "end": 32.724
+    },
+    {
+     "w": "running,",
+     "start": 32.724,
+     "end": 33.084
+    },
+    {
+     "w": "all",
+     "start": 33.084,
+     "end": 33.764
+    },
+    {
+     "w": "the",
+     "start": 33.764,
+     "end": 33.964
+    },
+    {
+     "w": "way",
+     "start": 33.964,
+     "end": 34.104
+    },
+    {
+     "w": "to",
+     "start": 34.104,
+     "end": 34.284
+    },
+    {
+     "w": "Midway.",
+     "start": 34.284,
+     "end": 34.664
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "Admiral Nimitz later said destroying them would have prolonged the war another two years. Yamamoto called it a great mistake.",
+   "start": 35.073,
+   "end": 42.317,
+   "words": [
+    {
+     "w": "Admiral",
+     "start": 34.973,
+     "end": 35.353
+    },
+    {
+     "w": "Nimitz",
+     "start": 35.353,
+     "end": 35.813
+    },
+    {
+     "w": "later",
+     "start": 35.813,
+     "end": 36.113
+    },
+    {
+     "w": "said",
+     "start": 36.113,
+     "end": 36.373
+    },
+    {
+     "w": "destroying",
+     "start": 36.373,
+     "end": 36.813
+    },
+    {
+     "w": "them",
+     "start": 36.813,
+     "end": 37.313
+    },
+    {
+     "w": "would",
+     "start": 37.313,
+     "end": 37.653
+    },
+    {
+     "w": "have",
+     "start": 37.653,
+     "end": 37.733
+    },
+    {
+     "w": "prolonged",
+     "start": 37.733,
+     "end": 37.973
+    },
+    {
+     "w": "the",
+     "start": 37.973,
+     "end": 38.313
+    },
+    {
+     "w": "war",
+     "start": 38.313,
+     "end": 38.573
+    },
+    {
+     "w": "another",
+     "start": 38.573,
+     "end": 38.933
+    },
+    {
+     "w": "two",
+     "start": 38.933,
+     "end": 39.213
+    },
+    {
+     "w": "years.",
+     "start": 39.213,
+     "end": 39.593
+    },
+    {
+     "w": "Yamamoto",
+     "start": 40.333,
+     "end": 40.493
+    },
+    {
+     "w": "called",
+     "start": 40.493,
+     "end": 41.093
+    },
+    {
+     "w": "it",
+     "start": 41.093,
+     "end": 41.253
+    },
+    {
+     "w": "a",
+     "start": 41.253,
+     "end": 41.313
+    },
+    {
+     "w": "great",
+     "start": 41.313,
+     "end": 41.493
+    },
+    {
+     "w": "mistake.",
+     "start": 41.493,
+     "end": 42.033
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "All because of one choice.",
+   "start": 42.557,
+   "end": 44.107,
+   "words": [
+    {
+     "w": "All",
+     "start": 42.457,
+     "end": 42.737
+    },
+    {
+     "w": "because",
+     "start": 42.737,
+     "end": 42.997
+    },
+    {
+     "w": "of",
+     "start": 42.997,
+     "end": 43.217
+    },
+    {
+     "w": "one",
+     "start": 43.217,
+     "end": 43.417
+    },
+    {
+     "w": "choice.",
+     "start": 43.417,
+     "end": 43.697
+    }
+   ]
+  }
+ ]
+}

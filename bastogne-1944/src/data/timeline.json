@@ -1,0 +1,8875 @@
+{
+ "fps": 30,
+ "duration": 643.35,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "You have two hours to answer. Surrender Bastogne, or the German guns open fire.",
+   "start": 0.35,
+   "end": 5.589,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.25,
+     "end": 0.43
+    },
+    {
+     "w": "have",
+     "start": 0.43,
+     "end": 0.59
+    },
+    {
+     "w": "two",
+     "start": 0.59,
+     "end": 0.79
+    },
+    {
+     "w": "hours",
+     "start": 0.79,
+     "end": 1.17
+    },
+    {
+     "w": "to",
+     "start": 1.17,
+     "end": 1.41
+    },
+    {
+     "w": "answer.",
+     "start": 1.41,
+     "end": 1.79
+    },
+    {
+     "w": "Surrender",
+     "start": 2.51,
+     "end": 2.69
+    },
+    {
+     "w": "Bastogne,",
+     "start": 2.69,
+     "end": 3.31
+    },
+    {
+     "w": "or",
+     "start": 3.31,
+     "end": 3.69
+    },
+    {
+     "w": "the",
+     "start": 3.69,
+     "end": 3.79
+    },
+    {
+     "w": "German",
+     "start": 3.79,
+     "end": 4.01
+    },
+    {
+     "w": "guns",
+     "start": 4.01,
+     "end": 4.41
+    },
+    {
+     "w": "open",
+     "start": 4.41,
+     "end": 4.81
+    },
+    {
+     "w": "fire.",
+     "start": 4.81,
+     "end": 5.33
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "You're surrounded. You're outnumbered. You're short of ammunition, food and medicine.",
+   "start": 6.089,
+   "end": 10.744,
+   "words": [
+    {
+     "w": "You're",
+     "start": 5.989,
+     "end": 6.209
+    },
+    {
+     "w": "surrounded.",
+     "start": 6.209,
+     "end": 6.549
+    },
+    {
+     "w": "You're",
+     "start": 7.049,
+     "end": 7.169
+    },
+    {
+     "w": "outnumbered.",
+     "start": 7.169,
+     "end": 7.429
+    },
+    {
+     "w": "You're",
+     "start": 8.329,
+     "end": 8.369
+    },
+    {
+     "w": "short",
+     "start": 8.369,
+     "end": 8.629
+    },
+    {
+     "w": "of",
+     "start": 8.629,
+     "end": 8.769
+    },
+    {
+     "w": "ammunition,",
+     "start": 8.769,
+     "end": 9.369
+    },
+    {
+     "w": "food",
+     "start": 9.589,
+     "end": 9.789
+    },
+    {
+     "w": "and",
+     "start": 10.049,
+     "end": 10.109
+    },
+    {
+     "w": "medicine.",
+     "start": 10.109,
+     "end": 10.409
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "And for days, the clouds have been too thick for a single plane to reach you.",
+   "start": 11.244,
+   "end": 15.445,
+   "words": [
+    {
+     "w": "And",
+     "start": 11.144,
+     "end": 11.344
+    },
+    {
+     "w": "for",
+     "start": 11.344,
+     "end": 11.464
+    },
+    {
+     "w": "days,",
+     "start": 11.464,
+     "end": 11.724
+    },
+    {
+     "w": "the",
+     "start": 12.124,
+     "end": 12.304
+    },
+    {
+     "w": "clouds",
+     "start": 12.304,
+     "end": 12.504
+    },
+    {
+     "w": "have",
+     "start": 12.504,
+     "end": 12.884
+    },
+    {
+     "w": "been",
+     "start": 12.884,
+     "end": 13.044
+    },
+    {
+     "w": "too",
+     "start": 13.044,
+     "end": 13.224
+    },
+    {
+     "w": "thick",
+     "start": 13.224,
+     "end": 13.564
+    },
+    {
+     "w": "for",
+     "start": 13.564,
+     "end": 13.844
+    },
+    {
+     "w": "a",
+     "start": 13.844,
+     "end": 13.964
+    },
+    {
+     "w": "single",
+     "start": 13.964,
+     "end": 14.224
+    },
+    {
+     "w": "plane",
+     "start": 14.224,
+     "end": 14.544
+    },
+    {
+     "w": "to",
+     "start": 14.544,
+     "end": 14.844
+    },
+    {
+     "w": "reach",
+     "start": 14.844,
+     "end": 15.024
+    },
+    {
+     "w": "you.",
+     "start": 15.024,
+     "end": 15.284
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "December 22nd, 1944. The demand reaches the American commander, Brigadier General Anthony McAuliffe.",
+   "start": 16.045,
+   "end": 24.7,
+   "words": [
+    {
+     "w": "December",
+     "start": 15.945,
+     "end": 16.325
+    },
+    {
+     "w": "22nd,",
+     "start": 16.325,
+     "end": 17.285
+    },
+    {
+     "w": "1944.",
+     "start": 17.625,
+     "end": 18.385
+    },
+    {
+     "w": "The",
+     "start": 19.625,
+     "end": 19.645
+    },
+    {
+     "w": "demand",
+     "start": 19.645,
+     "end": 19.905
+    },
+    {
+     "w": "reaches",
+     "start": 19.905,
+     "end": 20.525
+    },
+    {
+     "w": "the",
+     "start": 20.525,
+     "end": 20.765
+    },
+    {
+     "w": "American",
+     "start": 20.765,
+     "end": 20.965
+    },
+    {
+     "w": "commander,",
+     "start": 20.965,
+     "end": 21.825
+    },
+    {
+     "w": "Brigadier",
+     "start": 22.185,
+     "end": 22.705
+    },
+    {
+     "w": "General",
+     "start": 22.705,
+     "end": 23.225
+    },
+    {
+     "w": "Anthony",
+     "start": 23.225,
+     "end": 23.625
+    },
+    {
+     "w": "McAuliffe.",
+     "start": 23.625,
+     "end": 24.7
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "He reads it. He crumples it up. And his written answer is one word.",
+   "start": 25.2,
+   "end": 29.252,
+   "words": [
+    {
+     "w": "He",
+     "start": 25.1,
+     "end": 25.3
+    },
+    {
+     "w": "reads",
+     "start": 25.3,
+     "end": 25.56
+    },
+    {
+     "w": "it.",
+     "start": 25.56,
+     "end": 25.8
+    },
+    {
+     "w": "He",
+     "start": 25.94,
+     "end": 26.0
+    },
+    {
+     "w": "crumples",
+     "start": 26.0,
+     "end": 26.34
+    },
+    {
+     "w": "it",
+     "start": 26.34,
+     "end": 26.54
+    },
+    {
+     "w": "up.",
+     "start": 26.54,
+     "end": 26.7
+    },
+    {
+     "w": "And",
+     "start": 27.12,
+     "end": 27.3
+    },
+    {
+     "w": "his",
+     "start": 27.3,
+     "end": 27.42
+    },
+    {
+     "w": "written",
+     "start": 27.42,
+     "end": 27.64
+    },
+    {
+     "w": "answer",
+     "start": 27.64,
+     "end": 28.16
+    },
+    {
+     "w": "is",
+     "start": 28.16,
+     "end": 28.4
+    },
+    {
+     "w": "one",
+     "start": 28.4,
+     "end": 28.6
+    },
+    {
+     "w": "word.",
+     "start": 28.6,
+     "end": 28.98
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "This is the siege of Bastogne, day by day: how a ring of frozen Americans held the most important crossroads in Belgium.",
+   "start": 29.952,
+   "end": 37.77,
+   "words": [
+    {
+     "w": "This",
+     "start": 29.852,
+     "end": 30.092
+    },
+    {
+     "w": "is",
+     "start": 30.092,
+     "end": 30.252
+    },
+    {
+     "w": "the",
+     "start": 30.252,
+     "end": 30.432
+    },
+    {
+     "w": "siege",
+     "start": 30.432,
+     "end": 30.792
+    },
+    {
+     "w": "of",
+     "start": 30.792,
+     "end": 30.932
+    },
+    {
+     "w": "Bastogne,",
+     "start": 30.932,
+     "end": 31.832
+    },
+    {
+     "w": "day",
+     "start": 31.832,
+     "end": 31.932
+    },
+    {
+     "w": "by",
+     "start": 31.932,
+     "end": 32.132
+    },
+    {
+     "w": "day:",
+     "start": 32.132,
+     "end": 32.432
+    },
+    {
+     "w": "how",
+     "start": 33.192,
+     "end": 33.292
+    },
+    {
+     "w": "a",
+     "start": 33.292,
+     "end": 33.432
+    },
+    {
+     "w": "ring",
+     "start": 33.432,
+     "end": 33.632
+    },
+    {
+     "w": "of",
+     "start": 33.632,
+     "end": 33.852
+    },
+    {
+     "w": "frozen",
+     "start": 33.852,
+     "end": 34.232
+    },
+    {
+     "w": "Americans",
+     "start": 34.232,
+     "end": 34.612
+    },
+    {
+     "w": "held",
+     "start": 34.612,
+     "end": 35.232
+    },
+    {
+     "w": "the",
+     "start": 35.232,
+     "end": 35.432
+    },
+    {
+     "w": "most",
+     "start": 35.432,
+     "end": 35.592
+    },
+    {
+     "w": "important",
+     "start": 35.592,
+     "end": 36.212
+    },
+    {
+     "w": "crossroads",
+     "start": 36.212,
+     "end": 36.852
+    },
+    {
+     "w": "in",
+     "start": 36.852,
+     "end": 37.092
+    },
+    {
+     "w": "Belgium.",
+     "start": 37.092,
+     "end": 37.312
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "And why his one-word answer is still remembered today.",
+   "start": 38.37,
+   "end": 41.559,
+   "words": [
+    {
+     "w": "And",
+     "start": 38.4,
+     "end": 38.625
+    },
+    {
+     "w": "why",
+     "start": 38.625,
+     "end": 38.849
+    },
+    {
+     "w": "his",
+     "start": 38.849,
+     "end": 39.074
+    },
+    {
+     "w": "one-word",
+     "start": 39.074,
+     "end": 39.58
+    },
+    {
+     "w": "answer",
+     "start": 39.58,
+     "end": 39.973
+    },
+    {
+     "w": "is",
+     "start": 39.973,
+     "end": 40.141
+    },
+    {
+     "w": "still",
+     "start": 40.141,
+     "end": 40.478
+    },
+    {
+     "w": "remembered",
+     "start": 40.478,
+     "end": 41.096
+    },
+    {
+     "w": "today.",
+     "start": 41.096,
+     "end": 41.489
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "To understand Bastogne, start with a map.",
+   "start": 43.575,
+   "end": 45.96,
+   "words": [
+    {
+     "w": "To",
+     "start": 43.475,
+     "end": 43.655
+    },
+    {
+     "w": "understand",
+     "start": 43.655,
+     "end": 44.035
+    },
+    {
+     "w": "Bastogne,",
+     "start": 44.035,
+     "end": 45.015
+    },
+    {
+     "w": "start",
+     "start": 45.015,
+     "end": 45.195
+    },
+    {
+     "w": "with",
+     "start": 45.195,
+     "end": 45.415
+    },
+    {
+     "w": "a",
+     "start": 45.415,
+     "end": 45.495
+    },
+    {
+     "w": "map.",
+     "start": 45.495,
+     "end": 45.675
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "December 1944. The Allies have liberated France and most of Belgium. Germany looks beaten.",
+   "start": 46.36,
+   "end": 53.381,
+   "words": [
+    {
+     "w": "December",
+     "start": 46.26,
+     "end": 46.6
+    },
+    {
+     "w": "1944.",
+     "start": 46.6,
+     "end": 47.56
+    },
+    {
+     "w": "The",
+     "start": 48.66,
+     "end": 48.72
+    },
+    {
+     "w": "Allies",
+     "start": 48.72,
+     "end": 48.98
+    },
+    {
+     "w": "have",
+     "start": 48.98,
+     "end": 49.36
+    },
+    {
+     "w": "liberated",
+     "start": 49.36,
+     "end": 49.7
+    },
+    {
+     "w": "France",
+     "start": 49.7,
+     "end": 50.24
+    },
+    {
+     "w": "and",
+     "start": 50.24,
+     "end": 50.58
+    },
+    {
+     "w": "most",
+     "start": 50.58,
+     "end": 50.76
+    },
+    {
+     "w": "of",
+     "start": 50.76,
+     "end": 50.98
+    },
+    {
+     "w": "Belgium.",
+     "start": 50.98,
+     "end": 51.38
+    },
+    {
+     "w": "Germany",
+     "start": 52.0,
+     "end": 52.28
+    },
+    {
+     "w": "looks",
+     "start": 52.28,
+     "end": 52.72
+    },
+    {
+     "w": "beaten.",
+     "start": 52.72,
+     "end": 52.98
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "But Hitler has saved one last army for one last gamble.",
+   "start": 53.881,
+   "end": 57.393,
+   "words": [
+    {
+     "w": "But",
+     "start": 53.781,
+     "end": 53.961
+    },
+    {
+     "w": "Hitler",
+     "start": 53.961,
+     "end": 54.141
+    },
+    {
+     "w": "has",
+     "start": 54.141,
+     "end": 54.461
+    },
+    {
+     "w": "saved",
+     "start": 54.461,
+     "end": 54.781
+    },
+    {
+     "w": "one",
+     "start": 54.781,
+     "end": 55.161
+    },
+    {
+     "w": "last",
+     "start": 55.161,
+     "end": 55.441
+    },
+    {
+     "w": "army",
+     "start": 55.441,
+     "end": 55.901
+    },
+    {
+     "w": "for",
+     "start": 55.901,
+     "end": 56.181
+    },
+    {
+     "w": "one",
+     "start": 56.181,
+     "end": 56.421
+    },
+    {
+     "w": "last",
+     "start": 56.421,
+     "end": 56.701
+    },
+    {
+     "w": "gamble.",
+     "start": 56.701,
+     "end": 57.061
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "Its code name is Wacht am Rhein, Watch on the Rhine.",
+   "start": 57.893,
+   "end": 61.197,
+   "words": [
+    {
+     "w": "Its",
+     "start": 57.793,
+     "end": 58.033
+    },
+    {
+     "w": "code",
+     "start": 58.033,
+     "end": 58.243
+    },
+    {
+     "w": "name",
+     "start": 58.243,
+     "end": 58.453
+    },
+    {
+     "w": "is",
+     "start": 58.453,
+     "end": 58.713
+    },
+    {
+     "w": "Wacht",
+     "start": 58.713,
+     "end": 59.073
+    },
+    {
+     "w": "am",
+     "start": 59.073,
+     "end": 59.273
+    },
+    {
+     "w": "Rhein,",
+     "start": 59.273,
+     "end": 60.333
+    },
+    {
+     "w": "Watch",
+     "start": 60.333,
+     "end": 60.333
+    },
+    {
+     "w": "on",
+     "start": 60.333,
+     "end": 60.593
+    },
+    {
+     "w": "the",
+     "start": 60.593,
+     "end": 60.693
+    },
+    {
+     "w": "Rhine.",
+     "start": 60.693,
+     "end": 61.197
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "More than four hundred and ten thousand men. Over fourteen hundred tanks and armored vehicles.",
+   "start": 61.697,
+   "end": 67.435,
+   "words": [
+    {
+     "w": "More",
+     "start": 61.597,
+     "end": 61.897
+    },
+    {
+     "w": "than",
+     "start": 61.897,
+     "end": 62.137
+    },
+    {
+     "w": "four",
+     "start": 62.137,
+     "end": 62.465
+    },
+    {
+     "w": "hundred",
+     "start": 62.465,
+     "end": 62.793
+    },
+    {
+     "w": "and",
+     "start": 62.793,
+     "end": 63.121
+    },
+    {
+     "w": "ten",
+     "start": 63.121,
+     "end": 63.449
+    },
+    {
+     "w": "thousand",
+     "start": 63.449,
+     "end": 63.777
+    },
+    {
+     "w": "men.",
+     "start": 63.777,
+     "end": 64.057
+    },
+    {
+     "w": "Over",
+     "start": 64.577,
+     "end": 64.837
+    },
+    {
+     "w": "fourteen",
+     "start": 64.837,
+     "end": 65.057
+    },
+    {
+     "w": "hundred",
+     "start": 65.057,
+     "end": 65.277
+    },
+    {
+     "w": "tanks",
+     "start": 65.277,
+     "end": 66.057
+    },
+    {
+     "w": "and",
+     "start": 66.057,
+     "end": 66.277
+    },
+    {
+     "w": "armored",
+     "start": 66.277,
+     "end": 66.517
+    },
+    {
+     "w": "vehicles.",
+     "start": 66.517,
+     "end": 67.077
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "text": "The plan: smash through the thinly held forests of the Ardennes, cross the river Meuse by the fourth day, and drive on to the port of Antwerp.",
+   "start": 67.935,
+   "end": 76.614,
+   "words": [
+    {
+     "w": "The",
+     "start": 67.835,
+     "end": 68.015
+    },
+    {
+     "w": "plan:",
+     "start": 68.015,
+     "end": 68.255
+    },
+    {
+     "w": "smash",
+     "start": 68.255,
+     "end": 69.135
+    },
+    {
+     "w": "through",
+     "start": 69.135,
+     "end": 69.535
+    },
+    {
+     "w": "the",
+     "start": 69.535,
+     "end": 69.675
+    },
+    {
+     "w": "thinly",
+     "start": 69.675,
+     "end": 69.895
+    },
+    {
+     "w": "held",
+     "start": 69.895,
+     "end": 70.235
+    },
+    {
+     "w": "forests",
+     "start": 70.235,
+     "end": 70.655
+    },
+    {
+     "w": "of",
+     "start": 70.655,
+     "end": 70.975
+    },
+    {
+     "w": "the",
+     "start": 70.975,
+     "end": 71.075
+    },
+    {
+     "w": "Ardennes,",
+     "start": 71.075,
+     "end": 71.535
+    },
+    {
+     "w": "cross",
+     "start": 71.535,
+     "end": 72.235
+    },
+    {
+     "w": "the",
+     "start": 72.235,
+     "end": 72.555
+    },
+    {
+     "w": "river",
+     "start": 72.555,
+     "end": 72.695
+    },
+    {
+     "w": "Meuse",
+     "start": 72.695,
+     "end": 72.975
+    },
+    {
+     "w": "by",
+     "start": 72.975,
+     "end": 73.415
+    },
+    {
+     "w": "the",
+     "start": 73.415,
+     "end": 73.535
+    },
+    {
+     "w": "fourth",
+     "start": 73.535,
+     "end": 73.775
+    },
+    {
+     "w": "day,",
+     "start": 73.775,
+     "end": 74.115
+    },
+    {
+     "w": "and",
+     "start": 74.415,
+     "end": 74.695
+    },
+    {
+     "w": "drive",
+     "start": 74.695,
+     "end": 74.955
+    },
+    {
+     "w": "on",
+     "start": 74.955,
+     "end": 75.275
+    },
+    {
+     "w": "to",
+     "start": 75.275,
+     "end": 75.475
+    },
+    {
+     "w": "the",
+     "start": 75.475,
+     "end": 75.555
+    },
+    {
+     "w": "port",
+     "start": 75.555,
+     "end": 75.755
+    },
+    {
+     "w": "of",
+     "start": 75.755,
+     "end": 75.875
+    },
+    {
+     "w": "Antwerp.",
+     "start": 75.875,
+     "end": 76.535
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "text": "If it works, four Allied armies are cut off from their supplies.",
+   "start": 77.214,
+   "end": 80.97,
+   "words": [
+    {
+     "w": "If",
+     "start": 77.114,
+     "end": 77.294
+    },
+    {
+     "w": "it",
+     "start": 77.294,
+     "end": 77.414
+    },
+    {
+     "w": "works,",
+     "start": 77.414,
+     "end": 77.674
+    },
+    {
+     "w": "four",
+     "start": 78.194,
+     "end": 78.254
+    },
+    {
+     "w": "Allied",
+     "start": 78.254,
+     "end": 78.674
+    },
+    {
+     "w": "armies",
+     "start": 78.674,
+     "end": 79.174
+    },
+    {
+     "w": "are",
+     "start": 79.174,
+     "end": 79.414
+    },
+    {
+     "w": "cut",
+     "start": 79.414,
+     "end": 79.634
+    },
+    {
+     "w": "off",
+     "start": 79.634,
+     "end": 79.814
+    },
+    {
+     "w": "from",
+     "start": 79.814,
+     "end": 80.034
+    },
+    {
+     "w": "their",
+     "start": 80.034,
+     "end": 80.154
+    },
+    {
+     "w": "supplies.",
+     "start": 80.154,
+     "end": 80.454
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "text": "But to get there, the tanks need roads. And in the Ardennes, the roads are few.",
+   "start": 81.57,
+   "end": 85.899,
+   "words": [
+    {
+     "w": "But",
+     "start": 81.47,
+     "end": 81.65
+    },
+    {
+     "w": "to",
+     "start": 81.65,
+     "end": 81.75
+    },
+    {
+     "w": "get",
+     "start": 81.75,
+     "end": 81.91
+    },
+    {
+     "w": "there,",
+     "start": 81.91,
+     "end": 82.11
+    },
+    {
+     "w": "the",
+     "start": 82.11,
+     "end": 82.31
+    },
+    {
+     "w": "tanks",
+     "start": 82.31,
+     "end": 82.45
+    },
+    {
+     "w": "need",
+     "start": 82.45,
+     "end": 82.91
+    },
+    {
+     "w": "roads.",
+     "start": 82.91,
+     "end": 83.15
+    },
+    {
+     "w": "And",
+     "start": 83.87,
+     "end": 84.01
+    },
+    {
+     "w": "in",
+     "start": 84.01,
+     "end": 84.11
+    },
+    {
+     "w": "the",
+     "start": 84.11,
+     "end": 84.19
+    },
+    {
+     "w": "Ardennes,",
+     "start": 84.19,
+     "end": 84.67
+    },
+    {
+     "w": "the",
+     "start": 84.67,
+     "end": 84.89
+    },
+    {
+     "w": "roads",
+     "start": 84.89,
+     "end": 85.07
+    },
+    {
+     "w": "are",
+     "start": 85.07,
+     "end": 85.31
+    },
+    {
+     "w": "few.",
+     "start": 85.31,
+     "end": 85.57
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "text": "All seven main roads in this part of the Ardennes meet in one small Belgian town.",
+   "start": 86.399,
+   "end": 91.569,
+   "words": [
+    {
+     "w": "All",
+     "start": 86.299,
+     "end": 86.559
+    },
+    {
+     "w": "seven",
+     "start": 86.559,
+     "end": 86.939
+    },
+    {
+     "w": "main",
+     "start": 86.939,
+     "end": 87.159
+    },
+    {
+     "w": "roads",
+     "start": 87.159,
+     "end": 87.539
+    },
+    {
+     "w": "in",
+     "start": 87.539,
+     "end": 87.839
+    },
+    {
+     "w": "this",
+     "start": 87.839,
+     "end": 87.919
+    },
+    {
+     "w": "part",
+     "start": 87.919,
+     "end": 88.179
+    },
+    {
+     "w": "of",
+     "start": 88.179,
+     "end": 88.319
+    },
+    {
+     "w": "the",
+     "start": 88.319,
+     "end": 88.419
+    },
+    {
+     "w": "Ardennes",
+     "start": 88.419,
+     "end": 88.799
+    },
+    {
+     "w": "meet",
+     "start": 88.799,
+     "end": 89.159
+    },
+    {
+     "w": "in",
+     "start": 89.159,
+     "end": 89.819
+    },
+    {
+     "w": "one",
+     "start": 89.819,
+     "end": 89.999
+    },
+    {
+     "w": "small",
+     "start": 89.999,
+     "end": 90.459
+    },
+    {
+     "w": "Belgian",
+     "start": 90.459,
+     "end": 90.859
+    },
+    {
+     "w": "town.",
+     "start": 90.859,
+     "end": 91.319
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "text": "Bastogne.",
+   "start": 92.069,
+   "end": 92.934,
+   "words": [
+    {
+     "w": "Bastogne.",
+     "start": 92.069,
+     "end": 92.934
+    }
+   ]
+  },
+  {
+   "scene": 18,
+   "text": "Whoever holds Bastogne controls the road network. And the Americans barely know it's in danger.",
+   "start": 93.734,
+   "end": 99.585,
+   "words": [
+    {
+     "w": "Whoever",
+     "start": 93.634,
+     "end": 93.894
+    },
+    {
+     "w": "holds",
+     "start": 93.894,
+     "end": 94.334
+    },
+    {
+     "w": "Bastogne",
+     "start": 94.334,
+     "end": 94.934
+    },
+    {
+     "w": "controls",
+     "start": 94.934,
+     "end": 95.374
+    },
+    {
+     "w": "the",
+     "start": 95.374,
+     "end": 95.754
+    },
+    {
+     "w": "road",
+     "start": 95.754,
+     "end": 95.954
+    },
+    {
+     "w": "network.",
+     "start": 95.954,
+     "end": 96.294
+    },
+    {
+     "w": "And",
+     "start": 97.074,
+     "end": 97.154
+    },
+    {
+     "w": "the",
+     "start": 97.154,
+     "end": 97.254
+    },
+    {
+     "w": "Americans",
+     "start": 97.254,
+     "end": 97.594
+    },
+    {
+     "w": "barely",
+     "start": 97.594,
+     "end": 98.134
+    },
+    {
+     "w": "know",
+     "start": 98.134,
+     "end": 98.534
+    },
+    {
+     "w": "it's",
+     "start": 98.534,
+     "end": 98.794
+    },
+    {
+     "w": "in",
+     "start": 98.794,
+     "end": 98.894
+    },
+    {
+     "w": "danger.",
+     "start": 98.894,
+     "end": 99.294
+    }
+   ]
+  },
+  {
+   "scene": 19,
+   "text": "Day one. December 16th.",
+   "start": 100.585,
+   "end": 102.43,
+   "words": [
+    {
+     "w": "Day",
+     "start": 100.485,
+     "end": 100.725
+    },
+    {
+     "w": "one.",
+     "start": 100.725,
+     "end": 101.205
+    },
+    {
+     "w": "December",
+     "start": 101.205,
+     "end": 101.545
+    },
+    {
+     "w": "16th.",
+     "start": 101.545,
+     "end": 102.385
+    }
+   ]
+  },
+  {
+   "scene": 20,
+   "text": "At five thirty in the morning, German artillery opens up along the front.",
+   "start": 102.93,
+   "end": 107.27,
+   "words": [
+    {
+     "w": "At",
+     "start": 102.83,
+     "end": 103.03
+    },
+    {
+     "w": "five",
+     "start": 103.03,
+     "end": 103.32
+    },
+    {
+     "w": "thirty",
+     "start": 103.32,
+     "end": 103.61
+    },
+    {
+     "w": "in",
+     "start": 103.61,
+     "end": 103.81
+    },
+    {
+     "w": "the",
+     "start": 103.81,
+     "end": 103.85
+    },
+    {
+     "w": "morning,",
+     "start": 103.85,
+     "end": 104.17
+    },
+    {
+     "w": "German",
+     "start": 104.61,
+     "end": 104.99
+    },
+    {
+     "w": "artillery",
+     "start": 104.99,
+     "end": 105.23
+    },
+    {
+     "w": "opens",
+     "start": 105.23,
+     "end": 106.03
+    },
+    {
+     "w": "up",
+     "start": 106.03,
+     "end": 106.25
+    },
+    {
+     "w": "along",
+     "start": 106.25,
+     "end": 106.51
+    },
+    {
+     "w": "the",
+     "start": 106.51,
+     "end": 106.73
+    },
+    {
+     "w": "front.",
+     "start": 106.73,
+     "end": 106.99
+    }
+   ]
+  },
+  {
+   "scene": 21,
+   "text": "Telephone lines are cut. Then the infantry come out of the fog.",
+   "start": 107.67,
+   "end": 111.799,
+   "words": [
+    {
+     "w": "Telephone",
+     "start": 107.57,
+     "end": 107.91
+    },
+    {
+     "w": "lines",
+     "start": 107.91,
+     "end": 108.41
+    },
+    {
+     "w": "are",
+     "start": 108.41,
+     "end": 108.81
+    },
+    {
+     "w": "cut.",
+     "start": 108.81,
+     "end": 109.07
+    },
+    {
+     "w": "Then",
+     "start": 109.83,
+     "end": 109.83
+    },
+    {
+     "w": "the",
+     "start": 109.83,
+     "end": 109.97
+    },
+    {
+     "w": "infantry",
+     "start": 109.97,
+     "end": 110.25
+    },
+    {
+     "w": "come",
+     "start": 110.25,
+     "end": 110.73
+    },
+    {
+     "w": "out",
+     "start": 110.73,
+     "end": 110.95
+    },
+    {
+     "w": "of",
+     "start": 110.95,
+     "end": 111.07
+    },
+    {
+     "w": "the",
+     "start": 111.07,
+     "end": 111.17
+    },
+    {
+     "w": "fog.",
+     "start": 111.17,
+     "end": 111.43
+    }
+   ]
+  },
+  {
+   "scene": 22,
+   "text": "The Allied commanders had thought the Ardennes was a quiet sector. Rough terrain, tired German divisions, nothing to worry about.",
+   "start": 112.299,
+   "end": 120.476,
+   "words": [
+    {
+     "w": "The",
+     "start": 112.199,
+     "end": 112.379
+    },
+    {
+     "w": "Allied",
+     "start": 112.379,
+     "end": 112.599
+    },
+    {
+     "w": "commanders",
+     "start": 112.599,
+     "end": 113.019
+    },
+    {
+     "w": "had",
+     "start": 113.019,
+     "end": 113.539
+    },
+    {
+     "w": "thought",
+     "start": 113.539,
+     "end": 113.719
+    },
+    {
+     "w": "the",
+     "start": 113.719,
+     "end": 113.879
+    },
+    {
+     "w": "Ardennes",
+     "start": 113.879,
+     "end": 114.279
+    },
+    {
+     "w": "was",
+     "start": 114.279,
+     "end": 114.479
+    },
+    {
+     "w": "a",
+     "start": 114.479,
+     "end": 114.579
+    },
+    {
+     "w": "quiet",
+     "start": 114.579,
+     "end": 114.919
+    },
+    {
+     "w": "sector.",
+     "start": 114.919,
+     "end": 115.319
+    },
+    {
+     "w": "Rough",
+     "start": 116.359,
+     "end": 116.359
+    },
+    {
+     "w": "terrain,",
+     "start": 116.359,
+     "end": 116.739
+    },
+    {
+     "w": "tired",
+     "start": 117.299,
+     "end": 117.719
+    },
+    {
+     "w": "German",
+     "start": 117.719,
+     "end": 118.139
+    },
+    {
+     "w": "divisions,",
+     "start": 118.139,
+     "end": 118.479
+    },
+    {
+     "w": "nothing",
+     "start": 119.199,
+     "end": 119.379
+    },
+    {
+     "w": "to",
+     "start": 119.379,
+     "end": 119.679
+    },
+    {
+     "w": "worry",
+     "start": 119.679,
+     "end": 119.939
+    },
+    {
+     "w": "about.",
+     "start": 119.939,
+     "end": 120.299
+    }
+   ]
+  },
+  {
+   "scene": 23,
+   "text": "They were wrong. The attack is a near-total surprise.",
+   "start": 120.976,
+   "end": 124.093,
+   "words": [
+    {
+     "w": "They",
+     "start": 120.876,
+     "end": 121.056
+    },
+    {
+     "w": "were",
+     "start": 121.056,
+     "end": 121.156
+    },
+    {
+     "w": "wrong.",
+     "start": 121.156,
+     "end": 121.456
+    },
+    {
+     "w": "The",
+     "start": 121.796,
+     "end": 121.916
+    },
+    {
+     "w": "attack",
+     "start": 121.916,
+     "end": 122.176
+    },
+    {
+     "w": "is",
+     "start": 122.176,
+     "end": 122.536
+    },
+    {
+     "w": "a",
+     "start": 122.536,
+     "end": 122.656
+    },
+    {
+     "w": "near-total",
+     "start": 122.656,
+     "end": 123.076
+    },
+    {
+     "w": "surprise.",
+     "start": 123.076,
+     "end": 123.576
+    }
+   ]
+  },
+  {
+   "scene": 24,
+   "text": "In front of Bastogne stands the American 28th Infantry Division, worn out after months of fighting.",
+   "start": 124.593,
+   "end": 130.971,
+   "words": [
+    {
+     "w": "In",
+     "start": 124.493,
+     "end": 124.693
+    },
+    {
+     "w": "front",
+     "start": 124.693,
+     "end": 124.873
+    },
+    {
+     "w": "of",
+     "start": 124.873,
+     "end": 124.993
+    },
+    {
+     "w": "Bastogne",
+     "start": 124.993,
+     "end": 125.533
+    },
+    {
+     "w": "stands",
+     "start": 125.533,
+     "end": 125.933
+    },
+    {
+     "w": "the",
+     "start": 125.933,
+     "end": 126.213
+    },
+    {
+     "w": "American",
+     "start": 126.213,
+     "end": 126.553
+    },
+    {
+     "w": "28th",
+     "start": 126.553,
+     "end": 127.493
+    },
+    {
+     "w": "Infantry",
+     "start": 127.493,
+     "end": 127.753
+    },
+    {
+     "w": "Division,",
+     "start": 127.753,
+     "end": 128.193
+    },
+    {
+     "w": "worn",
+     "start": 128.813,
+     "end": 129.113
+    },
+    {
+     "w": "out",
+     "start": 129.113,
+     "end": 129.433
+    },
+    {
+     "w": "after",
+     "start": 129.433,
+     "end": 129.833
+    },
+    {
+     "w": "months",
+     "start": 129.833,
+     "end": 130.033
+    },
+    {
+     "w": "of",
+     "start": 130.033,
+     "end": 130.273
+    },
+    {
+     "w": "fighting.",
+     "start": 130.273,
+     "end": 130.633
+    }
+   ]
+  },
+  {
+   "scene": 25,
+   "text": "Two of its battalions hold a front of nine miles against three German divisions.",
+   "start": 131.371,
+   "end": 136.162,
+   "words": [
+    {
+     "w": "Two",
+     "start": 131.271,
+     "end": 131.491
+    },
+    {
+     "w": "of",
+     "start": 131.491,
+     "end": 131.591
+    },
+    {
+     "w": "its",
+     "start": 131.591,
+     "end": 131.711
+    },
+    {
+     "w": "battalions",
+     "start": 131.711,
+     "end": 132.271
+    },
+    {
+     "w": "hold",
+     "start": 132.271,
+     "end": 132.811
+    },
+    {
+     "w": "a",
+     "start": 132.811,
+     "end": 132.811
+    },
+    {
+     "w": "front",
+     "start": 132.811,
+     "end": 133.171
+    },
+    {
+     "w": "of",
+     "start": 133.171,
+     "end": 133.311
+    },
+    {
+     "w": "nine",
+     "start": 133.311,
+     "end": 133.571
+    },
+    {
+     "w": "miles",
+     "start": 133.571,
+     "end": 134.031
+    },
+    {
+     "w": "against",
+     "start": 134.031,
+     "end": 134.471
+    },
+    {
+     "w": "three",
+     "start": 134.471,
+     "end": 134.911
+    },
+    {
+     "w": "German",
+     "start": 134.911,
+     "end": 135.291
+    },
+    {
+     "w": "divisions.",
+     "start": 135.291,
+     "end": 135.651
+    }
+   ]
+  },
+  {
+   "scene": 26,
+   "text": "They can't stop the attack. But they can slow it.",
+   "start": 136.762,
+   "end": 139.442,
+   "words": [
+    {
+     "w": "They",
+     "start": 136.662,
+     "end": 136.862
+    },
+    {
+     "w": "can't",
+     "start": 136.862,
+     "end": 137.162
+    },
+    {
+     "w": "stop",
+     "start": 137.162,
+     "end": 137.362
+    },
+    {
+     "w": "the",
+     "start": 137.362,
+     "end": 137.582
+    },
+    {
+     "w": "attack.",
+     "start": 137.582,
+     "end": 137.942
+    },
+    {
+     "w": "But",
+     "start": 138.362,
+     "end": 138.462
+    },
+    {
+     "w": "they",
+     "start": 138.462,
+     "end": 138.602
+    },
+    {
+     "w": "can",
+     "start": 138.602,
+     "end": 138.782
+    },
+    {
+     "w": "slow",
+     "start": 138.782,
+     "end": 139.082
+    },
+    {
+     "w": "it.",
+     "start": 139.082,
+     "end": 139.322
+    }
+   ]
+  },
+  {
+   "scene": 27,
+   "text": "Village by village, the men of the 28th fight and fall back. At the town of Wiltz, they make a last stand.",
+   "start": 139.842,
+   "end": 146.475,
+   "words": [
+    {
+     "w": "Village",
+     "start": 139.742,
+     "end": 140.102
+    },
+    {
+     "w": "by",
+     "start": 140.102,
+     "end": 140.422
+    },
+    {
+     "w": "village,",
+     "start": 140.422,
+     "end": 140.742
+    },
+    {
+     "w": "the",
+     "start": 141.122,
+     "end": 141.282
+    },
+    {
+     "w": "men",
+     "start": 141.282,
+     "end": 141.462
+    },
+    {
+     "w": "of",
+     "start": 141.462,
+     "end": 141.662
+    },
+    {
+     "w": "the",
+     "start": 141.662,
+     "end": 141.762
+    },
+    {
+     "w": "28th",
+     "start": 141.762,
+     "end": 142.442
+    },
+    {
+     "w": "fight",
+     "start": 142.442,
+     "end": 142.662
+    },
+    {
+     "w": "and",
+     "start": 142.662,
+     "end": 142.862
+    },
+    {
+     "w": "fall",
+     "start": 142.862,
+     "end": 143.062
+    },
+    {
+     "w": "back.",
+     "start": 143.062,
+     "end": 143.442
+    },
+    {
+     "w": "At",
+     "start": 144.122,
+     "end": 144.162
+    },
+    {
+     "w": "the",
+     "start": 144.162,
+     "end": 144.262
+    },
+    {
+     "w": "town",
+     "start": 144.262,
+     "end": 144.482
+    },
+    {
+     "w": "of",
+     "start": 144.482,
+     "end": 144.642
+    },
+    {
+     "w": "Wiltz,",
+     "start": 144.642,
+     "end": 145.182
+    },
+    {
+     "w": "they",
+     "start": 145.182,
+     "end": 145.202
+    },
+    {
+     "w": "make",
+     "start": 145.202,
+     "end": 145.342
+    },
+    {
+     "w": "a",
+     "start": 145.342,
+     "end": 145.482
+    },
+    {
+     "w": "last",
+     "start": 145.482,
+     "end": 145.662
+    },
+    {
+     "w": "stand.",
+     "start": 145.662,
+     "end": 146.142
+    }
+   ]
+  },
+  {
+   "scene": 28,
+   "text": "Every hour they buy is an hour for someone else to reach Bastogne first.",
+   "start": 146.975,
+   "end": 151.366,
+   "words": [
+    {
+     "w": "Every",
+     "start": 146.875,
+     "end": 147.095
+    },
+    {
+     "w": "hour",
+     "start": 147.095,
+     "end": 147.455
+    },
+    {
+     "w": "they",
+     "start": 147.455,
+     "end": 147.675
+    },
+    {
+     "w": "buy",
+     "start": 147.675,
+     "end": 147.935
+    },
+    {
+     "w": "is",
+     "start": 147.935,
+     "end": 148.475
+    },
+    {
+     "w": "an",
+     "start": 148.475,
+     "end": 148.555
+    },
+    {
+     "w": "hour",
+     "start": 148.555,
+     "end": 148.855
+    },
+    {
+     "w": "for",
+     "start": 148.855,
+     "end": 149.095
+    },
+    {
+     "w": "someone",
+     "start": 149.095,
+     "end": 149.415
+    },
+    {
+     "w": "else",
+     "start": 149.415,
+     "end": 149.675
+    },
+    {
+     "w": "to",
+     "start": 149.675,
+     "end": 149.895
+    },
+    {
+     "w": "reach",
+     "start": 149.895,
+     "end": 150.095
+    },
+    {
+     "w": "Bastogne",
+     "start": 150.095,
+     "end": 150.675
+    },
+    {
+     "w": "first.",
+     "start": 150.675,
+     "end": 150.995
+    }
+   ]
+  },
+  {
+   "scene": 29,
+   "text": "Day two. The Allied high command finally understands what's happening.",
+   "start": 152.366,
+   "end": 156.516,
+   "words": [
+    {
+     "w": "Day",
+     "start": 152.266,
+     "end": 152.466
+    },
+    {
+     "w": "two.",
+     "start": 152.466,
+     "end": 153.146
+    },
+    {
+     "w": "The",
+     "start": 153.146,
+     "end": 153.226
+    },
+    {
+     "w": "Allied",
+     "start": 153.226,
+     "end": 153.446
+    },
+    {
+     "w": "high",
+     "start": 153.446,
+     "end": 153.786
+    },
+    {
+     "w": "command",
+     "start": 153.786,
+     "end": 154.146
+    },
+    {
+     "w": "finally",
+     "start": 154.146,
+     "end": 154.886
+    },
+    {
+     "w": "understands",
+     "start": 154.886,
+     "end": 155.246
+    },
+    {
+     "w": "what's",
+     "start": 155.246,
+     "end": 155.906
+    },
+    {
+     "w": "happening.",
+     "start": 155.906,
+     "end": 156.306
+    }
+   ]
+  },
+  {
+   "scene": 30,
+   "text": "Its only reserves are two airborne divisions resting in France, the 82nd and the 101st.",
+   "start": 157.016,
+   "end": 163.608,
+   "words": [
+    {
+     "w": "Its",
+     "start": 156.916,
+     "end": 157.116
+    },
+    {
+     "w": "only",
+     "start": 157.116,
+     "end": 157.376
+    },
+    {
+     "w": "reserves",
+     "start": 157.376,
+     "end": 157.756
+    },
+    {
+     "w": "are",
+     "start": 157.756,
+     "end": 158.156
+    },
+    {
+     "w": "two",
+     "start": 158.156,
+     "end": 158.396
+    },
+    {
+     "w": "airborne",
+     "start": 158.396,
+     "end": 158.736
+    },
+    {
+     "w": "divisions",
+     "start": 158.736,
+     "end": 159.316
+    },
+    {
+     "w": "resting",
+     "start": 159.316,
+     "end": 159.736
+    },
+    {
+     "w": "in",
+     "start": 159.736,
+     "end": 160.116
+    },
+    {
+     "w": "France,",
+     "start": 160.116,
+     "end": 160.456
+    },
+    {
+     "w": "the",
+     "start": 161.156,
+     "end": 161.236
+    },
+    {
+     "w": "82nd",
+     "start": 161.236,
+     "end": 162.036
+    },
+    {
+     "w": "and",
+     "start": 162.036,
+     "end": 162.276
+    },
+    {
+     "w": "the",
+     "start": 162.276,
+     "end": 162.376
+    },
+    {
+     "w": "101st.",
+     "start": 162.376,
+     "end": 163.476
+    }
+   ]
+  },
+  {
+   "scene": 31,
+   "text": "The 101st Airborne is rushed in by truck to Bastogne, a hundred and seven miles away.",
+   "start": 164.108,
+   "end": 169.891,
+   "words": [
+    {
+     "w": "The",
+     "start": 164.008,
+     "end": 164.188
+    },
+    {
+     "w": "101st",
+     "start": 164.188,
+     "end": 165.088
+    },
+    {
+     "w": "Airborne",
+     "start": 165.088,
+     "end": 165.468
+    },
+    {
+     "w": "is",
+     "start": 165.468,
+     "end": 165.728
+    },
+    {
+     "w": "rushed",
+     "start": 165.728,
+     "end": 165.968
+    },
+    {
+     "w": "in",
+     "start": 165.968,
+     "end": 166.248
+    },
+    {
+     "w": "by",
+     "start": 166.248,
+     "end": 166.488
+    },
+    {
+     "w": "truck",
+     "start": 166.488,
+     "end": 166.748
+    },
+    {
+     "w": "to",
+     "start": 166.748,
+     "end": 166.948
+    },
+    {
+     "w": "Bastogne,",
+     "start": 166.948,
+     "end": 167.264
+    },
+    {
+     "w": "a",
+     "start": 167.264,
+     "end": 167.58
+    },
+    {
+     "w": "hundred",
+     "start": 167.58,
+     "end": 167.896
+    },
+    {
+     "w": "and",
+     "start": 167.896,
+     "end": 168.212
+    },
+    {
+     "w": "seven",
+     "start": 168.212,
+     "end": 168.528
+    },
+    {
+     "w": "miles",
+     "start": 168.528,
+     "end": 169.208
+    },
+    {
+     "w": "away.",
+     "start": 169.208,
+     "end": 169.648
+    }
+   ]
+  },
+  {
+   "scene": 32,
+   "text": "Many of the paratroopers leave without winter coats, and without enough ammunition.",
+   "start": 170.391,
+   "end": 175.178,
+   "words": [
+    {
+     "w": "Many",
+     "start": 170.291,
+     "end": 170.651
+    },
+    {
+     "w": "of",
+     "start": 170.651,
+     "end": 170.811
+    },
+    {
+     "w": "the",
+     "start": 170.811,
+     "end": 170.951
+    },
+    {
+     "w": "paratroopers",
+     "start": 170.951,
+     "end": 171.591
+    },
+    {
+     "w": "leave",
+     "start": 171.591,
+     "end": 171.871
+    },
+    {
+     "w": "without",
+     "start": 171.871,
+     "end": 172.271
+    },
+    {
+     "w": "winter",
+     "start": 172.271,
+     "end": 172.691
+    },
+    {
+     "w": "coats,",
+     "start": 172.691,
+     "end": 173.011
+    },
+    {
+     "w": "and",
+     "start": 173.011,
+     "end": 173.731
+    },
+    {
+     "w": "without",
+     "start": 173.731,
+     "end": 173.991
+    },
+    {
+     "w": "enough",
+     "start": 173.991,
+     "end": 174.191
+    },
+    {
+     "w": "ammunition.",
+     "start": 174.191,
+     "end": 174.711
+    }
+   ]
+  },
+  {
+   "scene": 33,
+   "text": "Their commander, Major General Maxwell Taylor, is at a conference in the United States.",
+   "start": 175.678,
+   "end": 181.13,
+   "words": [
+    {
+     "w": "Their",
+     "start": 175.578,
+     "end": 175.778
+    },
+    {
+     "w": "commander,",
+     "start": 175.778,
+     "end": 176.058
+    },
+    {
+     "w": "Major",
+     "start": 176.678,
+     "end": 176.858
+    },
+    {
+     "w": "General",
+     "start": 176.858,
+     "end": 177.358
+    },
+    {
+     "w": "Maxwell",
+     "start": 177.358,
+     "end": 177.898
+    },
+    {
+     "w": "Taylor,",
+     "start": 177.898,
+     "end": 178.098
+    },
+    {
+     "w": "is",
+     "start": 178.698,
+     "end": 178.898
+    },
+    {
+     "w": "at",
+     "start": 178.898,
+     "end": 179.078
+    },
+    {
+     "w": "a",
+     "start": 179.078,
+     "end": 179.138
+    },
+    {
+     "w": "conference",
+     "start": 179.138,
+     "end": 179.578
+    },
+    {
+     "w": "in",
+     "start": 179.578,
+     "end": 179.918
+    },
+    {
+     "w": "the",
+     "start": 179.918,
+     "end": 180.018
+    },
+    {
+     "w": "United",
+     "start": 180.018,
+     "end": 180.278
+    },
+    {
+     "w": "States.",
+     "start": 180.278,
+     "end": 180.778
+    }
+   ]
+  },
+  {
+   "scene": 34,
+   "text": "So command falls to his artillery chief, Brigadier General Anthony McAuliffe.",
+   "start": 181.53,
+   "end": 186.902,
+   "words": [
+    {
+     "w": "So",
+     "start": 181.43,
+     "end": 181.67
+    },
+    {
+     "w": "command",
+     "start": 181.75,
+     "end": 181.93
+    },
+    {
+     "w": "falls",
+     "start": 181.93,
+     "end": 182.43
+    },
+    {
+     "w": "to",
+     "start": 182.43,
+     "end": 182.79
+    },
+    {
+     "w": "his",
+     "start": 182.79,
+     "end": 182.93
+    },
+    {
+     "w": "artillery",
+     "start": 182.93,
+     "end": 183.09
+    },
+    {
+     "w": "chief,",
+     "start": 183.09,
+     "end": 183.81
+    },
+    {
+     "w": "Brigadier",
+     "start": 184.37,
+     "end": 184.91
+    },
+    {
+     "w": "General",
+     "start": 184.91,
+     "end": 185.45
+    },
+    {
+     "w": "Anthony",
+     "start": 185.45,
+     "end": 185.89
+    },
+    {
+     "w": "McAuliffe.",
+     "start": 185.89,
+     "end": 186.902
+    }
+   ]
+  },
+  {
+   "scene": 35,
+   "text": "Tanks of the 10th Armored Division race in too. So do the tank destroyers of the 705th battalion.",
+   "start": 187.502,
+   "end": 194.197,
+   "words": [
+    {
+     "w": "Tanks",
+     "start": 187.402,
+     "end": 187.662
+    },
+    {
+     "w": "of",
+     "start": 187.662,
+     "end": 187.922
+    },
+    {
+     "w": "the",
+     "start": 187.922,
+     "end": 188.042
+    },
+    {
+     "w": "10th",
+     "start": 188.042,
+     "end": 188.442
+    },
+    {
+     "w": "Armored",
+     "start": 188.442,
+     "end": 188.782
+    },
+    {
+     "w": "Division",
+     "start": 188.782,
+     "end": 189.122
+    },
+    {
+     "w": "race",
+     "start": 189.122,
+     "end": 189.562
+    },
+    {
+     "w": "in",
+     "start": 189.562,
+     "end": 189.902
+    },
+    {
+     "w": "too.",
+     "start": 189.902,
+     "end": 190.722
+    },
+    {
+     "w": "So",
+     "start": 190.722,
+     "end": 190.982
+    },
+    {
+     "w": "do",
+     "start": 190.982,
+     "end": 191.162
+    },
+    {
+     "w": "the",
+     "start": 191.162,
+     "end": 191.282
+    },
+    {
+     "w": "tank",
+     "start": 191.282,
+     "end": 191.502
+    },
+    {
+     "w": "destroyers",
+     "start": 191.502,
+     "end": 192.362
+    },
+    {
+     "w": "of",
+     "start": 192.362,
+     "end": 192.482
+    },
+    {
+     "w": "the",
+     "start": 192.482,
+     "end": 192.582
+    },
+    {
+     "w": "705th",
+     "start": 192.582,
+     "end": 193.842
+    },
+    {
+     "w": "battalion.",
+     "start": 193.842,
+     "end": 193.842
+    }
+   ]
+  },
+  {
+   "scene": 36,
+   "text": "Day four. December 19th. The paratroopers march out of Bastogne straight into the German advance.",
+   "start": 194.797,
+   "end": 201.088,
+   "words": [
+    {
+     "w": "Day",
+     "start": 194.697,
+     "end": 194.937
+    },
+    {
+     "w": "four.",
+     "start": 194.937,
+     "end": 195.597
+    },
+    {
+     "w": "December",
+     "start": 195.597,
+     "end": 195.817
+    },
+    {
+     "w": "19th.",
+     "start": 195.817,
+     "end": 197.157
+    },
+    {
+     "w": "The",
+     "start": 197.157,
+     "end": 197.277
+    },
+    {
+     "w": "paratroopers",
+     "start": 197.277,
+     "end": 197.917
+    },
+    {
+     "w": "march",
+     "start": 197.917,
+     "end": 198.237
+    },
+    {
+     "w": "out",
+     "start": 198.237,
+     "end": 198.537
+    },
+    {
+     "w": "of",
+     "start": 198.537,
+     "end": 198.637
+    },
+    {
+     "w": "Bastogne",
+     "start": 198.637,
+     "end": 199.157
+    },
+    {
+     "w": "straight",
+     "start": 199.157,
+     "end": 199.457
+    },
+    {
+     "w": "into",
+     "start": 199.457,
+     "end": 199.797
+    },
+    {
+     "w": "the",
+     "start": 199.797,
+     "end": 199.937
+    },
+    {
+     "w": "German",
+     "start": 199.937,
+     "end": 200.177
+    },
+    {
+     "w": "advance.",
+     "start": 200.177,
+     "end": 200.577
+    }
+   ]
+  },
+  {
+   "scene": 37,
+   "text": "North of town, at the village of Noville, one battalion of paratroopers and a tank-infantry team led by Major William Desobry face an entire panzer division.",
+   "start": 201.588,
+   "end": 212.323,
+   "words": [
+    {
+     "w": "North",
+     "start": 201.488,
+     "end": 201.728
+    },
+    {
+     "w": "of",
+     "start": 201.728,
+     "end": 201.888
+    },
+    {
+     "w": "town,",
+     "start": 201.888,
+     "end": 202.108
+    },
+    {
+     "w": "at",
+     "start": 202.568,
+     "end": 202.648
+    },
+    {
+     "w": "the",
+     "start": 202.648,
+     "end": 202.748
+    },
+    {
+     "w": "village",
+     "start": 202.748,
+     "end": 203.008
+    },
+    {
+     "w": "of",
+     "start": 203.008,
+     "end": 203.208
+    },
+    {
+     "w": "Noville,",
+     "start": 203.208,
+     "end": 204.288
+    },
+    {
+     "w": "one",
+     "start": 204.288,
+     "end": 204.508
+    },
+    {
+     "w": "battalion",
+     "start": 204.508,
+     "end": 204.988
+    },
+    {
+     "w": "of",
+     "start": 204.988,
+     "end": 205.288
+    },
+    {
+     "w": "paratroopers",
+     "start": 205.288,
+     "end": 206.048
+    },
+    {
+     "w": "and",
+     "start": 206.048,
+     "end": 206.468
+    },
+    {
+     "w": "a",
+     "start": 206.468,
+     "end": 206.508
+    },
+    {
+     "w": "tank-infantry",
+     "start": 206.508,
+     "end": 207.128
+    },
+    {
+     "w": "team",
+     "start": 207.128,
+     "end": 207.748
+    },
+    {
+     "w": "led",
+     "start": 207.748,
+     "end": 207.988
+    },
+    {
+     "w": "by",
+     "start": 207.988,
+     "end": 208.248
+    },
+    {
+     "w": "Major",
+     "start": 208.248,
+     "end": 208.568
+    },
+    {
+     "w": "William",
+     "start": 208.568,
+     "end": 209.028
+    },
+    {
+     "w": "Desobry",
+     "start": 209.028,
+     "end": 209.728
+    },
+    {
+     "w": "face",
+     "start": 209.728,
+     "end": 210.448
+    },
+    {
+     "w": "an",
+     "start": 210.448,
+     "end": 210.728
+    },
+    {
+     "w": "entire",
+     "start": 210.728,
+     "end": 211.028
+    },
+    {
+     "w": "panzer",
+     "start": 211.028,
+     "end": 211.708
+    },
+    {
+     "w": "division.",
+     "start": 211.708,
+     "end": 211.968
+    }
+   ]
+  },
+  {
+   "scene": 38,
+   "text": "For two days they hold it. The Germans think the village is defended by a much bigger force.",
+   "start": 212.823,
+   "end": 218.495,
+   "words": [
+    {
+     "w": "For",
+     "start": 212.723,
+     "end": 212.923
+    },
+    {
+     "w": "two",
+     "start": 212.923,
+     "end": 213.103
+    },
+    {
+     "w": "days",
+     "start": 213.103,
+     "end": 213.403
+    },
+    {
+     "w": "they",
+     "start": 213.403,
+     "end": 213.723
+    },
+    {
+     "w": "hold",
+     "start": 213.723,
+     "end": 213.983
+    },
+    {
+     "w": "it.",
+     "start": 213.983,
+     "end": 214.243
+    },
+    {
+     "w": "The",
+     "start": 214.843,
+     "end": 214.863
+    },
+    {
+     "w": "Germans",
+     "start": 214.863,
+     "end": 215.103
+    },
+    {
+     "w": "think",
+     "start": 215.103,
+     "end": 215.503
+    },
+    {
+     "w": "the",
+     "start": 215.503,
+     "end": 215.703
+    },
+    {
+     "w": "village",
+     "start": 215.703,
+     "end": 215.923
+    },
+    {
+     "w": "is",
+     "start": 215.923,
+     "end": 216.223
+    },
+    {
+     "w": "defended",
+     "start": 216.223,
+     "end": 216.523
+    },
+    {
+     "w": "by",
+     "start": 216.523,
+     "end": 217.003
+    },
+    {
+     "w": "a",
+     "start": 217.003,
+     "end": 217.143
+    },
+    {
+     "w": "much",
+     "start": 217.143,
+     "end": 217.343
+    },
+    {
+     "w": "bigger",
+     "start": 217.343,
+     "end": 217.703
+    },
+    {
+     "w": "force.",
+     "start": 217.703,
+     "end": 218.083
+    }
+   ]
+  },
+  {
+   "scene": 39,
+   "text": "When the battalion finally fights its way back, it has lost more than two hundred of its six hundred men.",
+   "start": 218.995,
+   "end": 225.066,
+   "words": [
+    {
+     "w": "When",
+     "start": 218.895,
+     "end": 219.075
+    },
+    {
+     "w": "the",
+     "start": 219.075,
+     "end": 219.175
+    },
+    {
+     "w": "battalion",
+     "start": 219.175,
+     "end": 219.535
+    },
+    {
+     "w": "finally",
+     "start": 219.535,
+     "end": 220.155
+    },
+    {
+     "w": "fights",
+     "start": 220.155,
+     "end": 220.595
+    },
+    {
+     "w": "its",
+     "start": 220.595,
+     "end": 220.875
+    },
+    {
+     "w": "way",
+     "start": 220.875,
+     "end": 221.095
+    },
+    {
+     "w": "back,",
+     "start": 221.095,
+     "end": 221.435
+    },
+    {
+     "w": "it",
+     "start": 221.955,
+     "end": 222.095
+    },
+    {
+     "w": "has",
+     "start": 222.095,
+     "end": 222.195
+    },
+    {
+     "w": "lost",
+     "start": 222.195,
+     "end": 222.435
+    },
+    {
+     "w": "more",
+     "start": 222.435,
+     "end": 222.775
+    },
+    {
+     "w": "than",
+     "start": 222.775,
+     "end": 222.995
+    },
+    {
+     "w": "two",
+     "start": 222.995,
+     "end": 223.165
+    },
+    {
+     "w": "hundred",
+     "start": 223.165,
+     "end": 223.335
+    },
+    {
+     "w": "of",
+     "start": 223.335,
+     "end": 223.815
+    },
+    {
+     "w": "its",
+     "start": 223.815,
+     "end": 223.915
+    },
+    {
+     "w": "six",
+     "start": 223.915,
+     "end": 224.045
+    },
+    {
+     "w": "hundred",
+     "start": 224.045,
+     "end": 224.175
+    },
+    {
+     "w": "men.",
+     "start": 224.175,
+     "end": 224.815
+    }
+   ]
+  },
+  {
+   "scene": 40,
+   "text": "But it has bought the 101st the time it needed.",
+   "start": 225.566,
+   "end": 228.662,
+   "words": [
+    {
+     "w": "But",
+     "start": 225.466,
+     "end": 225.646
+    },
+    {
+     "w": "it",
+     "start": 225.646,
+     "end": 225.726
+    },
+    {
+     "w": "has",
+     "start": 225.726,
+     "end": 225.826
+    },
+    {
+     "w": "bought",
+     "start": 225.826,
+     "end": 226.086
+    },
+    {
+     "w": "the",
+     "start": 226.086,
+     "end": 226.306
+    },
+    {
+     "w": "101st",
+     "start": 226.306,
+     "end": 227.466
+    },
+    {
+     "w": "the",
+     "start": 227.466,
+     "end": 227.726
+    },
+    {
+     "w": "time",
+     "start": 227.726,
+     "end": 227.966
+    },
+    {
+     "w": "it",
+     "start": 227.966,
+     "end": 228.126
+    },
+    {
+     "w": "needed.",
+     "start": 228.126,
+     "end": 228.346
+    }
+   ]
+  },
+  {
+   "scene": 41,
+   "text": "German tanks swing around the town to the south and west.",
+   "start": 229.262,
+   "end": 232.59,
+   "words": [
+    {
+     "w": "German",
+     "start": 229.162,
+     "end": 229.482
+    },
+    {
+     "w": "tanks",
+     "start": 229.482,
+     "end": 229.822
+    },
+    {
+     "w": "swing",
+     "start": 229.822,
+     "end": 230.282
+    },
+    {
+     "w": "around",
+     "start": 230.282,
+     "end": 230.602
+    },
+    {
+     "w": "the",
+     "start": 230.602,
+     "end": 230.782
+    },
+    {
+     "w": "town",
+     "start": 230.782,
+     "end": 231.022
+    },
+    {
+     "w": "to",
+     "start": 231.022,
+     "end": 231.342
+    },
+    {
+     "w": "the",
+     "start": 231.342,
+     "end": 231.422
+    },
+    {
+     "w": "south",
+     "start": 231.422,
+     "end": 231.662
+    },
+    {
+     "w": "and",
+     "start": 231.662,
+     "end": 232.002
+    },
+    {
+     "w": "west.",
+     "start": 232.002,
+     "end": 232.242
+    }
+   ]
+  },
+  {
+   "scene": 42,
+   "text": "By noon on December 21st, all seven roads into Bastogne are cut.",
+   "start": 232.99,
+   "end": 237.547,
+   "words": [
+    {
+     "w": "By",
+     "start": 232.89,
+     "end": 233.13
+    },
+    {
+     "w": "noon",
+     "start": 233.13,
+     "end": 233.35
+    },
+    {
+     "w": "on",
+     "start": 233.35,
+     "end": 233.67
+    },
+    {
+     "w": "December",
+     "start": 233.67,
+     "end": 233.93
+    },
+    {
+     "w": "21st,",
+     "start": 233.93,
+     "end": 234.91
+    },
+    {
+     "w": "all",
+     "start": 235.21,
+     "end": 235.47
+    },
+    {
+     "w": "seven",
+     "start": 235.47,
+     "end": 235.85
+    },
+    {
+     "w": "roads",
+     "start": 235.85,
+     "end": 236.15
+    },
+    {
+     "w": "into",
+     "start": 236.15,
+     "end": 236.41
+    },
+    {
+     "w": "Bastogne",
+     "start": 236.41,
+     "end": 236.99
+    },
+    {
+     "w": "are",
+     "start": 236.99,
+     "end": 237.17
+    },
+    {
+     "w": "cut.",
+     "start": 237.17,
+     "end": 237.39
+    }
+   ]
+  },
+  {
+   "scene": 43,
+   "text": "The Americans are surrounded.",
+   "start": 238.147,
+   "end": 239.895,
+   "words": [
+    {
+     "w": "The",
+     "start": 238.047,
+     "end": 238.227
+    },
+    {
+     "w": "Americans",
+     "start": 238.227,
+     "end": 238.667
+    },
+    {
+     "w": "are",
+     "start": 238.667,
+     "end": 239.107
+    },
+    {
+     "w": "surrounded.",
+     "start": 239.107,
+     "end": 239.487
+    }
+   ]
+  },
+  {
+   "scene": 44,
+   "text": "Inside the ring, there are more than twenty-two thousand American soldiers.",
+   "start": 240.895,
+   "end": 245.398,
+   "words": [
+    {
+     "w": "Inside",
+     "start": 240.795,
+     "end": 241.135
+    },
+    {
+     "w": "the",
+     "start": 241.135,
+     "end": 241.515
+    },
+    {
+     "w": "ring,",
+     "start": 241.515,
+     "end": 241.735
+    },
+    {
+     "w": "there",
+     "start": 242.175,
+     "end": 242.355
+    },
+    {
+     "w": "are",
+     "start": 242.355,
+     "end": 242.455
+    },
+    {
+     "w": "more",
+     "start": 242.455,
+     "end": 242.675
+    },
+    {
+     "w": "than",
+     "start": 242.675,
+     "end": 242.855
+    },
+    {
+     "w": "twenty-two",
+     "start": 242.855,
+     "end": 243.425
+    },
+    {
+     "w": "thousand",
+     "start": 243.425,
+     "end": 243.995
+    },
+    {
+     "w": "American",
+     "start": 243.995,
+     "end": 244.375
+    },
+    {
+     "w": "soldiers.",
+     "start": 244.375,
+     "end": 244.895
+    }
+   ]
+  },
+  {
+   "scene": 45,
+   "text": "Outside it, some fifty-four thousand Germans. By one estimate, the defenders are outnumbered about five to one.",
+   "start": 245.798,
+   "end": 253.022,
+   "words": [
+    {
+     "w": "Outside",
+     "start": 245.698,
+     "end": 246.238
+    },
+    {
+     "w": "it,",
+     "start": 246.238,
+     "end": 246.598
+    },
+    {
+     "w": "some",
+     "start": 246.598,
+     "end": 246.698
+    },
+    {
+     "w": "fifty-four",
+     "start": 246.698,
+     "end": 247.338
+    },
+    {
+     "w": "thousand",
+     "start": 247.338,
+     "end": 247.978
+    },
+    {
+     "w": "Germans.",
+     "start": 247.978,
+     "end": 248.198
+    },
+    {
+     "w": "By",
+     "start": 249.138,
+     "end": 249.258
+    },
+    {
+     "w": "one",
+     "start": 249.258,
+     "end": 249.478
+    },
+    {
+     "w": "estimate,",
+     "start": 249.478,
+     "end": 249.818
+    },
+    {
+     "w": "the",
+     "start": 250.298,
+     "end": 250.358
+    },
+    {
+     "w": "defenders",
+     "start": 250.358,
+     "end": 250.598
+    },
+    {
+     "w": "are",
+     "start": 250.598,
+     "end": 251.058
+    },
+    {
+     "w": "outnumbered",
+     "start": 251.058,
+     "end": 251.378
+    },
+    {
+     "w": "about",
+     "start": 251.378,
+     "end": 251.818
+    },
+    {
+     "w": "five",
+     "start": 251.818,
+     "end": 252.338
+    },
+    {
+     "w": "to",
+     "start": 252.338,
+     "end": 252.538
+    },
+    {
+     "w": "one.",
+     "start": 252.538,
+     "end": 253.022
+    }
+   ]
+  },
+  {
+   "scene": 46,
+   "text": "The paratroopers dig in on a circle around the town, a perimeter with no back door.",
+   "start": 253.622,
+   "end": 258.561,
+   "words": [
+    {
+     "w": "The",
+     "start": 253.522,
+     "end": 253.682
+    },
+    {
+     "w": "paratroopers",
+     "start": 253.682,
+     "end": 254.302
+    },
+    {
+     "w": "dig",
+     "start": 254.302,
+     "end": 254.582
+    },
+    {
+     "w": "in",
+     "start": 254.582,
+     "end": 254.782
+    },
+    {
+     "w": "on",
+     "start": 254.782,
+     "end": 254.902
+    },
+    {
+     "w": "a",
+     "start": 254.902,
+     "end": 254.982
+    },
+    {
+     "w": "circle",
+     "start": 254.982,
+     "end": 255.282
+    },
+    {
+     "w": "around",
+     "start": 255.282,
+     "end": 255.662
+    },
+    {
+     "w": "the",
+     "start": 255.662,
+     "end": 255.822
+    },
+    {
+     "w": "town,",
+     "start": 255.822,
+     "end": 256.122
+    },
+    {
+     "w": "a",
+     "start": 256.682,
+     "end": 256.782
+    },
+    {
+     "w": "perimeter",
+     "start": 256.782,
+     "end": 257.102
+    },
+    {
+     "w": "with",
+     "start": 257.102,
+     "end": 257.462
+    },
+    {
+     "w": "no",
+     "start": 257.462,
+     "end": 257.682
+    },
+    {
+     "w": "back",
+     "start": 257.682,
+     "end": 257.962
+    },
+    {
+     "w": "door.",
+     "start": 257.962,
+     "end": 258.282
+    }
+   ]
+  },
+  {
+   "scene": 47,
+   "text": "It's the worst winter weather anyone can remember. Snow, fog, and freezing nights in open foxholes.",
+   "start": 259.061,
+   "end": 265.683,
+   "words": [
+    {
+     "w": "It's",
+     "start": 258.961,
+     "end": 259.201
+    },
+    {
+     "w": "the",
+     "start": 259.201,
+     "end": 259.321
+    },
+    {
+     "w": "worst",
+     "start": 259.321,
+     "end": 259.521
+    },
+    {
+     "w": "winter",
+     "start": 259.521,
+     "end": 259.941
+    },
+    {
+     "w": "weather",
+     "start": 259.941,
+     "end": 260.181
+    },
+    {
+     "w": "anyone",
+     "start": 260.181,
+     "end": 260.601
+    },
+    {
+     "w": "can",
+     "start": 260.601,
+     "end": 260.901
+    },
+    {
+     "w": "remember.",
+     "start": 260.901,
+     "end": 261.221
+    },
+    {
+     "w": "Snow,",
+     "start": 262.061,
+     "end": 262.221
+    },
+    {
+     "w": "fog,",
+     "start": 262.821,
+     "end": 262.961
+    },
+    {
+     "w": "and",
+     "start": 263.341,
+     "end": 263.381
+    },
+    {
+     "w": "freezing",
+     "start": 263.381,
+     "end": 263.601
+    },
+    {
+     "w": "nights",
+     "start": 263.601,
+     "end": 264.061
+    },
+    {
+     "w": "in",
+     "start": 264.061,
+     "end": 264.321
+    },
+    {
+     "w": "open",
+     "start": 264.321,
+     "end": 264.521
+    },
+    {
+     "w": "foxholes.",
+     "start": 264.521,
+     "end": 265.361
+    }
+   ]
+  },
+  {
+   "scene": 48,
+   "text": "On the first night, a German raid hits the division's rear area. The 101st loses almost its entire medical company.",
+   "start": 266.183,
+   "end": 274.638,
+   "words": [
+    {
+     "w": "On",
+     "start": 266.083,
+     "end": 266.283
+    },
+    {
+     "w": "the",
+     "start": 266.283,
+     "end": 266.343
+    },
+    {
+     "w": "first",
+     "start": 266.343,
+     "end": 266.563
+    },
+    {
+     "w": "night,",
+     "start": 266.563,
+     "end": 266.863
+    },
+    {
+     "w": "a",
+     "start": 267.203,
+     "end": 267.363
+    },
+    {
+     "w": "German",
+     "start": 267.363,
+     "end": 267.643
+    },
+    {
+     "w": "raid",
+     "start": 267.643,
+     "end": 268.063
+    },
+    {
+     "w": "hits",
+     "start": 268.063,
+     "end": 268.503
+    },
+    {
+     "w": "the",
+     "start": 268.503,
+     "end": 268.663
+    },
+    {
+     "w": "division's",
+     "start": 268.663,
+     "end": 269.243
+    },
+    {
+     "w": "rear",
+     "start": 269.243,
+     "end": 269.403
+    },
+    {
+     "w": "area.",
+     "start": 269.403,
+     "end": 269.943
+    },
+    {
+     "w": "The",
+     "start": 270.743,
+     "end": 270.763
+    },
+    {
+     "w": "101st",
+     "start": 270.763,
+     "end": 271.623
+    },
+    {
+     "w": "loses",
+     "start": 271.623,
+     "end": 272.023
+    },
+    {
+     "w": "almost",
+     "start": 272.023,
+     "end": 272.583
+    },
+    {
+     "w": "its",
+     "start": 272.583,
+     "end": 272.923
+    },
+    {
+     "w": "entire",
+     "start": 272.923,
+     "end": 273.243
+    },
+    {
+     "w": "medical",
+     "start": 273.243,
+     "end": 273.803
+    },
+    {
+     "w": "company.",
+     "start": 273.803,
+     "end": 274.383
+    }
+   ]
+  },
+  {
+   "scene": 49,
+   "text": "Three battalions of heavy guns can fire in every direction. But ammunition is so short that every shell counts.",
+   "start": 275.238,
+   "end": 282.358,
+   "words": [
+    {
+     "w": "Three",
+     "start": 275.138,
+     "end": 275.438
+    },
+    {
+     "w": "battalions",
+     "start": 275.438,
+     "end": 275.978
+    },
+    {
+     "w": "of",
+     "start": 275.978,
+     "end": 276.218
+    },
+    {
+     "w": "heavy",
+     "start": 276.218,
+     "end": 276.358
+    },
+    {
+     "w": "guns",
+     "start": 276.358,
+     "end": 276.738
+    },
+    {
+     "w": "can",
+     "start": 276.738,
+     "end": 277.078
+    },
+    {
+     "w": "fire",
+     "start": 277.078,
+     "end": 277.418
+    },
+    {
+     "w": "in",
+     "start": 277.418,
+     "end": 277.738
+    },
+    {
+     "w": "every",
+     "start": 277.738,
+     "end": 277.938
+    },
+    {
+     "w": "direction.",
+     "start": 277.938,
+     "end": 278.518
+    },
+    {
+     "w": "But",
+     "start": 279.138,
+     "end": 279.298
+    },
+    {
+     "w": "ammunition",
+     "start": 279.298,
+     "end": 279.618
+    },
+    {
+     "w": "is",
+     "start": 279.618,
+     "end": 280.098
+    },
+    {
+     "w": "so",
+     "start": 280.098,
+     "end": 280.338
+    },
+    {
+     "w": "short",
+     "start": 280.338,
+     "end": 280.798
+    },
+    {
+     "w": "that",
+     "start": 280.798,
+     "end": 281.038
+    },
+    {
+     "w": "every",
+     "start": 281.038,
+     "end": 281.318
+    },
+    {
+     "w": "shell",
+     "start": 281.318,
+     "end": 281.638
+    },
+    {
+     "w": "counts.",
+     "start": 281.638,
+     "end": 281.998
+    }
+   ]
+  },
+  {
+   "scene": 50,
+   "text": "Colonel Roberts of the 10th Armored gathers more than six hundred stragglers from broken units into a reserve force.",
+   "start": 282.858,
+   "end": 290.1,
+   "words": [
+    {
+     "w": "Colonel",
+     "start": 282.758,
+     "end": 283.058
+    },
+    {
+     "w": "Roberts",
+     "start": 283.058,
+     "end": 283.398
+    },
+    {
+     "w": "of",
+     "start": 283.398,
+     "end": 283.778
+    },
+    {
+     "w": "the",
+     "start": 283.778,
+     "end": 283.898
+    },
+    {
+     "w": "10th",
+     "start": 283.898,
+     "end": 284.298
+    },
+    {
+     "w": "Armored",
+     "start": 284.298,
+     "end": 284.718
+    },
+    {
+     "w": "gathers",
+     "start": 284.718,
+     "end": 285.358
+    },
+    {
+     "w": "more",
+     "start": 285.358,
+     "end": 285.758
+    },
+    {
+     "w": "than",
+     "start": 285.758,
+     "end": 285.978
+    },
+    {
+     "w": "six",
+     "start": 285.978,
+     "end": 286.158
+    },
+    {
+     "w": "hundred",
+     "start": 286.158,
+     "end": 286.338
+    },
+    {
+     "w": "stragglers",
+     "start": 286.338,
+     "end": 287.238
+    },
+    {
+     "w": "from",
+     "start": 287.238,
+     "end": 287.498
+    },
+    {
+     "w": "broken",
+     "start": 287.498,
+     "end": 287.798
+    },
+    {
+     "w": "units",
+     "start": 287.798,
+     "end": 288.298
+    },
+    {
+     "w": "into",
+     "start": 288.298,
+     "end": 288.838
+    },
+    {
+     "w": "a",
+     "start": 288.838,
+     "end": 289.018
+    },
+    {
+     "w": "reserve",
+     "start": 289.018,
+     "end": 289.178
+    },
+    {
+     "w": "force.",
+     "start": 289.178,
+     "end": 289.758
+    }
+   ]
+  },
+  {
+   "scene": 51,
+   "text": "The men call it Team SNAFU.",
+   "start": 290.5,
+   "end": 292.171,
+   "words": [
+    {
+     "w": "The",
+     "start": 290.4,
+     "end": 290.58
+    },
+    {
+     "w": "men",
+     "start": 290.58,
+     "end": 290.72
+    },
+    {
+     "w": "call",
+     "start": 290.72,
+     "end": 290.98
+    },
+    {
+     "w": "it",
+     "start": 290.98,
+     "end": 291.14
+    },
+    {
+     "w": "Team",
+     "start": 291.14,
+     "end": 291.34
+    },
+    {
+     "w": "SNAFU.",
+     "start": 291.34,
+     "end": 292.0
+    }
+   ]
+  },
+  {
+   "scene": 52,
+   "text": "Every unit has a job. Tanks and tank destroyers wait in the middle, ready to rush to wherever the Germans break in.",
+   "start": 292.771,
+   "end": 300.085,
+   "words": [
+    {
+     "w": "Every",
+     "start": 292.671,
+     "end": 292.891
+    },
+    {
+     "w": "unit",
+     "start": 292.891,
+     "end": 293.291
+    },
+    {
+     "w": "has",
+     "start": 293.291,
+     "end": 293.531
+    },
+    {
+     "w": "a",
+     "start": 293.531,
+     "end": 293.671
+    },
+    {
+     "w": "job.",
+     "start": 293.671,
+     "end": 294.031
+    },
+    {
+     "w": "Tanks",
+     "start": 295.031,
+     "end": 295.031
+    },
+    {
+     "w": "and",
+     "start": 295.031,
+     "end": 295.231
+    },
+    {
+     "w": "tank",
+     "start": 295.231,
+     "end": 295.451
+    },
+    {
+     "w": "destroyers",
+     "start": 295.451,
+     "end": 296.211
+    },
+    {
+     "w": "wait",
+     "start": 296.211,
+     "end": 296.411
+    },
+    {
+     "w": "in",
+     "start": 296.411,
+     "end": 296.631
+    },
+    {
+     "w": "the",
+     "start": 296.631,
+     "end": 296.731
+    },
+    {
+     "w": "middle,",
+     "start": 296.731,
+     "end": 296.991
+    },
+    {
+     "w": "ready",
+     "start": 297.351,
+     "end": 297.531
+    },
+    {
+     "w": "to",
+     "start": 297.531,
+     "end": 297.731
+    },
+    {
+     "w": "rush",
+     "start": 297.731,
+     "end": 297.971
+    },
+    {
+     "w": "to",
+     "start": 297.971,
+     "end": 298.231
+    },
+    {
+     "w": "wherever",
+     "start": 298.231,
+     "end": 298.491
+    },
+    {
+     "w": "the",
+     "start": 298.491,
+     "end": 298.791
+    },
+    {
+     "w": "Germans",
+     "start": 298.791,
+     "end": 299.071
+    },
+    {
+     "w": "break",
+     "start": 299.071,
+     "end": 299.551
+    },
+    {
+     "w": "in.",
+     "start": 299.551,
+     "end": 299.871
+    }
+   ]
+  },
+  {
+   "scene": 53,
+   "text": "But there's one thing the Americans can't fix. The sky.",
+   "start": 300.685,
+   "end": 304.106,
+   "words": [
+    {
+     "w": "But",
+     "start": 300.585,
+     "end": 300.765
+    },
+    {
+     "w": "there's",
+     "start": 300.765,
+     "end": 300.965
+    },
+    {
+     "w": "one",
+     "start": 300.965,
+     "end": 301.145
+    },
+    {
+     "w": "thing",
+     "start": 301.145,
+     "end": 301.385
+    },
+    {
+     "w": "the",
+     "start": 301.385,
+     "end": 301.545
+    },
+    {
+     "w": "Americans",
+     "start": 301.545,
+     "end": 301.865
+    },
+    {
+     "w": "can't",
+     "start": 301.865,
+     "end": 302.485
+    },
+    {
+     "w": "fix.",
+     "start": 302.485,
+     "end": 302.705
+    },
+    {
+     "w": "The",
+     "start": 303.305,
+     "end": 303.425
+    },
+    {
+     "w": "sky.",
+     "start": 303.425,
+     "end": 303.645
+    }
+   ]
+  },
+  {
+   "scene": 54,
+   "text": "Low cloud means no supply planes and no fighter-bombers.",
+   "start": 304.606,
+   "end": 308.359,
+   "words": [
+    {
+     "w": "Low",
+     "start": 304.506,
+     "end": 304.786
+    },
+    {
+     "w": "cloud",
+     "start": 304.786,
+     "end": 305.086
+    },
+    {
+     "w": "means",
+     "start": 305.086,
+     "end": 305.526
+    },
+    {
+     "w": "no",
+     "start": 305.526,
+     "end": 305.866
+    },
+    {
+     "w": "supply",
+     "start": 305.866,
+     "end": 306.086
+    },
+    {
+     "w": "planes",
+     "start": 306.086,
+     "end": 306.626
+    },
+    {
+     "w": "and",
+     "start": 306.626,
+     "end": 307.086
+    },
+    {
+     "w": "no",
+     "start": 307.086,
+     "end": 307.286
+    },
+    {
+     "w": "fighter-bombers.",
+     "start": 307.286,
+     "end": 308.359
+    }
+   ]
+  },
+  {
+   "scene": 55,
+   "text": "As long as the weather holds, Bastogne is on its own.",
+   "start": 308.859,
+   "end": 311.967,
+   "words": [
+    {
+     "w": "As",
+     "start": 308.759,
+     "end": 308.979
+    },
+    {
+     "w": "long",
+     "start": 308.979,
+     "end": 309.119
+    },
+    {
+     "w": "as",
+     "start": 309.119,
+     "end": 309.319
+    },
+    {
+     "w": "the",
+     "start": 309.319,
+     "end": 309.439
+    },
+    {
+     "w": "weather",
+     "start": 309.439,
+     "end": 309.599
+    },
+    {
+     "w": "holds,",
+     "start": 309.599,
+     "end": 310.059
+    },
+    {
+     "w": "Bastogne",
+     "start": 310.059,
+     "end": 310.959
+    },
+    {
+     "w": "is",
+     "start": 310.959,
+     "end": 311.179
+    },
+    {
+     "w": "on",
+     "start": 311.179,
+     "end": 311.299
+    },
+    {
+     "w": "its",
+     "start": 311.299,
+     "end": 311.479
+    },
+    {
+     "w": "own.",
+     "start": 311.479,
+     "end": 311.719
+    }
+   ]
+  },
+  {
+   "scene": 56,
+   "text": "Day seven. December 22nd.",
+   "start": 312.967,
+   "end": 315.199,
+   "words": [
+    {
+     "w": "Day",
+     "start": 312.867,
+     "end": 313.087
+    },
+    {
+     "w": "seven.",
+     "start": 313.087,
+     "end": 313.787
+    },
+    {
+     "w": "December",
+     "start": 313.787,
+     "end": 314.227
+    },
+    {
+     "w": "22nd.",
+     "start": 314.227,
+     "end": 315.147
+    }
+   ]
+  },
+  {
+   "scene": 57,
+   "text": "A small German party walks toward the American lines under a flag of truce.",
+   "start": 315.699,
+   "end": 320.645,
+   "words": [
+    {
+     "w": "A",
+     "start": 315.599,
+     "end": 315.759
+    },
+    {
+     "w": "small",
+     "start": 315.759,
+     "end": 316.039
+    },
+    {
+     "w": "German",
+     "start": 316.039,
+     "end": 316.399
+    },
+    {
+     "w": "party",
+     "start": 316.399,
+     "end": 316.939
+    },
+    {
+     "w": "walks",
+     "start": 316.939,
+     "end": 317.539
+    },
+    {
+     "w": "toward",
+     "start": 317.539,
+     "end": 317.899
+    },
+    {
+     "w": "the",
+     "start": 317.899,
+     "end": 318.059
+    },
+    {
+     "w": "American",
+     "start": 318.059,
+     "end": 318.419
+    },
+    {
+     "w": "lines",
+     "start": 318.419,
+     "end": 318.839
+    },
+    {
+     "w": "under",
+     "start": 318.839,
+     "end": 319.399
+    },
+    {
+     "w": "a",
+     "start": 319.399,
+     "end": 319.519
+    },
+    {
+     "w": "flag",
+     "start": 319.519,
+     "end": 319.759
+    },
+    {
+     "w": "of",
+     "start": 319.759,
+     "end": 319.979
+    },
+    {
+     "w": "truce.",
+     "start": 319.979,
+     "end": 320.219
+    }
+   ]
+  },
+  {
+   "scene": 58,
+   "text": "They bring a typed letter from the German corps commander, General Heinrich von L\u00fcttwitz.",
+   "start": 321.145,
+   "end": 326.156,
+   "words": [
+    {
+     "w": "They",
+     "start": 321.045,
+     "end": 321.225
+    },
+    {
+     "w": "bring",
+     "start": 321.225,
+     "end": 321.385
+    },
+    {
+     "w": "a",
+     "start": 321.385,
+     "end": 321.545
+    },
+    {
+     "w": "typed",
+     "start": 321.545,
+     "end": 321.745
+    },
+    {
+     "w": "letter",
+     "start": 321.745,
+     "end": 322.105
+    },
+    {
+     "w": "from",
+     "start": 322.105,
+     "end": 322.405
+    },
+    {
+     "w": "the",
+     "start": 322.405,
+     "end": 322.525
+    },
+    {
+     "w": "German",
+     "start": 322.525,
+     "end": 322.785
+    },
+    {
+     "w": "corps",
+     "start": 322.785,
+     "end": 323.105
+    },
+    {
+     "w": "commander,",
+     "start": 323.105,
+     "end": 323.505
+    },
+    {
+     "w": "General",
+     "start": 324.445,
+     "end": 324.445
+    },
+    {
+     "w": "Heinrich",
+     "start": 324.445,
+     "end": 325.085
+    },
+    {
+     "w": "von",
+     "start": 325.085,
+     "end": 325.265
+    },
+    {
+     "w": "L\u00fcttwitz.",
+     "start": 325.265,
+     "end": 326.156
+    }
+   ]
+  },
+  {
+   "scene": 59,
+   "text": "It says the Americans are encircled by strong German armored units.",
+   "start": 326.656,
+   "end": 330.667,
+   "words": [
+    {
+     "w": "It",
+     "start": 326.556,
+     "end": 326.736
+    },
+    {
+     "w": "says",
+     "start": 326.736,
+     "end": 326.936
+    },
+    {
+     "w": "the",
+     "start": 326.936,
+     "end": 327.136
+    },
+    {
+     "w": "Americans",
+     "start": 327.136,
+     "end": 327.516
+    },
+    {
+     "w": "are",
+     "start": 327.516,
+     "end": 327.896
+    },
+    {
+     "w": "encircled",
+     "start": 327.896,
+     "end": 328.456
+    },
+    {
+     "w": "by",
+     "start": 328.456,
+     "end": 328.636
+    },
+    {
+     "w": "strong",
+     "start": 328.636,
+     "end": 329.016
+    },
+    {
+     "w": "German",
+     "start": 329.016,
+     "end": 329.536
+    },
+    {
+     "w": "armored",
+     "start": 329.536,
+     "end": 329.976
+    },
+    {
+     "w": "units.",
+     "start": 329.976,
+     "end": 330.316
+    }
+   ]
+  },
+  {
+   "scene": 60,
+   "text": "There is, it says, only one possibility to save them from total annihilation: the honorable surrender of the town.",
+   "start": 331.067,
+   "end": 338.625,
+   "words": [
+    {
+     "w": "There",
+     "start": 330.967,
+     "end": 331.187
+    },
+    {
+     "w": "is,",
+     "start": 331.187,
+     "end": 331.387
+    },
+    {
+     "w": "it",
+     "start": 331.507,
+     "end": 331.607
+    },
+    {
+     "w": "says,",
+     "start": 331.607,
+     "end": 331.867
+    },
+    {
+     "w": "only",
+     "start": 332.387,
+     "end": 332.727
+    },
+    {
+     "w": "one",
+     "start": 332.727,
+     "end": 332.967
+    },
+    {
+     "w": "possibility",
+     "start": 332.967,
+     "end": 333.447
+    },
+    {
+     "w": "to",
+     "start": 333.447,
+     "end": 333.927
+    },
+    {
+     "w": "save",
+     "start": 333.927,
+     "end": 334.207
+    },
+    {
+     "w": "them",
+     "start": 334.207,
+     "end": 334.487
+    },
+    {
+     "w": "from",
+     "start": 334.487,
+     "end": 334.687
+    },
+    {
+     "w": "total",
+     "start": 334.687,
+     "end": 335.007
+    },
+    {
+     "w": "annihilation:",
+     "start": 335.007,
+     "end": 335.627
+    },
+    {
+     "w": "the",
+     "start": 336.587,
+     "end": 336.587
+    },
+    {
+     "w": "honorable",
+     "start": 336.587,
+     "end": 336.967
+    },
+    {
+     "w": "surrender",
+     "start": 336.967,
+     "end": 337.487
+    },
+    {
+     "w": "of",
+     "start": 337.487,
+     "end": 337.887
+    },
+    {
+     "w": "the",
+     "start": 337.887,
+     "end": 337.987
+    },
+    {
+     "w": "town.",
+     "start": 337.987,
+     "end": 338.247
+    }
+   ]
+  },
+  {
+   "scene": 61,
+   "text": "They will have two hours to think it over.",
+   "start": 339.125,
+   "end": 341.275,
+   "words": [
+    {
+     "w": "They",
+     "start": 339.025,
+     "end": 339.205
+    },
+    {
+     "w": "will",
+     "start": 339.205,
+     "end": 339.325
+    },
+    {
+     "w": "have",
+     "start": 339.325,
+     "end": 339.485
+    },
+    {
+     "w": "two",
+     "start": 339.485,
+     "end": 339.685
+    },
+    {
+     "w": "hours",
+     "start": 339.685,
+     "end": 340.125
+    },
+    {
+     "w": "to",
+     "start": 340.125,
+     "end": 340.405
+    },
+    {
+     "w": "think",
+     "start": 340.405,
+     "end": 340.545
+    },
+    {
+     "w": "it",
+     "start": 340.545,
+     "end": 340.725
+    },
+    {
+     "w": "over.",
+     "start": 340.725,
+     "end": 341.045
+    }
+   ]
+  },
+  {
+   "scene": 62,
+   "text": "If they refuse, one German artillery corps and six heavy anti-aircraft battalions are ready to open fire.",
+   "start": 341.675,
+   "end": 349.278,
+   "words": [
+    {
+     "w": "If",
+     "start": 341.575,
+     "end": 341.775
+    },
+    {
+     "w": "they",
+     "start": 341.775,
+     "end": 341.935
+    },
+    {
+     "w": "refuse,",
+     "start": 341.935,
+     "end": 342.215
+    },
+    {
+     "w": "one",
+     "start": 342.915,
+     "end": 343.195
+    },
+    {
+     "w": "German",
+     "start": 343.195,
+     "end": 343.575
+    },
+    {
+     "w": "artillery",
+     "start": 343.575,
+     "end": 343.875
+    },
+    {
+     "w": "corps",
+     "start": 343.875,
+     "end": 344.475
+    },
+    {
+     "w": "and",
+     "start": 344.475,
+     "end": 344.955
+    },
+    {
+     "w": "six",
+     "start": 344.955,
+     "end": 345.175
+    },
+    {
+     "w": "heavy",
+     "start": 345.175,
+     "end": 345.615
+    },
+    {
+     "w": "anti-aircraft",
+     "start": 345.615,
+     "end": 346.535
+    },
+    {
+     "w": "battalions",
+     "start": 346.535,
+     "end": 347.175
+    },
+    {
+     "w": "are",
+     "start": 347.175,
+     "end": 347.835
+    },
+    {
+     "w": "ready",
+     "start": 347.835,
+     "end": 348.055
+    },
+    {
+     "w": "to",
+     "start": 348.055,
+     "end": 348.275
+    },
+    {
+     "w": "open",
+     "start": 348.275,
+     "end": 348.595
+    },
+    {
+     "w": "fire.",
+     "start": 348.595,
+     "end": 348.995
+    }
+   ]
+  },
+  {
+   "scene": 63,
+   "text": "The letter is carried to McAuliffe's headquarters.",
+   "start": 349.978,
+   "end": 352.705,
+   "words": [
+    {
+     "w": "The",
+     "start": 349.878,
+     "end": 350.058
+    },
+    {
+     "w": "letter",
+     "start": 350.058,
+     "end": 350.258
+    },
+    {
+     "w": "is",
+     "start": 350.258,
+     "end": 350.538
+    },
+    {
+     "w": "carried",
+     "start": 350.538,
+     "end": 350.898
+    },
+    {
+     "w": "to",
+     "start": 350.898,
+     "end": 351.198
+    },
+    {
+     "w": "McAuliffe's",
+     "start": 351.198,
+     "end": 351.878
+    },
+    {
+     "w": "headquarters.",
+     "start": 351.878,
+     "end": 352.258
+    }
+   ]
+  },
+  {
+   "scene": 64,
+   "text": "According to those in the room, he reads it, crumples it into a ball, throws it in the wastebasket, and mutters: Aw, nuts.",
+   "start": 353.105,
+   "end": 360.489,
+   "words": [
+    {
+     "w": "According",
+     "start": 353.005,
+     "end": 353.405
+    },
+    {
+     "w": "to",
+     "start": 353.405,
+     "end": 353.625
+    },
+    {
+     "w": "those",
+     "start": 353.625,
+     "end": 353.825
+    },
+    {
+     "w": "in",
+     "start": 353.825,
+     "end": 354.005
+    },
+    {
+     "w": "the",
+     "start": 354.005,
+     "end": 354.105
+    },
+    {
+     "w": "room,",
+     "start": 354.105,
+     "end": 354.385
+    },
+    {
+     "w": "he",
+     "start": 354.625,
+     "end": 354.685
+    },
+    {
+     "w": "reads",
+     "start": 354.685,
+     "end": 354.985
+    },
+    {
+     "w": "it,",
+     "start": 354.985,
+     "end": 355.205
+    },
+    {
+     "w": "crumples",
+     "start": 355.525,
+     "end": 355.825
+    },
+    {
+     "w": "it",
+     "start": 355.825,
+     "end": 355.965
+    },
+    {
+     "w": "into",
+     "start": 355.965,
+     "end": 356.145
+    },
+    {
+     "w": "a",
+     "start": 356.145,
+     "end": 356.265
+    },
+    {
+     "w": "ball,",
+     "start": 356.265,
+     "end": 356.545
+    },
+    {
+     "w": "throws",
+     "start": 356.885,
+     "end": 357.085
+    },
+    {
+     "w": "it",
+     "start": 357.085,
+     "end": 357.405
+    },
+    {
+     "w": "in",
+     "start": 357.405,
+     "end": 357.465
+    },
+    {
+     "w": "the",
+     "start": 357.465,
+     "end": 357.565
+    },
+    {
+     "w": "wastebasket,",
+     "start": 357.565,
+     "end": 358.105
+    },
+    {
+     "w": "and",
+     "start": 358.105,
+     "end": 358.485
+    },
+    {
+     "w": "mutters:",
+     "start": 358.485,
+     "end": 358.845
+    },
+    {
+     "w": "Aw,",
+     "start": 358.845,
+     "end": 359.665
+    },
+    {
+     "w": "nuts.",
+     "start": 359.665,
+     "end": 360.085
+    }
+   ]
+  },
+  {
+   "scene": 65,
+   "text": "But a formal demand needs a formal reply.",
+   "start": 361.089,
+   "end": 364.022,
+   "words": [
+    {
+     "w": "But",
+     "start": 360.989,
+     "end": 361.169
+    },
+    {
+     "w": "a",
+     "start": 361.169,
+     "end": 361.209
+    },
+    {
+     "w": "formal",
+     "start": 361.209,
+     "end": 361.589
+    },
+    {
+     "w": "demand",
+     "start": 361.589,
+     "end": 362.069
+    },
+    {
+     "w": "needs",
+     "start": 362.069,
+     "end": 362.689
+    },
+    {
+     "w": "a",
+     "start": 362.689,
+     "end": 362.889
+    },
+    {
+     "w": "formal",
+     "start": 362.889,
+     "end": 363.229
+    },
+    {
+     "w": "reply.",
+     "start": 363.229,
+     "end": 363.629
+    }
+   ]
+  },
+  {
+   "scene": 66,
+   "text": "So the official answer is typed.",
+   "start": 364.422,
+   "end": 366.288,
+   "words": [
+    {
+     "w": "So",
+     "start": 364.322,
+     "end": 364.542
+    },
+    {
+     "w": "the",
+     "start": 364.542,
+     "end": 364.642
+    },
+    {
+     "w": "official",
+     "start": 364.642,
+     "end": 364.882
+    },
+    {
+     "w": "answer",
+     "start": 364.882,
+     "end": 365.362
+    },
+    {
+     "w": "is",
+     "start": 365.362,
+     "end": 365.682
+    },
+    {
+     "w": "typed.",
+     "start": 365.682,
+     "end": 365.982
+    }
+   ]
+  },
+  {
+   "scene": 67,
+   "text": "To the German Commander. Nuts! The American Commander.",
+   "start": 366.788,
+   "end": 370.149,
+   "words": [
+    {
+     "w": "To",
+     "start": 366.688,
+     "end": 366.868
+    },
+    {
+     "w": "the",
+     "start": 366.868,
+     "end": 366.968
+    },
+    {
+     "w": "German",
+     "start": 366.968,
+     "end": 367.228
+    },
+    {
+     "w": "Commander.",
+     "start": 367.228,
+     "end": 367.808
+    },
+    {
+     "w": "Nuts!",
+     "start": 368.128,
+     "end": 368.488
+    },
+    {
+     "w": "The",
+     "start": 368.868,
+     "end": 368.948
+    },
+    {
+     "w": "American",
+     "start": 368.948,
+     "end": 369.248
+    },
+    {
+     "w": "Commander.",
+     "start": 369.248,
+     "end": 369.668
+    }
+   ]
+  },
+  {
+   "scene": 68,
+   "text": "Colonel Joseph Harper of the 327th Glider Infantry hands it to the German major. He's confused. What does it mean?",
+   "start": 371.149,
+   "end": 379.404,
+   "words": [
+    {
+     "w": "Colonel",
+     "start": 371.049,
+     "end": 371.349
+    },
+    {
+     "w": "Joseph",
+     "start": 371.349,
+     "end": 371.829
+    },
+    {
+     "w": "Harper",
+     "start": 371.829,
+     "end": 372.109
+    },
+    {
+     "w": "of",
+     "start": 372.109,
+     "end": 372.449
+    },
+    {
+     "w": "the",
+     "start": 372.449,
+     "end": 372.569
+    },
+    {
+     "w": "327th",
+     "start": 372.569,
+     "end": 373.769
+    },
+    {
+     "w": "Glider",
+     "start": 373.769,
+     "end": 374.069
+    },
+    {
+     "w": "Infantry",
+     "start": 374.069,
+     "end": 374.549
+    },
+    {
+     "w": "hands",
+     "start": 374.549,
+     "end": 375.109
+    },
+    {
+     "w": "it",
+     "start": 375.109,
+     "end": 375.369
+    },
+    {
+     "w": "to",
+     "start": 375.369,
+     "end": 375.509
+    },
+    {
+     "w": "the",
+     "start": 375.509,
+     "end": 375.609
+    },
+    {
+     "w": "German",
+     "start": 375.609,
+     "end": 375.929
+    },
+    {
+     "w": "major.",
+     "start": 375.929,
+     "end": 376.229
+    },
+    {
+     "w": "He's",
+     "start": 377.189,
+     "end": 377.309
+    },
+    {
+     "w": "confused.",
+     "start": 377.309,
+     "end": 377.529
+    },
+    {
+     "w": "What",
+     "start": 378.569,
+     "end": 378.609
+    },
+    {
+     "w": "does",
+     "start": 378.609,
+     "end": 378.749
+    },
+    {
+     "w": "it",
+     "start": 378.749,
+     "end": 378.869
+    },
+    {
+     "w": "mean?",
+     "start": 378.869,
+     "end": 379.089
+    }
+   ]
+  },
+  {
+   "scene": 69,
+   "text": "Harper tells them: in plain English, go to hell.",
+   "start": 379.904,
+   "end": 382.901,
+   "words": [
+    {
+     "w": "Harper",
+     "start": 379.804,
+     "end": 380.064
+    },
+    {
+     "w": "tells",
+     "start": 380.064,
+     "end": 380.424
+    },
+    {
+     "w": "them:",
+     "start": 380.424,
+     "end": 380.764
+    },
+    {
+     "w": "in",
+     "start": 380.764,
+     "end": 381.224
+    },
+    {
+     "w": "plain",
+     "start": 381.224,
+     "end": 381.464
+    },
+    {
+     "w": "English,",
+     "start": 381.464,
+     "end": 381.904
+    },
+    {
+     "w": "go",
+     "start": 381.904,
+     "end": 382.244
+    },
+    {
+     "w": "to",
+     "start": 382.244,
+     "end": 382.424
+    },
+    {
+     "w": "hell.",
+     "start": 382.424,
+     "end": 382.664
+    }
+   ]
+  },
+  {
+   "scene": 70,
+   "text": "The attacks keep coming. The ring holds.",
+   "start": 384.101,
+   "end": 386.584,
+   "words": [
+    {
+     "w": "The",
+     "start": 384.001,
+     "end": 384.181
+    },
+    {
+     "w": "attacks",
+     "start": 384.181,
+     "end": 384.461
+    },
+    {
+     "w": "keep",
+     "start": 384.461,
+     "end": 384.801
+    },
+    {
+     "w": "coming.",
+     "start": 384.801,
+     "end": 385.221
+    },
+    {
+     "w": "The",
+     "start": 385.501,
+     "end": 385.601
+    },
+    {
+     "w": "ring",
+     "start": 385.601,
+     "end": 385.781
+    },
+    {
+     "w": "holds.",
+     "start": 385.781,
+     "end": 386.181
+    }
+   ]
+  },
+  {
+   "scene": 71,
+   "text": "Then, on the morning of December 23rd, the men in the foxholes look up.",
+   "start": 387.084,
+   "end": 391.528,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 386.984,
+     "end": 387.284
+    },
+    {
+     "w": "on",
+     "start": 387.444,
+     "end": 387.524
+    },
+    {
+     "w": "the",
+     "start": 387.524,
+     "end": 387.624
+    },
+    {
+     "w": "morning",
+     "start": 387.624,
+     "end": 387.844
+    },
+    {
+     "w": "of",
+     "start": 387.844,
+     "end": 388.044
+    },
+    {
+     "w": "December",
+     "start": 388.044,
+     "end": 388.464
+    },
+    {
+     "w": "23rd,",
+     "start": 388.464,
+     "end": 389.264
+    },
+    {
+     "w": "the",
+     "start": 389.664,
+     "end": 389.684
+    },
+    {
+     "w": "men",
+     "start": 389.684,
+     "end": 389.884
+    },
+    {
+     "w": "in",
+     "start": 389.884,
+     "end": 390.064
+    },
+    {
+     "w": "the",
+     "start": 390.064,
+     "end": 390.144
+    },
+    {
+     "w": "foxholes",
+     "start": 390.144,
+     "end": 390.744
+    },
+    {
+     "w": "look",
+     "start": 390.744,
+     "end": 391.044
+    },
+    {
+     "w": "up.",
+     "start": 391.044,
+     "end": 391.324
+    }
+   ]
+  },
+  {
+   "scene": 72,
+   "text": "The clouds are breaking.",
+   "start": 392.028,
+   "end": 393.475,
+   "words": [
+    {
+     "w": "The",
+     "start": 391.928,
+     "end": 392.128
+    },
+    {
+     "w": "clouds",
+     "start": 392.128,
+     "end": 392.488
+    },
+    {
+     "w": "are",
+     "start": 392.488,
+     "end": 392.808
+    },
+    {
+     "w": "breaking.",
+     "start": 392.808,
+     "end": 393.048
+    }
+   ]
+  },
+  {
+   "scene": 73,
+   "text": "Out of a clear, freezing sky come the transport planes. C-47s.",
+   "start": 394.275,
+   "end": 399.001,
+   "words": [
+    {
+     "w": "Out",
+     "start": 394.175,
+     "end": 394.375
+    },
+    {
+     "w": "of",
+     "start": 394.375,
+     "end": 394.475
+    },
+    {
+     "w": "a",
+     "start": 394.475,
+     "end": 394.535
+    },
+    {
+     "w": "clear,",
+     "start": 394.535,
+     "end": 394.775
+    },
+    {
+     "w": "freezing",
+     "start": 394.775,
+     "end": 395.255
+    },
+    {
+     "w": "sky",
+     "start": 395.255,
+     "end": 395.755
+    },
+    {
+     "w": "come",
+     "start": 395.755,
+     "end": 396.055
+    },
+    {
+     "w": "the",
+     "start": 396.055,
+     "end": 396.175
+    },
+    {
+     "w": "transport",
+     "start": 396.175,
+     "end": 396.415
+    },
+    {
+     "w": "planes.",
+     "start": 396.415,
+     "end": 396.915
+    },
+    {
+     "w": "C-47s.",
+     "start": 396.915,
+     "end": 399.001
+    }
+   ]
+  },
+  {
+   "scene": 74,
+   "text": "Hundreds of parachutes fill the air above the town.",
+   "start": 399.401,
+   "end": 402.298,
+   "words": [
+    {
+     "w": "Hundreds",
+     "start": 399.301,
+     "end": 399.701
+    },
+    {
+     "w": "of",
+     "start": 399.701,
+     "end": 399.901
+    },
+    {
+     "w": "parachutes",
+     "start": 399.901,
+     "end": 400.461
+    },
+    {
+     "w": "fill",
+     "start": 400.461,
+     "end": 400.761
+    },
+    {
+     "w": "the",
+     "start": 400.761,
+     "end": 401.001
+    },
+    {
+     "w": "air",
+     "start": 401.001,
+     "end": 401.261
+    },
+    {
+     "w": "above",
+     "start": 401.261,
+     "end": 401.541
+    },
+    {
+     "w": "the",
+     "start": 401.541,
+     "end": 401.741
+    },
+    {
+     "w": "town.",
+     "start": 401.741,
+     "end": 401.981
+    }
+   ]
+  },
+  {
+   "scene": 75,
+   "text": "On four of the next five days, supplies fall on Bastogne, most of all the thing the defenders need most: ammunition.",
+   "start": 402.698,
+   "end": 410.124,
+   "words": [
+    {
+     "w": "On",
+     "start": 402.598,
+     "end": 402.818
+    },
+    {
+     "w": "four",
+     "start": 402.818,
+     "end": 403.018
+    },
+    {
+     "w": "of",
+     "start": 403.018,
+     "end": 403.238
+    },
+    {
+     "w": "the",
+     "start": 403.238,
+     "end": 403.298
+    },
+    {
+     "w": "next",
+     "start": 403.298,
+     "end": 403.438
+    },
+    {
+     "w": "five",
+     "start": 403.438,
+     "end": 403.838
+    },
+    {
+     "w": "days,",
+     "start": 403.838,
+     "end": 404.158
+    },
+    {
+     "w": "supplies",
+     "start": 404.218,
+     "end": 404.598
+    },
+    {
+     "w": "fall",
+     "start": 404.598,
+     "end": 405.038
+    },
+    {
+     "w": "on",
+     "start": 405.038,
+     "end": 405.298
+    },
+    {
+     "w": "Bastogne,",
+     "start": 405.298,
+     "end": 406.498
+    },
+    {
+     "w": "most",
+     "start": 406.498,
+     "end": 406.578
+    },
+    {
+     "w": "of",
+     "start": 406.578,
+     "end": 406.758
+    },
+    {
+     "w": "all",
+     "start": 406.758,
+     "end": 406.998
+    },
+    {
+     "w": "the",
+     "start": 406.998,
+     "end": 407.198
+    },
+    {
+     "w": "thing",
+     "start": 407.198,
+     "end": 407.458
+    },
+    {
+     "w": "the",
+     "start": 407.458,
+     "end": 407.618
+    },
+    {
+     "w": "defenders",
+     "start": 407.618,
+     "end": 407.938
+    },
+    {
+     "w": "need",
+     "start": 407.938,
+     "end": 408.398
+    },
+    {
+     "w": "most:",
+     "start": 408.398,
+     "end": 408.658
+    },
+    {
+     "w": "ammunition.",
+     "start": 409.718,
+     "end": 409.718
+    }
+   ]
+  },
+  {
+   "scene": 76,
+   "text": "Fighter-bombers hunt the German tanks and guns around the perimeter.",
+   "start": 410.624,
+   "end": 414.483,
+   "words": [
+    {
+     "w": "Fighter-bombers",
+     "start": 410.624,
+     "end": 411.164
+    },
+    {
+     "w": "hunt",
+     "start": 411.164,
+     "end": 411.604
+    },
+    {
+     "w": "the",
+     "start": 411.604,
+     "end": 411.844
+    },
+    {
+     "w": "German",
+     "start": 411.844,
+     "end": 412.104
+    },
+    {
+     "w": "tanks",
+     "start": 412.104,
+     "end": 412.444
+    },
+    {
+     "w": "and",
+     "start": 412.444,
+     "end": 413.064
+    },
+    {
+     "w": "guns",
+     "start": 413.064,
+     "end": 413.344
+    },
+    {
+     "w": "around",
+     "start": 413.344,
+     "end": 413.744
+    },
+    {
+     "w": "the",
+     "start": 413.744,
+     "end": 413.944
+    },
+    {
+     "w": "perimeter.",
+     "start": 413.944,
+     "end": 414.184
+    }
+   ]
+  },
+  {
+   "scene": 77,
+   "text": "For the first time in a week, the sky is on the Americans' side.",
+   "start": 414.983,
+   "end": 418.741,
+   "words": [
+    {
+     "w": "For",
+     "start": 414.883,
+     "end": 415.083
+    },
+    {
+     "w": "the",
+     "start": 415.083,
+     "end": 415.163
+    },
+    {
+     "w": "first",
+     "start": 415.163,
+     "end": 415.423
+    },
+    {
+     "w": "time",
+     "start": 415.423,
+     "end": 415.743
+    },
+    {
+     "w": "in",
+     "start": 415.743,
+     "end": 415.903
+    },
+    {
+     "w": "a",
+     "start": 415.903,
+     "end": 415.943
+    },
+    {
+     "w": "week,",
+     "start": 415.943,
+     "end": 416.183
+    },
+    {
+     "w": "the",
+     "start": 416.623,
+     "end": 416.703
+    },
+    {
+     "w": "sky",
+     "start": 416.703,
+     "end": 416.943
+    },
+    {
+     "w": "is",
+     "start": 416.943,
+     "end": 417.343
+    },
+    {
+     "w": "on",
+     "start": 417.343,
+     "end": 417.503
+    },
+    {
+     "w": "the",
+     "start": 417.503,
+     "end": 417.623
+    },
+    {
+     "w": "Americans'",
+     "start": 417.623,
+     "end": 417.783
+    },
+    {
+     "w": "side.",
+     "start": 417.783,
+     "end": 418.483
+    }
+   ]
+  },
+  {
+   "scene": 78,
+   "text": "Day nine. Christmas Eve.",
+   "start": 419.741,
+   "end": 421.407,
+   "words": [
+    {
+     "w": "Day",
+     "start": 419.641,
+     "end": 419.901
+    },
+    {
+     "w": "nine.",
+     "start": 419.901,
+     "end": 420.521
+    },
+    {
+     "w": "Christmas",
+     "start": 420.521,
+     "end": 420.721
+    },
+    {
+     "w": "Eve.",
+     "start": 420.721,
+     "end": 421.081
+    }
+   ]
+  },
+  {
+   "scene": 79,
+   "text": "That night, German bombers attack Bastogne.",
+   "start": 421.907,
+   "end": 424.408,
+   "words": [
+    {
+     "w": "That",
+     "start": 421.807,
+     "end": 422.007
+    },
+    {
+     "w": "night,",
+     "start": 422.007,
+     "end": 422.247
+    },
+    {
+     "w": "German",
+     "start": 422.247,
+     "end": 422.587
+    },
+    {
+     "w": "bombers",
+     "start": 422.587,
+     "end": 423.087
+    },
+    {
+     "w": "attack",
+     "start": 423.087,
+     "end": 423.547
+    },
+    {
+     "w": "Bastogne.",
+     "start": 423.547,
+     "end": 424.408
+    }
+   ]
+  },
+  {
+   "scene": 80,
+   "text": "Bombs hit an aid station in the town. Twenty-one people are killed.",
+   "start": 424.808,
+   "end": 429.025,
+   "words": [
+    {
+     "w": "Bombs",
+     "start": 424.708,
+     "end": 425.048
+    },
+    {
+     "w": "hit",
+     "start": 425.048,
+     "end": 425.428
+    },
+    {
+     "w": "an",
+     "start": 425.428,
+     "end": 425.548
+    },
+    {
+     "w": "aid",
+     "start": 425.548,
+     "end": 425.728
+    },
+    {
+     "w": "station",
+     "start": 425.728,
+     "end": 426.108
+    },
+    {
+     "w": "in",
+     "start": 426.108,
+     "end": 426.368
+    },
+    {
+     "w": "the",
+     "start": 426.368,
+     "end": 426.448
+    },
+    {
+     "w": "town.",
+     "start": 426.448,
+     "end": 426.768
+    },
+    {
+     "w": "Twenty-one",
+     "start": 426.768,
+     "end": 427.668
+    },
+    {
+     "w": "people",
+     "start": 427.668,
+     "end": 428.248
+    },
+    {
+     "w": "are",
+     "start": 428.248,
+     "end": 428.388
+    },
+    {
+     "w": "killed.",
+     "start": 428.388,
+     "end": 428.688
+    }
+   ]
+  },
+  {
+   "scene": 81,
+   "text": "One of them is Ren\u00e9e Lemaire, a Belgian nurse from Bastogne who had volunteered to care for the American wounded.",
+   "start": 429.525,
+   "end": 436.32,
+   "words": [
+    {
+     "w": "One",
+     "start": 429.425,
+     "end": 429.645
+    },
+    {
+     "w": "of",
+     "start": 429.645,
+     "end": 429.765
+    },
+    {
+     "w": "them",
+     "start": 429.765,
+     "end": 429.925
+    },
+    {
+     "w": "is",
+     "start": 429.925,
+     "end": 430.205
+    },
+    {
+     "w": "Ren\u00e9e",
+     "start": 430.205,
+     "end": 430.835
+    },
+    {
+     "w": "Lemaire,",
+     "start": 430.835,
+     "end": 431.465
+    },
+    {
+     "w": "a",
+     "start": 431.465,
+     "end": 431.725
+    },
+    {
+     "w": "Belgian",
+     "start": 431.725,
+     "end": 432.005
+    },
+    {
+     "w": "nurse",
+     "start": 432.005,
+     "end": 432.445
+    },
+    {
+     "w": "from",
+     "start": 432.445,
+     "end": 432.705
+    },
+    {
+     "w": "Bastogne",
+     "start": 432.705,
+     "end": 433.265
+    },
+    {
+     "w": "who",
+     "start": 433.265,
+     "end": 433.645
+    },
+    {
+     "w": "had",
+     "start": 433.645,
+     "end": 433.725
+    },
+    {
+     "w": "volunteered",
+     "start": 433.725,
+     "end": 434.105
+    },
+    {
+     "w": "to",
+     "start": 434.105,
+     "end": 434.545
+    },
+    {
+     "w": "care",
+     "start": 434.545,
+     "end": 434.785
+    },
+    {
+     "w": "for",
+     "start": 434.785,
+     "end": 435.085
+    },
+    {
+     "w": "the",
+     "start": 435.085,
+     "end": 435.205
+    },
+    {
+     "w": "American",
+     "start": 435.205,
+     "end": 435.565
+    },
+    {
+     "w": "wounded.",
+     "start": 435.565,
+     "end": 435.945
+    }
+   ]
+  },
+  {
+   "scene": 82,
+   "text": "By one account, she carried six soldiers out of the burning building, and died trying to save a seventh.",
+   "start": 436.82,
+   "end": 442.723,
+   "words": [
+    {
+     "w": "By",
+     "start": 436.72,
+     "end": 436.92
+    },
+    {
+     "w": "one",
+     "start": 436.92,
+     "end": 437.14
+    },
+    {
+     "w": "account,",
+     "start": 437.14,
+     "end": 437.44
+    },
+    {
+     "w": "she",
+     "start": 437.94,
+     "end": 438.02
+    },
+    {
+     "w": "carried",
+     "start": 438.02,
+     "end": 438.26
+    },
+    {
+     "w": "six",
+     "start": 438.26,
+     "end": 438.54
+    },
+    {
+     "w": "soldiers",
+     "start": 438.54,
+     "end": 439.1
+    },
+    {
+     "w": "out",
+     "start": 439.1,
+     "end": 439.42
+    },
+    {
+     "w": "of",
+     "start": 439.42,
+     "end": 439.52
+    },
+    {
+     "w": "the",
+     "start": 439.52,
+     "end": 439.58
+    },
+    {
+     "w": "burning",
+     "start": 439.58,
+     "end": 439.78
+    },
+    {
+     "w": "building,",
+     "start": 439.78,
+     "end": 440.16
+    },
+    {
+     "w": "and",
+     "start": 440.16,
+     "end": 440.84
+    },
+    {
+     "w": "died",
+     "start": 440.84,
+     "end": 441.12
+    },
+    {
+     "w": "trying",
+     "start": 441.12,
+     "end": 441.56
+    },
+    {
+     "w": "to",
+     "start": 441.56,
+     "end": 441.74
+    },
+    {
+     "w": "save",
+     "start": 441.74,
+     "end": 441.98
+    },
+    {
+     "w": "a",
+     "start": 441.98,
+     "end": 442.12
+    },
+    {
+     "w": "seventh.",
+     "start": 442.12,
+     "end": 442.42
+    }
+   ]
+  },
+  {
+   "scene": 83,
+   "text": "Another volunteer nurse, Augusta Chiwy, survived. In 2011, the United States honored her for her service.",
+   "start": 443.323,
+   "end": 450.673,
+   "words": [
+    {
+     "w": "Another",
+     "start": 443.223,
+     "end": 443.563
+    },
+    {
+     "w": "volunteer",
+     "start": 443.563,
+     "end": 444.023
+    },
+    {
+     "w": "nurse,",
+     "start": 444.023,
+     "end": 444.703
+    },
+    {
+     "w": "Augusta",
+     "start": 444.923,
+     "end": 445.303
+    },
+    {
+     "w": "Chiwy,",
+     "start": 445.303,
+     "end": 446.043
+    },
+    {
+     "w": "survived.",
+     "start": 446.043,
+     "end": 446.343
+    },
+    {
+     "w": "In",
+     "start": 447.363,
+     "end": 447.363
+    },
+    {
+     "w": "2011,",
+     "start": 447.363,
+     "end": 447.883
+    },
+    {
+     "w": "the",
+     "start": 447.883,
+     "end": 448.363
+    },
+    {
+     "w": "United",
+     "start": 448.363,
+     "end": 448.583
+    },
+    {
+     "w": "States",
+     "start": 448.583,
+     "end": 449.083
+    },
+    {
+     "w": "honored",
+     "start": 449.083,
+     "end": 449.463
+    },
+    {
+     "w": "her",
+     "start": 449.463,
+     "end": 449.703
+    },
+    {
+     "w": "for",
+     "start": 449.703,
+     "end": 449.863
+    },
+    {
+     "w": "her",
+     "start": 449.863,
+     "end": 449.983
+    },
+    {
+     "w": "service.",
+     "start": 449.983,
+     "end": 450.383
+    }
+   ]
+  },
+  {
+   "scene": 84,
+   "text": "Day ten. Christmas Day. The Germans launch their biggest assault yet, against the western side of the ring.",
+   "start": 451.473,
+   "end": 458.171,
+   "words": [
+    {
+     "w": "Day",
+     "start": 451.373,
+     "end": 451.573
+    },
+    {
+     "w": "ten.",
+     "start": 451.573,
+     "end": 452.233
+    },
+    {
+     "w": "Christmas",
+     "start": 452.233,
+     "end": 452.493
+    },
+    {
+     "w": "Day.",
+     "start": 452.493,
+     "end": 452.913
+    },
+    {
+     "w": "The",
+     "start": 453.633,
+     "end": 453.673
+    },
+    {
+     "w": "Germans",
+     "start": 453.673,
+     "end": 453.953
+    },
+    {
+     "w": "launch",
+     "start": 453.953,
+     "end": 454.373
+    },
+    {
+     "w": "their",
+     "start": 454.373,
+     "end": 454.713
+    },
+    {
+     "w": "biggest",
+     "start": 454.713,
+     "end": 454.953
+    },
+    {
+     "w": "assault",
+     "start": 454.953,
+     "end": 455.513
+    },
+    {
+     "w": "yet,",
+     "start": 455.513,
+     "end": 455.853
+    },
+    {
+     "w": "against",
+     "start": 455.853,
+     "end": 456.453
+    },
+    {
+     "w": "the",
+     "start": 456.453,
+     "end": 456.733
+    },
+    {
+     "w": "western",
+     "start": 456.733,
+     "end": 456.913
+    },
+    {
+     "w": "side",
+     "start": 456.913,
+     "end": 457.473
+    },
+    {
+     "w": "of",
+     "start": 457.473,
+     "end": 457.573
+    },
+    {
+     "w": "the",
+     "start": 457.573,
+     "end": 457.673
+    },
+    {
+     "w": "ring.",
+     "start": 457.673,
+     "end": 457.893
+    }
+   ]
+  },
+  {
+   "scene": 85,
+   "text": "German tanks break through the line in the west.",
+   "start": 458.671,
+   "end": 461.205,
+   "words": [
+    {
+     "w": "German",
+     "start": 458.571,
+     "end": 458.931
+    },
+    {
+     "w": "tanks",
+     "start": 458.931,
+     "end": 459.271
+    },
+    {
+     "w": "break",
+     "start": 459.271,
+     "end": 459.631
+    },
+    {
+     "w": "through",
+     "start": 459.631,
+     "end": 459.911
+    },
+    {
+     "w": "the",
+     "start": 459.911,
+     "end": 460.051
+    },
+    {
+     "w": "line",
+     "start": 460.051,
+     "end": 460.271
+    },
+    {
+     "w": "in",
+     "start": 460.271,
+     "end": 460.531
+    },
+    {
+     "w": "the",
+     "start": 460.531,
+     "end": 460.651
+    },
+    {
+     "w": "west.",
+     "start": 460.651,
+     "end": 460.851
+    }
+   ]
+  },
+  {
+   "scene": 86,
+   "text": "But the glider infantry hold their foxholes, and the panzers behind them are destroyed by paratroopers and tank destroyers.",
+   "start": 461.605,
+   "end": 469.206,
+   "words": [
+    {
+     "w": "But",
+     "start": 461.505,
+     "end": 461.685
+    },
+    {
+     "w": "the",
+     "start": 461.685,
+     "end": 461.765
+    },
+    {
+     "w": "glider",
+     "start": 461.765,
+     "end": 462.125
+    },
+    {
+     "w": "infantry",
+     "start": 462.125,
+     "end": 462.525
+    },
+    {
+     "w": "hold",
+     "start": 462.525,
+     "end": 463.005
+    },
+    {
+     "w": "their",
+     "start": 463.005,
+     "end": 463.305
+    },
+    {
+     "w": "foxholes,",
+     "start": 463.305,
+     "end": 463.945
+    },
+    {
+     "w": "and",
+     "start": 464.585,
+     "end": 464.725
+    },
+    {
+     "w": "the",
+     "start": 464.725,
+     "end": 464.825
+    },
+    {
+     "w": "panzers",
+     "start": 464.825,
+     "end": 465.265
+    },
+    {
+     "w": "behind",
+     "start": 465.265,
+     "end": 465.705
+    },
+    {
+     "w": "them",
+     "start": 465.705,
+     "end": 466.005
+    },
+    {
+     "w": "are",
+     "start": 466.005,
+     "end": 466.185
+    },
+    {
+     "w": "destroyed",
+     "start": 466.185,
+     "end": 466.505
+    },
+    {
+     "w": "by",
+     "start": 466.505,
+     "end": 466.945
+    },
+    {
+     "w": "paratroopers",
+     "start": 466.945,
+     "end": 467.705
+    },
+    {
+     "w": "and",
+     "start": 467.705,
+     "end": 467.965
+    },
+    {
+     "w": "tank",
+     "start": 467.965,
+     "end": 468.185
+    },
+    {
+     "w": "destroyers.",
+     "start": 468.185,
+     "end": 469.025
+    }
+   ]
+  },
+  {
+   "scene": 87,
+   "text": "By the end of the day, the line is closed again.",
+   "start": 469.706,
+   "end": 472.356,
+   "words": [
+    {
+     "w": "By",
+     "start": 469.606,
+     "end": 469.786
+    },
+    {
+     "w": "the",
+     "start": 469.786,
+     "end": 469.906
+    },
+    {
+     "w": "end",
+     "start": 469.906,
+     "end": 470.086
+    },
+    {
+     "w": "of",
+     "start": 470.086,
+     "end": 470.206
+    },
+    {
+     "w": "the",
+     "start": 470.206,
+     "end": 470.326
+    },
+    {
+     "w": "day,",
+     "start": 470.326,
+     "end": 470.566
+    },
+    {
+     "w": "the",
+     "start": 470.806,
+     "end": 470.906
+    },
+    {
+     "w": "line",
+     "start": 470.906,
+     "end": 471.166
+    },
+    {
+     "w": "is",
+     "start": 471.166,
+     "end": 471.426
+    },
+    {
+     "w": "closed",
+     "start": 471.426,
+     "end": 471.646
+    },
+    {
+     "w": "again.",
+     "start": 471.646,
+     "end": 472.066
+    }
+   ]
+  },
+  {
+   "scene": 88,
+   "text": "On Christmas Eve, McAuliffe had sent a message to every man in the town.",
+   "start": 472.956,
+   "end": 477.463,
+   "words": [
+    {
+     "w": "On",
+     "start": 472.856,
+     "end": 473.076
+    },
+    {
+     "w": "Christmas",
+     "start": 473.076,
+     "end": 473.356
+    },
+    {
+     "w": "Eve,",
+     "start": 473.356,
+     "end": 473.816
+    },
+    {
+     "w": "McAuliffe",
+     "start": 473.816,
+     "end": 474.976
+    },
+    {
+     "w": "had",
+     "start": 474.976,
+     "end": 475.116
+    },
+    {
+     "w": "sent",
+     "start": 475.116,
+     "end": 475.316
+    },
+    {
+     "w": "a",
+     "start": 475.316,
+     "end": 475.476
+    },
+    {
+     "w": "message",
+     "start": 475.476,
+     "end": 475.756
+    },
+    {
+     "w": "to",
+     "start": 475.756,
+     "end": 476.056
+    },
+    {
+     "w": "every",
+     "start": 476.056,
+     "end": 476.276
+    },
+    {
+     "w": "man",
+     "start": 476.276,
+     "end": 476.636
+    },
+    {
+     "w": "in",
+     "start": 476.636,
+     "end": 476.796
+    },
+    {
+     "w": "the",
+     "start": 476.796,
+     "end": 476.896
+    },
+    {
+     "w": "town.",
+     "start": 476.896,
+     "end": 477.176
+    }
+   ]
+  },
+  {
+   "scene": 89,
+   "text": "What's merry about all this, you ask? We're fighting. It's cold. We aren't home.",
+   "start": 477.863,
+   "end": 482.121,
+   "words": [
+    {
+     "w": "What's",
+     "start": 477.763,
+     "end": 478.063
+    },
+    {
+     "w": "merry",
+     "start": 478.063,
+     "end": 478.223
+    },
+    {
+     "w": "about",
+     "start": 478.223,
+     "end": 478.523
+    },
+    {
+     "w": "all",
+     "start": 478.523,
+     "end": 478.723
+    },
+    {
+     "w": "this,",
+     "start": 478.723,
+     "end": 478.923
+    },
+    {
+     "w": "you",
+     "start": 478.963,
+     "end": 479.063
+    },
+    {
+     "w": "ask?",
+     "start": 479.063,
+     "end": 479.263
+    },
+    {
+     "w": "We're",
+     "start": 479.783,
+     "end": 479.843
+    },
+    {
+     "w": "fighting.",
+     "start": 479.843,
+     "end": 480.203
+    },
+    {
+     "w": "It's",
+     "start": 480.523,
+     "end": 480.623
+    },
+    {
+     "w": "cold.",
+     "start": 480.623,
+     "end": 480.863
+    },
+    {
+     "w": "We",
+     "start": 481.383,
+     "end": 481.403
+    },
+    {
+     "w": "aren't",
+     "start": 481.403,
+     "end": 481.603
+    },
+    {
+     "w": "home.",
+     "start": 481.603,
+     "end": 481.783
+    }
+   ]
+  },
+  {
+   "scene": 90,
+   "text": "Then: We have stopped cold everything that has been thrown at us from the North, East, South and West.",
+   "start": 482.621,
+   "end": 488.549,
+   "words": [
+    {
+     "w": "Then:",
+     "start": 482.521,
+     "end": 482.841
+    },
+    {
+     "w": "We",
+     "start": 482.841,
+     "end": 483.021
+    },
+    {
+     "w": "have",
+     "start": 483.021,
+     "end": 483.121
+    },
+    {
+     "w": "stopped",
+     "start": 483.121,
+     "end": 483.381
+    },
+    {
+     "w": "cold",
+     "start": 483.381,
+     "end": 483.701
+    },
+    {
+     "w": "everything",
+     "start": 483.701,
+     "end": 484.121
+    },
+    {
+     "w": "that",
+     "start": 484.121,
+     "end": 484.501
+    },
+    {
+     "w": "has",
+     "start": 484.501,
+     "end": 484.601
+    },
+    {
+     "w": "been",
+     "start": 484.601,
+     "end": 484.741
+    },
+    {
+     "w": "thrown",
+     "start": 484.741,
+     "end": 485.061
+    },
+    {
+     "w": "at",
+     "start": 485.061,
+     "end": 485.401
+    },
+    {
+     "w": "us",
+     "start": 485.401,
+     "end": 485.521
+    },
+    {
+     "w": "from",
+     "start": 485.521,
+     "end": 485.741
+    },
+    {
+     "w": "the",
+     "start": 485.741,
+     "end": 485.841
+    },
+    {
+     "w": "North,",
+     "start": 485.841,
+     "end": 486.141
+    },
+    {
+     "w": "East,",
+     "start": 486.581,
+     "end": 486.801
+    },
+    {
+     "w": "South",
+     "start": 487.261,
+     "end": 487.581
+    },
+    {
+     "w": "and",
+     "start": 487.861,
+     "end": 487.901
+    },
+    {
+     "w": "West.",
+     "start": 487.901,
+     "end": 488.161
+    }
+   ]
+  },
+  {
+   "scene": 91,
+   "text": "And it printed, for every soldier to read, the German demand and his one-word reply.",
+   "start": 489.049,
+   "end": 494.565,
+   "words": [
+    {
+     "w": "And",
+     "start": 488.949,
+     "end": 489.129
+    },
+    {
+     "w": "it",
+     "start": 489.129,
+     "end": 489.209
+    },
+    {
+     "w": "printed,",
+     "start": 489.209,
+     "end": 489.389
+    },
+    {
+     "w": "for",
+     "start": 489.389,
+     "end": 489.809
+    },
+    {
+     "w": "every",
+     "start": 489.809,
+     "end": 490.029
+    },
+    {
+     "w": "soldier",
+     "start": 490.029,
+     "end": 490.509
+    },
+    {
+     "w": "to",
+     "start": 490.509,
+     "end": 490.809
+    },
+    {
+     "w": "read,",
+     "start": 490.809,
+     "end": 491.069
+    },
+    {
+     "w": "the",
+     "start": 491.709,
+     "end": 491.749
+    },
+    {
+     "w": "German",
+     "start": 491.749,
+     "end": 492.089
+    },
+    {
+     "w": "demand",
+     "start": 492.089,
+     "end": 492.489
+    },
+    {
+     "w": "and",
+     "start": 492.489,
+     "end": 493.049
+    },
+    {
+     "w": "his",
+     "start": 493.049,
+     "end": 493.169
+    },
+    {
+     "w": "one-word",
+     "start": 493.169,
+     "end": 493.769
+    },
+    {
+     "w": "reply.",
+     "start": 493.769,
+     "end": 494.189
+    }
+   ]
+  },
+  {
+   "scene": 92,
+   "text": "On Christmas Day, he ate dinner with his staff inside the town's Heintz Barracks. They were still surrounded.",
+   "start": 495.165,
+   "end": 501.482,
+   "words": [
+    {
+     "w": "On",
+     "start": 495.065,
+     "end": 495.285
+    },
+    {
+     "w": "Christmas",
+     "start": 495.285,
+     "end": 495.545
+    },
+    {
+     "w": "Day,",
+     "start": 495.545,
+     "end": 496.025
+    },
+    {
+     "w": "he",
+     "start": 496.365,
+     "end": 496.465
+    },
+    {
+     "w": "ate",
+     "start": 496.465,
+     "end": 496.665
+    },
+    {
+     "w": "dinner",
+     "start": 496.665,
+     "end": 496.925
+    },
+    {
+     "w": "with",
+     "start": 496.925,
+     "end": 497.165
+    },
+    {
+     "w": "his",
+     "start": 497.165,
+     "end": 497.305
+    },
+    {
+     "w": "staff",
+     "start": 497.305,
+     "end": 497.605
+    },
+    {
+     "w": "inside",
+     "start": 497.605,
+     "end": 497.905
+    },
+    {
+     "w": "the",
+     "start": 497.905,
+     "end": 498.265
+    },
+    {
+     "w": "town's",
+     "start": 498.265,
+     "end": 498.725
+    },
+    {
+     "w": "Heintz",
+     "start": 498.725,
+     "end": 499.245
+    },
+    {
+     "w": "Barracks.",
+     "start": 499.245,
+     "end": 499.345
+    },
+    {
+     "w": "They",
+     "start": 500.285,
+     "end": 500.325
+    },
+    {
+     "w": "were",
+     "start": 500.325,
+     "end": 500.425
+    },
+    {
+     "w": "still",
+     "start": 500.425,
+     "end": 500.645
+    },
+    {
+     "w": "surrounded.",
+     "start": 500.645,
+     "end": 501.085
+    }
+   ]
+  },
+  {
+   "scene": 93,
+   "text": "Help was coming. From the south.",
+   "start": 502.482,
+   "end": 504.269,
+   "words": [
+    {
+     "w": "Help",
+     "start": 502.382,
+     "end": 502.642
+    },
+    {
+     "w": "was",
+     "start": 502.642,
+     "end": 502.842
+    },
+    {
+     "w": "coming.",
+     "start": 502.842,
+     "end": 503.122
+    },
+    {
+     "w": "From",
+     "start": 503.122,
+     "end": 503.462
+    },
+    {
+     "w": "the",
+     "start": 503.462,
+     "end": 503.602
+    },
+    {
+     "w": "south.",
+     "start": 503.602,
+     "end": 503.862
+    }
+   ]
+  },
+  {
+   "scene": 94,
+   "text": "Back on December 19th, at a meeting of Allied generals in Verdun, Eisenhower had asked General George Patton a question.",
+   "start": 504.769,
+   "end": 513.02,
+   "words": [
+    {
+     "w": "Back",
+     "start": 504.669,
+     "end": 504.909
+    },
+    {
+     "w": "on",
+     "start": 504.909,
+     "end": 505.129
+    },
+    {
+     "w": "December",
+     "start": 505.129,
+     "end": 505.329
+    },
+    {
+     "w": "19th,",
+     "start": 505.329,
+     "end": 506.409
+    },
+    {
+     "w": "at",
+     "start": 506.569,
+     "end": 506.749
+    },
+    {
+     "w": "a",
+     "start": 506.749,
+     "end": 506.789
+    },
+    {
+     "w": "meeting",
+     "start": 506.789,
+     "end": 507.049
+    },
+    {
+     "w": "of",
+     "start": 507.049,
+     "end": 507.309
+    },
+    {
+     "w": "Allied",
+     "start": 507.309,
+     "end": 507.629
+    },
+    {
+     "w": "generals",
+     "start": 507.629,
+     "end": 508.329
+    },
+    {
+     "w": "in",
+     "start": 508.329,
+     "end": 508.469
+    },
+    {
+     "w": "Verdun,",
+     "start": 508.469,
+     "end": 509.509
+    },
+    {
+     "w": "Eisenhower",
+     "start": 509.509,
+     "end": 509.729
+    },
+    {
+     "w": "had",
+     "start": 509.729,
+     "end": 510.389
+    },
+    {
+     "w": "asked",
+     "start": 510.389,
+     "end": 510.789
+    },
+    {
+     "w": "General",
+     "start": 510.789,
+     "end": 511.189
+    },
+    {
+     "w": "George",
+     "start": 511.189,
+     "end": 511.709
+    },
+    {
+     "w": "Patton",
+     "start": 511.709,
+     "end": 512.109
+    },
+    {
+     "w": "a",
+     "start": 512.109,
+     "end": 512.349
+    },
+    {
+     "w": "question.",
+     "start": 512.349,
+     "end": 512.749
+    }
+   ]
+  },
+  {
+   "scene": 95,
+   "text": "How long would it take him to turn his Third Army north and attack?",
+   "start": 513.42,
+   "end": 517.192,
+   "words": [
+    {
+     "w": "How",
+     "start": 513.32,
+     "end": 513.54
+    },
+    {
+     "w": "long",
+     "start": 513.54,
+     "end": 513.8
+    },
+    {
+     "w": "would",
+     "start": 513.8,
+     "end": 514.06
+    },
+    {
+     "w": "it",
+     "start": 514.06,
+     "end": 514.12
+    },
+    {
+     "w": "take",
+     "start": 514.12,
+     "end": 514.32
+    },
+    {
+     "w": "him",
+     "start": 514.32,
+     "end": 514.54
+    },
+    {
+     "w": "to",
+     "start": 514.54,
+     "end": 514.68
+    },
+    {
+     "w": "turn",
+     "start": 514.68,
+     "end": 514.88
+    },
+    {
+     "w": "his",
+     "start": 514.88,
+     "end": 515.1
+    },
+    {
+     "w": "Third",
+     "start": 515.1,
+     "end": 515.34
+    },
+    {
+     "w": "Army",
+     "start": 515.34,
+     "end": 515.7
+    },
+    {
+     "w": "north",
+     "start": 515.7,
+     "end": 516.14
+    },
+    {
+     "w": "and",
+     "start": 516.14,
+     "end": 516.58
+    },
+    {
+     "w": "attack?",
+     "start": 516.58,
+     "end": 516.92
+    }
+   ]
+  },
+  {
+   "scene": 96,
+   "text": "To the disbelief of the other generals, Patton said he could attack with two divisions within forty-eight hours.",
+   "start": 517.592,
+   "end": 523.934,
+   "words": [
+    {
+     "w": "To",
+     "start": 517.492,
+     "end": 517.672
+    },
+    {
+     "w": "the",
+     "start": 517.672,
+     "end": 517.772
+    },
+    {
+     "w": "disbelief",
+     "start": 517.772,
+     "end": 518.072
+    },
+    {
+     "w": "of",
+     "start": 518.072,
+     "end": 518.472
+    },
+    {
+     "w": "the",
+     "start": 518.472,
+     "end": 518.592
+    },
+    {
+     "w": "other",
+     "start": 518.592,
+     "end": 518.852
+    },
+    {
+     "w": "generals,",
+     "start": 518.852,
+     "end": 519.152
+    },
+    {
+     "w": "Patton",
+     "start": 519.972,
+     "end": 520.092
+    },
+    {
+     "w": "said",
+     "start": 520.092,
+     "end": 520.492
+    },
+    {
+     "w": "he",
+     "start": 520.492,
+     "end": 520.672
+    },
+    {
+     "w": "could",
+     "start": 520.672,
+     "end": 520.792
+    },
+    {
+     "w": "attack",
+     "start": 520.792,
+     "end": 521.072
+    },
+    {
+     "w": "with",
+     "start": 521.072,
+     "end": 521.312
+    },
+    {
+     "w": "two",
+     "start": 521.312,
+     "end": 521.512
+    },
+    {
+     "w": "divisions",
+     "start": 521.512,
+     "end": 521.972
+    },
+    {
+     "w": "within",
+     "start": 521.972,
+     "end": 522.432
+    },
+    {
+     "w": "forty-eight",
+     "start": 522.432,
+     "end": 522.912
+    },
+    {
+     "w": "hours.",
+     "start": 522.912,
+     "end": 523.572
+    }
+   ]
+  },
+  {
+   "scene": 97,
+   "text": "He had already ordered his staff to prepare the plans.",
+   "start": 524.434,
+   "end": 527.18,
+   "words": [
+    {
+     "w": "He",
+     "start": 524.334,
+     "end": 524.534
+    },
+    {
+     "w": "had",
+     "start": 524.534,
+     "end": 524.634
+    },
+    {
+     "w": "already",
+     "start": 524.634,
+     "end": 524.874
+    },
+    {
+     "w": "ordered",
+     "start": 524.874,
+     "end": 525.234
+    },
+    {
+     "w": "his",
+     "start": 525.234,
+     "end": 525.474
+    },
+    {
+     "w": "staff",
+     "start": 525.474,
+     "end": 525.774
+    },
+    {
+     "w": "to",
+     "start": 525.774,
+     "end": 526.014
+    },
+    {
+     "w": "prepare",
+     "start": 526.014,
+     "end": 526.214
+    },
+    {
+     "w": "the",
+     "start": 526.214,
+     "end": 526.474
+    },
+    {
+     "w": "plans.",
+     "start": 526.474,
+     "end": 526.714
+    }
+   ]
+  },
+  {
+   "scene": 98,
+   "text": "Now his 4th Armored Division was fighting its way north through the snow, village by village.",
+   "start": 527.78,
+   "end": 533.434,
+   "words": [
+    {
+     "w": "Now",
+     "start": 527.68,
+     "end": 527.98
+    },
+    {
+     "w": "his",
+     "start": 527.98,
+     "end": 528.22
+    },
+    {
+     "w": "4th",
+     "start": 528.22,
+     "end": 528.5
+    },
+    {
+     "w": "Armored",
+     "start": 528.5,
+     "end": 528.86
+    },
+    {
+     "w": "Division",
+     "start": 528.86,
+     "end": 529.32
+    },
+    {
+     "w": "was",
+     "start": 529.32,
+     "end": 529.62
+    },
+    {
+     "w": "fighting",
+     "start": 529.62,
+     "end": 529.94
+    },
+    {
+     "w": "its",
+     "start": 529.94,
+     "end": 530.24
+    },
+    {
+     "w": "way",
+     "start": 530.24,
+     "end": 530.42
+    },
+    {
+     "w": "north",
+     "start": 530.42,
+     "end": 530.74
+    },
+    {
+     "w": "through",
+     "start": 530.74,
+     "end": 531.06
+    },
+    {
+     "w": "the",
+     "start": 531.06,
+     "end": 531.18
+    },
+    {
+     "w": "snow,",
+     "start": 531.18,
+     "end": 531.46
+    },
+    {
+     "w": "village",
+     "start": 532.08,
+     "end": 532.3
+    },
+    {
+     "w": "by",
+     "start": 532.3,
+     "end": 532.76
+    },
+    {
+     "w": "village.",
+     "start": 532.76,
+     "end": 533.12
+    }
+   ]
+  },
+  {
+   "scene": 99,
+   "text": "Day eleven. December 26th.",
+   "start": 533.934,
+   "end": 536.171,
+   "words": [
+    {
+     "w": "Day",
+     "start": 533.834,
+     "end": 534.074
+    },
+    {
+     "w": "eleven.",
+     "start": 534.074,
+     "end": 534.834
+    },
+    {
+     "w": "December",
+     "start": 534.834,
+     "end": 535.174
+    },
+    {
+     "w": "26th.",
+     "start": 535.174,
+     "end": 536.134
+    }
+   ]
+  },
+  {
+   "scene": 100,
+   "text": "At about ten to five in the afternoon, a Sherman tank named Cobra King rolls up to the American line southwest of Bastogne.",
+   "start": 536.671,
+   "end": 545.026,
+   "words": [
+    {
+     "w": "At",
+     "start": 536.571,
+     "end": 536.771
+    },
+    {
+     "w": "about",
+     "start": 536.771,
+     "end": 536.931
+    },
+    {
+     "w": "ten",
+     "start": 536.931,
+     "end": 537.291
+    },
+    {
+     "w": "to",
+     "start": 537.291,
+     "end": 537.451
+    },
+    {
+     "w": "five",
+     "start": 537.451,
+     "end": 537.811
+    },
+    {
+     "w": "in",
+     "start": 537.811,
+     "end": 537.971
+    },
+    {
+     "w": "the",
+     "start": 537.971,
+     "end": 538.051
+    },
+    {
+     "w": "afternoon,",
+     "start": 538.051,
+     "end": 538.571
+    },
+    {
+     "w": "a",
+     "start": 539.231,
+     "end": 539.331
+    },
+    {
+     "w": "Sherman",
+     "start": 539.331,
+     "end": 539.571
+    },
+    {
+     "w": "tank",
+     "start": 539.571,
+     "end": 539.951
+    },
+    {
+     "w": "named",
+     "start": 539.951,
+     "end": 540.451
+    },
+    {
+     "w": "Cobra",
+     "start": 540.451,
+     "end": 540.691
+    },
+    {
+     "w": "King",
+     "start": 540.691,
+     "end": 541.131
+    },
+    {
+     "w": "rolls",
+     "start": 541.131,
+     "end": 541.711
+    },
+    {
+     "w": "up",
+     "start": 541.711,
+     "end": 542.091
+    },
+    {
+     "w": "to",
+     "start": 542.091,
+     "end": 542.271
+    },
+    {
+     "w": "the",
+     "start": 542.271,
+     "end": 542.371
+    },
+    {
+     "w": "American",
+     "start": 542.371,
+     "end": 542.571
+    },
+    {
+     "w": "line",
+     "start": 542.571,
+     "end": 543.171
+    },
+    {
+     "w": "southwest",
+     "start": 543.171,
+     "end": 543.771
+    },
+    {
+     "w": "of",
+     "start": 543.771,
+     "end": 544.271
+    },
+    {
+     "w": "Bastogne.",
+     "start": 544.271,
+     "end": 545.026
+    }
+   ]
+  },
+  {
+   "scene": 101,
+   "text": "It's the first tank of the relief force to reach the defenders.",
+   "start": 545.526,
+   "end": 549.151,
+   "words": [
+    {
+     "w": "It's",
+     "start": 545.426,
+     "end": 545.686
+    },
+    {
+     "w": "the",
+     "start": 545.686,
+     "end": 545.806
+    },
+    {
+     "w": "first",
+     "start": 545.806,
+     "end": 546.106
+    },
+    {
+     "w": "tank",
+     "start": 546.106,
+     "end": 546.426
+    },
+    {
+     "w": "of",
+     "start": 546.426,
+     "end": 546.646
+    },
+    {
+     "w": "the",
+     "start": 546.646,
+     "end": 546.746
+    },
+    {
+     "w": "relief",
+     "start": 546.746,
+     "end": 547.006
+    },
+    {
+     "w": "force",
+     "start": 547.006,
+     "end": 547.426
+    },
+    {
+     "w": "to",
+     "start": 547.426,
+     "end": 547.926
+    },
+    {
+     "w": "reach",
+     "start": 547.926,
+     "end": 548.106
+    },
+    {
+     "w": "the",
+     "start": 548.106,
+     "end": 548.346
+    },
+    {
+     "w": "defenders.",
+     "start": 548.346,
+     "end": 548.606
+    }
+   ]
+  },
+  {
+   "scene": 102,
+   "text": "The ring is broken. The siege is over.",
+   "start": 549.751,
+   "end": 552.244,
+   "words": [
+    {
+     "w": "The",
+     "start": 549.651,
+     "end": 549.831
+    },
+    {
+     "w": "ring",
+     "start": 549.831,
+     "end": 549.991
+    },
+    {
+     "w": "is",
+     "start": 549.991,
+     "end": 550.191
+    },
+    {
+     "w": "broken.",
+     "start": 550.191,
+     "end": 550.491
+    },
+    {
+     "w": "The",
+     "start": 550.951,
+     "end": 551.111
+    },
+    {
+     "w": "siege",
+     "start": 551.111,
+     "end": 551.371
+    },
+    {
+     "w": "is",
+     "start": 551.371,
+     "end": 551.651
+    },
+    {
+     "w": "over.",
+     "start": 551.651,
+     "end": 551.971
+    }
+   ]
+  },
+  {
+   "scene": 103,
+   "text": "So, did Patton save Bastogne?",
+   "start": 553.244,
+   "end": 555.022,
+   "words": [
+    {
+     "w": "So,",
+     "start": 553.144,
+     "end": 553.404
+    },
+    {
+     "w": "did",
+     "start": 553.404,
+     "end": 553.604
+    },
+    {
+     "w": "Patton",
+     "start": 553.604,
+     "end": 553.824
+    },
+    {
+     "w": "save",
+     "start": 553.824,
+     "end": 554.184
+    },
+    {
+     "w": "Bastogne?",
+     "start": 554.184,
+     "end": 555.022
+    }
+   ]
+  },
+  {
+   "scene": 104,
+   "text": "That question can still start an argument. Many men of the 101st always insisted they never needed rescuing.",
+   "start": 555.522,
+   "end": 562.774,
+   "words": [
+    {
+     "w": "That",
+     "start": 555.422,
+     "end": 555.622
+    },
+    {
+     "w": "question",
+     "start": 555.622,
+     "end": 556.042
+    },
+    {
+     "w": "can",
+     "start": 556.042,
+     "end": 556.262
+    },
+    {
+     "w": "still",
+     "start": 556.262,
+     "end": 556.542
+    },
+    {
+     "w": "start",
+     "start": 556.542,
+     "end": 556.902
+    },
+    {
+     "w": "an",
+     "start": 556.902,
+     "end": 557.002
+    },
+    {
+     "w": "argument.",
+     "start": 557.002,
+     "end": 557.342
+    },
+    {
+     "w": "Many",
+     "start": 558.282,
+     "end": 558.322
+    },
+    {
+     "w": "men",
+     "start": 558.322,
+     "end": 558.662
+    },
+    {
+     "w": "of",
+     "start": 558.662,
+     "end": 558.822
+    },
+    {
+     "w": "the",
+     "start": 558.822,
+     "end": 558.942
+    },
+    {
+     "w": "101st",
+     "start": 558.942,
+     "end": 559.722
+    },
+    {
+     "w": "always",
+     "start": 559.722,
+     "end": 560.142
+    },
+    {
+     "w": "insisted",
+     "start": 560.142,
+     "end": 560.822
+    },
+    {
+     "w": "they",
+     "start": 560.822,
+     "end": 561.402
+    },
+    {
+     "w": "never",
+     "start": 561.402,
+     "end": 561.662
+    },
+    {
+     "w": "needed",
+     "start": 561.662,
+     "end": 561.922
+    },
+    {
+     "w": "rescuing.",
+     "start": 561.922,
+     "end": 562.282
+    }
+   ]
+  },
+  {
+   "scene": 105,
+   "text": "They'd held the town with or without the tanks. The tanks opened the road.",
+   "start": 563.274,
+   "end": 567.655,
+   "words": [
+    {
+     "w": "They'd",
+     "start": 563.174,
+     "end": 563.434
+    },
+    {
+     "w": "held",
+     "start": 563.434,
+     "end": 563.554
+    },
+    {
+     "w": "the",
+     "start": 563.554,
+     "end": 563.754
+    },
+    {
+     "w": "town",
+     "start": 563.754,
+     "end": 564.014
+    },
+    {
+     "w": "with",
+     "start": 564.014,
+     "end": 564.334
+    },
+    {
+     "w": "or",
+     "start": 564.334,
+     "end": 564.534
+    },
+    {
+     "w": "without",
+     "start": 564.534,
+     "end": 564.834
+    },
+    {
+     "w": "the",
+     "start": 564.834,
+     "end": 565.054
+    },
+    {
+     "w": "tanks.",
+     "start": 565.054,
+     "end": 565.274
+    },
+    {
+     "w": "The",
+     "start": 566.074,
+     "end": 566.094
+    },
+    {
+     "w": "tanks",
+     "start": 566.094,
+     "end": 566.354
+    },
+    {
+     "w": "opened",
+     "start": 566.354,
+     "end": 566.754
+    },
+    {
+     "w": "the",
+     "start": 566.754,
+     "end": 567.054
+    },
+    {
+     "w": "road.",
+     "start": 567.054,
+     "end": 567.334
+    }
+   ]
+  },
+  {
+   "scene": 106,
+   "text": "And McAuliffe himself said the tanks of the 10th Armored Division inside the ring were never given enough credit.",
+   "start": 568.255,
+   "end": 574.842,
+   "words": [
+    {
+     "w": "And",
+     "start": 568.155,
+     "end": 568.355
+    },
+    {
+     "w": "McAuliffe",
+     "start": 568.355,
+     "end": 568.935
+    },
+    {
+     "w": "himself",
+     "start": 568.935,
+     "end": 569.315
+    },
+    {
+     "w": "said",
+     "start": 569.315,
+     "end": 569.775
+    },
+    {
+     "w": "the",
+     "start": 569.775,
+     "end": 569.935
+    },
+    {
+     "w": "tanks",
+     "start": 569.935,
+     "end": 570.195
+    },
+    {
+     "w": "of",
+     "start": 570.195,
+     "end": 570.475
+    },
+    {
+     "w": "the",
+     "start": 570.475,
+     "end": 570.575
+    },
+    {
+     "w": "10th",
+     "start": 570.575,
+     "end": 570.975
+    },
+    {
+     "w": "Armored",
+     "start": 570.975,
+     "end": 571.195
+    },
+    {
+     "w": "Division",
+     "start": 571.195,
+     "end": 571.655
+    },
+    {
+     "w": "inside",
+     "start": 571.655,
+     "end": 572.275
+    },
+    {
+     "w": "the",
+     "start": 572.275,
+     "end": 572.615
+    },
+    {
+     "w": "ring",
+     "start": 572.615,
+     "end": 572.835
+    },
+    {
+     "w": "were",
+     "start": 572.835,
+     "end": 573.475
+    },
+    {
+     "w": "never",
+     "start": 573.475,
+     "end": 573.735
+    },
+    {
+     "w": "given",
+     "start": 573.735,
+     "end": 573.995
+    },
+    {
+     "w": "enough",
+     "start": 573.995,
+     "end": 574.315
+    },
+    {
+     "w": "credit.",
+     "start": 574.315,
+     "end": 574.575
+    }
+   ]
+  },
+  {
+   "scene": 107,
+   "text": "The fighting around Bastogne went on for weeks. The Battle of the Bulge didn't end until January 25th, 1945.",
+   "start": 575.442,
+   "end": 583.926,
+   "words": [
+    {
+     "w": "The",
+     "start": 575.342,
+     "end": 575.522
+    },
+    {
+     "w": "fighting",
+     "start": 575.522,
+     "end": 575.862
+    },
+    {
+     "w": "around",
+     "start": 575.862,
+     "end": 576.242
+    },
+    {
+     "w": "Bastogne",
+     "start": 576.242,
+     "end": 576.882
+    },
+    {
+     "w": "went",
+     "start": 576.882,
+     "end": 577.102
+    },
+    {
+     "w": "on",
+     "start": 577.102,
+     "end": 577.322
+    },
+    {
+     "w": "for",
+     "start": 577.322,
+     "end": 577.542
+    },
+    {
+     "w": "weeks.",
+     "start": 577.542,
+     "end": 577.802
+    },
+    {
+     "w": "The",
+     "start": 578.702,
+     "end": 578.722
+    },
+    {
+     "w": "Battle",
+     "start": 578.722,
+     "end": 579.002
+    },
+    {
+     "w": "of",
+     "start": 579.002,
+     "end": 579.222
+    },
+    {
+     "w": "the",
+     "start": 579.222,
+     "end": 579.322
+    },
+    {
+     "w": "Bulge",
+     "start": 579.322,
+     "end": 579.802
+    },
+    {
+     "w": "didn't",
+     "start": 579.802,
+     "end": 580.142
+    },
+    {
+     "w": "end",
+     "start": 580.142,
+     "end": 580.402
+    },
+    {
+     "w": "until",
+     "start": 580.402,
+     "end": 580.802
+    },
+    {
+     "w": "January",
+     "start": 580.802,
+     "end": 581.022
+    },
+    {
+     "w": "25th,",
+     "start": 581.022,
+     "end": 583.602
+    },
+    {
+     "w": "1945.",
+     "start": 583.602,
+     "end": 583.602
+    }
+   ]
+  },
+  {
+   "scene": 108,
+   "text": "It was the largest and bloodiest single battle the United States fought in the Second World War.",
+   "start": 584.426,
+   "end": 590.031,
+   "words": [
+    {
+     "w": "It",
+     "start": 584.326,
+     "end": 584.506
+    },
+    {
+     "w": "was",
+     "start": 584.506,
+     "end": 584.626
+    },
+    {
+     "w": "the",
+     "start": 584.626,
+     "end": 584.766
+    },
+    {
+     "w": "largest",
+     "start": 584.766,
+     "end": 585.206
+    },
+    {
+     "w": "and",
+     "start": 585.206,
+     "end": 585.566
+    },
+    {
+     "w": "bloodiest",
+     "start": 585.566,
+     "end": 586.006
+    },
+    {
+     "w": "single",
+     "start": 586.006,
+     "end": 586.306
+    },
+    {
+     "w": "battle",
+     "start": 586.306,
+     "end": 586.866
+    },
+    {
+     "w": "the",
+     "start": 586.866,
+     "end": 587.346
+    },
+    {
+     "w": "United",
+     "start": 587.346,
+     "end": 587.606
+    },
+    {
+     "w": "States",
+     "start": 587.606,
+     "end": 588.046
+    },
+    {
+     "w": "fought",
+     "start": 588.046,
+     "end": 588.406
+    },
+    {
+     "w": "in",
+     "start": 588.406,
+     "end": 588.746
+    },
+    {
+     "w": "the",
+     "start": 588.746,
+     "end": 588.846
+    },
+    {
+     "w": "Second",
+     "start": 588.846,
+     "end": 589.146
+    },
+    {
+     "w": "World",
+     "start": 589.146,
+     "end": 589.426
+    },
+    {
+     "w": "War.",
+     "start": 589.426,
+     "end": 589.846
+    }
+   ]
+  },
+  {
+   "scene": 109,
+   "text": "From December 19th to January 6th, the 101st alone lost three hundred and forty-one men killed, sixteen hundred and ninety-one wounded, and five hundred and sixteen missing.",
+   "start": 590.631,
+   "end": 602.379,
+   "words": [
+    {
+     "w": "From",
+     "start": 590.531,
+     "end": 590.731
+    },
+    {
+     "w": "December",
+     "start": 590.731,
+     "end": 590.991
+    },
+    {
+     "w": "19th",
+     "start": 590.991,
+     "end": 591.811
+    },
+    {
+     "w": "to",
+     "start": 591.811,
+     "end": 591.911
+    },
+    {
+     "w": "January",
+     "start": 591.911,
+     "end": 592.391
+    },
+    {
+     "w": "6th,",
+     "start": 592.391,
+     "end": 593.051
+    },
+    {
+     "w": "the",
+     "start": 593.411,
+     "end": 593.431
+    },
+    {
+     "w": "101st",
+     "start": 593.431,
+     "end": 594.351
+    },
+    {
+     "w": "alone",
+     "start": 594.351,
+     "end": 594.571
+    },
+    {
+     "w": "lost",
+     "start": 594.571,
+     "end": 594.991
+    },
+    {
+     "w": "three",
+     "start": 594.991,
+     "end": 595.136
+    },
+    {
+     "w": "hundred",
+     "start": 595.136,
+     "end": 595.281
+    },
+    {
+     "w": "and",
+     "start": 595.281,
+     "end": 595.426
+    },
+    {
+     "w": "forty-one",
+     "start": 595.426,
+     "end": 595.571
+    },
+    {
+     "w": "men",
+     "start": 595.571,
+     "end": 596.771
+    },
+    {
+     "w": "killed,",
+     "start": 596.771,
+     "end": 597.191
+    },
+    {
+     "w": "sixteen",
+     "start": 597.191,
+     "end": 597.571
+    },
+    {
+     "w": "hundred",
+     "start": 597.571,
+     "end": 597.951
+    },
+    {
+     "w": "and",
+     "start": 597.951,
+     "end": 598.331
+    },
+    {
+     "w": "ninety-one",
+     "start": 598.331,
+     "end": 598.711
+    },
+    {
+     "w": "wounded,",
+     "start": 598.711,
+     "end": 599.711
+    },
+    {
+     "w": "and",
+     "start": 600.391,
+     "end": 600.431
+    },
+    {
+     "w": "five",
+     "start": 600.431,
+     "end": 600.626
+    },
+    {
+     "w": "hundred",
+     "start": 600.626,
+     "end": 600.821
+    },
+    {
+     "w": "and",
+     "start": 600.821,
+     "end": 601.016
+    },
+    {
+     "w": "sixteen",
+     "start": 601.016,
+     "end": 601.211
+    },
+    {
+     "w": "missing.",
+     "start": 601.211,
+     "end": 602.011
+    }
+   ]
+  },
+  {
+   "scene": 110,
+   "text": "Hitler's tanks never crossed the Meuse. The offensive ran out of time, out of fuel, and out of roads.",
+   "start": 602.979,
+   "end": 609.353,
+   "words": [
+    {
+     "w": "Hitler's",
+     "start": 602.879,
+     "end": 603.339
+    },
+    {
+     "w": "tanks",
+     "start": 603.339,
+     "end": 603.519
+    },
+    {
+     "w": "never",
+     "start": 603.519,
+     "end": 603.959
+    },
+    {
+     "w": "crossed",
+     "start": 603.959,
+     "end": 604.279
+    },
+    {
+     "w": "the",
+     "start": 604.279,
+     "end": 604.499
+    },
+    {
+     "w": "Meuse.",
+     "start": 604.499,
+     "end": 605.599
+    },
+    {
+     "w": "The",
+     "start": 605.599,
+     "end": 605.599
+    },
+    {
+     "w": "offensive",
+     "start": 605.599,
+     "end": 605.879
+    },
+    {
+     "w": "ran",
+     "start": 605.879,
+     "end": 606.359
+    },
+    {
+     "w": "out",
+     "start": 606.359,
+     "end": 606.639
+    },
+    {
+     "w": "of",
+     "start": 606.639,
+     "end": 606.739
+    },
+    {
+     "w": "time,",
+     "start": 606.739,
+     "end": 606.999
+    },
+    {
+     "w": "out",
+     "start": 607.499,
+     "end": 607.599
+    },
+    {
+     "w": "of",
+     "start": 607.599,
+     "end": 607.679
+    },
+    {
+     "w": "fuel,",
+     "start": 607.679,
+     "end": 608.059
+    },
+    {
+     "w": "and",
+     "start": 608.319,
+     "end": 608.359
+    },
+    {
+     "w": "out",
+     "start": 608.359,
+     "end": 608.539
+    },
+    {
+     "w": "of",
+     "start": 608.539,
+     "end": 608.619
+    },
+    {
+     "w": "roads.",
+     "start": 608.619,
+     "end": 608.899
+    }
+   ]
+  },
+  {
+   "scene": 111,
+   "text": "The defenders became known as the Battered Bastards of Bastogne.",
+   "start": 609.953,
+   "end": 613.888,
+   "words": [
+    {
+     "w": "The",
+     "start": 609.853,
+     "end": 610.033
+    },
+    {
+     "w": "defenders",
+     "start": 610.033,
+     "end": 610.313
+    },
+    {
+     "w": "became",
+     "start": 610.313,
+     "end": 610.893
+    },
+    {
+     "w": "known",
+     "start": 610.893,
+     "end": 611.253
+    },
+    {
+     "w": "as",
+     "start": 611.253,
+     "end": 611.833
+    },
+    {
+     "w": "the",
+     "start": 611.833,
+     "end": 611.953
+    },
+    {
+     "w": "Battered",
+     "start": 611.953,
+     "end": 612.293
+    },
+    {
+     "w": "Bastards",
+     "start": 612.293,
+     "end": 613.013
+    },
+    {
+     "w": "of",
+     "start": 613.013,
+     "end": 613.113
+    },
+    {
+     "w": "Bastogne.",
+     "start": 613.113,
+     "end": 613.888
+    }
+   ]
+  },
+  {
+   "scene": 112,
+   "text": "And McAuliffe, for the rest of his life, was known by one nickname. Nuts.",
+   "start": 614.388,
+   "end": 619.188,
+   "words": [
+    {
+     "w": "And",
+     "start": 614.288,
+     "end": 614.488
+    },
+    {
+     "w": "McAuliffe,",
+     "start": 614.488,
+     "end": 615.128
+    },
+    {
+     "w": "for",
+     "start": 615.128,
+     "end": 615.348
+    },
+    {
+     "w": "the",
+     "start": 615.348,
+     "end": 615.408
+    },
+    {
+     "w": "rest",
+     "start": 615.408,
+     "end": 615.568
+    },
+    {
+     "w": "of",
+     "start": 615.568,
+     "end": 615.748
+    },
+    {
+     "w": "his",
+     "start": 615.748,
+     "end": 615.848
+    },
+    {
+     "w": "life,",
+     "start": 615.848,
+     "end": 616.108
+    },
+    {
+     "w": "was",
+     "start": 616.108,
+     "end": 616.628
+    },
+    {
+     "w": "known",
+     "start": 616.628,
+     "end": 616.868
+    },
+    {
+     "w": "by",
+     "start": 616.868,
+     "end": 617.248
+    },
+    {
+     "w": "one",
+     "start": 617.248,
+     "end": 617.528
+    },
+    {
+     "w": "nickname.",
+     "start": 617.528,
+     "end": 617.868
+    },
+    {
+     "w": "Nuts.",
+     "start": 618.608,
+     "end": 618.848
+    }
+   ]
+  },
+  {
+   "scene": 113,
+   "text": "Today, a Sherman tank stands in the main square of Bastogne. The square is named after McAuliffe.",
+   "start": 619.988,
+   "end": 626.224,
+   "words": [
+    {
+     "w": "Today,",
+     "start": 619.888,
+     "end": 620.208
+    },
+    {
+     "w": "a",
+     "start": 620.568,
+     "end": 620.608
+    },
+    {
+     "w": "Sherman",
+     "start": 620.608,
+     "end": 620.888
+    },
+    {
+     "w": "tank",
+     "start": 620.888,
+     "end": 621.208
+    },
+    {
+     "w": "stands",
+     "start": 621.208,
+     "end": 621.588
+    },
+    {
+     "w": "in",
+     "start": 621.588,
+     "end": 621.848
+    },
+    {
+     "w": "the",
+     "start": 621.848,
+     "end": 621.948
+    },
+    {
+     "w": "main",
+     "start": 621.948,
+     "end": 622.128
+    },
+    {
+     "w": "square",
+     "start": 622.128,
+     "end": 622.508
+    },
+    {
+     "w": "of",
+     "start": 622.508,
+     "end": 622.748
+    },
+    {
+     "w": "Bastogne.",
+     "start": 622.748,
+     "end": 624.028
+    },
+    {
+     "w": "The",
+     "start": 624.028,
+     "end": 624.048
+    },
+    {
+     "w": "square",
+     "start": 624.048,
+     "end": 624.288
+    },
+    {
+     "w": "is",
+     "start": 624.288,
+     "end": 624.628
+    },
+    {
+     "w": "named",
+     "start": 624.628,
+     "end": 624.928
+    },
+    {
+     "w": "after",
+     "start": 624.928,
+     "end": 625.328
+    },
+    {
+     "w": "McAuliffe.",
+     "start": 625.328,
+     "end": 626.224
+    }
+   ]
+  },
+  {
+   "scene": 114,
+   "text": "Two hours to answer. Surrounded, outnumbered, out of almost everything.",
+   "start": 626.724,
+   "end": 631.095,
+   "words": [
+    {
+     "w": "Two",
+     "start": 626.624,
+     "end": 626.864
+    },
+    {
+     "w": "hours",
+     "start": 626.864,
+     "end": 627.204
+    },
+    {
+     "w": "to",
+     "start": 627.204,
+     "end": 627.444
+    },
+    {
+     "w": "answer.",
+     "start": 627.444,
+     "end": 627.784
+    },
+    {
+     "w": "Surrounded,",
+     "start": 628.344,
+     "end": 628.744
+    },
+    {
+     "w": "outnumbered,",
+     "start": 629.204,
+     "end": 629.424
+    },
+    {
+     "w": "out",
+     "start": 629.424,
+     "end": 629.904
+    },
+    {
+     "w": "of",
+     "start": 629.904,
+     "end": 630.024
+    },
+    {
+     "w": "almost",
+     "start": 630.024,
+     "end": 630.264
+    },
+    {
+     "w": "everything.",
+     "start": 630.264,
+     "end": 630.744
+    }
+   ]
+  },
+  {
+   "scene": 115,
+   "text": "And all he needed was one word.",
+   "start": 631.595,
+   "end": 633.694,
+   "words": [
+    {
+     "w": "And",
+     "start": 631.495,
+     "end": 631.695
+    },
+    {
+     "w": "all",
+     "start": 631.695,
+     "end": 631.855
+    },
+    {
+     "w": "he",
+     "start": 631.855,
+     "end": 632.015
+    },
+    {
+     "w": "needed",
+     "start": 632.015,
+     "end": 632.335
+    },
+    {
+     "w": "was",
+     "start": 632.335,
+     "end": 632.775
+    },
+    {
+     "w": "one",
+     "start": 632.775,
+     "end": 633.055
+    },
+    {
+     "w": "word.",
+     "start": 633.055,
+     "end": 633.415
+    }
+   ]
+  },
+  {
+   "scene": 116,
+   "text": "And if you want to see how the US Army fooled the Germans with rubber tanks, the Ghost Army story is next.",
+   "start": 634.494,
+   "end": 641.15,
+   "words": [
+    {
+     "w": "And",
+     "start": 634.394,
+     "end": 634.574
+    },
+    {
+     "w": "if",
+     "start": 634.574,
+     "end": 634.674
+    },
+    {
+     "w": "you",
+     "start": 634.674,
+     "end": 634.774
+    },
+    {
+     "w": "want",
+     "start": 634.774,
+     "end": 634.954
+    },
+    {
+     "w": "to",
+     "start": 634.954,
+     "end": 635.054
+    },
+    {
+     "w": "see",
+     "start": 635.054,
+     "end": 635.274
+    },
+    {
+     "w": "how",
+     "start": 635.274,
+     "end": 635.514
+    },
+    {
+     "w": "the",
+     "start": 635.514,
+     "end": 635.694
+    },
+    {
+     "w": "US",
+     "start": 635.694,
+     "end": 636.474
+    },
+    {
+     "w": "Army",
+     "start": 636.474,
+     "end": 636.554
+    },
+    {
+     "w": "fooled",
+     "start": 636.554,
+     "end": 636.814
+    },
+    {
+     "w": "the",
+     "start": 636.814,
+     "end": 637.054
+    },
+    {
+     "w": "Germans",
+     "start": 637.054,
+     "end": 637.354
+    },
+    {
+     "w": "with",
+     "start": 637.354,
+     "end": 637.794
+    },
+    {
+     "w": "rubber",
+     "start": 637.794,
+     "end": 637.994
+    },
+    {
+     "w": "tanks,",
+     "start": 637.994,
+     "end": 638.394
+    },
+    {
+     "w": "the",
+     "start": 639.054,
+     "end": 639.094
+    },
+    {
+     "w": "Ghost",
+     "start": 639.094,
+     "end": 639.294
+    },
+    {
+     "w": "Army",
+     "start": 639.294,
+     "end": 639.794
+    },
+    {
+     "w": "story",
+     "start": 639.794,
+     "end": 640.134
+    },
+    {
+     "w": "is",
+     "start": 640.134,
+     "end": 640.514
+    },
+    {
+     "w": "next.",
+     "start": 640.514,
+     "end": 640.794
+    }
+   ]
+  }
+ ]
+}
