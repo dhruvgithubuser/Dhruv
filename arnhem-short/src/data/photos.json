@@ -1,0 +1,26 @@
+{
+ "a_c47": {
+  "file": "a_c47.jpg",
+  "credit": "BRITISH PARATROOPERS INSIDE A DAKOTA, 17 SEP 1944 · BRITISH ARMY",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ "a_drop": {
+  "file": "a_drop.jpg",
+  "credit": "ALLIED PARATROOPERS LAND IN HOLLAND, SEP 1944 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.4
+ },
+ "a_aerial": {
+  "file": "a_aerial.jpg",
+  "credit": "THE ARNHEM ROAD BRIDGE FROM THE AIR, 19 SEP 1944 · RAF",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ "a_vital": {
+  "file": "a_vital.jpg",
+  "credit": "ARNHEM BRIDGE AFTER THE FIGHTING, SEP 1944 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5
+ }
+}

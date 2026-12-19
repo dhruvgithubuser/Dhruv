@@ -1,0 +1,1003 @@
+{
+ "fps": 30,
+ "duration": 69.559,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "You hold this bridge for four days, with 740 men. Then you lose it. So why is it named after you?",
+   "start": 0.08,
+   "end": 7.137,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "w": "hold",
+     "start": 0.16,
+     "end": 0.38
+    },
+    {
+     "w": "this",
+     "start": 0.38,
+     "end": 0.64
+    },
+    {
+     "w": "bridge",
+     "start": 0.64,
+     "end": 0.94
+    },
+    {
+     "w": "for",
+     "start": 0.94,
+     "end": 1.24
+    },
+    {
+     "w": "four",
+     "start": 1.24,
+     "end": 1.48
+    },
+    {
+     "w": "days,",
+     "start": 1.48,
+     "end": 1.86
+    },
+    {
+     "w": "with",
+     "start": 1.86,
+     "end": 2.16
+    },
+    {
+     "w": "740",
+     "start": 2.16,
+     "end": 2.94
+    },
+    {
+     "w": "men.",
+     "start": 2.94,
+     "end": 3.66
+    },
+    {
+     "w": "Then",
+     "start": 4.14,
+     "end": 4.36
+    },
+    {
+     "w": "you",
+     "start": 4.36,
+     "end": 4.48
+    },
+    {
+     "w": "lose",
+     "start": 4.48,
+     "end": 4.64
+    },
+    {
+     "w": "it.",
+     "start": 4.64,
+     "end": 4.9
+    },
+    {
+     "w": "So",
+     "start": 5.22,
+     "end": 5.48
+    },
+    {
+     "w": "why",
+     "start": 5.48,
+     "end": 5.76
+    },
+    {
+     "w": "is",
+     "start": 5.76,
+     "end": 6.0
+    },
+    {
+     "w": "it",
+     "start": 6.0,
+     "end": 6.12
+    },
+    {
+     "w": "named",
+     "start": 6.12,
+     "end": 6.32
+    },
+    {
+     "w": "after",
+     "start": 6.32,
+     "end": 6.72
+    },
+    {
+     "w": "you?",
+     "start": 6.72,
+     "end": 7.0
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "September 1944. Operation Market Garden. Allied paratroopers drop into the Netherlands to seize a chain of bridges.",
+   "start": 7.565,
+   "end": 16.221,
+   "words": [
+    {
+     "w": "September",
+     "start": 7.465,
+     "end": 7.845
+    },
+    {
+     "w": "1944.",
+     "start": 7.845,
+     "end": 9.025
+    },
+    {
+     "w": "Operation",
+     "start": 10.525,
+     "end": 10.545
+    },
+    {
+     "w": "Market",
+     "start": 10.545,
+     "end": 10.885
+    },
+    {
+     "w": "Garden.",
+     "start": 10.885,
+     "end": 11.245
+    },
+    {
+     "w": "Allied",
+     "start": 12.085,
+     "end": 12.225
+    },
+    {
+     "w": "paratroopers",
+     "start": 12.225,
+     "end": 13.065
+    },
+    {
+     "w": "drop",
+     "start": 13.065,
+     "end": 13.345
+    },
+    {
+     "w": "into",
+     "start": 13.345,
+     "end": 13.625
+    },
+    {
+     "w": "the",
+     "start": 13.625,
+     "end": 13.785
+    },
+    {
+     "w": "Netherlands",
+     "start": 13.785,
+     "end": 14.125
+    },
+    {
+     "w": "to",
+     "start": 14.125,
+     "end": 14.565
+    },
+    {
+     "w": "seize",
+     "start": 14.565,
+     "end": 14.745
+    },
+    {
+     "w": "a",
+     "start": 14.745,
+     "end": 14.985
+    },
+    {
+     "w": "chain",
+     "start": 14.985,
+     "end": 15.205
+    },
+    {
+     "w": "of",
+     "start": 15.205,
+     "end": 15.485
+    },
+    {
+     "w": "bridges.",
+     "start": 15.485,
+     "end": 15.725
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "The last one is the prize. The road bridge over the Rhine, at Arnhem.",
+   "start": 16.506,
+   "end": 20.56,
+   "words": [
+    {
+     "w": "The",
+     "start": 16.406,
+     "end": 16.566
+    },
+    {
+     "w": "last",
+     "start": 16.566,
+     "end": 16.766
+    },
+    {
+     "w": "one",
+     "start": 16.766,
+     "end": 17.026
+    },
+    {
+     "w": "is",
+     "start": 17.026,
+     "end": 17.146
+    },
+    {
+     "w": "the",
+     "start": 17.146,
+     "end": 17.266
+    },
+    {
+     "w": "prize.",
+     "start": 17.266,
+     "end": 17.546
+    },
+    {
+     "w": "The",
+     "start": 18.226,
+     "end": 18.326
+    },
+    {
+     "w": "road",
+     "start": 18.326,
+     "end": 18.526
+    },
+    {
+     "w": "bridge",
+     "start": 18.526,
+     "end": 18.826
+    },
+    {
+     "w": "over",
+     "start": 18.826,
+     "end": 19.126
+    },
+    {
+     "w": "the",
+     "start": 19.126,
+     "end": 19.246
+    },
+    {
+     "w": "Rhine,",
+     "start": 19.246,
+     "end": 19.706
+    },
+    {
+     "w": "at",
+     "start": 19.706,
+     "end": 19.906
+    },
+    {
+     "w": "Arnhem.",
+     "start": 19.906,
+     "end": 20.366
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "Only one force reaches it. Lieutenant Colonel John Frost, and about 740 lightly armed men.",
+   "start": 20.845,
+   "end": 27.739,
+   "words": [
+    {
+     "w": "Only",
+     "start": 20.745,
+     "end": 21.045
+    },
+    {
+     "w": "one",
+     "start": 21.045,
+     "end": 21.245
+    },
+    {
+     "w": "force",
+     "start": 21.245,
+     "end": 21.605
+    },
+    {
+     "w": "reaches",
+     "start": 21.605,
+     "end": 21.945
+    },
+    {
+     "w": "it.",
+     "start": 21.945,
+     "end": 22.245
+    },
+    {
+     "w": "Lieutenant",
+     "start": 23.105,
+     "end": 23.105
+    },
+    {
+     "w": "Colonel",
+     "start": 23.105,
+     "end": 23.345
+    },
+    {
+     "w": "John",
+     "start": 23.345,
+     "end": 23.845
+    },
+    {
+     "w": "Frost,",
+     "start": 23.845,
+     "end": 24.125
+    },
+    {
+     "w": "and",
+     "start": 24.125,
+     "end": 24.825
+    },
+    {
+     "w": "about",
+     "start": 24.825,
+     "end": 24.985
+    },
+    {
+     "w": "740",
+     "start": 24.985,
+     "end": 25.845
+    },
+    {
+     "w": "lightly",
+     "start": 25.845,
+     "end": 26.725
+    },
+    {
+     "w": "armed",
+     "start": 26.725,
+     "end": 27.165
+    },
+    {
+     "w": "men.",
+     "start": 27.165,
+     "end": 27.505
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "Their orders: hold it two, maybe three days, until British tanks arrive.",
+   "start": 28.024,
+   "end": 32.32,
+   "words": [
+    {
+     "w": "Their",
+     "start": 27.924,
+     "end": 28.104
+    },
+    {
+     "w": "orders:",
+     "start": 28.104,
+     "end": 28.364
+    },
+    {
+     "w": "hold",
+     "start": 28.364,
+     "end": 29.084
+    },
+    {
+     "w": "it",
+     "start": 29.084,
+     "end": 29.284
+    },
+    {
+     "w": "two,",
+     "start": 29.284,
+     "end": 29.524
+    },
+    {
+     "w": "maybe",
+     "start": 29.524,
+     "end": 29.864
+    },
+    {
+     "w": "three",
+     "start": 29.864,
+     "end": 30.144
+    },
+    {
+     "w": "days,",
+     "start": 30.144,
+     "end": 30.484
+    },
+    {
+     "w": "until",
+     "start": 30.484,
+     "end": 30.884
+    },
+    {
+     "w": "British",
+     "start": 30.884,
+     "end": 31.184
+    },
+    {
+     "w": "tanks",
+     "start": 31.184,
+     "end": 31.504
+    },
+    {
+     "w": "arrive.",
+     "start": 31.504,
+     "end": 31.964
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "Next morning, SS armored cars charge across. Frost's men knock out 12 of 22.",
+   "start": 32.605,
+   "end": 38.514,
+   "words": [
+    {
+     "w": "Next",
+     "start": 32.505,
+     "end": 32.725
+    },
+    {
+     "w": "morning,",
+     "start": 32.725,
+     "end": 33.105
+    },
+    {
+     "w": "SS",
+     "start": 33.465,
+     "end": 33.605
+    },
+    {
+     "w": "armored",
+     "start": 33.605,
+     "end": 34.025
+    },
+    {
+     "w": "cars",
+     "start": 34.025,
+     "end": 34.365
+    },
+    {
+     "w": "charge",
+     "start": 34.365,
+     "end": 34.805
+    },
+    {
+     "w": "across.",
+     "start": 34.805,
+     "end": 36.305
+    },
+    {
+     "w": "Frost's",
+     "start": 36.305,
+     "end": 36.565
+    },
+    {
+     "w": "men",
+     "start": 36.565,
+     "end": 36.725
+    },
+    {
+     "w": "knock",
+     "start": 36.725,
+     "end": 37.065
+    },
+    {
+     "w": "out",
+     "start": 37.065,
+     "end": 37.305
+    },
+    {
+     "w": "12",
+     "start": 37.305,
+     "end": 37.565
+    },
+    {
+     "w": "of",
+     "start": 37.565,
+     "end": 37.745
+    },
+    {
+     "w": "22.",
+     "start": 37.745,
+     "end": 38.125
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "Then they're surrounded. No supplies. No reinforcements. They hold anyway.",
+   "start": 38.799,
+   "end": 43.498,
+   "words": [
+    {
+     "w": "Then",
+     "start": 38.699,
+     "end": 38.899
+    },
+    {
+     "w": "they're",
+     "start": 38.899,
+     "end": 39.159
+    },
+    {
+     "w": "surrounded.",
+     "start": 39.159,
+     "end": 39.639
+    },
+    {
+     "w": "No",
+     "start": 40.179,
+     "end": 40.399
+    },
+    {
+     "w": "supplies.",
+     "start": 40.399,
+     "end": 40.699
+    },
+    {
+     "w": "No",
+     "start": 41.179,
+     "end": 41.279
+    },
+    {
+     "w": "reinforcements.",
+     "start": 41.279,
+     "end": 41.979
+    },
+    {
+     "w": "They",
+     "start": 42.459,
+     "end": 42.519
+    },
+    {
+     "w": "hold",
+     "start": 42.519,
+     "end": 42.739
+    },
+    {
+     "w": "anyway.",
+     "start": 42.739,
+     "end": 43.199
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "Day two. Day three. Still no tanks.",
+   "start": 43.83,
+   "end": 46.068,
+   "words": [
+    {
+     "w": "Day",
+     "start": 43.73,
+     "end": 43.93
+    },
+    {
+     "w": "two.",
+     "start": 43.93,
+     "end": 44.39
+    },
+    {
+     "w": "Day",
+     "start": 44.39,
+     "end": 44.49
+    },
+    {
+     "w": "three.",
+     "start": 44.49,
+     "end": 44.97
+    },
+    {
+     "w": "Still",
+     "start": 44.97,
+     "end": 45.17
+    },
+    {
+     "w": "no",
+     "start": 45.17,
+     "end": 45.35
+    },
+    {
+     "w": "tanks.",
+     "start": 45.35,
+     "end": 45.71
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "Day four. Frost is hit by a mortar bomb. The buildings sheltering the wounded are on fire.",
+   "start": 46.496,
+   "end": 51.861,
+   "words": [
+    {
+     "w": "Day",
+     "start": 46.396,
+     "end": 46.596
+    },
+    {
+     "w": "four.",
+     "start": 46.596,
+     "end": 47.176
+    },
+    {
+     "w": "Frost",
+     "start": 47.176,
+     "end": 47.316
+    },
+    {
+     "w": "is",
+     "start": 47.316,
+     "end": 47.696
+    },
+    {
+     "w": "hit",
+     "start": 47.696,
+     "end": 47.896
+    },
+    {
+     "w": "by",
+     "start": 47.896,
+     "end": 48.116
+    },
+    {
+     "w": "a",
+     "start": 48.116,
+     "end": 48.216
+    },
+    {
+     "w": "mortar",
+     "start": 48.216,
+     "end": 48.436
+    },
+    {
+     "w": "bomb.",
+     "start": 48.436,
+     "end": 48.676
+    },
+    {
+     "w": "The",
+     "start": 49.396,
+     "end": 49.456
+    },
+    {
+     "w": "buildings",
+     "start": 49.456,
+     "end": 49.716
+    },
+    {
+     "w": "sheltering",
+     "start": 49.716,
+     "end": 50.396
+    },
+    {
+     "w": "the",
+     "start": 50.396,
+     "end": 50.516
+    },
+    {
+     "w": "wounded",
+     "start": 50.516,
+     "end": 50.736
+    },
+    {
+     "w": "are",
+     "start": 50.736,
+     "end": 51.056
+    },
+    {
+     "w": "on",
+     "start": 51.056,
+     "end": 51.216
+    },
+    {
+     "w": "fire.",
+     "start": 51.216,
+     "end": 51.576
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "Under a truce, the wounded, Frost among them, are taken prisoner. By dawn, the bridge is gone.",
+   "start": 52.146,
+   "end": 57.905,
+   "words": [
+    {
+     "w": "Under",
+     "start": 52.046,
+     "end": 52.306
+    },
+    {
+     "w": "a",
+     "start": 52.306,
+     "end": 52.406
+    },
+    {
+     "w": "truce,",
+     "start": 52.406,
+     "end": 52.686
+    },
+    {
+     "w": "the",
+     "start": 52.906,
+     "end": 52.966
+    },
+    {
+     "w": "wounded,",
+     "start": 52.966,
+     "end": 53.186
+    },
+    {
+     "w": "Frost",
+     "start": 53.586,
+     "end": 53.726
+    },
+    {
+     "w": "among",
+     "start": 53.726,
+     "end": 54.206
+    },
+    {
+     "w": "them,",
+     "start": 54.206,
+     "end": 54.426
+    },
+    {
+     "w": "are",
+     "start": 54.426,
+     "end": 54.566
+    },
+    {
+     "w": "taken",
+     "start": 54.566,
+     "end": 54.866
+    },
+    {
+     "w": "prisoner.",
+     "start": 54.866,
+     "end": 55.086
+    },
+    {
+     "w": "By",
+     "start": 56.066,
+     "end": 56.086
+    },
+    {
+     "w": "dawn,",
+     "start": 56.086,
+     "end": 56.346
+    },
+    {
+     "w": "the",
+     "start": 56.806,
+     "end": 56.826
+    },
+    {
+     "w": "bridge",
+     "start": 56.826,
+     "end": 57.066
+    },
+    {
+     "w": "is",
+     "start": 57.066,
+     "end": 57.326
+    },
+    {
+     "w": "gone.",
+     "start": 57.326,
+     "end": 57.566
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "The tanks never reached them. But they held long enough for the Allies to take the bridge at Nijmegen.",
+   "start": 58.285,
+   "end": 63.961,
+   "words": [
+    {
+     "w": "The",
+     "start": 58.185,
+     "end": 58.365
+    },
+    {
+     "w": "tanks",
+     "start": 58.365,
+     "end": 58.525
+    },
+    {
+     "w": "never",
+     "start": 58.525,
+     "end": 58.965
+    },
+    {
+     "w": "reached",
+     "start": 58.965,
+     "end": 59.285
+    },
+    {
+     "w": "them.",
+     "start": 59.285,
+     "end": 59.565
+    },
+    {
+     "w": "But",
+     "start": 60.145,
+     "end": 60.225
+    },
+    {
+     "w": "they",
+     "start": 60.225,
+     "end": 60.325
+    },
+    {
+     "w": "held",
+     "start": 60.325,
+     "end": 60.545
+    },
+    {
+     "w": "long",
+     "start": 60.545,
+     "end": 60.825
+    },
+    {
+     "w": "enough",
+     "start": 60.825,
+     "end": 61.025
+    },
+    {
+     "w": "for",
+     "start": 61.025,
+     "end": 61.225
+    },
+    {
+     "w": "the",
+     "start": 61.225,
+     "end": 61.325
+    },
+    {
+     "w": "Allies",
+     "start": 61.325,
+     "end": 61.645
+    },
+    {
+     "w": "to",
+     "start": 61.645,
+     "end": 62.005
+    },
+    {
+     "w": "take",
+     "start": 62.005,
+     "end": 62.205
+    },
+    {
+     "w": "the",
+     "start": 62.205,
+     "end": 62.385
+    },
+    {
+     "w": "bridge",
+     "start": 62.385,
+     "end": 62.665
+    },
+    {
+     "w": "at",
+     "start": 62.665,
+     "end": 62.965
+    },
+    {
+     "w": "Nijmegen.",
+     "start": 62.965,
+     "end": 63.961
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "Told to hold for two days, they held for four. That's why this bridge carries his name.",
+   "start": 64.293,
+   "end": 69.409,
+   "words": [
+    {
+     "w": "Told",
+     "start": 64.193,
+     "end": 64.453
+    },
+    {
+     "w": "to",
+     "start": 64.453,
+     "end": 64.633
+    },
+    {
+     "w": "hold",
+     "start": 64.633,
+     "end": 64.813
+    },
+    {
+     "w": "for",
+     "start": 64.813,
+     "end": 65.033
+    },
+    {
+     "w": "two",
+     "start": 65.033,
+     "end": 65.213
+    },
+    {
+     "w": "days,",
+     "start": 65.213,
+     "end": 65.533
+    },
+    {
+     "w": "they",
+     "start": 65.613,
+     "end": 65.853
+    },
+    {
+     "w": "held",
+     "start": 65.853,
+     "end": 66.053
+    },
+    {
+     "w": "for",
+     "start": 66.053,
+     "end": 66.253
+    },
+    {
+     "w": "four.",
+     "start": 66.253,
+     "end": 66.553
+    },
+    {
+     "w": "That's",
+     "start": 66.553,
+     "end": 67.433
+    },
+    {
+     "w": "why",
+     "start": 67.433,
+     "end": 67.613
+    },
+    {
+     "w": "this",
+     "start": 67.613,
+     "end": 67.853
+    },
+    {
+     "w": "bridge",
+     "start": 67.853,
+     "end": 68.153
+    },
+    {
+     "w": "carries",
+     "start": 68.153,
+     "end": 68.573
+    },
+    {
+     "w": "his",
+     "start": 68.573,
+     "end": 68.853
+    },
+    {
+     "w": "name.",
+     "start": 68.853,
+     "end": 69.113
+    }
+   ]
+  }
+ ]
+}
