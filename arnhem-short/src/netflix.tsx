@@ -13,7 +13,7 @@ import photos from './data/photos.json';
  * All motion is a pure function of the frame (no randomness), so renders are repeatable.
  */
 
-type P = { file: string; credit: string; fx?: number; fy?: number; color?: boolean };
+type P = { file: string; credit: string; fx?: number; fy?: number; color?: boolean; kind?: string };
 export const PH = photos as Record<string, P>;
 
 export type Move = { z0?: number; z1?: number; x0?: number; x1?: number; y0?: number; y1?: number };
@@ -77,7 +77,7 @@ export const Still: React.FC<{ id: string; dur: number; m?: Move; punch?: number
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(10,40,48,0.35), rgba(0,0,0,0) 40%, rgba(70,40,10,0.18) 75%, rgba(0,0,0,0.55))', mixBlendMode: 'multiply' }} />
       <AbsoluteFill style={{ background: 'radial-gradient(ellipse 85% 70% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.7) 100%)' }} />
       <Grain />
-      {tag && <Credit text={p.credit} />}
+      {tag && <Credit text={p.credit} kind={p.kind} />}
     </AbsoluteFill>
   );
 };
@@ -147,7 +147,7 @@ export const TitleCard: React.FC<{ at: number; out: number; kicker?: string; tit
   const o = lin(f, at, at + 10) * (1 - lin(f, out - 8, out));
   const sp = 22 - 14 * ease(f, at, out);
   return (
-    <div style={{ position: 'absolute', left: 0, right: 0, top: y, textAlign: 'center', opacity: o }}>
+    <div style={{ position: 'absolute', left: 0, right: 0, top: y - 40, padding: '40px 0 46px', textAlign: 'center', opacity: o, background: 'linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,0.72) 22%, rgba(0,0,0,0.72) 78%, rgba(0,0,0,0))' }}>
       {kicker && <div style={{ fontFamily: TYPE, fontWeight: 700, fontSize: 30, letterSpacing: 10, color: C.gold, marginBottom: 14 }}>{kicker}</div>}
       <div style={{ fontFamily: SERIF, fontWeight: 900, fontSize: size, letterSpacing: sp, color: '#f4ecda', textShadow: '0 6px 30px #000', lineHeight: 1.05 }}>{title}</div>
     </div>

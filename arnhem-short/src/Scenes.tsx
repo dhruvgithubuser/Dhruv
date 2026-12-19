@@ -39,7 +39,7 @@ S[2] = () => (<AbsoluteFill>
 // 3 - the last bridge
 S[3] = () => (<AbsoluteFill>
   <Reel F={F(3)} shots={[
-    { id: 'a_planarrows', at: 0, m: { z0: 1.0, z1: 1.5, y0: 0.5, y1: 0.18 } },
+    { id: 'a_planarrows', at: 0, m: { z0: 1.45, z1: 1.75, x0: 0.72, x1: 0.74, y0: 0.3, y1: 0.16 } },
     { id: 'a_aerial', at: wf(3, 'arnhem') - 3, t: 'whip', m: { z0: 1.25, z1: 1.45, x0: 0.45, x1: 0.5 }, punch: [wf(3, 'arnhem') + 2] },
   ]} />
   <TitleCard at={wf(3, 'prize') - 4} out={wf(3, 'arnhem') - 3} kicker="THE PRIZE" title="THE LAST BRIDGE" y={700} size={104} />
@@ -67,7 +67,7 @@ S[6] = () => {
   return (<AbsoluteFill>
     <Reel F={F(6)} shake={[ss + 2, tw]} shots={[
       { id: 'a_halftrack', at: 0, t: 'glitch', m: { z0: 1.12, z1: 1.3 }, punch: [ss + 2] },
-      { id: 'a_aerial', at: tw - 4, t: 'flash', m: { z0: 1.6, z1: 1.8, x0: 0.36, x1: 0.34, y0: 0.62, y1: 0.64 } },
+      { id: 'a_aerial', at: tw - 4, t: 'flash', m: { z0: 1.5, z1: 1.7, x0: 0.6, x1: 0.62, y0: 0.3, y1: 0.27 } },
     ]} />
     <BigNum at={tw} out={F(6)} to={12} suffix=" / 22" label="ARMORED VEHICLES KNOCKED OUT" y={460} color="#ff5a3c" />
   </AbsoluteFill>);
@@ -113,7 +113,7 @@ S[10] = () => (<AbsoluteFill>
 // 11 - Nijmegen
 S[11] = () => (<AbsoluteFill>
   <Reel F={F(11)} shots={[
-    { id: 'a_vital', at: 0, t: 'dip', m: { z0: 1.0, z1: 1.15 } },
+    { id: 'a_flakpz', at: 0, t: 'dip', m: { z0: 1.05, z1: 1.2 } },
     { id: 'a_xxx', at: wf(11, 'nijmegen') - 6, t: 'whip', m: { z0: 1.1, z1: 1.3 }, punch: [wf(11, 'nijmegen')] },
   ]} />
 </AbsoluteFill>);
@@ -125,7 +125,7 @@ S[12] = () => {
       { id: 'a_oost', at: 0, t: 'flash', m: { z0: 1.2, z1: 1.35 } },
       { id: 'a_brug', at: wf(12, 'thats') - 4, t: 'whip', m: { z0: 1.05, z1: 1.25 }, punch: [nm] },
     ]} />
-    <TitleCard at={nm - 2} out={F(12) + 40} kicker="ARNHEM · TODAY" title="JOHN FROST BRIDGE" y={560} size={92} />
+    <TitleCard at={wf(12, 'thats') + 4} out={F(12) + 40} kicker="ARNHEM · TODAY" title="JOHN FROST BRIDGE" y={560} size={92} />
     <Letterbox open={-100} close={F(12) - 26} h={260} />
   </AbsoluteFill>);
 };

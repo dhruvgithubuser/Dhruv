@@ -29,7 +29,10 @@ CREDITS = {
  'a_monument': ('THE JOHN FROST BRIDGE FROM THE AIRBORNE MONUMENT · CC BY-SA 4.0', 0.5, 0.5),
  'a_1stad': ('1ST AIRBORNE DIVISION AT ARNHEM, 18 SEP 1944 · ARMY FILM & PHOTO UNIT', 0.5, 0.5),
 }
-COLOR = {'a_brug', 'a_brugpano', 'a_monument'}
+COLOR = {'a_brug', 'a_brugpano', 'a_monument', 'a_map1', 'a_planarrows'}
+FOCUS = {'a_brugpano': (0.62, 0.4), 'a_brug': (0.55, 0.3), 'a_monument': (0.55, 0.4), 'a_vital': (0.35, 0.5), 'a_xxx': (0.45, 0.5),
+         'a_drop': (0.45, 0.45), 'a_marched': (0.25, 0.5), 'a_halftrack': (0.55, 0.5), 'a_stug': (0.4, 0.5), 'a_school': (0.45, 0.5),
+         'a_dugin': (0.5, 0.55), 'a_oost': (0.45, 0.45), 'a_bikes': (0.35, 0.5), 'a_pows': (0.55, 0.45)}
 info = json.load(open('src/data/photos.json')) if os.path.exists('src/data/photos.json') else {}
 for p in glob.glob(os.path.join(raw, '*')):
     k = os.path.splitext(os.path.basename(p))[0]
@@ -40,6 +43,8 @@ for p in glob.glob(os.path.join(raw, '*')):
         if max(im.size) > 2000: im.thumbnail((2000, 2000), Image.LANCZOS)
         im.save(dst, quality=90)
     c, fx, fy = CREDITS[k]
-    info[k] = {'file': k + '.jpg', 'credit': c, 'fx': fx, 'fy': fy, **({'color': True} if k in COLOR else {})}
+    fx, fy = FOCUS.get(k, (fx, fy))
+    kind = 'MAP' if k in ('a_map1', 'a_planarrows') else 'PHOTO · TODAY' if k in ('a_brug', 'a_brugpano', 'a_monument') else 'REAL PHOTO'
+    info[k] = {'file': k + '.jpg', 'credit': c, 'fx': fx, 'fy': fy, 'kind': kind, **({'color': True} if k in COLOR else {})}
 json.dump(info, open('src/data/photos.json', 'w'), indent=1, ensure_ascii=False)
 print(len(info), 'photos:', ' '.join(sorted(info)))
