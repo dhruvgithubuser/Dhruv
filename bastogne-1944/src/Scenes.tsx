@@ -1,3 +1,4 @@
+import { OVR } from './DocScenes';
 import React from 'react';
 import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
 import { Calendar, Mark, Particles, Stamp, usePop } from './kit';
@@ -445,5 +446,5 @@ const SECT: [number, number, string][] = [[9, 18, 'SEVEN ROADS'], [20, 28, 'DAY 
   [57, 70, 'DAY 7 · 22 DEC'], [72, 77, 'DAY 8 · 23 DEC'], [79, 83, 'DAY 9 · 24 DEC'], [85, 92, 'DAY 10 · 25 DEC'], [94, 98, 'THE RELIEF'], [100, 102, 'DAY 11 · 26 DEC'], [104, 112, 'AFTERMATH']];
 export const SECTION = (n: number) => SECT.find(([a, b]) => n >= a && n <= b)?.[2] ?? null;
 export const CHAPTER_OUT: Record<number, () => number> = {};
-export const SCENE_COMPS = Array.from({ length: 116 }, (_, i) => S[i + 1]);
+export const SCENE_COMPS = Array.from({ length: 116 }, (_, i) => OVR[i + 1] ?? S[i + 1]);
 void fr; void Truck; void GI; void Fire;
