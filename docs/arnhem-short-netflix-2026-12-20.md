@@ -78,6 +78,20 @@ So our planned title, "740 Men Held the Bridge at Arnhem", has no exact match bu
 - **Image:** the real 1944 aerial photo of the bridge, pushed in tight on the burnt-out vehicles. B&W with one red accent on "NO HELP". A small "1944" tag.
 - **Option B:** a split image of the bridge in 1944 (B&W) against the bridge today (colour), with a thin red arrow to the name "JOHN FROST BRIDGE".
 
-## 6. Competitor thumbnails
+## 6. Competitor thumbnails (top 8, viewed 19 Dec 2026)
 
-Pending: the YouTube thumbnail host (i.ytimg.com) isn't allowed in this environment. Once it's allowed, I'll pull the top 8 thumbnails above and describe what they share.
+| What they do | How many of 8 |
+|---|---|
+| Big text is just a **label** ("OPERATION MARKET GARDEN", "ARNHEM", "MARKET GARDEN") | 6 |
+| **Colour** or colourised imagery (olive and green, blue sky) | 7 |
+| A **face**: a paratrooper, general or SS soldier, often a reenactor or illustration | 5 |
+| Parachutes filling the sky | 3 |
+| The bridge itself as the hero image | 1 (IWM) |
+| A number, a question or a hook in the thumbnail text | **0** |
+
+**How to stand out:**
+- **Hook text, not a label:** "4 DAYS. NO HELP." Nobody uses a number or a promise.
+- **Stark B&W with one red accent,** against a feed of green and blue colourised thumbnails.
+- **The bridge and the wrecked vehicles as the hero,** with no reenactor faces. It's real and specific, and nobody else uses it.
+
+**For Shorts:** the feed shows a frame from the video, so choose the cover frame in the YouTube app. Use the 48–55 s frame, with the bridge and the "JOHN FROST BRIDGE" card, or make the opening frame carry the thumbnail text.
