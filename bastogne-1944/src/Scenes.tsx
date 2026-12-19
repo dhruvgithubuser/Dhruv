@@ -337,7 +337,7 @@ S[74] = () => { const f = F(); return (<Scene2D pal={SNOW_SUN} label>
   {[0, 1, 2].map((i) => <C47 key={i} x={-200 + f * 5 + i * 260} y={700 + i * 26} s={0.42} />)}
   {Array.from({ length: 34 }, (_, i) => { const t0 = (hash01(i, 3) * 60) | 0; const k = Math.max(0, f - t0); return f < t0 ? null : <Chute key={i} x={60 + hash01(i, 1) * 960 + 10 * Math.sin(k / 12 + i)} y={700 + k * (1.6 + hash01(i, 2))} s={0.5 + hash01(i, 4) * 0.35} />; })}
 </Scene2D>); };
-S[74] = ((Inner) => () => (<AbsoluteFill><Inner /><Big at={wf(74, 'hundreds') - 4} t="HUNDREDS OF PARACHUTES" y={880} size={84} color="#f6ecd4" shadow /></AbsoluteFill>))(S[74]);
+S[74] = ((Inner) => () => (<AbsoluteFill><Inner /><Big at={wf(74, 'hundreds') - 4} t="HUNDREDS OF PARACHUTES" y={560} size={84} color="#f6ecd4" shadow /></AbsoluteFill>))(S[74]);
 S[75] = I.two(75, 'p_airdrop_men', 'p_supply', 'ammunition', () => <I.Chips items={[{ at: wf(75, 'four') - 4, t: '4 OF THE NEXT 5 DAYS' }, { at: wf(75, 'ammunition') - 4, t: 'ABOVE ALL: AMMUNITION' }]} top={760} />);
 S[76] = I.mk(76, (Fr) => { const c = Math.round(Fr * 0.5); const Air: React.FC = () => { const f = F(); return (<Scene2D pal={SNOW_SUN}>
   <Fighter x={1100 - f * 9} y={700 + f * 4} s={0.9} rot={18} /><Sherman x={640} y={1150} s={0.5} />
