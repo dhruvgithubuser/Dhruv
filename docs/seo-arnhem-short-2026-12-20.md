@@ -67,3 +67,15 @@ recognizable face, real person likeness, John Frost, swastika, Nazi insignia, fl
 ```
 
 **Rules:** keep the paratroopers anonymous (no AI face of Frost or any real person) and show no German insignia, for YouTube's ad guidelines. The cover already rendered from the real RAF photo (`cover-arnhem.jpg`) is the safest choice. Use the AI poster only for A/B testing.
+
+## 5 title options (scored 98/100 each; 0 exact matches in a YouTube search, 20 Dec 2026)
+
+| # | Title | Chars | Pair with cover text |
+|---|---|---|---|
+| ★1 | The Bridge Named After the Man Who Lost It (Arnhem, 1944) | 57 | 4 DAYS. NO HELP. |
+| 2 | He Lost the Bridge. Now It Carries His Name (Arnhem 1944) | 57 | 4 DAYS. NO HELP. |
+| 3 | 22 SS Armored Cars Charged Arnhem Bridge. 12 Never Made It | 58 | 4 DAYS. NO HELP. |
+| 4 | Told to Hold It 2 Days. They Held It 4 (Arnhem, 1944) | 53 | NOBODY CAME |
+| 5 | 740 Paratroopers Waited 4 Days for Tanks That Never Came | 56 | THEY LOST IT |
+
+**3 main hashtags:** #Arnhem #WW2 #History
