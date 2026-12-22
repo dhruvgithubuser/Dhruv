@@ -1,0 +1,933 @@
+{
+ "fps": 30,
+ "duration": 65.199,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "Christmas Eve, 1914. You've spent five months killing the men across no man's land. Then they start singing. What do you do?",
+   "start": 0.08,
+   "end": 8.55,
+   "words": [
+    {
+     "w": "Christmas",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "w": "Eve,",
+     "start": 0.3,
+     "end": 0.72
+    },
+    {
+     "w": "1914.",
+     "start": 0.72,
+     "end": 1.68
+    },
+    {
+     "w": "You've",
+     "start": 2.58,
+     "end": 2.62
+    },
+    {
+     "w": "spent",
+     "start": 2.62,
+     "end": 2.88
+    },
+    {
+     "w": "five",
+     "start": 2.88,
+     "end": 3.26
+    },
+    {
+     "w": "months",
+     "start": 3.26,
+     "end": 3.56
+    },
+    {
+     "w": "killing",
+     "start": 3.56,
+     "end": 3.94
+    },
+    {
+     "w": "the",
+     "start": 3.94,
+     "end": 4.16
+    },
+    {
+     "w": "men",
+     "start": 4.16,
+     "end": 4.32
+    },
+    {
+     "w": "across",
+     "start": 4.32,
+     "end": 4.64
+    },
+    {
+     "w": "no",
+     "start": 4.64,
+     "end": 5.0
+    },
+    {
+     "w": "man's",
+     "start": 5.0,
+     "end": 5.5
+    },
+    {
+     "w": "land.",
+     "start": 5.5,
+     "end": 5.74
+    },
+    {
+     "w": "Then",
+     "start": 6.38,
+     "end": 6.4
+    },
+    {
+     "w": "they",
+     "start": 6.4,
+     "end": 6.5
+    },
+    {
+     "w": "start",
+     "start": 6.5,
+     "end": 6.72
+    },
+    {
+     "w": "singing.",
+     "start": 6.72,
+     "end": 7.08
+    },
+    {
+     "w": "What",
+     "start": 7.84,
+     "end": 7.86
+    },
+    {
+     "w": "do",
+     "start": 7.86,
+     "end": 7.94
+    },
+    {
+     "w": "you",
+     "start": 7.94,
+     "end": 8.06
+    },
+    {
+     "w": "do?",
+     "start": 8.06,
+     "end": 8.28
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "The Western Front. Trenches from the North Sea to the Swiss border.",
+   "start": 8.978,
+   "end": 12.706,
+   "words": [
+    {
+     "w": "The",
+     "start": 8.878,
+     "end": 9.038
+    },
+    {
+     "w": "Western",
+     "start": 9.038,
+     "end": 9.238
+    },
+    {
+     "w": "Front.",
+     "start": 9.238,
+     "end": 9.778
+    },
+    {
+     "w": "Trenches",
+     "start": 9.778,
+     "end": 10.378
+    },
+    {
+     "w": "from",
+     "start": 10.378,
+     "end": 10.818
+    },
+    {
+     "w": "the",
+     "start": 10.818,
+     "end": 10.938
+    },
+    {
+     "w": "North",
+     "start": 10.938,
+     "end": 11.138
+    },
+    {
+     "w": "Sea",
+     "start": 11.138,
+     "end": 11.438
+    },
+    {
+     "w": "to",
+     "start": 11.438,
+     "end": 11.698
+    },
+    {
+     "w": "the",
+     "start": 11.698,
+     "end": 11.798
+    },
+    {
+     "w": "Swiss",
+     "start": 11.798,
+     "end": 11.978
+    },
+    {
+     "w": "border.",
+     "start": 11.978,
+     "end": 12.438
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "That night, the Germans put candles on their trenches, and on Christmas trees. They sing carols. The British sing back.",
+   "start": 12.991,
+   "end": 19.92,
+   "words": [
+    {
+     "w": "That",
+     "start": 12.891,
+     "end": 13.091
+    },
+    {
+     "w": "night,",
+     "start": 13.091,
+     "end": 13.331
+    },
+    {
+     "w": "the",
+     "start": 13.331,
+     "end": 13.491
+    },
+    {
+     "w": "Germans",
+     "start": 13.491,
+     "end": 13.771
+    },
+    {
+     "w": "put",
+     "start": 13.771,
+     "end": 14.171
+    },
+    {
+     "w": "candles",
+     "start": 14.171,
+     "end": 14.411
+    },
+    {
+     "w": "on",
+     "start": 14.411,
+     "end": 14.791
+    },
+    {
+     "w": "their",
+     "start": 14.791,
+     "end": 14.911
+    },
+    {
+     "w": "trenches,",
+     "start": 14.911,
+     "end": 15.151
+    },
+    {
+     "w": "and",
+     "start": 15.151,
+     "end": 15.611
+    },
+    {
+     "w": "on",
+     "start": 15.611,
+     "end": 15.751
+    },
+    {
+     "w": "Christmas",
+     "start": 15.751,
+     "end": 16.031
+    },
+    {
+     "w": "trees.",
+     "start": 16.031,
+     "end": 16.551
+    },
+    {
+     "w": "They",
+     "start": 17.411,
+     "end": 17.451
+    },
+    {
+     "w": "sing",
+     "start": 17.451,
+     "end": 17.691
+    },
+    {
+     "w": "carols.",
+     "start": 17.691,
+     "end": 18.331
+    },
+    {
+     "w": "The",
+     "start": 18.791,
+     "end": 18.851
+    },
+    {
+     "w": "British",
+     "start": 18.851,
+     "end": 19.031
+    },
+    {
+     "w": "sing",
+     "start": 19.031,
+     "end": 19.391
+    },
+    {
+     "w": "back.",
+     "start": 19.391,
+     "end": 19.651
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "Captain Robert Miles hears them shout across the frost: \"Merry Christmas, Englishmen.\"",
+   "start": 20.253,
+   "end": 25.434,
+   "words": [
+    {
+     "w": "Captain",
+     "start": 20.153,
+     "end": 20.513
+    },
+    {
+     "w": "Robert",
+     "start": 20.513,
+     "end": 20.853
+    },
+    {
+     "w": "Miles",
+     "start": 20.853,
+     "end": 21.153
+    },
+    {
+     "w": "hears",
+     "start": 21.153,
+     "end": 21.553
+    },
+    {
+     "w": "them",
+     "start": 21.553,
+     "end": 21.853
+    },
+    {
+     "w": "shout",
+     "start": 21.853,
+     "end": 22.053
+    },
+    {
+     "w": "across",
+     "start": 22.053,
+     "end": 22.433
+    },
+    {
+     "w": "the",
+     "start": 22.433,
+     "end": 22.653
+    },
+    {
+     "w": "frost:",
+     "start": 22.653,
+     "end": 22.933
+    },
+    {
+     "w": "\"Merry",
+     "start": 22.933,
+     "end": 23.773
+    },
+    {
+     "w": "Christmas,",
+     "start": 23.773,
+     "end": 24.193
+    },
+    {
+     "w": "Englishmen.\"",
+     "start": 24.193,
+     "end": 25.434
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "Then men from both sides climb out, unarmed, into no man's land.",
+   "start": 25.766,
+   "end": 29.983,
+   "words": [
+    {
+     "w": "Then",
+     "start": 25.666,
+     "end": 25.886
+    },
+    {
+     "w": "men",
+     "start": 25.886,
+     "end": 26.066
+    },
+    {
+     "w": "from",
+     "start": 26.066,
+     "end": 26.346
+    },
+    {
+     "w": "both",
+     "start": 26.346,
+     "end": 26.586
+    },
+    {
+     "w": "sides",
+     "start": 26.586,
+     "end": 26.906
+    },
+    {
+     "w": "climb",
+     "start": 26.906,
+     "end": 27.206
+    },
+    {
+     "w": "out,",
+     "start": 27.206,
+     "end": 27.546
+    },
+    {
+     "w": "unarmed,",
+     "start": 28.106,
+     "end": 28.286
+    },
+    {
+     "w": "into",
+     "start": 28.286,
+     "end": 28.806
+    },
+    {
+     "w": "no",
+     "start": 28.806,
+     "end": 29.026
+    },
+    {
+     "w": "man's",
+     "start": 29.026,
+     "end": 29.426
+    },
+    {
+     "w": "land.",
+     "start": 29.426,
+     "end": 29.686
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "They shake hands. They swap cigarettes, food, buttons, even hats.",
+   "start": 30.268,
+   "end": 34.265,
+   "words": [
+    {
+     "w": "They",
+     "start": 30.168,
+     "end": 30.348
+    },
+    {
+     "w": "shake",
+     "start": 30.348,
+     "end": 30.528
+    },
+    {
+     "w": "hands.",
+     "start": 30.528,
+     "end": 30.888
+    },
+    {
+     "w": "They",
+     "start": 31.568,
+     "end": 31.588
+    },
+    {
+     "w": "swap",
+     "start": 31.588,
+     "end": 31.768
+    },
+    {
+     "w": "cigarettes,",
+     "start": 31.768,
+     "end": 32.148
+    },
+    {
+     "w": "food,",
+     "start": 32.408,
+     "end": 32.608
+    },
+    {
+     "w": "buttons,",
+     "start": 32.928,
+     "end": 33.068
+    },
+    {
+     "w": "even",
+     "start": 33.468,
+     "end": 33.608
+    },
+    {
+     "w": "hats.",
+     "start": 33.608,
+     "end": 33.928
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "A 19-year-old private writes to his mother: the tobacco in his pipe came from a German soldier.",
+   "start": 34.55,
+   "end": 40.727,
+   "words": [
+    {
+     "w": "A",
+     "start": 34.45,
+     "end": 34.63
+    },
+    {
+     "w": "19-year-old",
+     "start": 34.63,
+     "end": 35.69
+    },
+    {
+     "w": "private",
+     "start": 35.69,
+     "end": 35.93
+    },
+    {
+     "w": "writes",
+     "start": 35.93,
+     "end": 36.47
+    },
+    {
+     "w": "to",
+     "start": 36.47,
+     "end": 36.79
+    },
+    {
+     "w": "his",
+     "start": 36.79,
+     "end": 36.91
+    },
+    {
+     "w": "mother:",
+     "start": 36.91,
+     "end": 37.15
+    },
+    {
+     "w": "the",
+     "start": 37.83,
+     "end": 37.85
+    },
+    {
+     "w": "tobacco",
+     "start": 37.85,
+     "end": 38.17
+    },
+    {
+     "w": "in",
+     "start": 38.17,
+     "end": 38.53
+    },
+    {
+     "w": "his",
+     "start": 38.53,
+     "end": 38.65
+    },
+    {
+     "w": "pipe",
+     "start": 38.65,
+     "end": 38.89
+    },
+    {
+     "w": "came",
+     "start": 38.89,
+     "end": 39.25
+    },
+    {
+     "w": "from",
+     "start": 39.25,
+     "end": 39.51
+    },
+    {
+     "w": "a",
+     "start": 39.51,
+     "end": 39.59
+    },
+    {
+     "w": "German",
+     "start": 39.59,
+     "end": 39.83
+    },
+    {
+     "w": "soldier.",
+     "start": 39.83,
+     "end": 40.41
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "Along the front, roughly 100,000 men stop fighting. They bury their dead together. In places, they even play football.",
+   "start": 41.059,
+   "end": 48.613,
+   "words": [
+    {
+     "w": "Along",
+     "start": 40.959,
+     "end": 41.199
+    },
+    {
+     "w": "the",
+     "start": 41.199,
+     "end": 41.439
+    },
+    {
+     "w": "front,",
+     "start": 41.439,
+     "end": 41.699
+    },
+    {
+     "w": "roughly",
+     "start": 41.859,
+     "end": 42.219
+    },
+    {
+     "w": "100,000",
+     "start": 42.219,
+     "end": 43.159
+    },
+    {
+     "w": "men",
+     "start": 43.159,
+     "end": 43.359
+    },
+    {
+     "w": "stop",
+     "start": 43.359,
+     "end": 43.699
+    },
+    {
+     "w": "fighting.",
+     "start": 43.699,
+     "end": 44.099
+    },
+    {
+     "w": "They",
+     "start": 44.799,
+     "end": 44.819
+    },
+    {
+     "w": "bury",
+     "start": 44.819,
+     "end": 45.059
+    },
+    {
+     "w": "their",
+     "start": 45.059,
+     "end": 45.399
+    },
+    {
+     "w": "dead",
+     "start": 45.399,
+     "end": 45.599
+    },
+    {
+     "w": "together.",
+     "start": 45.599,
+     "end": 45.979
+    },
+    {
+     "w": "In",
+     "start": 46.619,
+     "end": 46.659
+    },
+    {
+     "w": "places,",
+     "start": 46.659,
+     "end": 46.959
+    },
+    {
+     "w": "they",
+     "start": 46.959,
+     "end": 47.339
+    },
+    {
+     "w": "even",
+     "start": 47.339,
+     "end": 47.579
+    },
+    {
+     "w": "play",
+     "start": 47.579,
+     "end": 47.919
+    },
+    {
+     "w": "football.",
+     "start": 47.919,
+     "end": 48.219
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "Miles writes home: \"We can't shoot them in cold blood.\"",
+   "start": 48.945,
+   "end": 52.393,
+   "words": [
+    {
+     "w": "Miles",
+     "start": 48.845,
+     "end": 49.225
+    },
+    {
+     "w": "writes",
+     "start": 49.225,
+     "end": 49.465
+    },
+    {
+     "w": "home:",
+     "start": 49.465,
+     "end": 49.865
+    },
+    {
+     "w": "\"We",
+     "start": 50.325,
+     "end": 50.465
+    },
+    {
+     "w": "can't",
+     "start": 50.465,
+     "end": 50.625
+    },
+    {
+     "w": "shoot",
+     "start": 50.625,
+     "end": 51.005
+    },
+    {
+     "w": "them",
+     "start": 51.005,
+     "end": 51.265
+    },
+    {
+     "w": "in",
+     "start": 51.265,
+     "end": 51.405
+    },
+    {
+     "w": "cold",
+     "start": 51.405,
+     "end": 51.645
+    },
+    {
+     "w": "blood.\"",
+     "start": 51.645,
+     "end": 52.305
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "Five days later, Captain Miles is killed in action.",
+   "start": 52.915,
+   "end": 56.035,
+   "words": [
+    {
+     "w": "Five",
+     "start": 52.815,
+     "end": 53.115
+    },
+    {
+     "w": "days",
+     "start": 53.115,
+     "end": 53.375
+    },
+    {
+     "w": "later,",
+     "start": 53.375,
+     "end": 53.795
+    },
+    {
+     "w": "Captain",
+     "start": 54.015,
+     "end": 54.315
+    },
+    {
+     "w": "Miles",
+     "start": 54.315,
+     "end": 54.635
+    },
+    {
+     "w": "is",
+     "start": 54.635,
+     "end": 54.955
+    },
+    {
+     "w": "killed",
+     "start": 54.955,
+     "end": 55.215
+    },
+    {
+     "w": "in",
+     "start": 55.215,
+     "end": 55.515
+    },
+    {
+     "w": "action.",
+     "start": 55.515,
+     "end": 55.755
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "The next Christmas, commanders banned it. It never happened on that scale again.",
+   "start": 56.51,
+   "end": 60.876,
+   "words": [
+    {
+     "w": "The",
+     "start": 56.41,
+     "end": 56.57
+    },
+    {
+     "w": "next",
+     "start": 56.57,
+     "end": 56.69
+    },
+    {
+     "w": "Christmas,",
+     "start": 56.69,
+     "end": 57.23
+    },
+    {
+     "w": "commanders",
+     "start": 57.55,
+     "end": 57.93
+    },
+    {
+     "w": "banned",
+     "start": 57.93,
+     "end": 58.23
+    },
+    {
+     "w": "it.",
+     "start": 58.23,
+     "end": 58.53
+    },
+    {
+     "w": "It",
+     "start": 59.05,
+     "end": 59.09
+    },
+    {
+     "w": "never",
+     "start": 59.09,
+     "end": 59.25
+    },
+    {
+     "w": "happened",
+     "start": 59.25,
+     "end": 59.61
+    },
+    {
+     "w": "on",
+     "start": 59.61,
+     "end": 59.83
+    },
+    {
+     "w": "that",
+     "start": 59.83,
+     "end": 59.97
+    },
+    {
+     "w": "scale",
+     "start": 59.97,
+     "end": 60.27
+    },
+    {
+     "w": "again.",
+     "start": 60.27,
+     "end": 60.63
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "But for one Christmas, in 1914, the guns went quiet.",
+   "start": 61.208,
+   "end": 65.049,
+   "words": [
+    {
+     "w": "But",
+     "start": 61.108,
+     "end": 61.288
+    },
+    {
+     "w": "for",
+     "start": 61.288,
+     "end": 61.428
+    },
+    {
+     "w": "one",
+     "start": 61.428,
+     "end": 61.628
+    },
+    {
+     "w": "Christmas,",
+     "start": 61.628,
+     "end": 62.048
+    },
+    {
+     "w": "in",
+     "start": 62.048,
+     "end": 62.488
+    },
+    {
+     "w": "1914,",
+     "start": 62.488,
+     "end": 63.188
+    },
+    {
+     "w": "the",
+     "start": 63.828,
+     "end": 63.888
+    },
+    {
+     "w": "guns",
+     "start": 63.888,
+     "end": 64.068
+    },
+    {
+     "w": "went",
+     "start": 64.068,
+     "end": 64.408
+    },
+    {
+     "w": "quiet.",
+     "start": 64.408,
+     "end": 64.828
+    }
+   ]
+  }
+ ]
+}

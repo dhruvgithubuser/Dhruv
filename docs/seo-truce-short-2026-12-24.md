@@ -1,0 +1,64 @@
+# SEO package: Christmas Truce Short (Thu 24 Dec 2026, 10:30 PM IST) · War Legends #1
+
+File: `truce-short/output/100000-soldiers-stopped-the-war-christmas-1914.mp4` (66 s, 9:16)
+Cover: `truce-short/output/cover-truce.jpg` · Captions: `truce-short/output/100000-soldiers-stopped-the-war-christmas-1914.srt`
+Posts on **Christmas Eve**, the night the truce began.
+
+## Competition (YouTube search, 22 Dec)
+
+Demand is real: a music edit has 1.5M views and a Google Earth Short 197K. But the documentary Shorts on the truce have **under 200 views** each. Nobody tells it through a named soldier's letters with real IWM photos.
+
+## Titles (all 98/100; 0 exact matches on YouTube)
+
+| # | Title | Chars |
+|---|---|---|
+| ★1 | 100,000 Soldiers Stopped the War for Christmas (1914) | 53 |
+| 2 | He Wrote "We Can't Shoot Them". 5 Days Later He Was Dead | 56 |
+
+Cover text: **FOR ONE NIGHT**, with the WAR LEGENDS #1 tag.
+
+## Description
+
+```
+Christmas Eve, 1914. After five months of killing, the Germans across no man's land put candles on their trenches and started singing. Then men from both sides climbed out, unarmed.
+
+War Legends #1: the Christmas Truce. Roughly 100,000 British and German soldiers stopped fighting. They shook hands, swapped cigarettes, buttons and hats, buried their dead together, and in places played football. Captain Robert Miles wrote home on Christmas Day: "We can't shoot them in cold blood." Five days later, he was killed in action. The next Christmas, commanders banned it.
+
+Real photos: British and German troops in no man's land, Christmas 1914 (IWM Q 50719, Q 50720); period trench photographs; the Illustrated London News drawing of January 1915. Present-day memorial photo by DeFacto (CC BY-SA 4.0). Music: original score.
+
+Sources: Wikipedia, "Christmas truce" (letters of Capt. Robert Miles and Pte. Henry Williamson).
+
+#ChristmasTruce #WW1 #History
+```
+
+## 3 main hashtags
+
+```
+#ChristmasTruce #WW1 #History
+```
+
+## Tags
+
+```
+christmas truce, christmas truce 1914, ww1 christmas truce, christmas 1914, world war 1, ww1 history, western front, no man's land, british army ww1, ww1 shorts, history shorts, military history, christmas history, silent night 1914, war legends
+```
+
+## Pinned comment
+
+> Captain Miles wrote "We can't shoot them in cold blood" on Christmas Day. He was killed 5 days later.
+> Would you have climbed out of the trench? 👇
+
+## Upload settings
+
+- **Cover frame:** about 0:28 (the real truce photo) or `cover-truce.jpg`.
+- **Category:** Education. **Captions:** upload the .srt as English.
+- **Altered or synthetic content: Yes.** The narration is an AI voice; the photos and illustrations are real period images.
+- **Playlist:** start a **"War Legends"** playlist with this Short. The channel report suggests numbered series to gain subscribers.
+
+## Accuracy notes
+
+- "Roughly 100,000" and "five months" follow the Wikipedia article.
+- The Miles quote and his death on 30 Dec 1914 are from his letter as published in January 1915, cited in the article.
+- The 19-year-old private is Henry Williamson (London Rifle Brigade), from his Boxing Day letter to his mother.
+- Football: the article says both sides "played football" in places. Detailed scores (e.g. "3–2") come from later fiction by Robert Graves, so none are given.
+- Which carols were sung isn't stated in the source, so none are named.
