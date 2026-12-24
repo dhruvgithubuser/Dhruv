@@ -87,7 +87,7 @@
 
 ---
 
-## 2 · Script (≈1,620 words ≈ 11:10 at 145 wpm)
+## 2 · Script (≈1,540 words ≈ 10:30 at 145 wpm; final length set by the voiceover)
 
 Narrator: the channel's deep documentary voice (Kokoro, same narrator and settings as every episode).
 **On-screen text effects** are marked ⌨ (typewriter stamp), ▣ (title card), # (number counter), " (Source: clipping card), 🗺 (parchment map).
@@ -111,8 +111,11 @@ The video is split into **parts of at most 90 seconds** for timing and rendering
 | 9 | Stalingrad becomes an obsession for both men. Hitler wants it taken. Stalin orders it held at all costs. | Split screen: two archival portraits (period photos, labelled) · ⌨ **"AT ALL COSTS"** | 1 |
 | 10 | On the twenty-third of August, the Luftwaffe bombs the city. Then General Friedrich Paulus and his 6th Army fight their way in, street by street, house by house. | Real photos: the burning city, ruined grain elevator; Paulus portrait with name card | 1 |
 | 11 | Soldiers fight floor by floor, Germans and Soviets on alternate levels, firing at each other through holes in the floors. | Real photo of street fighting in ruins (RIA Novosti / Bundesarchiv), handheld shake | 1 |
+| 11a | For the Soviets, the cost is beyond belief. The 13th Guards Rifle Division loses thirty percent of its men in its first twenty-four hours in the city. By the end, of ten thousand men, three hundred and twenty are left. | Real photo, Soviet infantry in ruins · # **10,000 → 320** | 1 |
+| 11b | Soviet reinforcements cross the Volga at night under constant German shellfire. Snipers hunt in the ruins, and the men carrying food and water to the front line are often their targets. | Real photo, the Volga crossing · light-leak transition | 1 |
 | 12 | The Soviet commander in the city, Vasily Chuikov, remembered his men saying: this isn't hell. This is ten times worse than hell. | " Clipping card with the Chuikov quote over a ruins photo · name card **V. CHUIKOV · 62nd ARMY** | 1 |
 | 13 | By November, the Germans hold most of the city. Victory seems weeks away. But the real danger isn't in the ruins. It's out on the open steppe. | 🗺 The city ~90% shaded; camera pulls back to the long, thin flanks | 1 |
+| 13a | Even nature turns on the invaders. Rats and mice swarm the ruins, and they chew through the wiring of German tanks. | Real photo, a disabled panzer in the rubble · ⌨ **FACT: MICE CHEWED THE TANK WIRING** | 1 |
 
 ### PART 3 · OPERATION URANUS: THE TRAP CLOSES (2:05–3:30) · chapter
 | # | Narration | Visual | Src |
@@ -124,6 +127,7 @@ The video is split into **parts of at most 90 seconds** for timing and rendering
 | 18 | The Romanian lines break. Two Soviet pincers race across the snow. | 🗺 Two red arrows sweep in from north and south (animated draw) | 1,2 |
 | 19 | On the twenty-third, they meet at the town of Kalach. The ring is closed. | 🗺 The arrows meet; a red ring snaps shut, with a low boom · ⌨ **23 NOV · KALACH** | 1 |
 | 20 | Inside it: the entire 6th Army and part of the 4th Panzer Army. More than two hundred thousand men. Some estimates, counting Romanians and Soviet volunteers serving with the Germans, put it near three hundred thousand. | 🗺 The pocket fills with hatching · # **210,000 – 300,000** with "ESTIMATES VARY" | 1,3,10 |
+| 20a | Among them are between forty and sixty-five thousand Hiwis: Soviet prisoners and civilians recruited to work for the German army. | ⌨ **HIWIS · 40,000–65,000** over a period photo (labelled) | 1 |
 
 ### PART 4 · WHY HITLER REFUSED TO LET HIS ARMY ESCAPE (3:30–5:00) · chapter
 | # | Narration | Visual | Src |
@@ -135,6 +139,7 @@ The video is split into **parts of at most 90 seconds** for timing and rendering
 | 25 | The army's staff work out what that means. To keep fighting, seven hundred and fifty tons of supplies a day. To hold its lines, five hundred. Just to stay alive, three hundred. | Animated bar chart on parchment: **750 / 500 / 300 t per day** | 12 |
 | 26 | The Luftwaffe never comes close. Across the whole airlift, it averages around one hundred tons a day. | The bar drops to **~100 t**, in red, with a hit · " "105 TONS/DAY: FAR BELOW 750" | 1,12 |
 | 27 | By the end, it will have lost nearly five hundred aircraft trying. Inside the pocket, the army begins to starve. | # **~500 AIRCRAFT LOST · 266 Ju 52** · real photo of a wrecked transport in snow | 1 |
+| 27a | Those who do leave by air are mostly the wounded. Around thirty-five thousand are flown out before the airfields fall. | Real photo, wounded loaded onto a Ju 52 · # **35,000 FLOWN OUT** | 1 |
 
 ### PART 5 · OPERATION WINTER STORM: THE FAILED RESCUE (5:00–6:30) · chapter
 | # | Narration | Visual | Src |
@@ -145,6 +150,7 @@ The video is split into **parts of at most 90 seconds** for timing and rendering
 | 31 | And Paulus hesitates. His tanks have fuel for barely thirty kilometres, not enough to close the gap. | 🗺 A dotted line from the pocket stops at 30 km; a red gap of 18 km remains | 1 |
 | 32 | The breakout even has a code name: Thunderclap. It can only begin on explicit orders. The order never comes. | " Clipping card: *"Implement 'Thunderclap' only on explicit orders!"* | 1 |
 | 33 | Then, far to the north-west, the Soviets strike again. Operation Little Saturn smashes the Italian army on the Don and threatens everything behind Manstein. | 🗺 New red arrows from the north; **ITALIAN 8th ARMY** label struck through | 1 |
+| 33a | That winter on the Don, Italy and Hungary between them lose more than two hundred thousand men killed, wounded or captured. | 🗺 Labels **ITALY 114,000 · HUNGARY 105,000** (Dec 1942–Feb 1943) | 1 |
 | 34 | By the twenty-third of December, Winter Storm is over. Hoth's men turn back. For the soldiers in the pocket, the last road home has closed. And it is Christmas. | The arrow retracts; snow fades the map to white · ⌨ **23 DECEMBER 1942** | 3,6 |
 
 ### PART 6 · CHRISTMAS 1942 INSIDE THE POCKET (6:30–8:00) · chapter
@@ -156,6 +162,7 @@ The video is split into **parts of at most 90 seconds** for timing and rendering
 | 38 | He draws a mother holding her child, wrapped in a shawl. Around it he writes three words. Light. Life. Love. Christmas in the Kessel, 1942. | Slow push into the drawing · ⌨ the words write on: **LICHT · LEBEN · LIEBE** → **LIGHT · LIFE · LOVE** | 7,8 |
 | 39 | The drawing leaves Stalingrad on one of the last planes out. Today it hangs in the Kaiser Wilhelm Memorial Church in Berlin. | Real photo, Kaiser Wilhelm Memorial Church today (PHOTO · TODAY) | 7,8 |
 | 40 | That Christmas, thousands of men write home. Historians have since studied more than eleven thousand letters sent from the pocket. For many families, they would be the last. | Real photo of field-post letters (or a TypeStamp fallback) · # **11,237 LETTERS** | 1 |
+| 40a | Back in Germany, the public is told almost nothing. The positive news reports quietly stop. The truth won't be announced until the end of January. | Real photo, a 1942 German newspaper stand or radio (labelled) | 1 |
 
 ### PART 7 · OPERATION RING: THE END (8:00–9:20) · chapter "Paulus and the Stalingrad surrender"
 | # | Narration | Visual | Src |
@@ -167,6 +174,7 @@ The video is split into **parts of at most 90 seconds** for timing and rendering
 | 45 | Then Hitler sends Paulus a promotion. He makes him a field marshal. No German field marshal had ever surrendered. The message is clear. | Paulus portrait · ⌨ **30 JAN 1943 · PROMOTED: FIELD MARSHAL** | 1,5 |
 | 46 | Paulus doesn't take the hint. On the thirty-first of January, he surrenders. | Real photo of Paulus after capture (Bundesarchiv/Soviet, labelled) · red stamp **SURRENDERED** | 1,5 |
 | 47 | On the second of February, the last Germans in the northern pocket lay down their arms. The 6th Army is the first of Hitler's field armies ever to surrender. | ⌨ **2 FEBRUARY 1943** · the prisoner-column photo | 1 |
+| 47a | By one count, of everyone trapped in November, around sixty thousand have died inside the pocket. | # **~60,000 DIED IN THE POCKET** ("BY ONE COUNT") | 1 |
 | 48 | In Germany, the regular radio programmes stop. State radio plays the slow movement of Bruckner's Seventh Symphony, then announces the defeat. | A 1940s radio set (real photo or illustration); the music thins to a single string line | 1 |
 
 ### PART 8 · THE PRISONERS, AND WHY HITLER LOST (9:20–11:10) · chapters
@@ -177,6 +185,7 @@ The video is split into **parts of at most 90 seconds** for timing and rendering
 | 51 | For the others, the war doesn't end in 1945. Only in 1955, after the West German chancellor Konrad Adenauer pleads in Moscow, do the last survivors come home. Of the ninety-one thousand, about five to six thousand. | Adenauer photo, 1955 · # **91,000 → 5,000–6,000** · ⌨ **1955** | 1,9 |
 | 52 | So why did Hitler lose Stalingrad? Not through one mistake, but a chain of them. | ▣ Title card **WHY HITLER LOST STALINGRAD** | — |
 | 53 | One: he drove his strongest army deep into a city and left its flanks to weaker allies. Two: his intelligence missed whole armies gathering in plain sight. | Numbered kinetic text, **1 · 2**, over the map of the flanks | 1,2 |
+| 53a | Each of these was a choice. And at every step, Hitler chose prestige over his soldiers. | Kinetic text: **PRESTIGE > SOLDIERS** | 1 |
 | 54 | Three: when the trap closed, he forbade a breakout while the army still had strength. Four: he trusted a promise the Luftwaffe could not keep. | **3 · 4** · the airlift chart returns | 1,12 |
 | 55 | And five: when rescue came within forty-eight kilometres, he still said no. | **5** · the 48 km map frame | 1,3 |
 | 56 | The cost was staggering. The Soviet Union suffered more than a million casualties. Germany and its allies lost hundreds of thousands. It was the deadliest battle of the Second World War. | # **1,347,214** (USSR casualties) · ruins photo | 1 |
