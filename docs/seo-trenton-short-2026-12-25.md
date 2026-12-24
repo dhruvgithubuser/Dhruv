@@ -10,10 +10,36 @@ Posted on the **250th anniversary** of Washington's crossing of the Delaware (ni
 - **Titles (title.py):** four scored 98/100. The winner has no exact match on YouTube.
 - **Anniversary:** 25 Dec 2026 is the 250th anniversary of the crossing, in America's 250th year. Search interest in "Washington crossing the Delaware" peaks on Christmas Day.
 
-## 5 titles
+## vidIQ keyword research (24 Dec 2026)
+
+| Keyword | Monthly searches | Competition (lower = easier) | vidIQ overall | Trend |
+|---|---:|---:|---:|---|
+| **washington crossing delaware** | **36,588** | 46 | **62** | −56%* |
+| washington crossing the delaware | 25,699 | 57 | 57 | −43%* |
+| battle of trenton | 29,372 | 53 | 59 | −40%* |
+| the battle of trenton | 8,589 | 57 | 53 | **+97%** |
+| **1776** | **148,268** | **43** | **69** | **+80%** (America 250) |
+| revolutionary war | 111,831 | 48 | 66 | +39% |
+| american revolution | 254,041 | 58 | 65 | — |
+| george washington | 368,886 | 59 | 66 | — |
+| delaware river | 29,541 | 46 | 62 | +65% |
+| washington crossing delaware battle of trenton documentary | 4,235 | 40 | 56 | — |
+| washington crossing christmas | <750 | 27 | 29 | — |
+
+\*The month-on-month drops are seasonal: this topic peaks around 25 Dec every year, and we post on the anniversary itself.
+
+**What the data says:**
+1. The highest-value searchable phrase is **"Washington crossing (the) Delaware"**: about 62K searches a month across both spellings. The original title didn't contain it, so the new title leads with it.
+2. **"1776" is the breakout keyword**: 148K a month, +80%, low competition (43). That's the America 250 effect. Put it in the title, the first description line and the hashtags.
+3. Use **"Battle of Trenton"** (29K) and **"Revolutionary War"** (112K, rising) in the description and tags, not the title.
+4. The question searches ("what if George Washington…", "why Washington was so feared by the British") are a different angle. Save them as future Short ideas.
+
+## 5 titles (all 98/100 with title.py)
 | # | Title | Score |
 |---|---|---|
-| ★1 | Washington's 3-Word Password on Christmas Night (1776) | 98 |
+| ★1 | **Washington Crossing the Delaware: His 3-Word Password (1776)** *(keyword-led, NEW)* | 98 |
+| 1b | Washington's 3-Word Password on Christmas Night (1776) *(original, no main keyword)* | 98 |
+| 1c | Battle of Trenton: Washington's 3-Word Password (1776) | 98 |
 | 2 | The Password Washington Wrote on Christmas Night 1776 | 98 |
 | 3 | Christmas 1776: Washington's Password Was 3 Words | 98 |
 | 4 | 2,400 Men, 1 Frozen River, 3 Words: Christmas 1776 | 98 |
@@ -23,7 +49,7 @@ Posted on the **250th anniversary** of Washington's crossing of the Delaware (ni
 
 ## Description
 ```
-Christmas night, 1776. Washington's army is falling apart, and he has one attack left. What password did he give his men?
+Washington crossing the Delaware, Christmas night 1776: his army is falling apart and he has one attack left. What password did he give his men?
 
 After losing New York and retreating across New Jersey, George Washington crossed the icy Delaware River on the night of 25–26 December 1776 with about 2,400 men, nine miles upstream of Trenton. Rain turned to sleet, then snow. Two other columns could not get across. At dawn they surprised the Hessian garrison at Trenton: Colonel Johann Rall was mortally wounded and 896 Hessians were captured. Washington lost two men on the march, and among the handful of wounded was Lieutenant James Monroe, the future 5th president. The password? Dr. Benjamin Rush saw it written on a note in Washington's hand.
 
@@ -33,17 +59,19 @@ Images: paintings and engravings by Emanuel Leutze (1851), Thomas Sully (1819), 
 
 Sources: Wikipedia, "Battle of Trenton"; "Washington's crossing of the Delaware River".
 
-#AmericanRevolution #History #GeorgeWashington
+Battle of Trenton · Revolutionary War · American Revolution · 1776
+
+#1776 #AmericanRevolution #History
 ```
 
-## 3 main hashtags
+## 3 main hashtags (updated from the keyword data)
 ```
-#AmericanRevolution #History #GeorgeWashington
+#1776 #AmericanRevolution #History
 ```
 
 ## Tags
 ```
-washington crossing the delaware, battle of trenton, victory or death, washington password, christmas 1776, george washington, american revolution, revolutionary war, hessians trenton, james monroe trenton, benjamin rush, 1776 history, us history shorts, military history, america 250
+washington crossing delaware, washington crossing the delaware, battle of trenton, 1776, revolutionary war, victory or death, washington password, christmas 1776, george washington, american revolution, hessians trenton, james monroe trenton, benjamin rush, 1776 history, us history shorts, military history, america 250
 ```
 
 ## Pinned comment
