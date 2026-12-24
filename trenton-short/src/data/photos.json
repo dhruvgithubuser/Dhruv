@@ -1,0 +1,106 @@
+{
+ "t_illman": {
+  "file": "t_illman.jpg",
+  "credit": "WASHINGTON AT THE BATTLE OF TRENTON · E. L. HENRY ENGRAVING, 1870",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "ENGRAVING",
+  "color": true
+ },
+ "t_sketch": {
+  "file": "t_sketch.jpg",
+  "credit": "HESSIAN SKETCH OF THE BATTLE OF TRENTON · A. WIEDERHOLDT, c.1776",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "MAP · 1776",
+  "color": true
+ },
+ "t_mcbarron": {
+  "file": "t_mcbarron.jpg",
+  "credit": "BATTLE OF TRENTON · H. CHARLES McBARRON JR., 1975 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PAINTING · 1975",
+  "color": true
+ },
+ "t_usma": {
+  "file": "t_usma.jpg",
+  "credit": "THE BATTLE OF TRENTON, 26 DEC 1776 · U.S. MILITARY ACADEMY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "MAP",
+  "color": true
+ },
+ "t_monroe": {
+  "file": "t_monroe.jpg",
+  "credit": "JAMES MONROE · PORTRAIT · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PORTRAIT",
+  "color": true
+ },
+ "t_sully": {
+  "file": "t_sully.jpg",
+  "credit": "THE PASSAGE OF THE DELAWARE · THOMAS SULLY, 1819 · MFA BOSTON",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PAINTING · 1819",
+  "color": true
+ },
+ "t_trumbull": {
+  "file": "t_trumbull.jpg",
+  "credit": "THE CAPTURE OF THE HESSIANS AT TRENTON · JOHN TRUMBULL",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PAINTING",
+  "color": true
+ },
+ "t_leutze": {
+  "file": "t_leutze.jpg",
+  "credit": "WASHINGTON CROSSING THE DELAWARE · EMANUEL LEUTZE, 1851 · THE MET",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PAINTING · 1851",
+  "color": true
+ },
+ "t_cannon": {
+  "file": "t_cannon.jpg",
+  "credit": "WASHINGTON CROSSING HISTORIC PARK · DJMASCHEK, CC BY-SA 3.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PHOTO · TODAY",
+  "color": true
+ },
+ "t_rush": {
+  "file": "t_rush.jpg",
+  "credit": "DR. BENJAMIN RUSH · CHARLES WILLSON PEALE, c.1783",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PORTRAIT",
+  "color": true
+ },
+ "t_rall": {
+  "file": "t_rall.jpg",
+  "credit": "COL. JOHANN RALL · SKETCH FOR TRUMBULL'S PAINTING · NYPL",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "SKETCH",
+  "color": true
+ },
+ "t_plan": {
+  "file": "t_plan.jpg",
+  "credit": "WASHINGTON'S PLAN OF ATTACK · U.S. ARMY CENTER OF MILITARY HISTORY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "MAP",
+  "color": true
+ },
+ "t_lansdowne": {
+  "file": "t_lansdowne.jpg",
+  "credit": "GEORGE WASHINGTON · GILBERT STUART, 1796",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PORTRAIT",
+  "color": true
+ }
+}
