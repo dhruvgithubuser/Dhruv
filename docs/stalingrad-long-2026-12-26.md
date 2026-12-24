@@ -212,7 +212,7 @@ Backups: *Why Hitler Refused to Let His Army Escape Stalingrad (1942)* · *Why H
 
 ### Thumbnail
 - **Text (3 words max, doesn't repeat the title):** **TRAPPED** (alternative: **NO WAY OUT**)
-- **Real-photo version (main):** German soldiers in snow at Stalingrad (Bundesarchiv), heavy contrast, red "TRAPPED" block, a small gold tag "CHRISTMAS 1942", and a thin red ring map inset in the corner.
+- **Real-photo version (main, rendered):** `stalingrad-1942/output/thumbnail-stalingrad.jpg`: soldiers in the pocket (Bundesarchiv 183-E0406-0022-001), a red "TRAPPED" block, a gold "CHRISTMAS 1942" tag, and a parchment inset of the ring around Stalingrad.
 - **AI prompt (ChatGPT-safe):**
 ```
 Create a 16:9 cinematic documentary thumbnail, 1280x720. A vast frozen snowy steppe at dusk under a dark heavy sky, with the silhouette of a ruined industrial city skyline on the horizon, smoke rising. In the foreground, an abandoned 1940s steel helmet half-buried in snow beside a single lit candle, its warm flame glowing. A faint red circle drawn on an old paper map is overlaid on the left side of the frame, as if marking an encirclement. No people, no faces, no flags, no symbols. Desaturated cold blue-grey tones with warm candlelight, heavy film grain, photorealistic, dramatic and somber.
@@ -227,14 +227,14 @@ More than 200,000 men were trapped when Operation Uranus closed the ring at Kala
 
 ⏱ CHAPTERS
 0:00 Why Hitler lost Stalingrad
-0:50 The city on the Volga
-2:05 Operation Uranus: the trap closes
-3:30 Why Hitler refused to let his army escape
-5:00 Operation Winter Storm: the failed rescue
-6:30 Christmas 1942 inside the Stalingrad pocket
-8:00 Paulus and the Stalingrad surrender
-9:20 What happened to the German prisoners
-10:05 Why Hitler lost: the five mistakes
+0:44 The city on the Volga
+2:18 Operation Uranus: the trap closes
+3:28 Why Hitler refused to let his army escape
+4:32 Operation Winter Storm: the failed rescue
+5:49 Christmas 1942 inside the Stalingrad pocket
+7:00 Paulus and the Stalingrad surrender
+8:10 What happened to the German prisoners
+8:44 Why Hitler lost: the five mistakes
 
 📚 SOURCES
 Wikipedia: "Battle of Stalingrad", "Operation Uranus", "Operation Winter Storm", "Friedrich Paulus", "Stalingrad Madonna", "German prisoners of war in the Soviet Union" · Joel Hayward, "Stalingrad: An Examination of Hitler's Decision to Airlift" · stalingrad.net airlift figures · US Army CMH, "Stalingrad to Berlin" · World History Encyclopedia · HISTORY.com
@@ -245,7 +245,7 @@ Battle of Stalingrad · Stalingrad 1942 · Operation Uranus · Operation Winter 
 
 #Stalingrad #WW2 #History
 ```
-(The chapter times are estimates. I'll update them from the real voiceover timing after the render.)
+(Chapter times are taken from the final voiceover. The video runs 10:22, including a 12-second end screen.)
 
 ### Tags
 ```
@@ -261,7 +261,7 @@ battle of stalingrad, stalingrad, why hitler lost stalingrad, why did germany lo
 ```
 Five mistakes, one frozen pocket, and a Madonna drawn on the back of a map. 🕯️
 Which decision do YOU think doomed the 6th Army: refusing the breakout, or trusting the airlift? 👇
-📸 Photo credits and licences: [added after the image list is final]
+📸 Photo credits and licences: see the list below (paste into the pinned comment or the end of the description).
 ```
 
 ### Upload settings
@@ -280,3 +280,50 @@ Which decision do YOU think doomed the 6th Army: refusing the breakout, or trust
 
 ### Community post (Saturday, 2 h before the premiere)
 > Christmas 1942. 200,000+ men trapped on the Volga. A rescue army 48 km away. One man said no. 🎬 Tonight 9:30 PM IST: **Why Hitler Lost Stalingrad.**
+
+
+### Photo credits (as shown on screen)
+```
+· ARMY POSITIONS BEFORE OPERATION URANUS, 18 NOV 1942 · JOSULLIVAN.59 / CC BY-SA 3.0
+· SOVIET SOLDIERS OF THE 62ND ARMY IN THE RUINS, DEC 1942 · SOVIET ARCHIVE / PUBLIC DOMAIN
+· ADENAUER ARRIVES IN MOSCOW, SEPT 1955 · BUNDESARCHIV BILD 146-1989-101-01A / CC BY-SA 3.0 DE
+· SOVIET SOLDIERS WITH GERMAN AIR-SUPPLY CANISTERS, 1943 · SERGEY STRUNNIKOV / PUBLIC DOMAIN
+· CHUIKOV (CENTRE) AT THE 62ND ARMY COMMAND POST, DEC 1942 · LEONID LEONIDOV (TASS) / CC BY 4.0
+· CHUIKOV IN THE RUINS OF STALINGRAD, 1943 · SOVIET ARCHIVE / PUBLIC DOMAIN
+· GERMAN AND ROMANIAN COMMANDERS NEAR THE DON, AUG 1942 · PUBLIC DOMAIN
+· GERMAN INFANTRY AND ASSAULT GUN, SEPT 1942 · BUNDESARCHIV BILD 183-B28822 / HERBER / CC BY-SA 3.0 DE
+· ITALIAN 8TH ARMY PRISONERS, JAN 1943 · LEONID VELIKZHANIN / PUBLIC DOMAIN
+· A JU 52 TRANSPORT APPROACHING STALINGRAD, 1942 · PUBLIC DOMAIN
+· GERMAN SOLDIERS IN THE STALINGRAD POCKET, 1942 · BUNDESARCHIV BILD 183-R90142 / RJUMKIN / CC BY-SA 3.0 DE
+· THE STALINGRAD POCKET, JANUARY 1943 · BUNDESARCHIV BILD 183-E0406-0022-001 / CC BY-SA 3.0 DE
+· KAISER WILHELM MEMORIAL CHURCH, BERLIN · GERARDM / CC BY-SA 3.0
+· THE STALINGRAD MADONNA, KURT REUBER, 1942 · PHOTO BISCUITSBEFOREBIAS / CC BY 4.0
+· SOVIET MEMORIAL CEMETERY, MAMAYEV KURGAN, 2023 · MIKE1979 RUSSIA / CC BY-SA 4.0
+· ERICH VON MANSTEIN, 1938 · BUNDESARCHIV BILD 183-H01757 / CC BY-SA 3.0 DE
+· MANSTEIN WITH GEN. HERMANN HOTH, 1942 · BUNDESARCHIV BILD 101I-218-0543-10 / CC BY-SA 3.0 DE
+· A PRISONER'S MOTHER THANKS ADENAUER, SEPT 1955 · BUNDESARCHIV B 145 BILD-107546 / CC BY-SA 3.0 DE
+· FRIEDRICH PAULUS, JUNE 1942 · BUNDESARCHIV BILD 183-B24575 / MITTELSTAEDT / CC BY-SA 3.0 DE
+· PAULUS IN SOUTHERN RUSSIA, JAN 1942 · BUNDESARCHIV BILD 101I-021-2081-31A / MITTELSTAEDT / CC BY-SA 3.0 DE
+· PAULUS (LEFT) AFTER CAPTURE, 31 JAN 1943 · BUNDESARCHIV BILD 183-F0316-0204-005 / CC BY-SA 3.0 DE
+· PAULUS (RIGHT) AND VON SEYDLITZ IN STALINGRAD, NOV 1942 · BUNDESARCHIV BILD 146-1971-070-73 / CC BY-SA 3.0 DE
+· A SOVIET SOLDIER MARCHES A GERMAN PRISONER, JAN 1943 · BUNDESARCHIV BILD 183-E0406-0022-011 / CC BY-SA 3.0 DE
+· GERMAN PRISONERS OF WAR, STALINGRAD, 1943 · SOVIET MILITARY PHOTOGRAPHER / PUBLIC DOMAIN
+· A GERMAN SOLDIER IN THE BARRIKADY FACTORY, OCT 1942 · BUNDESARCHIV BILD 116-168-618 / CC BY-SA 3.0 DE
+· GERMAN AIR RAID ON STALINGRAD, 2 OCT 1942 · BUNDESARCHIV BILD 183-1992-0903-502 / KLOSE / CC BY-SA 3.0 DE
+· SOVIET SOLDIERS IN THE RED OCTOBER FACTORY · SOVIET ARCHIVE / PUBLIC DOMAIN
+· KURT REUBER, SELF-PORTRAIT DRAWN IN STALINGRAD · PUBLIC DOMAIN
+· SOVIET SOLDIERS ATTACK, STALINGRAD, FEB 1943 · RIA NOVOSTI 44732 / GEORGY ZELMA / CC BY-SA 3.0
+· GEN. KONSTANTIN ROKOSSOVSKY, DON FRONT, 1942 · JAKOV RJUMKIN / PUBLIC DOMAIN
+· ROMANIAN SOLDIERS NEAR STALINGRAD, 1942 · BUNDESARCHIV BILD 101I-218-0501-27 / LECHNER / CC BY-SA 3.0 DE
+· GERMAN SOLDIERS IN THE RUINS OF STALINGRAD, OCT 1942 · BUNDESARCHIV BILD 183-B22478 / CC BY-SA 3.0 DE
+· SMOKE OVER STALINGRAD AFTER BOMBING, AUG 1942 · BUNDESARCHIV BILD 183-B22081 / CC BY-SA 3.0 DE
+· GERMAN ASSAULT GUN, STALINGRAD, SEPT 1942 · BUNDESARCHIV BILD 183-J21826 / SCHRÖTER / CC BY-SA 3.0 DE
+· PAULUS SURRENDERS AT SOVIET 64TH ARMY HQ, 31 JAN 1943 · IWM MH 5646 / PUBLIC DOMAIN
+· STREET FIGHTING IN STALINGRAD, 23 SEPT 1942 · BUNDESARCHIV BILD 101I-617-2571-04 / OLLIG / CC BY-SA 3.0 DE
+· VASILEVSKY (LEFT) INSPECTS DESTROYED GERMAN EQUIPMENT, JAN 1943 · CC BY 4.0
+· HITLER'S BUNKER AT THE WOLF'S LAIR, POLAND, 2013 · CC BY-SA 3.0
+· GEORGY ZHUKOV, 1941 · RIA NOVOSTI 2410 / P. BERNSTEIN / CC BY-SA 3.0
+· SOVIET ZiS-3 GUN CREW FIRING, STALINGRAD, NOV 1942 · SOVIET ARCHIVE / PUBLIC DOMAIN
+Maps: Sentinel-2 cloudless (s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0. Present-day imagery; fronts and arrows approximate.
+Music: original score composed for this video.
+```
