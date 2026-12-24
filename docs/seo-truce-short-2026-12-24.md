@@ -62,3 +62,28 @@ christmas truce, christmas truce 1914, ww1 christmas truce, christmas 1914, worl
 - The 19-year-old private is Henry Williamson (London Rifle Brigade), from his Boxing Day letter to his mother.
 - Football: the article says both sides "played football" in places. Detailed scores (e.g. "3–2") come from later fiction by Robert Graves, so none are given.
 - Which carols were sung isn't stated in the source, so none are named.
+
+## Thumbnail prompts (AI tool, for A/B testing against `cover-truce.jpg`)
+
+**Option A: the handshake in no man's land (cinematic)**
+```
+Cinematic vertical poster, 9:16, 1080x1920. Christmas Eve 1914, a frozen no man's land in Flanders at dusk: two soldiers meeting halfway between the trenches and shaking hands, seen from behind and from the side so no faces are visible. On the left a British soldier in a khaki greatcoat and peaked service cap; on the right a German soldier in a grey-green greatcoat and cloth-covered spiked helmet. Shell craters, broken barbed wire, light frost on the mud. In the far background, a line of small candle lights flickering along the German parapet, faint breath vapour in the cold air. Desaturated near black-and-white film look with warm candle-glow highlights, heavy film grain, soft snow, shallow depth of field, photorealistic, shot on 35mm. Keep the upper third dark and clean for text.
+Text: huge bold condensed white "FOR ONE" with a red block "NIGHT" beneath it in the upper third; small red tag "WAR LEGENDS #1" top-left; small muted-gold stencil "CHRISTMAS · 1914" at the bottom.
+```
+
+**Option B: the candle on the parapet (simpler, reads better on a phone)**
+```
+Vertical 9:16 cinematic close-up, 1080x1920. A single lit candle on a frosted wooden trench parapet in 1914, beside a coil of rusted barbed wire and a muddy sandbag; behind it, out of focus, a battered leather football resting in no man's land and the dark silhouette of the enemy trench line with tiny candle lights. Night, light snow falling, warm candle glow against cold blue darkness. Desaturated sepia and steel-blue grade, heavy film grain, shallow depth of field, photorealistic, no people visible.
+Text: huge bold condensed white "FOR ONE" and a red block "NIGHT" in the upper third; small red tag "WAR LEGENDS #1"; small muted-gold label "CHRISTMAS · 1914" at the bottom.
+```
+
+**Negative prompt (both):**
+```
+recognizable face, real person likeness, gore, corpses, weapons being fired, swastika, Nazi insignia, WW2 uniforms, Santa hat, modern objects, cartoon, anime, extra fingers, distorted hands, misspelled text, watermark, logo, blurry, low resolution
+```
+
+Tips:
+- Generate the image without text, then add the words in CapCut or Canva. AI tools often misspell lettering.
+- Keep "FOR ONE NIGHT" on the thumbnail and out of the title, so the two don't repeat each other.
+- Option B reads best at feed size.
+- The real IWM-photo cover stays the safest, most original choice.
