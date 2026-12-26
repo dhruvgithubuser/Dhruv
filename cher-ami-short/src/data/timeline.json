@@ -1,0 +1,904 @@
+{
+ "fps": 30,
+ "duration": 61.288,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "You're trapped with 500 men in 1918, and your own guns are killing them. Your last hope is a pigeon. Why didn't you all die?",
+   "start": 0.35,
+   "end": 7.808,
+   "words": [
+    {
+     "w": "You're",
+     "start": 0.25,
+     "end": 0.45
+    },
+    {
+     "w": "trapped",
+     "start": 0.45,
+     "end": 0.65
+    },
+    {
+     "w": "with",
+     "start": 0.65,
+     "end": 0.85
+    },
+    {
+     "w": "500",
+     "start": 0.85,
+     "end": 1.19
+    },
+    {
+     "w": "men",
+     "start": 1.19,
+     "end": 1.81
+    },
+    {
+     "w": "in",
+     "start": 1.81,
+     "end": 1.99
+    },
+    {
+     "w": "1918,",
+     "start": 1.99,
+     "end": 2.53
+    },
+    {
+     "w": "and",
+     "start": 2.53,
+     "end": 2.93
+    },
+    {
+     "w": "your",
+     "start": 2.93,
+     "end": 3.07
+    },
+    {
+     "w": "own",
+     "start": 3.07,
+     "end": 3.31
+    },
+    {
+     "w": "guns",
+     "start": 3.31,
+     "end": 3.55
+    },
+    {
+     "w": "are",
+     "start": 3.55,
+     "end": 3.85
+    },
+    {
+     "w": "killing",
+     "start": 3.85,
+     "end": 4.15
+    },
+    {
+     "w": "them.",
+     "start": 4.15,
+     "end": 4.43
+    },
+    {
+     "w": "Your",
+     "start": 5.05,
+     "end": 5.07
+    },
+    {
+     "w": "last",
+     "start": 5.07,
+     "end": 5.27
+    },
+    {
+     "w": "hope",
+     "start": 5.27,
+     "end": 5.61
+    },
+    {
+     "w": "is",
+     "start": 5.61,
+     "end": 5.87
+    },
+    {
+     "w": "a",
+     "start": 5.87,
+     "end": 5.93
+    },
+    {
+     "w": "pigeon.",
+     "start": 5.93,
+     "end": 6.15
+    },
+    {
+     "w": "Why",
+     "start": 6.79,
+     "end": 6.87
+    },
+    {
+     "w": "didn't",
+     "start": 6.87,
+     "end": 6.99
+    },
+    {
+     "w": "you",
+     "start": 6.97,
+     "end": 7.13
+    },
+    {
+     "w": "all",
+     "start": 7.13,
+     "end": 7.31
+    },
+    {
+     "w": "die?",
+     "start": 7.31,
+     "end": 7.57
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "October 1918. The Argonne Forest, France. Major Charles Whittlesey leads over 500 Americans too far forward.",
+   "start": 8.168,
+   "end": 15.838,
+   "words": [
+    {
+     "w": "October",
+     "start": 8.068,
+     "end": 8.508
+    },
+    {
+     "w": "1918.",
+     "start": 8.508,
+     "end": 9.208
+    },
+    {
+     "w": "The",
+     "start": 9.868,
+     "end": 10.048
+    },
+    {
+     "w": "Argonne",
+     "start": 10.048,
+     "end": 10.548
+    },
+    {
+     "w": "Forest,",
+     "start": 10.548,
+     "end": 10.688
+    },
+    {
+     "w": "France.",
+     "start": 10.688,
+     "end": 11.288
+    },
+    {
+     "w": "Major",
+     "start": 11.968,
+     "end": 11.968
+    },
+    {
+     "w": "Charles",
+     "start": 11.968,
+     "end": 12.468
+    },
+    {
+     "w": "Whittlesey",
+     "start": 12.468,
+     "end": 12.988
+    },
+    {
+     "w": "leads",
+     "start": 12.988,
+     "end": 13.188
+    },
+    {
+     "w": "over",
+     "start": 13.188,
+     "end": 13.508
+    },
+    {
+     "w": "500",
+     "start": 13.508,
+     "end": 13.948
+    },
+    {
+     "w": "Americans",
+     "start": 13.948,
+     "end": 14.568
+    },
+    {
+     "w": "too",
+     "start": 14.568,
+     "end": 14.948
+    },
+    {
+     "w": "far",
+     "start": 14.948,
+     "end": 15.188
+    },
+    {
+     "w": "forward.",
+     "start": 15.188,
+     "end": 15.628
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "The Germans close in behind them. All they have left is a basket of homing pigeons.",
+   "start": 16.118,
+   "end": 20.961,
+   "words": [
+    {
+     "w": "The",
+     "start": 16.018,
+     "end": 16.198
+    },
+    {
+     "w": "Germans",
+     "start": 16.198,
+     "end": 16.458
+    },
+    {
+     "w": "close",
+     "start": 16.458,
+     "end": 16.838
+    },
+    {
+     "w": "in",
+     "start": 16.838,
+     "end": 17.118
+    },
+    {
+     "w": "behind",
+     "start": 17.118,
+     "end": 17.498
+    },
+    {
+     "w": "them.",
+     "start": 17.498,
+     "end": 17.798
+    },
+    {
+     "w": "All",
+     "start": 18.278,
+     "end": 18.438
+    },
+    {
+     "w": "they",
+     "start": 18.438,
+     "end": 18.578
+    },
+    {
+     "w": "have",
+     "start": 18.578,
+     "end": 18.718
+    },
+    {
+     "w": "left",
+     "start": 18.718,
+     "end": 18.958
+    },
+    {
+     "w": "is",
+     "start": 18.958,
+     "end": 19.178
+    },
+    {
+     "w": "a",
+     "start": 19.178,
+     "end": 19.258
+    },
+    {
+     "w": "basket",
+     "start": 19.258,
+     "end": 19.618
+    },
+    {
+     "w": "of",
+     "start": 19.618,
+     "end": 19.938
+    },
+    {
+     "w": "homing",
+     "start": 19.938,
+     "end": 20.218
+    },
+    {
+     "w": "pigeons.",
+     "start": 20.218,
+     "end": 20.758
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "On October 4, shells start landing on them. American shells.",
+   "start": 21.281,
+   "end": 25.017,
+   "words": [
+    {
+     "w": "On",
+     "start": 21.181,
+     "end": 21.361
+    },
+    {
+     "w": "October",
+     "start": 21.361,
+     "end": 21.601
+    },
+    {
+     "w": "4,",
+     "start": 21.601,
+     "end": 22.241
+    },
+    {
+     "w": "shells",
+     "start": 22.241,
+     "end": 22.341
+    },
+    {
+     "w": "start",
+     "start": 22.341,
+     "end": 22.741
+    },
+    {
+     "w": "landing",
+     "start": 22.741,
+     "end": 23.001
+    },
+    {
+     "w": "on",
+     "start": 23.001,
+     "end": 23.301
+    },
+    {
+     "w": "them.",
+     "start": 23.301,
+     "end": 23.481
+    },
+    {
+     "w": "American",
+     "start": 24.241,
+     "end": 24.241
+    },
+    {
+     "w": "shells.",
+     "start": 24.241,
+     "end": 24.601
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "Whittlesey writes a note. \"We are along the road parallel 276.4. Our artillery is dropping a barrage directly on us. For heaven's sake, stop it.\"",
+   "start": 25.377,
+   "end": 34.495,
+   "words": [
+    {
+     "w": "Whittlesey",
+     "start": 25.377,
+     "end": 25.717
+    },
+    {
+     "w": "writes",
+     "start": 25.717,
+     "end": 25.917
+    },
+    {
+     "w": "a",
+     "start": 25.917,
+     "end": 26.117
+    },
+    {
+     "w": "note.",
+     "start": 26.117,
+     "end": 26.337
+    },
+    {
+     "w": "\"We",
+     "start": 26.797,
+     "end": 26.817
+    },
+    {
+     "w": "are",
+     "start": 26.817,
+     "end": 26.937
+    },
+    {
+     "w": "along",
+     "start": 26.937,
+     "end": 27.117
+    },
+    {
+     "w": "the",
+     "start": 27.117,
+     "end": 27.317
+    },
+    {
+     "w": "road",
+     "start": 27.317,
+     "end": 27.497
+    },
+    {
+     "w": "parallel",
+     "start": 27.497,
+     "end": 27.937
+    },
+    {
+     "w": "276.4.",
+     "start": 27.937,
+     "end": 30.037
+    },
+    {
+     "w": "Our",
+     "start": 30.037,
+     "end": 30.217
+    },
+    {
+     "w": "artillery",
+     "start": 30.217,
+     "end": 30.497
+    },
+    {
+     "w": "is",
+     "start": 30.497,
+     "end": 30.877
+    },
+    {
+     "w": "dropping",
+     "start": 30.877,
+     "end": 31.117
+    },
+    {
+     "w": "a",
+     "start": 31.117,
+     "end": 31.357
+    },
+    {
+     "w": "barrage",
+     "start": 31.357,
+     "end": 31.577
+    },
+    {
+     "w": "directly",
+     "start": 31.577,
+     "end": 32.077
+    },
+    {
+     "w": "on",
+     "start": 32.077,
+     "end": 32.517
+    },
+    {
+     "w": "us.",
+     "start": 32.517,
+     "end": 32.677
+    },
+    {
+     "w": "For",
+     "start": 33.177,
+     "end": 33.197
+    },
+    {
+     "w": "heaven's",
+     "start": 33.197,
+     "end": 33.597
+    },
+    {
+     "w": "sake,",
+     "start": 33.597,
+     "end": 33.777
+    },
+    {
+     "w": "stop",
+     "start": 33.997,
+     "end": 34.177
+    },
+    {
+     "w": "it.\"",
+     "start": 34.177,
+     "end": 34.397
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "One of the last birds goes up. German rifles open fire. Legend says it was hit, and kept flying.",
+   "start": 34.815,
+   "end": 40.808,
+   "words": [
+    {
+     "w": "One",
+     "start": 34.715,
+     "end": 34.895
+    },
+    {
+     "w": "of",
+     "start": 34.895,
+     "end": 34.975
+    },
+    {
+     "w": "the",
+     "start": 34.975,
+     "end": 35.055
+    },
+    {
+     "w": "last",
+     "start": 35.055,
+     "end": 35.255
+    },
+    {
+     "w": "birds",
+     "start": 35.255,
+     "end": 35.615
+    },
+    {
+     "w": "goes",
+     "start": 35.615,
+     "end": 35.975
+    },
+    {
+     "w": "up.",
+     "start": 35.975,
+     "end": 36.235
+    },
+    {
+     "w": "German",
+     "start": 36.535,
+     "end": 36.855
+    },
+    {
+     "w": "rifles",
+     "start": 36.855,
+     "end": 37.215
+    },
+    {
+     "w": "open",
+     "start": 37.215,
+     "end": 37.655
+    },
+    {
+     "w": "fire.",
+     "start": 37.655,
+     "end": 38.195
+    },
+    {
+     "w": "Legend",
+     "start": 38.835,
+     "end": 38.835
+    },
+    {
+     "w": "says",
+     "start": 38.835,
+     "end": 39.235
+    },
+    {
+     "w": "it",
+     "start": 39.235,
+     "end": 39.375
+    },
+    {
+     "w": "was",
+     "start": 39.375,
+     "end": 39.475
+    },
+    {
+     "w": "hit,",
+     "start": 39.475,
+     "end": 39.715
+    },
+    {
+     "w": "and",
+     "start": 39.715,
+     "end": 39.915
+    },
+    {
+     "w": "kept",
+     "start": 39.915,
+     "end": 40.095
+    },
+    {
+     "w": "flying.",
+     "start": 40.095,
+     "end": 40.495
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "It reached its loft in 25 minutes. Four days later, the survivors were rescued. Of over 500 men, 194 walked out.",
+   "start": 41.128,
+   "end": 49.337,
+   "words": [
+    {
+     "w": "It",
+     "start": 41.028,
+     "end": 41.208
+    },
+    {
+     "w": "reached",
+     "start": 41.208,
+     "end": 41.408
+    },
+    {
+     "w": "its",
+     "start": 41.408,
+     "end": 41.608
+    },
+    {
+     "w": "loft",
+     "start": 41.608,
+     "end": 41.888
+    },
+    {
+     "w": "in",
+     "start": 41.888,
+     "end": 42.188
+    },
+    {
+     "w": "25",
+     "start": 42.188,
+     "end": 42.488
+    },
+    {
+     "w": "minutes.",
+     "start": 42.488,
+     "end": 43.048
+    },
+    {
+     "w": "Four",
+     "start": 43.688,
+     "end": 43.728
+    },
+    {
+     "w": "days",
+     "start": 43.728,
+     "end": 43.948
+    },
+    {
+     "w": "later,",
+     "start": 43.948,
+     "end": 44.328
+    },
+    {
+     "w": "the",
+     "start": 44.328,
+     "end": 44.568
+    },
+    {
+     "w": "survivors",
+     "start": 44.568,
+     "end": 44.908
+    },
+    {
+     "w": "were",
+     "start": 44.908,
+     "end": 45.248
+    },
+    {
+     "w": "rescued.",
+     "start": 45.248,
+     "end": 45.548
+    },
+    {
+     "w": "Of",
+     "start": 46.188,
+     "end": 46.208
+    },
+    {
+     "w": "over",
+     "start": 46.208,
+     "end": 46.328
+    },
+    {
+     "w": "500",
+     "start": 46.328,
+     "end": 46.788
+    },
+    {
+     "w": "men,",
+     "start": 46.788,
+     "end": 47.588
+    },
+    {
+     "w": "194",
+     "start": 47.748,
+     "end": 48.108
+    },
+    {
+     "w": "walked",
+     "start": 48.108,
+     "end": 48.988
+    },
+    {
+     "w": "out.",
+     "start": 48.988,
+     "end": 49.188
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "Its name was Cher Ami. France gave it the Croix de Guerre. Today it stands in the Smithsonian.",
+   "start": 49.657,
+   "end": 54.855,
+   "words": [
+    {
+     "w": "Its",
+     "start": 49.557,
+     "end": 49.777
+    },
+    {
+     "w": "name",
+     "start": 49.777,
+     "end": 49.997
+    },
+    {
+     "w": "was",
+     "start": 49.997,
+     "end": 50.237
+    },
+    {
+     "w": "Cher",
+     "start": 50.237,
+     "end": 50.497
+    },
+    {
+     "w": "Ami.",
+     "start": 50.497,
+     "end": 50.997
+    },
+    {
+     "w": "France",
+     "start": 51.597,
+     "end": 51.597
+    },
+    {
+     "w": "gave",
+     "start": 51.597,
+     "end": 51.857
+    },
+    {
+     "w": "it",
+     "start": 51.857,
+     "end": 52.037
+    },
+    {
+     "w": "the",
+     "start": 52.037,
+     "end": 52.117
+    },
+    {
+     "w": "Croix",
+     "start": 52.117,
+     "end": 52.397
+    },
+    {
+     "w": "de",
+     "start": 52.397,
+     "end": 52.477
+    },
+    {
+     "w": "Guerre.",
+     "start": 52.477,
+     "end": 53.297
+    },
+    {
+     "w": "Today",
+     "start": 53.297,
+     "end": 53.297
+    },
+    {
+     "w": "it",
+     "start": 53.297,
+     "end": 53.477
+    },
+    {
+     "w": "stands",
+     "start": 53.477,
+     "end": 53.737
+    },
+    {
+     "w": "in",
+     "start": 53.737,
+     "end": 53.937
+    },
+    {
+     "w": "the",
+     "start": 53.937,
+     "end": 54.037
+    },
+    {
+     "w": "Smithsonian.",
+     "start": 54.037,
+     "end": 54.237
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "But historians still can't prove it carried that note. Hero, or legend? Tell me below.",
+   "start": 55.175,
+   "end": 60.128,
+   "words": [
+    {
+     "w": "But",
+     "start": 55.075,
+     "end": 55.275
+    },
+    {
+     "w": "historians",
+     "start": 55.275,
+     "end": 55.375
+    },
+    {
+     "w": "still",
+     "start": 55.375,
+     "end": 56.015
+    },
+    {
+     "w": "can't",
+     "start": 56.015,
+     "end": 56.335
+    },
+    {
+     "w": "prove",
+     "start": 56.335,
+     "end": 56.515
+    },
+    {
+     "w": "it",
+     "start": 56.515,
+     "end": 56.635
+    },
+    {
+     "w": "carried",
+     "start": 56.635,
+     "end": 56.875
+    },
+    {
+     "w": "that",
+     "start": 56.875,
+     "end": 57.135
+    },
+    {
+     "w": "note.",
+     "start": 57.135,
+     "end": 57.355
+    },
+    {
+     "w": "Hero,",
+     "start": 57.915,
+     "end": 58.035
+    },
+    {
+     "w": "or",
+     "start": 58.035,
+     "end": 58.455
+    },
+    {
+     "w": "legend?",
+     "start": 58.455,
+     "end": 58.715
+    },
+    {
+     "w": "Tell",
+     "start": 59.195,
+     "end": 59.395
+    },
+    {
+     "w": "me",
+     "start": 59.395,
+     "end": 59.535
+    },
+    {
+     "w": "below.",
+     "start": 59.535,
+     "end": 59.835
+    }
+   ]
+  }
+ ]
+}

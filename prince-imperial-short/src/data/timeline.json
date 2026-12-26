@@ -1,0 +1,998 @@
+{
+ "fps": 30,
+ "duration": 64.662,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "POV: You're 23, heir to Napoleon's throne, and 40 Zulus are charging at you.",
+   "start": 0.08,
+   "end": 5.434,
+   "words": [
+    {
+     "w": "POV:",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "w": "You're",
+     "start": 0.42,
+     "end": 1.26
+    },
+    {
+     "w": "23,",
+     "start": 1.26,
+     "end": 1.58
+    },
+    {
+     "w": "heir",
+     "start": 1.58,
+     "end": 2.16
+    },
+    {
+     "w": "to",
+     "start": 2.16,
+     "end": 2.8
+    },
+    {
+     "w": "Napoleon's",
+     "start": 2.8,
+     "end": 2.98
+    },
+    {
+     "w": "throne,",
+     "start": 2.98,
+     "end": 3.18
+    },
+    {
+     "w": "and",
+     "start": 3.18,
+     "end": 3.56
+    },
+    {
+     "w": "40",
+     "start": 3.56,
+     "end": 3.82
+    },
+    {
+     "w": "Zulus",
+     "start": 3.82,
+     "end": 4.4
+    },
+    {
+     "w": "are",
+     "start": 4.4,
+     "end": 4.48
+    },
+    {
+     "w": "charging",
+     "start": 4.48,
+     "end": 4.86
+    },
+    {
+     "w": "at",
+     "start": 4.86,
+     "end": 5.14
+    },
+    {
+     "w": "you.",
+     "start": 5.14,
+     "end": 5.32
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "You're Louis-Napol\u00e9on, the Prince Imperial. The only child of Emperor Napoleon III.",
+   "start": 5.672,
+   "end": 11.209,
+   "words": [
+    {
+     "w": "You're",
+     "start": 5.572,
+     "end": 5.812
+    },
+    {
+     "w": "Louis-Napol\u00e9on,",
+     "start": 5.812,
+     "end": 6.892
+    },
+    {
+     "w": "the",
+     "start": 6.892,
+     "end": 6.912
+    },
+    {
+     "w": "Prince",
+     "start": 6.912,
+     "end": 7.092
+    },
+    {
+     "w": "Imperial.",
+     "start": 7.092,
+     "end": 7.632
+    },
+    {
+     "w": "The",
+     "start": 8.352,
+     "end": 8.472
+    },
+    {
+     "w": "only",
+     "start": 8.472,
+     "end": 8.712
+    },
+    {
+     "w": "child",
+     "start": 8.712,
+     "end": 9.192
+    },
+    {
+     "w": "of",
+     "start": 9.192,
+     "end": 9.432
+    },
+    {
+     "w": "Emperor",
+     "start": 9.432,
+     "end": 9.752
+    },
+    {
+     "w": "Napoleon",
+     "start": 9.752,
+     "end": 10.332
+    },
+    {
+     "w": "III.",
+     "start": 10.332,
+     "end": 10.852
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "Your family lost the throne of France, and fled to England. You trained there as an officer.",
+   "start": 11.541,
+   "end": 16.908,
+   "words": [
+    {
+     "w": "Your",
+     "start": 11.441,
+     "end": 11.621
+    },
+    {
+     "w": "family",
+     "start": 11.621,
+     "end": 12.021
+    },
+    {
+     "w": "lost",
+     "start": 12.021,
+     "end": 12.361
+    },
+    {
+     "w": "the",
+     "start": 12.361,
+     "end": 12.601
+    },
+    {
+     "w": "throne",
+     "start": 12.601,
+     "end": 12.881
+    },
+    {
+     "w": "of",
+     "start": 12.881,
+     "end": 13.101
+    },
+    {
+     "w": "France,",
+     "start": 13.101,
+     "end": 13.441
+    },
+    {
+     "w": "and",
+     "start": 13.441,
+     "end": 13.721
+    },
+    {
+     "w": "fled",
+     "start": 13.721,
+     "end": 13.941
+    },
+    {
+     "w": "to",
+     "start": 13.941,
+     "end": 14.141
+    },
+    {
+     "w": "England.",
+     "start": 14.141,
+     "end": 14.441
+    },
+    {
+     "w": "You",
+     "start": 15.221,
+     "end": 15.241
+    },
+    {
+     "w": "trained",
+     "start": 15.241,
+     "end": 15.521
+    },
+    {
+     "w": "there",
+     "start": 15.521,
+     "end": 15.861
+    },
+    {
+     "w": "as",
+     "start": 15.861,
+     "end": 16.081
+    },
+    {
+     "w": "an",
+     "start": 16.081,
+     "end": 16.161
+    },
+    {
+     "w": "officer.",
+     "start": 16.161,
+     "end": 16.461
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "In 1879, Britain invades Zululand. With help from your mother, and Queen Victoria, you go too.",
+   "start": 17.193,
+   "end": 24.022,
+   "words": [
+    {
+     "w": "In",
+     "start": 17.093,
+     "end": 17.273
+    },
+    {
+     "w": "1879,",
+     "start": 17.273,
+     "end": 18.333
+    },
+    {
+     "w": "Britain",
+     "start": 18.673,
+     "end": 19.053
+    },
+    {
+     "w": "invades",
+     "start": 19.053,
+     "end": 19.573
+    },
+    {
+     "w": "Zululand.",
+     "start": 19.573,
+     "end": 20.653
+    },
+    {
+     "w": "With",
+     "start": 20.653,
+     "end": 20.993
+    },
+    {
+     "w": "help",
+     "start": 20.993,
+     "end": 21.193
+    },
+    {
+     "w": "from",
+     "start": 21.193,
+     "end": 21.433
+    },
+    {
+     "w": "your",
+     "start": 21.433,
+     "end": 21.573
+    },
+    {
+     "w": "mother,",
+     "start": 21.573,
+     "end": 21.873
+    },
+    {
+     "w": "and",
+     "start": 21.873,
+     "end": 22.053
+    },
+    {
+     "w": "Queen",
+     "start": 22.053,
+     "end": 22.293
+    },
+    {
+     "w": "Victoria,",
+     "start": 22.293,
+     "end": 22.853
+    },
+    {
+     "w": "you",
+     "start": 23.293,
+     "end": 23.333
+    },
+    {
+     "w": "go",
+     "start": 23.333,
+     "end": 23.513
+    },
+    {
+     "w": "too.",
+     "start": 23.513,
+     "end": 24.022
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "June 1. You ride out with a small scouting party. At noon, you rest at an empty homestead. No lookout is posted.",
+   "start": 24.354,
+   "end": 32.14,
+   "words": [
+    {
+     "w": "June",
+     "start": 24.254,
+     "end": 24.534
+    },
+    {
+     "w": "1.",
+     "start": 24.534,
+     "end": 25.134
+    },
+    {
+     "w": "You",
+     "start": 25.134,
+     "end": 25.454
+    },
+    {
+     "w": "ride",
+     "start": 25.454,
+     "end": 25.654
+    },
+    {
+     "w": "out",
+     "start": 25.654,
+     "end": 25.914
+    },
+    {
+     "w": "with",
+     "start": 25.914,
+     "end": 26.094
+    },
+    {
+     "w": "a",
+     "start": 26.094,
+     "end": 26.174
+    },
+    {
+     "w": "small",
+     "start": 26.174,
+     "end": 26.434
+    },
+    {
+     "w": "scouting",
+     "start": 26.434,
+     "end": 26.754
+    },
+    {
+     "w": "party.",
+     "start": 26.754,
+     "end": 27.334
+    },
+    {
+     "w": "At",
+     "start": 28.014,
+     "end": 28.034
+    },
+    {
+     "w": "noon,",
+     "start": 28.034,
+     "end": 28.234
+    },
+    {
+     "w": "you",
+     "start": 28.234,
+     "end": 28.634
+    },
+    {
+     "w": "rest",
+     "start": 28.634,
+     "end": 28.854
+    },
+    {
+     "w": "at",
+     "start": 28.854,
+     "end": 29.174
+    },
+    {
+     "w": "an",
+     "start": 29.174,
+     "end": 29.274
+    },
+    {
+     "w": "empty",
+     "start": 29.274,
+     "end": 29.514
+    },
+    {
+     "w": "homestead.",
+     "start": 29.514,
+     "end": 30.094
+    },
+    {
+     "w": "No",
+     "start": 30.794,
+     "end": 30.814
+    },
+    {
+     "w": "lookout",
+     "start": 30.814,
+     "end": 31.134
+    },
+    {
+     "w": "is",
+     "start": 31.134,
+     "end": 31.454
+    },
+    {
+     "w": "posted.",
+     "start": 31.454,
+     "end": 31.694
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "About 40 Zulus open fire, and charge.",
+   "start": 32.472,
+   "end": 35.258,
+   "words": [
+    {
+     "w": "About",
+     "start": 32.372,
+     "end": 32.632
+    },
+    {
+     "w": "40",
+     "start": 32.632,
+     "end": 32.912
+    },
+    {
+     "w": "Zulus",
+     "start": 32.912,
+     "end": 33.472
+    },
+    {
+     "w": "open",
+     "start": 33.472,
+     "end": 33.672
+    },
+    {
+     "w": "fire,",
+     "start": 33.672,
+     "end": 34.112
+    },
+    {
+     "w": "and",
+     "start": 34.112,
+     "end": 34.472
+    },
+    {
+     "w": "charge.",
+     "start": 34.472,
+     "end": 34.732
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "Your horse bolts. You cling to the saddle. The strap breaks, and you fall.",
+   "start": 35.543,
+   "end": 39.437,
+   "words": [
+    {
+     "w": "Your",
+     "start": 35.443,
+     "end": 35.643
+    },
+    {
+     "w": "horse",
+     "start": 35.643,
+     "end": 35.903
+    },
+    {
+     "w": "bolts.",
+     "start": 35.903,
+     "end": 36.143
+    },
+    {
+     "w": "You",
+     "start": 36.143,
+     "end": 36.623
+    },
+    {
+     "w": "cling",
+     "start": 36.623,
+     "end": 36.783
+    },
+    {
+     "w": "to",
+     "start": 36.783,
+     "end": 37.023
+    },
+    {
+     "w": "the",
+     "start": 37.023,
+     "end": 37.103
+    },
+    {
+     "w": "saddle.",
+     "start": 37.103,
+     "end": 37.383
+    },
+    {
+     "w": "The",
+     "start": 37.883,
+     "end": 37.903
+    },
+    {
+     "w": "strap",
+     "start": 37.903,
+     "end": 38.123
+    },
+    {
+     "w": "breaks,",
+     "start": 38.123,
+     "end": 38.443
+    },
+    {
+     "w": "and",
+     "start": 38.443,
+     "end": 38.743
+    },
+    {
+     "w": "you",
+     "start": 38.743,
+     "end": 38.883
+    },
+    {
+     "w": "fall.",
+     "start": 38.883,
+     "end": 39.123
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "You fire five shots. All miss. A spear hits your shoulder.",
+   "start": 39.722,
+   "end": 43.278,
+   "words": [
+    {
+     "w": "You",
+     "start": 39.622,
+     "end": 39.802
+    },
+    {
+     "w": "fire",
+     "start": 39.802,
+     "end": 39.982
+    },
+    {
+     "w": "five",
+     "start": 39.982,
+     "end": 40.422
+    },
+    {
+     "w": "shots.",
+     "start": 40.422,
+     "end": 40.722
+    },
+    {
+     "w": "All",
+     "start": 40.722,
+     "end": 41.142
+    },
+    {
+     "w": "miss.",
+     "start": 41.142,
+     "end": 41.362
+    },
+    {
+     "w": "A",
+     "start": 41.962,
+     "end": 41.982
+    },
+    {
+     "w": "spear",
+     "start": 41.982,
+     "end": 42.262
+    },
+    {
+     "w": "hits",
+     "start": 42.262,
+     "end": 42.542
+    },
+    {
+     "w": "your",
+     "start": 42.542,
+     "end": 42.682
+    },
+    {
+     "w": "shoulder.",
+     "start": 42.682,
+     "end": 43.082
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "You fight on, a Zulu spear in one hand, your revolver in the other, until you go down.",
+   "start": 43.563,
+   "end": 48.675,
+   "words": [
+    {
+     "w": "You",
+     "start": 43.463,
+     "end": 43.623
+    },
+    {
+     "w": "fight",
+     "start": 43.623,
+     "end": 43.843
+    },
+    {
+     "w": "on,",
+     "start": 43.843,
+     "end": 44.083
+    },
+    {
+     "w": "a",
+     "start": 44.083,
+     "end": 44.363
+    },
+    {
+     "w": "Zulu",
+     "start": 44.363,
+     "end": 44.643
+    },
+    {
+     "w": "spear",
+     "start": 44.643,
+     "end": 44.943
+    },
+    {
+     "w": "in",
+     "start": 44.943,
+     "end": 45.223
+    },
+    {
+     "w": "one",
+     "start": 45.223,
+     "end": 45.383
+    },
+    {
+     "w": "hand,",
+     "start": 45.383,
+     "end": 45.743
+    },
+    {
+     "w": "your",
+     "start": 45.743,
+     "end": 46.403
+    },
+    {
+     "w": "revolver",
+     "start": 46.403,
+     "end": 46.883
+    },
+    {
+     "w": "in",
+     "start": 46.883,
+     "end": 47.063
+    },
+    {
+     "w": "the",
+     "start": 47.063,
+     "end": 47.163
+    },
+    {
+     "w": "other,",
+     "start": 47.163,
+     "end": 47.423
+    },
+    {
+     "w": "until",
+     "start": 47.423,
+     "end": 47.743
+    },
+    {
+     "w": "you",
+     "start": 47.743,
+     "end": 48.003
+    },
+    {
+     "w": "go",
+     "start": 48.003,
+     "end": 48.143
+    },
+    {
+     "w": "down.",
+     "start": 48.143,
+     "end": 48.463
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "One Zulu said you \"fought like a lion.\" So they honour you the way hunters honour a lion. Every man stabs the body.",
+   "start": 49.055,
+   "end": 56.087,
+   "words": [
+    {
+     "w": "One",
+     "start": 48.955,
+     "end": 49.175
+    },
+    {
+     "w": "Zulu",
+     "start": 49.175,
+     "end": 49.495
+    },
+    {
+     "w": "said",
+     "start": 49.495,
+     "end": 49.815
+    },
+    {
+     "w": "you",
+     "start": 49.815,
+     "end": 49.975
+    },
+    {
+     "w": "\"fought",
+     "start": 49.975,
+     "end": 50.215
+    },
+    {
+     "w": "like",
+     "start": 50.215,
+     "end": 50.455
+    },
+    {
+     "w": "a",
+     "start": 50.455,
+     "end": 50.555
+    },
+    {
+     "w": "lion.\"",
+     "start": 50.555,
+     "end": 50.735
+    },
+    {
+     "w": "So",
+     "start": 51.435,
+     "end": 51.535
+    },
+    {
+     "w": "they",
+     "start": 51.535,
+     "end": 51.675
+    },
+    {
+     "w": "honour",
+     "start": 51.675,
+     "end": 51.915
+    },
+    {
+     "w": "you",
+     "start": 51.915,
+     "end": 52.135
+    },
+    {
+     "w": "the",
+     "start": 52.135,
+     "end": 52.235
+    },
+    {
+     "w": "way",
+     "start": 52.235,
+     "end": 52.395
+    },
+    {
+     "w": "hunters",
+     "start": 52.395,
+     "end": 52.695
+    },
+    {
+     "w": "honour",
+     "start": 52.695,
+     "end": 53.215
+    },
+    {
+     "w": "a",
+     "start": 53.215,
+     "end": 53.375
+    },
+    {
+     "w": "lion.",
+     "start": 53.375,
+     "end": 53.675
+    },
+    {
+     "w": "Every",
+     "start": 54.455,
+     "end": 54.475
+    },
+    {
+     "w": "man",
+     "start": 54.475,
+     "end": 54.875
+    },
+    {
+     "w": "stabs",
+     "start": 54.875,
+     "end": 55.455
+    },
+    {
+     "w": "the",
+     "start": 55.455,
+     "end": 55.575
+    },
+    {
+     "w": "body.",
+     "start": 55.575,
+     "end": 55.775
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "Napoleon's heir is dead at 23. Europe is stunned.",
+   "start": 56.42,
+   "end": 59.938,
+   "words": [
+    {
+     "w": "Napoleon's",
+     "start": 56.54,
+     "end": 57.02
+    },
+    {
+     "w": "heir",
+     "start": 57.02,
+     "end": 57.2
+    },
+    {
+     "w": "is",
+     "start": 57.2,
+     "end": 57.42
+    },
+    {
+     "w": "dead",
+     "start": 57.42,
+     "end": 57.66
+    },
+    {
+     "w": "at",
+     "start": 57.66,
+     "end": 57.8
+    },
+    {
+     "w": "23.",
+     "start": 57.8,
+     "end": 57.98
+    },
+    {
+     "w": "Europe",
+     "start": 58.84,
+     "end": 58.94
+    },
+    {
+     "w": "is",
+     "start": 58.94,
+     "end": 59.3
+    },
+    {
+     "w": "stunned.",
+     "start": 59.3,
+     "end": 59.6
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "And the Zulus later said, if they'd known who you were, they'd never have killed you.",
+   "start": 60.223,
+   "end": 64.512,
+   "words": [
+    {
+     "w": "And",
+     "start": 60.123,
+     "end": 60.303
+    },
+    {
+     "w": "the",
+     "start": 60.303,
+     "end": 60.383
+    },
+    {
+     "w": "Zulus",
+     "start": 60.383,
+     "end": 60.823
+    },
+    {
+     "w": "later",
+     "start": 60.823,
+     "end": 60.983
+    },
+    {
+     "w": "said,",
+     "start": 60.983,
+     "end": 61.303
+    },
+    {
+     "w": "if",
+     "start": 61.723,
+     "end": 61.803
+    },
+    {
+     "w": "they'd",
+     "start": 61.803,
+     "end": 62.063
+    },
+    {
+     "w": "known",
+     "start": 62.063,
+     "end": 62.223
+    },
+    {
+     "w": "who",
+     "start": 62.223,
+     "end": 62.503
+    },
+    {
+     "w": "you",
+     "start": 62.503,
+     "end": 62.683
+    },
+    {
+     "w": "were,",
+     "start": 62.683,
+     "end": 62.923
+    },
+    {
+     "w": "they'd",
+     "start": 63.223,
+     "end": 63.363
+    },
+    {
+     "w": "never",
+     "start": 63.363,
+     "end": 63.603
+    },
+    {
+     "w": "have",
+     "start": 63.603,
+     "end": 63.803
+    },
+    {
+     "w": "killed",
+     "start": 63.803,
+     "end": 64.023
+    },
+    {
+     "w": "you.",
+     "start": 64.023,
+     "end": 64.363
+    }
+   ]
+  }
+ ]
+}

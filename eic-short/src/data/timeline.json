@@ -1,0 +1,975 @@
+{
+ "fps": 30,
+ "duration": 74.906,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "3,000 company soldiers, against 50,000. The battle was decided before it began.",
+   "start": 0.08,
+   "end": 6.366,
+   "words": [
+    {
+     "w": "3,000",
+     "start": 0.08,
+     "end": 0.8
+    },
+    {
+     "w": "company",
+     "start": 0.8,
+     "end": 1.14
+    },
+    {
+     "w": "soldiers,",
+     "start": 1.14,
+     "end": 1.66
+    },
+    {
+     "w": "against",
+     "start": 1.66,
+     "end": 2.36
+    },
+    {
+     "w": "50,000.",
+     "start": 2.36,
+     "end": 4.06
+    },
+    {
+     "w": "The",
+     "start": 4.06,
+     "end": 4.1
+    },
+    {
+     "w": "battle",
+     "start": 4.1,
+     "end": 4.4
+    },
+    {
+     "w": "was",
+     "start": 4.4,
+     "end": 4.62
+    },
+    {
+     "w": "decided",
+     "start": 4.62,
+     "end": 5.08
+    },
+    {
+     "w": "before",
+     "start": 5.08,
+     "end": 5.54
+    },
+    {
+     "w": "it",
+     "start": 5.54,
+     "end": 5.74
+    },
+    {
+     "w": "began.",
+     "start": 5.74,
+     "end": 6.02
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "The winning army doesn't belong to a king. It belongs to a business. The East India Company.",
+   "start": 6.575,
+   "end": 11.864,
+   "words": [
+    {
+     "w": "The",
+     "start": 6.475,
+     "end": 6.635
+    },
+    {
+     "w": "winning",
+     "start": 6.635,
+     "end": 6.775
+    },
+    {
+     "w": "army",
+     "start": 6.775,
+     "end": 7.155
+    },
+    {
+     "w": "doesn't",
+     "start": 7.155,
+     "end": 7.575
+    },
+    {
+     "w": "belong",
+     "start": 7.575,
+     "end": 7.815
+    },
+    {
+     "w": "to",
+     "start": 7.815,
+     "end": 8.055
+    },
+    {
+     "w": "a",
+     "start": 8.055,
+     "end": 8.155
+    },
+    {
+     "w": "king.",
+     "start": 8.155,
+     "end": 8.335
+    },
+    {
+     "w": "It",
+     "start": 8.875,
+     "end": 8.895
+    },
+    {
+     "w": "belongs",
+     "start": 8.895,
+     "end": 9.155
+    },
+    {
+     "w": "to",
+     "start": 9.155,
+     "end": 9.475
+    },
+    {
+     "w": "a",
+     "start": 9.475,
+     "end": 9.595
+    },
+    {
+     "w": "business.",
+     "start": 9.595,
+     "end": 9.895
+    },
+    {
+     "w": "The",
+     "start": 10.395,
+     "end": 10.555
+    },
+    {
+     "w": "East",
+     "start": 10.555,
+     "end": 10.815
+    },
+    {
+     "w": "India",
+     "start": 10.815,
+     "end": 11.155
+    },
+    {
+     "w": "Company.",
+     "start": 11.155,
+     "end": 11.615
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "Founded in London in 1600 to trade spices, its armies grow to about 260,000 men. At times, twice the British Army.",
+   "start": 12.149,
+   "end": 21.375,
+   "words": [
+    {
+     "w": "Founded",
+     "start": 12.049,
+     "end": 12.489
+    },
+    {
+     "w": "in",
+     "start": 12.489,
+     "end": 12.609
+    },
+    {
+     "w": "London",
+     "start": 12.609,
+     "end": 12.869
+    },
+    {
+     "w": "in",
+     "start": 12.869,
+     "end": 13.109
+    },
+    {
+     "w": "1600",
+     "start": 13.109,
+     "end": 13.449
+    },
+    {
+     "w": "to",
+     "start": 13.449,
+     "end": 14.069
+    },
+    {
+     "w": "trade",
+     "start": 14.069,
+     "end": 14.289
+    },
+    {
+     "w": "spices,",
+     "start": 14.289,
+     "end": 14.609
+    },
+    {
+     "w": "its",
+     "start": 15.389,
+     "end": 15.549
+    },
+    {
+     "w": "armies",
+     "start": 15.549,
+     "end": 15.929
+    },
+    {
+     "w": "grow",
+     "start": 15.929,
+     "end": 16.229
+    },
+    {
+     "w": "to",
+     "start": 16.229,
+     "end": 16.489
+    },
+    {
+     "w": "about",
+     "start": 16.489,
+     "end": 16.729
+    },
+    {
+     "w": "260,000",
+     "start": 16.729,
+     "end": 18.449
+    },
+    {
+     "w": "men.",
+     "start": 18.449,
+     "end": 18.689
+    },
+    {
+     "w": "At",
+     "start": 19.349,
+     "end": 19.389
+    },
+    {
+     "w": "times,",
+     "start": 19.389,
+     "end": 19.829
+    },
+    {
+     "w": "twice",
+     "start": 20.209,
+     "end": 20.289
+    },
+    {
+     "w": "the",
+     "start": 20.289,
+     "end": 20.569
+    },
+    {
+     "w": "British",
+     "start": 20.569,
+     "end": 20.749
+    },
+    {
+     "w": "Army.",
+     "start": 20.749,
+     "end": 21.069
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "June 1757. Plassey. Robert Clive has 3,000 men. The Nawab of Bengal, about 50,000, and war elephants.",
+   "start": 21.584,
+   "end": 30.048,
+   "words": [
+    {
+     "w": "June",
+     "start": 21.484,
+     "end": 21.764
+    },
+    {
+     "w": "1757.",
+     "start": 21.764,
+     "end": 22.684
+    },
+    {
+     "w": "Plassey.",
+     "start": 22.684,
+     "end": 24.584
+    },
+    {
+     "w": "Robert",
+     "start": 24.584,
+     "end": 24.584
+    },
+    {
+     "w": "Clive",
+     "start": 24.584,
+     "end": 24.804
+    },
+    {
+     "w": "has",
+     "start": 24.804,
+     "end": 25.164
+    },
+    {
+     "w": "3,000",
+     "start": 25.164,
+     "end": 25.924
+    },
+    {
+     "w": "men.",
+     "start": 25.924,
+     "end": 26.164
+    },
+    {
+     "w": "The",
+     "start": 26.704,
+     "end": 26.724
+    },
+    {
+     "w": "Nawab",
+     "start": 26.724,
+     "end": 27.084
+    },
+    {
+     "w": "of",
+     "start": 27.084,
+     "end": 27.204
+    },
+    {
+     "w": "Bengal,",
+     "start": 27.204,
+     "end": 27.504
+    },
+    {
+     "w": "about",
+     "start": 27.504,
+     "end": 27.904
+    },
+    {
+     "w": "50,000,",
+     "start": 27.904,
+     "end": 28.454
+    },
+    {
+     "w": "and",
+     "start": 28.454,
+     "end": 29.004
+    },
+    {
+     "w": "war",
+     "start": 29.004,
+     "end": 29.224
+    },
+    {
+     "w": "elephants.",
+     "start": 29.224,
+     "end": 29.624
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "But Clive has bribed the Nawab's commander, Mir Jafar, with a promise of the throne. His troops just watch.",
+   "start": 30.257,
+   "end": 36.675,
+   "words": [
+    {
+     "w": "But",
+     "start": 30.157,
+     "end": 30.337
+    },
+    {
+     "w": "Clive",
+     "start": 30.337,
+     "end": 30.577
+    },
+    {
+     "w": "has",
+     "start": 30.577,
+     "end": 30.857
+    },
+    {
+     "w": "bribed",
+     "start": 30.857,
+     "end": 31.177
+    },
+    {
+     "w": "the",
+     "start": 31.177,
+     "end": 31.377
+    },
+    {
+     "w": "Nawab's",
+     "start": 31.377,
+     "end": 31.857
+    },
+    {
+     "w": "commander,",
+     "start": 31.857,
+     "end": 32.177
+    },
+    {
+     "w": "Mir",
+     "start": 32.177,
+     "end": 32.737
+    },
+    {
+     "w": "Jafar,",
+     "start": 32.737,
+     "end": 33.237
+    },
+    {
+     "w": "with",
+     "start": 33.437,
+     "end": 33.557
+    },
+    {
+     "w": "a",
+     "start": 33.557,
+     "end": 33.617
+    },
+    {
+     "w": "promise",
+     "start": 33.617,
+     "end": 33.957
+    },
+    {
+     "w": "of",
+     "start": 33.957,
+     "end": 34.157
+    },
+    {
+     "w": "the",
+     "start": 34.157,
+     "end": 34.277
+    },
+    {
+     "w": "throne.",
+     "start": 34.277,
+     "end": 34.517
+    },
+    {
+     "w": "His",
+     "start": 35.317,
+     "end": 35.357
+    },
+    {
+     "w": "troops",
+     "start": 35.357,
+     "end": 35.557
+    },
+    {
+     "w": "just",
+     "start": 35.557,
+     "end": 35.977
+    },
+    {
+     "w": "watch.",
+     "start": 35.977,
+     "end": 36.257
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "Then, a rainstorm. The Company covers its gunpowder with tarpaulins. The Nawab's army doesn't.",
+   "start": 36.96,
+   "end": 42.461,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 36.86,
+     "end": 37.14
+    },
+    {
+     "w": "a",
+     "start": 37.28,
+     "end": 37.32
+    },
+    {
+     "w": "rainstorm.",
+     "start": 37.32,
+     "end": 37.88
+    },
+    {
+     "w": "The",
+     "start": 38.38,
+     "end": 38.4
+    },
+    {
+     "w": "Company",
+     "start": 38.4,
+     "end": 38.68
+    },
+    {
+     "w": "covers",
+     "start": 38.68,
+     "end": 38.98
+    },
+    {
+     "w": "its",
+     "start": 38.98,
+     "end": 39.2
+    },
+    {
+     "w": "gunpowder",
+     "start": 39.2,
+     "end": 39.74
+    },
+    {
+     "w": "with",
+     "start": 39.74,
+     "end": 40.0
+    },
+    {
+     "w": "tarpaulins.",
+     "start": 40.0,
+     "end": 41.1
+    },
+    {
+     "w": "The",
+     "start": 41.1,
+     "end": 41.12
+    },
+    {
+     "w": "Nawab's",
+     "start": 41.12,
+     "end": 41.64
+    },
+    {
+     "w": "army",
+     "start": 41.64,
+     "end": 42.0
+    },
+    {
+     "w": "doesn't.",
+     "start": 42.0,
+     "end": 42.38
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "The Nawab flees. Clive loses 57 men. Mir Jafar becomes Nawab, propped up by the Company.",
+   "start": 42.746,
+   "end": 49.304,
+   "words": [
+    {
+     "w": "The",
+     "start": 42.646,
+     "end": 42.826
+    },
+    {
+     "w": "Nawab",
+     "start": 42.826,
+     "end": 43.206
+    },
+    {
+     "w": "flees.",
+     "start": 43.206,
+     "end": 43.786
+    },
+    {
+     "w": "Clive",
+     "start": 44.466,
+     "end": 44.466
+    },
+    {
+     "w": "loses",
+     "start": 44.466,
+     "end": 44.726
+    },
+    {
+     "w": "57",
+     "start": 44.726,
+     "end": 45.286
+    },
+    {
+     "w": "men.",
+     "start": 45.286,
+     "end": 45.786
+    },
+    {
+     "w": "Mir",
+     "start": 45.786,
+     "end": 46.546
+    },
+    {
+     "w": "Jafar",
+     "start": 46.546,
+     "end": 46.986
+    },
+    {
+     "w": "becomes",
+     "start": 46.986,
+     "end": 47.286
+    },
+    {
+     "w": "Nawab,",
+     "start": 47.286,
+     "end": 47.946
+    },
+    {
+     "w": "propped",
+     "start": 48.046,
+     "end": 48.326
+    },
+    {
+     "w": "up",
+     "start": 48.326,
+     "end": 48.406
+    },
+    {
+     "w": "by",
+     "start": 48.406,
+     "end": 48.646
+    },
+    {
+     "w": "the",
+     "start": 48.646,
+     "end": 48.746
+    },
+    {
+     "w": "Company.",
+     "start": 48.746,
+     "end": 49.066
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "In 1765, the Mughal emperor hands it the taxes of Bengal, Bihar and Orissa. A trading company is now a government.",
+   "start": 49.513,
+   "end": 57.628,
+   "words": [
+    {
+     "w": "In",
+     "start": 49.413,
+     "end": 49.593
+    },
+    {
+     "w": "1765,",
+     "start": 49.593,
+     "end": 50.593
+    },
+    {
+     "w": "the",
+     "start": 51.193,
+     "end": 51.253
+    },
+    {
+     "w": "Mughal",
+     "start": 51.253,
+     "end": 51.573
+    },
+    {
+     "w": "emperor",
+     "start": 51.573,
+     "end": 51.893
+    },
+    {
+     "w": "hands",
+     "start": 51.893,
+     "end": 52.253
+    },
+    {
+     "w": "it",
+     "start": 52.253,
+     "end": 52.433
+    },
+    {
+     "w": "the",
+     "start": 52.433,
+     "end": 52.553
+    },
+    {
+     "w": "taxes",
+     "start": 52.553,
+     "end": 52.913
+    },
+    {
+     "w": "of",
+     "start": 52.913,
+     "end": 53.193
+    },
+    {
+     "w": "Bengal,",
+     "start": 53.193,
+     "end": 53.433
+    },
+    {
+     "w": "Bihar",
+     "start": 54.093,
+     "end": 54.153
+    },
+    {
+     "w": "and",
+     "start": 54.653,
+     "end": 54.653
+    },
+    {
+     "w": "Orissa.",
+     "start": 54.653,
+     "end": 54.973
+    },
+    {
+     "w": "A",
+     "start": 55.713,
+     "end": 55.733
+    },
+    {
+     "w": "trading",
+     "start": 55.733,
+     "end": 55.913
+    },
+    {
+     "w": "company",
+     "start": 55.913,
+     "end": 56.393
+    },
+    {
+     "w": "is",
+     "start": 56.393,
+     "end": 56.673
+    },
+    {
+     "w": "now",
+     "start": 56.673,
+     "end": 56.913
+    },
+    {
+     "w": "a",
+     "start": 56.913,
+     "end": 57.053
+    },
+    {
+     "w": "government.",
+     "start": 57.053,
+     "end": 57.353
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "In 1770, it mishandles a famine in which an estimated 10 million people starve.",
+   "start": 57.961,
+   "end": 63.498,
+   "words": [
+    {
+     "w": "In",
+     "start": 57.861,
+     "end": 58.041
+    },
+    {
+     "w": "1770,",
+     "start": 58.041,
+     "end": 59.021
+    },
+    {
+     "w": "it",
+     "start": 59.441,
+     "end": 59.621
+    },
+    {
+     "w": "mishandles",
+     "start": 59.621,
+     "end": 60.241
+    },
+    {
+     "w": "a",
+     "start": 60.241,
+     "end": 60.341
+    },
+    {
+     "w": "famine",
+     "start": 60.341,
+     "end": 60.701
+    },
+    {
+     "w": "in",
+     "start": 60.701,
+     "end": 60.981
+    },
+    {
+     "w": "which",
+     "start": 60.981,
+     "end": 61.121
+    },
+    {
+     "w": "an",
+     "start": 61.121,
+     "end": 61.241
+    },
+    {
+     "w": "estimated",
+     "start": 61.241,
+     "end": 61.621
+    },
+    {
+     "w": "10",
+     "start": 61.621,
+     "end": 62.201
+    },
+    {
+     "w": "million",
+     "start": 62.201,
+     "end": 62.441
+    },
+    {
+     "w": "people",
+     "start": 62.441,
+     "end": 62.821
+    },
+    {
+     "w": "starve.",
+     "start": 62.821,
+     "end": 63.281
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "After the rebellion of 1857, the Crown takes India from the Company.",
+   "start": 63.878,
+   "end": 68.621,
+   "words": [
+    {
+     "w": "After",
+     "start": 63.778,
+     "end": 64.118
+    },
+    {
+     "w": "the",
+     "start": 64.118,
+     "end": 64.258
+    },
+    {
+     "w": "rebellion",
+     "start": 64.258,
+     "end": 64.618
+    },
+    {
+     "w": "of",
+     "start": 64.618,
+     "end": 64.938
+    },
+    {
+     "w": "1857,",
+     "start": 64.938,
+     "end": 65.838
+    },
+    {
+     "w": "the",
+     "start": 66.538,
+     "end": 66.658
+    },
+    {
+     "w": "Crown",
+     "start": 66.658,
+     "end": 66.878
+    },
+    {
+     "w": "takes",
+     "start": 66.878,
+     "end": 67.298
+    },
+    {
+     "w": "India",
+     "start": 67.298,
+     "end": 67.658
+    },
+    {
+     "w": "from",
+     "start": 67.658,
+     "end": 67.958
+    },
+    {
+     "w": "the",
+     "start": 67.958,
+     "end": 68.058
+    },
+    {
+     "w": "Company.",
+     "start": 68.058,
+     "end": 68.398
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "Its London headquarters was demolished in 1861. Today, the Lloyd's building stands there.",
+   "start": 68.83,
+   "end": 74.756,
+   "words": [
+    {
+     "w": "Its",
+     "start": 68.73,
+     "end": 68.95
+    },
+    {
+     "w": "London",
+     "start": 68.95,
+     "end": 69.21
+    },
+    {
+     "w": "headquarters",
+     "start": 69.21,
+     "end": 69.51
+    },
+    {
+     "w": "was",
+     "start": 69.51,
+     "end": 70.07
+    },
+    {
+     "w": "demolished",
+     "start": 70.07,
+     "end": 70.39
+    },
+    {
+     "w": "in",
+     "start": 70.39,
+     "end": 70.87
+    },
+    {
+     "w": "1861.",
+     "start": 70.87,
+     "end": 71.39
+    },
+    {
+     "w": "Today,",
+     "start": 72.71,
+     "end": 72.71
+    },
+    {
+     "w": "the",
+     "start": 73.03,
+     "end": 73.17
+    },
+    {
+     "w": "Lloyd's",
+     "start": 73.17,
+     "end": 73.57
+    },
+    {
+     "w": "building",
+     "start": 73.57,
+     "end": 73.79
+    },
+    {
+     "w": "stands",
+     "start": 73.79,
+     "end": 74.11
+    },
+    {
+     "w": "there.",
+     "start": 74.11,
+     "end": 74.61
+    }
+   ]
+  }
+ ]
+}

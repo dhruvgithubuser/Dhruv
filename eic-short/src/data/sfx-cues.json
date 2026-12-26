@@ -1,0 +1,172 @@
+[
+ {
+  "file": "rumble.wav",
+  "at": 0.0,
+  "volume": 0.35
+ },
+ {
+  "file": "musket.wav",
+  "at": 0.08,
+  "volume": 0.35
+ },
+ {
+  "file": "impact.wav",
+  "at": 2.36,
+  "volume": 0.45
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 4.42,
+  "volume": 0.25
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 6.275,
+  "volume": 0.25
+ },
+ {
+  "file": "stamp.wav",
+  "at": 9.595,
+  "volume": 0.4
+ },
+ {
+  "file": "paper.wav",
+  "at": 10.555,
+  "volume": 0.25
+ },
+ {
+  "file": "quill.wav",
+  "at": 12.049,
+  "volume": 0.3
+ },
+ {
+  "file": "ticks.wav",
+  "at": 16.329,
+  "volume": 0.25
+ },
+ {
+  "file": "impact.wav",
+  "at": 16.729,
+  "volume": 0.4
+ },
+ {
+  "file": "stamp.wav",
+  "at": 20.209,
+  "volume": 0.4
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 21.284,
+  "volume": 0.25
+ },
+ {
+  "file": "stamp.wav",
+  "at": 22.684,
+  "volume": 0.35
+ },
+ {
+  "file": "ticks.wav",
+  "at": 27.604,
+  "volume": 0.2
+ },
+ {
+  "file": "rumble.wav",
+  "at": 29.224,
+  "volume": 0.4
+ },
+ {
+  "file": "paper.wav",
+  "at": 30.057,
+  "volume": 0.25
+ },
+ {
+  "file": "stamp.wav",
+  "at": 30.857,
+  "volume": 0.5
+ },
+ {
+  "file": "paper.wav",
+  "at": 34.277,
+  "volume": 0.2
+ },
+ {
+  "file": "thunder.wav",
+  "at": 37.12,
+  "volume": 0.55
+ },
+ {
+  "file": "rain.wav",
+  "at": 37.02,
+  "volume": 0.45
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 39.8,
+  "volume": 0.25
+ },
+ {
+  "file": "musket.wav",
+  "at": 42.546,
+  "volume": 0.45
+ },
+ {
+  "file": "musket.wav",
+  "at": 42.846,
+  "volume": 0.4
+ },
+ {
+  "file": "cannon.wav",
+  "at": 43.206,
+  "volume": 0.4
+ },
+ {
+  "file": "impact.wav",
+  "at": 44.726,
+  "volume": 0.45
+ },
+ {
+  "file": "stamp.wav",
+  "at": 47.286,
+  "volume": 0.4
+ },
+ {
+  "file": "quill.wav",
+  "at": 51.793,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 57.053,
+  "volume": 0.5
+ },
+ {
+  "file": "wind.wav",
+  "at": 57.661,
+  "volume": 0.3
+ },
+ {
+  "file": "ticks.wav",
+  "at": 61.241,
+  "volume": 0.2
+ },
+ {
+  "file": "gavel.wav",
+  "at": 66.658,
+  "volume": 0.5
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 68.53,
+  "volume": 0.25
+ },
+ {
+  "file": "impact.wav",
+  "at": 70.07,
+  "volume": 0.4
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 72.87,
+  "volume": 0.3
+ }
+]

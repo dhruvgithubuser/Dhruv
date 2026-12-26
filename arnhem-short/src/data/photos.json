@@ -1,0 +1,161 @@
+{
+ "a_c47": {
+  "file": "a_c47.jpg",
+  "credit": "BRITISH PARATROOPERS INSIDE A DAKOTA, 17 SEP 1944 · BRITISH ARMY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_drop": {
+  "file": "a_drop.jpg",
+  "credit": "ALLIED PARATROOPERS LAND IN HOLLAND, SEP 1944 · U.S. ARMY",
+  "fx": 0.45,
+  "fy": 0.45,
+  "kind": "REAL PHOTO"
+ },
+ "a_aerial": {
+  "file": "a_aerial.jpg",
+  "credit": "THE ARNHEM ROAD BRIDGE FROM THE AIR, 19 SEP 1944 · RAF",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_vital": {
+  "file": "a_vital.jpg",
+  "credit": "ARNHEM BRIDGE AFTER THE FIGHTING, SEP 1944 · PUBLIC DOMAIN",
+  "fx": 0.35,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_marched": {
+  "file": "a_marched.jpg",
+  "credit": "CAPTURED BRITISH PARATROOPERS MARCHED AWAY, SEP 1944 · PUBLIC DOMAIN",
+  "fx": 0.25,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_ruins": {
+  "file": "a_ruins.jpg",
+  "credit": "ARNHEM IN RUINS, 1945 · ANEFO, CC0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_bikes": {
+  "file": "a_bikes.jpg",
+  "credit": "SS TROOPS ADVANCE AT ARNHEM, SEP 1944 · BUNDESARCHIV, CC BY-SA 3.0 DE",
+  "fx": 0.35,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_flakpz": {
+  "file": "a_flakpz.jpg",
+  "credit": "9TH SS PANZER DIVISION GUNS, ARNHEM, SEP 1944 · BUNDESARCHIV, CC BY-SA 3.0 DE",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_1stad": {
+  "file": "a_1stad.jpg",
+  "credit": "1ST AIRBORNE DIVISION AT ARNHEM, 18 SEP 1944 · ARMY FILM & PHOTO UNIT",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_planarrows": {
+  "file": "a_planarrows.jpg",
+  "credit": "THE MARKET GARDEN PLAN · MAP BY CHAOSDRUID, CC BY-SA 4.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "MAP",
+  "color": true
+ },
+ "a_school": {
+  "file": "a_school.jpg",
+  "credit": "GLIDER PILOTS SEARCH FOR SNIPERS, 20 SEP 1944 · ARMY FILM & PHOTO UNIT",
+  "fx": 0.45,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_xxx": {
+  "file": "a_xxx.jpg",
+  "credit": "XXX CORPS TANKS CROSS THE NIJMEGEN BRIDGE, SEP 1944 · BRITISH ARMY",
+  "fx": 0.45,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_pows": {
+  "file": "a_pows.jpg",
+  "credit": "BRITISH PRISONERS AT ARNHEM BRIDGE, SEP 1944 · BUNDESARCHIV, CC BY-SA 3.0 DE",
+  "fx": 0.55,
+  "fy": 0.45,
+  "kind": "REAL PHOTO"
+ },
+ "a_oost": {
+  "file": "a_oost.jpg",
+  "credit": "BRITISH PARATROOPERS IN OOSTERBEEK, 23 SEP 1944 · ARMY FILM & PHOTO UNIT",
+  "fx": 0.45,
+  "fy": 0.45,
+  "kind": "REAL PHOTO"
+ },
+ "a_gliders": {
+  "file": "a_gliders.jpg",
+  "credit": "GLIDERS ON THE LANDING ZONE, 17 SEP 1944 · RAF",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_brug": {
+  "file": "a_brug.jpg",
+  "credit": "THE JOHN FROST BRIDGE, ARNHEM, TODAY · CC BY-SA 3.0",
+  "fx": 0.55,
+  "fy": 0.3,
+  "kind": "PHOTO · TODAY",
+  "color": true
+ },
+ "a_monument": {
+  "file": "a_monument.jpg",
+  "credit": "THE JOHN FROST BRIDGE FROM THE AIRBORNE MONUMENT · CC BY-SA 4.0",
+  "fx": 0.55,
+  "fy": 0.4,
+  "kind": "PHOTO · TODAY",
+  "color": true
+ },
+ "a_stug": {
+  "file": "a_stug.jpg",
+  "credit": "GERMAN ASSAULT GUN AT ARNHEM, 19–20 SEP 1944 · CC BY-SA 4.0",
+  "fx": 0.4,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_map1": {
+  "file": "a_map1.jpg",
+  "credit": "THE PLANNED BRITISH LANDINGS AT ARNHEM · MAP, CC BY-SA 3.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "MAP",
+  "color": true
+ },
+ "a_dugin": {
+  "file": "a_dugin.jpg",
+  "credit": "BRITISH AIRBORNE TROOPERS DUG IN, 18 SEP 1944 · ARMY FILM & PHOTO UNIT",
+  "fx": 0.5,
+  "fy": 0.55,
+  "kind": "REAL PHOTO"
+ },
+ "a_halftrack": {
+  "file": "a_halftrack.jpg",
+  "credit": "9TH SS PANZER DIVISION HALF-TRACK, ARNHEM, SEP 1944 · BUNDESARCHIV, CC BY-SA 3.0 DE",
+  "fx": 0.55,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_brugpano": {
+  "file": "a_brugpano.jpg",
+  "credit": "THE JOHN FROST BRIDGE TODAY · MICHIELVERBEEK, CC BY-SA 4.0",
+  "fx": 0.62,
+  "fy": 0.4,
+  "kind": "PHOTO · TODAY",
+  "color": true
+ }
+}

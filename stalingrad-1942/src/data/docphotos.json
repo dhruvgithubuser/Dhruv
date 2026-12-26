@@ -1,0 +1,168 @@
+{
+ "s_canisters": {
+  "file": "s_canisters.jpg",
+  "credit": "SOVIET SOLDIERS WITH GERMAN AIR-SUPPLY CANISTERS, 1943 · SERGEY STRUNNIKOV / PUBLIC DOMAIN"
+ },
+ "s_pows": {
+  "file": "s_pows.jpg",
+  "credit": "GERMAN PRISONERS OF WAR, STALINGRAD, 1943 · SOVIET MILITARY PHOTOGRAPHER / PUBLIC DOMAIN"
+ },
+ "s_paulus_capt": {
+  "file": "s_paulus_capt.jpg",
+  "credit": "PAULUS (LEFT) AFTER CAPTURE, 31 JAN 1943 · BUNDESARCHIV BILD 183-F0316-0204-005 / CC BY-SA 3.0 DE"
+ },
+ "s_stug": {
+  "file": "s_stug.jpg",
+  "credit": "GERMAN ASSAULT GUN, STALINGRAD, SEPT 1942 · BUNDESARCHIV BILD 183-J21826 / SCHRÖTER / CC BY-SA 3.0 DE"
+ },
+ "s_chuikov": {
+  "file": "s_chuikov.jpg",
+  "credit": "CHUIKOV (CENTRE) AT THE 62ND ARMY COMMAND POST, DEC 1942 · LEONID LEONIDOV (TASS) / CC BY 4.0"
+ },
+ "s_paulus": {
+  "file": "s_paulus.jpg",
+  "credit": "FRIEDRICH PAULUS, JUNE 1942 · BUNDESARCHIV BILD 183-B24575 / MITTELSTAEDT / CC BY-SA 3.0 DE"
+ },
+ "s_smoke": {
+  "file": "s_smoke.jpg",
+  "credit": "SMOKE OVER STALINGRAD AFTER BOMBING, AUG 1942 · BUNDESARCHIV BILD 183-B22081 / CC BY-SA 3.0 DE"
+ },
+ "s_mamayev": {
+  "file": "s_mamayev.jpg",
+  "credit": "SOVIET MEMORIAL CEMETERY, MAMAYEV KURGAN, 2023 · MIKE1979 RUSSIA / CC BY-SA 4.0",
+  "color": true
+ },
+ "s_adenauer": {
+  "file": "s_adenauer.jpg",
+  "credit": "ADENAUER ARRIVES IN MOSCOW, SEPT 1955 · BUNDESARCHIV BILD 146-1989-101-01A / CC BY-SA 3.0 DE"
+ },
+ "s_ruins": {
+  "file": "s_ruins.jpg",
+  "credit": "GERMAN SOLDIERS IN THE RUINS OF STALINGRAD, OCT 1942 · BUNDESARCHIV BILD 183-B22478 / CC BY-SA 3.0 DE"
+ },
+ "s_raid": {
+  "file": "s_raid.jpg",
+  "credit": "GERMAN AIR RAID ON STALINGRAD, 2 OCT 1942 · BUNDESARCHIV BILD 183-1992-0903-502 / KLOSE / CC BY-SA 3.0 DE"
+ },
+ "s_rokossovsky": {
+  "file": "s_rokossovsky.jpg",
+  "credit": "GEN. KONSTANTIN ROKOSSOVSKY, DON FRONT, 1942 · JAKOV RJUMKIN / PUBLIC DOMAIN"
+ },
+ "s_kessel2": {
+  "file": "s_kessel2.jpg",
+  "credit": "THE STALINGRAD POCKET, JANUARY 1943 · BUNDESARCHIV BILD 183-E0406-0022-001 / CC BY-SA 3.0 DE"
+ },
+ "s_manstein_hoth": {
+  "file": "s_manstein_hoth.jpg",
+  "credit": "MANSTEIN WITH GEN. HERMANN HOTH, 1942 · BUNDESARCHIV BILD 101I-218-0543-10 / CC BY-SA 3.0 DE"
+ },
+ "s_chuikov43": {
+  "file": "s_chuikov43.jpg",
+  "credit": "CHUIKOV IN THE RUINS OF STALINGRAD, 1943 · SOVIET ARCHIVE / PUBLIC DOMAIN"
+ },
+ "m_uranus": {
+  "file": "m_uranus.jpg",
+  "credit": "ARMY POSITIONS BEFORE OPERATION URANUS, 18 NOV 1942 · JOSULLIVAN.59 / CC BY-SA 3.0",
+  "color": true
+ },
+ "s_vasilevsky": {
+  "file": "s_vasilevsky.jpg",
+  "credit": "VASILEVSKY (LEFT) INSPECTS DESTROYED GERMAN EQUIPMENT, JAN 1943 · CC BY 4.0"
+ },
+ "s_donhq": {
+  "file": "s_donhq.jpg",
+  "credit": "GERMAN AND ROMANIAN COMMANDERS NEAR THE DON, AUG 1942 · PUBLIC DOMAIN"
+ },
+ "s_ppsh": {
+  "file": "s_ppsh.jpg",
+  "credit": "A GERMAN SOLDIER IN THE BARRIKADY FACTORY, OCT 1942 · BUNDESARCHIV BILD 116-168-618 / CC BY-SA 3.0 DE"
+ },
+ "s_paulus42": {
+  "file": "s_paulus42.jpg",
+  "credit": "PAULUS IN SOUTHERN RUSSIA, JAN 1942 · BUNDESARCHIV BILD 101I-021-2081-31A / MITTELSTAEDT / CC BY-SA 3.0 DE"
+ },
+ "s_zis3": {
+  "file": "s_zis3.jpg",
+  "credit": "SOVIET ZiS-3 GUN CREW FIRING, STALINGRAD, NOV 1942 · SOVIET ARCHIVE / PUBLIC DOMAIN"
+ },
+ "s_redoct": {
+  "file": "s_redoct.jpg",
+  "credit": "SOVIET SOLDIERS IN THE RED OCTOBER FACTORY · SOVIET ARCHIVE / PUBLIC DOMAIN"
+ },
+ "s_paulus_seyd": {
+  "file": "s_paulus_seyd.jpg",
+  "credit": "PAULUS (RIGHT) AND VON SEYDLITZ IN STALINGRAD, NOV 1942 · BUNDESARCHIV BILD 146-1971-070-73 / CC BY-SA 3.0 DE"
+ },
+ "s_pow_march": {
+  "file": "s_pow_march.jpg",
+  "credit": "A SOVIET SOLDIER MARCHES A GERMAN PRISONER, JAN 1943 · BUNDESARCHIV BILD 183-E0406-0022-011 / CC BY-SA 3.0 DE"
+ },
+ "s_kessel": {
+  "file": "s_kessel.jpg",
+  "credit": "GERMAN SOLDIERS IN THE STALINGRAD POCKET, 1942 · BUNDESARCHIV BILD 183-R90142 / RJUMKIN / CC BY-SA 3.0 DE"
+ },
+ "s_rian_attack": {
+  "file": "s_rian_attack.jpg",
+  "credit": "SOVIET SOLDIERS ATTACK, STALINGRAD, FEB 1943 · RIA NOVOSTI 44732 / GEORGY ZELMA / CC BY-SA 3.0"
+ },
+ "s_inf": {
+  "file": "s_inf.jpg",
+  "credit": "GERMAN INFANTRY AND ASSAULT GUN, SEPT 1942 · BUNDESARCHIV BILD 183-B28822 / HERBER / CC BY-SA 3.0 DE"
+ },
+ "s_romanians": {
+  "file": "s_romanians.jpg",
+  "credit": "ROMANIAN SOLDIERS NEAR STALINGRAD, 1942 · BUNDESARCHIV BILD 101I-218-0501-27 / LECHNER / CC BY-SA 3.0 DE"
+ },
+ "s_kwg": {
+  "file": "s_kwg.jpg",
+  "credit": "KAISER WILHELM MEMORIAL CHURCH, BERLIN · GERARDM / CC BY-SA 3.0",
+  "color": true
+ },
+ "s_ju52": {
+  "file": "s_ju52.jpg",
+  "credit": "A JU 52 TRANSPORT APPROACHING STALINGRAD, 1942 · PUBLIC DOMAIN"
+ },
+ "s_zhukov": {
+  "file": "s_zhukov.jpg",
+  "credit": "GEORGY ZHUKOV, 1941 · RIA NOVOSTI 2410 / P. BERNSTEIN / CC BY-SA 3.0"
+ },
+ "s_62trench": {
+  "file": "s_62trench.jpg",
+  "credit": "SOVIET SOLDIERS OF THE 62ND ARMY IN THE RUINS, DEC 1942 · SOVIET ARCHIVE / PUBLIC DOMAIN"
+ },
+ "s_surrender": {
+  "file": "s_surrender.jpg",
+  "credit": "PAULUS SURRENDERS AT SOVIET 64TH ARMY HQ, 31 JAN 1943 · IWM MH 5646 / PUBLIC DOMAIN"
+ },
+ "s_wolfslair": {
+  "file": "s_wolfslair.jpg",
+  "credit": "HITLER'S BUNKER AT THE WOLF'S LAIR, POLAND, 2013 · CC BY-SA 3.0",
+  "color": true
+ },
+ "s_urban": {
+  "file": "s_urban.jpg",
+  "credit": "STREET FIGHTING IN STALINGRAD, 23 SEPT 1942 · BUNDESARCHIV BILD 101I-617-2571-04 / OLLIG / CC BY-SA 3.0 DE"
+ },
+ "s_manstein": {
+  "file": "s_manstein.jpg",
+  "credit": "ERICH VON MANSTEIN, 1938 · BUNDESARCHIV BILD 183-H01757 / CC BY-SA 3.0 DE"
+ },
+ "s_italpows": {
+  "file": "s_italpows.jpg",
+  "credit": "ITALIAN 8TH ARMY PRISONERS, JAN 1943 · LEONID VELIKZHANIN / PUBLIC DOMAIN"
+ },
+ "s_mother": {
+  "file": "s_mother.jpg",
+  "credit": "A PRISONER'S MOTHER THANKS ADENAUER, SEPT 1955 · BUNDESARCHIV B 145 BILD-107546 / CC BY-SA 3.0 DE"
+ },
+ "s_madonna": {
+  "file": "s_madonna.jpg",
+  "credit": "THE STALINGRAD MADONNA, KURT REUBER, 1942 · PHOTO BISCUITSBEFOREBIAS / CC BY 4.0",
+  "color": true
+ },
+ "s_reuber": {
+  "file": "s_reuber.jpg",
+  "credit": "KURT REUBER, SELF-PORTRAIT DRAWN IN STALINGRAD · PUBLIC DOMAIN",
+  "color": true
+ }
+}

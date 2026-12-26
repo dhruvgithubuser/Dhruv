@@ -1,0 +1,789 @@
+{
+ "fps": 30,
+ "duration": 58.444,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "You're a Soviet pilot in Alaska, 1942. America just handed you a warplane. Can you fly it home, across Siberia?",
+   "start": 0.08,
+   "end": 8.33,
+   "words": [
+    {
+     "w": "You're",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "w": "a",
+     "start": 0.2,
+     "end": 0.26
+    },
+    {
+     "w": "Soviet",
+     "start": 0.26,
+     "end": 0.66
+    },
+    {
+     "w": "pilot",
+     "start": 0.66,
+     "end": 1.02
+    },
+    {
+     "w": "in",
+     "start": 1.02,
+     "end": 1.36
+    },
+    {
+     "w": "Alaska,",
+     "start": 1.36,
+     "end": 1.62
+    },
+    {
+     "w": "1942.",
+     "start": 2.14,
+     "end": 2.84
+    },
+    {
+     "w": "America",
+     "start": 4.06,
+     "end": 4.06
+    },
+    {
+     "w": "just",
+     "start": 4.06,
+     "end": 4.46
+    },
+    {
+     "w": "handed",
+     "start": 4.46,
+     "end": 4.7
+    },
+    {
+     "w": "you",
+     "start": 4.7,
+     "end": 5.02
+    },
+    {
+     "w": "a",
+     "start": 5.02,
+     "end": 5.1
+    },
+    {
+     "w": "warplane.",
+     "start": 5.1,
+     "end": 6.18
+    },
+    {
+     "w": "Can",
+     "start": 6.18,
+     "end": 6.22
+    },
+    {
+     "w": "you",
+     "start": 6.22,
+     "end": 6.32
+    },
+    {
+     "w": "fly",
+     "start": 6.32,
+     "end": 6.56
+    },
+    {
+     "w": "it",
+     "start": 6.56,
+     "end": 6.78
+    },
+    {
+     "w": "home,",
+     "start": 6.78,
+     "end": 6.98
+    },
+    {
+     "w": "across",
+     "start": 6.98,
+     "end": 7.4
+    },
+    {
+     "w": "Siberia?",
+     "start": 7.4,
+     "end": 7.92
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "The Soviets are fighting Germany for their lives. But the southern supply route, through Africa and Iran, won't work.",
+   "start": 8.67,
+   "end": 15.38,
+   "words": [
+    {
+     "w": "The",
+     "start": 8.57,
+     "end": 8.73
+    },
+    {
+     "w": "Soviets",
+     "start": 8.73,
+     "end": 9.07
+    },
+    {
+     "w": "are",
+     "start": 9.07,
+     "end": 9.35
+    },
+    {
+     "w": "fighting",
+     "start": 9.35,
+     "end": 9.65
+    },
+    {
+     "w": "Germany",
+     "start": 9.65,
+     "end": 9.97
+    },
+    {
+     "w": "for",
+     "start": 9.97,
+     "end": 10.35
+    },
+    {
+     "w": "their",
+     "start": 10.35,
+     "end": 10.49
+    },
+    {
+     "w": "lives.",
+     "start": 10.49,
+     "end": 10.77
+    },
+    {
+     "w": "But",
+     "start": 11.41,
+     "end": 11.57
+    },
+    {
+     "w": "the",
+     "start": 11.57,
+     "end": 11.67
+    },
+    {
+     "w": "southern",
+     "start": 11.67,
+     "end": 11.95
+    },
+    {
+     "w": "supply",
+     "start": 11.95,
+     "end": 12.23
+    },
+    {
+     "w": "route,",
+     "start": 12.23,
+     "end": 12.67
+    },
+    {
+     "w": "through",
+     "start": 12.67,
+     "end": 13.23
+    },
+    {
+     "w": "Africa",
+     "start": 13.23,
+     "end": 13.69
+    },
+    {
+     "w": "and",
+     "start": 13.69,
+     "end": 13.99
+    },
+    {
+     "w": "Iran,",
+     "start": 13.99,
+     "end": 14.21
+    },
+    {
+     "w": "won't",
+     "start": 14.21,
+     "end": 14.91
+    },
+    {
+     "w": "work.",
+     "start": 14.91,
+     "end": 15.13
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "So a new one is built: Montana, Canada, then Fairbanks, Alaska.",
+   "start": 15.593,
+   "end": 19.358,
+   "words": [
+    {
+     "w": "So",
+     "start": 15.493,
+     "end": 15.713
+    },
+    {
+     "w": "a",
+     "start": 15.713,
+     "end": 15.793
+    },
+    {
+     "w": "new",
+     "start": 15.793,
+     "end": 15.913
+    },
+    {
+     "w": "one",
+     "start": 15.913,
+     "end": 16.053
+    },
+    {
+     "w": "is",
+     "start": 16.053,
+     "end": 16.173
+    },
+    {
+     "w": "built:",
+     "start": 16.173,
+     "end": 16.453
+    },
+    {
+     "w": "Montana,",
+     "start": 16.933,
+     "end": 17.133
+    },
+    {
+     "w": "Canada,",
+     "start": 17.573,
+     "end": 17.833
+    },
+    {
+     "w": "then",
+     "start": 18.033,
+     "end": 18.113
+    },
+    {
+     "w": "Fairbanks,",
+     "start": 18.113,
+     "end": 18.513
+    },
+    {
+     "w": "Alaska.",
+     "start": 19.213,
+     "end": 19.213
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "There, Soviet pilots take over. The first 12 bombers arrive in September 1942.",
+   "start": 19.571,
+   "end": 25.468,
+   "words": [
+    {
+     "w": "There,",
+     "start": 19.571,
+     "end": 19.731
+    },
+    {
+     "w": "Soviet",
+     "start": 19.731,
+     "end": 20.151
+    },
+    {
+     "w": "pilots",
+     "start": 20.151,
+     "end": 20.491
+    },
+    {
+     "w": "take",
+     "start": 20.491,
+     "end": 20.911
+    },
+    {
+     "w": "over.",
+     "start": 20.911,
+     "end": 21.191
+    },
+    {
+     "w": "The",
+     "start": 21.791,
+     "end": 21.791
+    },
+    {
+     "w": "first",
+     "start": 21.791,
+     "end": 21.991
+    },
+    {
+     "w": "12",
+     "start": 21.991,
+     "end": 22.291
+    },
+    {
+     "w": "bombers",
+     "start": 22.291,
+     "end": 22.611
+    },
+    {
+     "w": "arrive",
+     "start": 22.611,
+     "end": 23.151
+    },
+    {
+     "w": "in",
+     "start": 23.151,
+     "end": 23.391
+    },
+    {
+     "w": "September",
+     "start": 23.391,
+     "end": 23.631
+    },
+    {
+     "w": "1942.",
+     "start": 23.631,
+     "end": 25.031
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "Five Soviet regiments fly them on in relays. Over the Bering Strait, across Siberia, past some of the coldest towns on Earth.",
+   "start": 25.68,
+   "end": 33.486,
+   "words": [
+    {
+     "w": "Five",
+     "start": 25.68,
+     "end": 25.92
+    },
+    {
+     "w": "Soviet",
+     "start": 25.92,
+     "end": 26.38
+    },
+    {
+     "w": "regiments",
+     "start": 26.38,
+     "end": 26.88
+    },
+    {
+     "w": "fly",
+     "start": 26.88,
+     "end": 27.2
+    },
+    {
+     "w": "them",
+     "start": 27.2,
+     "end": 27.46
+    },
+    {
+     "w": "on",
+     "start": 27.46,
+     "end": 27.62
+    },
+    {
+     "w": "in",
+     "start": 27.62,
+     "end": 27.72
+    },
+    {
+     "w": "relays.",
+     "start": 27.72,
+     "end": 28.14
+    },
+    {
+     "w": "Over",
+     "start": 28.96,
+     "end": 28.96
+    },
+    {
+     "w": "the",
+     "start": 28.96,
+     "end": 29.08
+    },
+    {
+     "w": "Bering",
+     "start": 29.08,
+     "end": 29.34
+    },
+    {
+     "w": "Strait,",
+     "start": 29.34,
+     "end": 29.68
+    },
+    {
+     "w": "across",
+     "start": 30.06,
+     "end": 30.22
+    },
+    {
+     "w": "Siberia,",
+     "start": 30.22,
+     "end": 30.8
+    },
+    {
+     "w": "past",
+     "start": 30.8,
+     "end": 31.46
+    },
+    {
+     "w": "some",
+     "start": 31.46,
+     "end": 31.76
+    },
+    {
+     "w": "of",
+     "start": 31.76,
+     "end": 31.86
+    },
+    {
+     "w": "the",
+     "start": 31.86,
+     "end": 31.94
+    },
+    {
+     "w": "coldest",
+     "start": 31.94,
+     "end": 32.38
+    },
+    {
+     "w": "towns",
+     "start": 32.38,
+     "end": 32.66
+    },
+    {
+     "w": "on",
+     "start": 32.66,
+     "end": 32.98
+    },
+    {
+     "w": "Earth.",
+     "start": 32.98,
+     "end": 33.22
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "In 21 months, 7,983 aircraft make the trip. Only 133 are lost.",
+   "start": 33.741,
+   "end": 41.2,
+   "words": [
+    {
+     "w": "In",
+     "start": 33.641,
+     "end": 33.821
+    },
+    {
+     "w": "21",
+     "start": 33.821,
+     "end": 34.181
+    },
+    {
+     "w": "months,",
+     "start": 34.181,
+     "end": 34.561
+    },
+    {
+     "w": "7,983",
+     "start": 34.561,
+     "end": 37.041
+    },
+    {
+     "w": "aircraft",
+     "start": 37.041,
+     "end": 37.321
+    },
+    {
+     "w": "make",
+     "start": 37.321,
+     "end": 37.841
+    },
+    {
+     "w": "the",
+     "start": 37.841,
+     "end": 38.021
+    },
+    {
+     "w": "trip.",
+     "start": 38.021,
+     "end": 38.221
+    },
+    {
+     "w": "Only",
+     "start": 39.121,
+     "end": 39.121
+    },
+    {
+     "w": "133",
+     "start": 39.121,
+     "end": 39.721
+    },
+    {
+     "w": "are",
+     "start": 39.721,
+     "end": 40.621
+    },
+    {
+     "w": "lost.",
+     "start": 40.621,
+     "end": 40.901
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "But the route carried more than planes. Air Force historians say Soviet agents and stolen secrets went through too, in sealed bags.",
+   "start": 41.625,
+   "end": 49.467,
+   "words": [
+    {
+     "w": "But",
+     "start": 41.525,
+     "end": 41.685
+    },
+    {
+     "w": "the",
+     "start": 41.685,
+     "end": 41.765
+    },
+    {
+     "w": "route",
+     "start": 41.765,
+     "end": 41.905
+    },
+    {
+     "w": "carried",
+     "start": 41.905,
+     "end": 42.245
+    },
+    {
+     "w": "more",
+     "start": 42.245,
+     "end": 42.585
+    },
+    {
+     "w": "than",
+     "start": 42.585,
+     "end": 42.785
+    },
+    {
+     "w": "planes.",
+     "start": 42.785,
+     "end": 43.025
+    },
+    {
+     "w": "Air",
+     "start": 44.005,
+     "end": 44.005
+    },
+    {
+     "w": "Force",
+     "start": 44.005,
+     "end": 44.285
+    },
+    {
+     "w": "historians",
+     "start": 44.285,
+     "end": 44.685
+    },
+    {
+     "w": "say",
+     "start": 44.685,
+     "end": 45.185
+    },
+    {
+     "w": "Soviet",
+     "start": 45.185,
+     "end": 45.525
+    },
+    {
+     "w": "agents",
+     "start": 45.525,
+     "end": 46.005
+    },
+    {
+     "w": "and",
+     "start": 46.005,
+     "end": 46.265
+    },
+    {
+     "w": "stolen",
+     "start": 46.265,
+     "end": 46.565
+    },
+    {
+     "w": "secrets",
+     "start": 46.565,
+     "end": 47.025
+    },
+    {
+     "w": "went",
+     "start": 47.025,
+     "end": 47.465
+    },
+    {
+     "w": "through",
+     "start": 47.465,
+     "end": 47.725
+    },
+    {
+     "w": "too,",
+     "start": 47.725,
+     "end": 47.965
+    },
+    {
+     "w": "in",
+     "start": 47.965,
+     "end": 48.485
+    },
+    {
+     "w": "sealed",
+     "start": 48.485,
+     "end": 48.725
+    },
+    {
+     "w": "bags.",
+     "start": 48.725,
+     "end": 49.125
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "When Japan surrendered, the Soviets left Fairbanks. The Cold War had begun.",
+   "start": 49.807,
+   "end": 54.138,
+   "words": [
+    {
+     "w": "When",
+     "start": 49.707,
+     "end": 49.887
+    },
+    {
+     "w": "Japan",
+     "start": 49.887,
+     "end": 50.107
+    },
+    {
+     "w": "surrendered,",
+     "start": 50.107,
+     "end": 50.667
+    },
+    {
+     "w": "the",
+     "start": 50.947,
+     "end": 51.007
+    },
+    {
+     "w": "Soviets",
+     "start": 51.007,
+     "end": 51.327
+    },
+    {
+     "w": "left",
+     "start": 51.327,
+     "end": 51.667
+    },
+    {
+     "w": "Fairbanks.",
+     "start": 51.667,
+     "end": 52.187
+    },
+    {
+     "w": "The",
+     "start": 52.827,
+     "end": 52.847
+    },
+    {
+     "w": "Cold",
+     "start": 52.847,
+     "end": 53.027
+    },
+    {
+     "w": "War",
+     "start": 53.027,
+     "end": 53.427
+    },
+    {
+     "w": "had",
+     "start": 53.427,
+     "end": 53.587
+    },
+    {
+     "w": "begun.",
+     "start": 53.587,
+     "end": 53.867
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "Thirteen Soviet airmen never went home. They still lie in Alaska.",
+   "start": 54.435,
+   "end": 58.294,
+   "words": [
+    {
+     "w": "Thirteen",
+     "start": 54.435,
+     "end": 54.615
+    },
+    {
+     "w": "Soviet",
+     "start": 54.615,
+     "end": 55.095
+    },
+    {
+     "w": "airmen",
+     "start": 55.095,
+     "end": 55.615
+    },
+    {
+     "w": "never",
+     "start": 55.615,
+     "end": 55.935
+    },
+    {
+     "w": "went",
+     "start": 55.935,
+     "end": 56.135
+    },
+    {
+     "w": "home.",
+     "start": 56.135,
+     "end": 56.375
+    },
+    {
+     "w": "They",
+     "start": 56.935,
+     "end": 56.955
+    },
+    {
+     "w": "still",
+     "start": 56.955,
+     "end": 57.155
+    },
+    {
+     "w": "lie",
+     "start": 57.155,
+     "end": 57.455
+    },
+    {
+     "w": "in",
+     "start": 57.455,
+     "end": 57.655
+    },
+    {
+     "w": "Alaska.",
+     "start": 57.655,
+     "end": 57.895
+    }
+   ]
+  }
+ ]
+}

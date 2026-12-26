@@ -1,0 +1,187 @@
+[
+ {
+  "file": "explosion.wav",
+  "at": 0.0,
+  "volume": 0.45
+ },
+ {
+  "file": "rumble.wav",
+  "at": 0.0,
+  "volume": 0.35
+ },
+ {
+  "file": "stamp.wav",
+  "at": 2.14,
+  "volume": 0.35
+ },
+ {
+  "file": "wind.wav",
+  "at": 2.378,
+  "volume": 0.3
+ },
+ {
+  "file": "paper.wav",
+  "at": 2.478,
+  "volume": 0.3
+ },
+ {
+  "file": "plane.wav",
+  "at": 3.378,
+  "volume": 0.35
+ },
+ {
+  "file": "ticks.wav",
+  "at": 7.418,
+  "volume": 0.2
+ },
+ {
+  "file": "plane.wav",
+  "at": 8.879,
+  "volume": 0.45
+ },
+ {
+  "file": "explosion.wav",
+  "at": 11.279,
+  "volume": 0.5
+ },
+ {
+  "file": "explosion.wav",
+  "at": 14.579,
+  "volume": 0.65
+ },
+ {
+  "file": "rumble.wav",
+  "at": 14.579,
+  "volume": 0.45
+ },
+ {
+  "file": "stamp.wav",
+  "at": 14.779,
+  "volume": 0.4
+ },
+ {
+  "file": "rumble.wav",
+  "at": 15.381,
+  "volume": 0.3
+ },
+ {
+  "file": "ticks.wav",
+  "at": 15.681,
+  "volume": 0.3
+ },
+ {
+  "file": "impact.wav",
+  "at": 19.741,
+  "volume": 0.35
+ },
+ {
+  "file": "wind.wav",
+  "at": 21.715,
+  "volume": 0.35
+ },
+ {
+  "file": "hiss.wav",
+  "at": 21.915,
+  "volume": 0.2
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 23.535,
+  "volume": 0.3
+ },
+ {
+  "file": "paper.wav",
+  "at": 27.766,
+  "volume": 0.3
+ },
+ {
+  "file": "impact.wav",
+  "at": 30.106,
+  "volume": 0.35
+ },
+ {
+  "file": "stamp.wav",
+  "at": 32.226,
+  "volume": 0.45
+ },
+ {
+  "file": "wind.wav",
+  "at": 33.953,
+  "volume": 0.3
+ },
+ {
+  "file": "ticks.wav",
+  "at": 35.173,
+  "volume": 0.2
+ },
+ {
+  "file": "ticks.wav",
+  "at": 37.213,
+  "volume": 0.2
+ },
+ {
+  "file": "ticks.wav",
+  "at": 38.613,
+  "volume": 0.2
+ },
+ {
+  "file": "paper.wav",
+  "at": 39.489,
+  "volume": 0.3
+ },
+ {
+  "file": "hiss.wav",
+  "at": 42.134,
+  "volume": 0.25
+ },
+ {
+  "file": "paper.wav",
+  "at": 42.734,
+  "volume": 0.3
+ },
+ {
+  "file": "ticks.wav",
+  "at": 45.794,
+  "volume": 0.2
+ },
+ {
+  "file": "ticks.wav",
+  "at": 48.463,
+  "volume": 0.3
+ },
+ {
+  "file": "wind.wav",
+  "at": 49.988,
+  "volume": 0.3
+ },
+ {
+  "file": "paper.wav",
+  "at": 51.988,
+  "volume": 0.3
+ },
+ {
+  "file": "paper.wav",
+  "at": 55.248,
+  "volume": 0.3
+ },
+ {
+  "file": "ticks.wav",
+  "at": 58.128,
+  "volume": 0.25
+ },
+ {
+  "file": "wind.wav",
+  "at": 60.432,
+  "volume": 0.3
+ },
+ {
+  "file": "ticks.wav",
+  "at": 60.892,
+  "volume": 0.3
+ },
+ {
+  "file": "rumble.wav",
+  "at": 64.012,
+  "volume": 0.35
+ }
+]

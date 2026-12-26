@@ -1,0 +1,984 @@
+{
+ "fps": 30,
+ "duration": 67.648,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "POV: It's 2:30 PM, you're surrounded, and something is eating the sun.",
+   "start": 0.08,
+   "end": 4.468,
+   "words": [
+    {
+     "w": "POV:",
+     "start": 0.0,
+     "end": 0.38
+    },
+    {
+     "w": "It's",
+     "start": 0.96,
+     "end": 1.08
+    },
+    {
+     "w": "2:30",
+     "start": 1.08,
+     "end": 1.54
+    },
+    {
+     "w": "PM,",
+     "start": 1.54,
+     "end": 1.9
+    },
+    {
+     "w": "you're",
+     "start": 2.34,
+     "end": 2.42
+    },
+    {
+     "w": "surrounded,",
+     "start": 2.42,
+     "end": 2.82
+    },
+    {
+     "w": "and",
+     "start": 2.82,
+     "end": 3.12
+    },
+    {
+     "w": "something",
+     "start": 3.12,
+     "end": 3.34
+    },
+    {
+     "w": "is",
+     "start": 3.34,
+     "end": 3.6
+    },
+    {
+     "w": "eating",
+     "start": 3.6,
+     "end": 3.82
+    },
+    {
+     "w": "the",
+     "start": 3.82,
+     "end": 4.06
+    },
+    {
+     "w": "sun.",
+     "start": 4.06,
+     "end": 4.26
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "January 22, 1879. A British camp in Zululand, below a hill called Isandlwana.",
+   "start": 4.705,
+   "end": 11.735,
+   "words": [
+    {
+     "w": "January",
+     "start": 4.605,
+     "end": 4.945
+    },
+    {
+     "w": "22,",
+     "start": 4.945,
+     "end": 6.385
+    },
+    {
+     "w": "1879.",
+     "start": 6.385,
+     "end": 7.025
+    },
+    {
+     "w": "A",
+     "start": 7.925,
+     "end": 7.965
+    },
+    {
+     "w": "British",
+     "start": 7.965,
+     "end": 8.205
+    },
+    {
+     "w": "camp",
+     "start": 8.205,
+     "end": 8.525
+    },
+    {
+     "w": "in",
+     "start": 8.525,
+     "end": 8.765
+    },
+    {
+     "w": "Zululand,",
+     "start": 8.765,
+     "end": 9.325
+    },
+    {
+     "w": "below",
+     "start": 9.325,
+     "end": 9.785
+    },
+    {
+     "w": "a",
+     "start": 9.785,
+     "end": 10.025
+    },
+    {
+     "w": "hill",
+     "start": 10.025,
+     "end": 10.285
+    },
+    {
+     "w": "called",
+     "start": 10.285,
+     "end": 10.725
+    },
+    {
+     "w": "Isandlwana.",
+     "start": 10.725,
+     "end": 11.735
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "Before dawn, Lord Chelmsford marches out with much of the army, hunting the Zulus.",
+   "start": 12.067,
+   "end": 17.129,
+   "words": [
+    {
+     "w": "Before",
+     "start": 11.967,
+     "end": 12.247
+    },
+    {
+     "w": "dawn,",
+     "start": 12.247,
+     "end": 12.587
+    },
+    {
+     "w": "Lord",
+     "start": 12.907,
+     "end": 13.167
+    },
+    {
+     "w": "Chelmsford",
+     "start": 13.167,
+     "end": 13.727
+    },
+    {
+     "w": "marches",
+     "start": 13.727,
+     "end": 13.927
+    },
+    {
+     "w": "out",
+     "start": 13.927,
+     "end": 14.407
+    },
+    {
+     "w": "with",
+     "start": 14.407,
+     "end": 14.607
+    },
+    {
+     "w": "much",
+     "start": 14.607,
+     "end": 14.807
+    },
+    {
+     "w": "of",
+     "start": 14.807,
+     "end": 14.967
+    },
+    {
+     "w": "the",
+     "start": 14.967,
+     "end": 15.067
+    },
+    {
+     "w": "army,",
+     "start": 15.067,
+     "end": 15.327
+    },
+    {
+     "w": "hunting",
+     "start": 15.967,
+     "end": 16.107
+    },
+    {
+     "w": "the",
+     "start": 16.107,
+     "end": 16.387
+    },
+    {
+     "w": "Zulus.",
+     "start": 16.387,
+     "end": 17.129
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "The camp holds about 1,800 men. No trenches. No laager.",
+   "start": 17.414,
+   "end": 21.627,
+   "words": [
+    {
+     "w": "The",
+     "start": 17.314,
+     "end": 17.494
+    },
+    {
+     "w": "camp",
+     "start": 17.494,
+     "end": 17.634
+    },
+    {
+     "w": "holds",
+     "start": 17.634,
+     "end": 17.974
+    },
+    {
+     "w": "about",
+     "start": 17.974,
+     "end": 18.274
+    },
+    {
+     "w": "1,800",
+     "start": 18.274,
+     "end": 18.754
+    },
+    {
+     "w": "men.",
+     "start": 18.754,
+     "end": 19.314
+    },
+    {
+     "w": "No",
+     "start": 19.834,
+     "end": 19.994
+    },
+    {
+     "w": "trenches.",
+     "start": 19.994,
+     "end": 20.234
+    },
+    {
+     "w": "No",
+     "start": 20.894,
+     "end": 20.994
+    },
+    {
+     "w": "laager.",
+     "start": 20.994,
+     "end": 21.627
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "But the Zulu army isn't where he's looking. Around 20,000 warriors are hiding, just seven miles away.",
+   "start": 21.912,
+   "end": 28.494,
+   "words": [
+    {
+     "w": "But",
+     "start": 21.812,
+     "end": 21.972
+    },
+    {
+     "w": "the",
+     "start": 21.972,
+     "end": 22.092
+    },
+    {
+     "w": "Zulu",
+     "start": 22.092,
+     "end": 22.332
+    },
+    {
+     "w": "army",
+     "start": 22.332,
+     "end": 22.792
+    },
+    {
+     "w": "isn't",
+     "start": 22.792,
+     "end": 23.232
+    },
+    {
+     "w": "where",
+     "start": 23.232,
+     "end": 23.392
+    },
+    {
+     "w": "he's",
+     "start": 23.392,
+     "end": 23.632
+    },
+    {
+     "w": "looking.",
+     "start": 23.632,
+     "end": 23.892
+    },
+    {
+     "w": "Around",
+     "start": 24.692,
+     "end": 24.692
+    },
+    {
+     "w": "20,000",
+     "start": 24.692,
+     "end": 25.492
+    },
+    {
+     "w": "warriors",
+     "start": 25.492,
+     "end": 25.852
+    },
+    {
+     "w": "are",
+     "start": 25.852,
+     "end": 26.152
+    },
+    {
+     "w": "hiding,",
+     "start": 26.152,
+     "end": 26.472
+    },
+    {
+     "w": "just",
+     "start": 26.472,
+     "end": 27.072
+    },
+    {
+     "w": "seven",
+     "start": 27.072,
+     "end": 27.492
+    },
+    {
+     "w": "miles",
+     "start": 27.492,
+     "end": 27.812
+    },
+    {
+     "w": "away.",
+     "start": 27.812,
+     "end": 28.232
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "Late that morning, British scouts stumble right onto them.",
+   "start": 28.779,
+   "end": 32.044,
+   "words": [
+    {
+     "w": "Late",
+     "start": 28.679,
+     "end": 28.939
+    },
+    {
+     "w": "that",
+     "start": 28.939,
+     "end": 29.159
+    },
+    {
+     "w": "morning,",
+     "start": 29.159,
+     "end": 29.519
+    },
+    {
+     "w": "British",
+     "start": 29.779,
+     "end": 30.119
+    },
+    {
+     "w": "scouts",
+     "start": 30.119,
+     "end": 30.419
+    },
+    {
+     "w": "stumble",
+     "start": 30.419,
+     "end": 30.879
+    },
+    {
+     "w": "right",
+     "start": 30.879,
+     "end": 31.279
+    },
+    {
+     "w": "onto",
+     "start": 31.279,
+     "end": 31.539
+    },
+    {
+     "w": "them.",
+     "start": 31.539,
+     "end": 31.859
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "They attack in the horns of the buffalo. The chest charges in. The horns race around both sides.",
+   "start": 32.329,
+   "end": 38.49,
+   "words": [
+    {
+     "w": "They",
+     "start": 32.229,
+     "end": 32.409
+    },
+    {
+     "w": "attack",
+     "start": 32.409,
+     "end": 32.709
+    },
+    {
+     "w": "in",
+     "start": 32.709,
+     "end": 32.929
+    },
+    {
+     "w": "the",
+     "start": 32.929,
+     "end": 33.029
+    },
+    {
+     "w": "horns",
+     "start": 33.029,
+     "end": 33.329
+    },
+    {
+     "w": "of",
+     "start": 33.329,
+     "end": 33.629
+    },
+    {
+     "w": "the",
+     "start": 33.629,
+     "end": 33.729
+    },
+    {
+     "w": "buffalo.",
+     "start": 33.729,
+     "end": 33.929
+    },
+    {
+     "w": "The",
+     "start": 34.749,
+     "end": 34.749
+    },
+    {
+     "w": "chest",
+     "start": 34.749,
+     "end": 34.969
+    },
+    {
+     "w": "charges",
+     "start": 34.969,
+     "end": 35.529
+    },
+    {
+     "w": "in.",
+     "start": 35.529,
+     "end": 35.869
+    },
+    {
+     "w": "The",
+     "start": 36.429,
+     "end": 36.449
+    },
+    {
+     "w": "horns",
+     "start": 36.449,
+     "end": 36.729
+    },
+    {
+     "w": "race",
+     "start": 36.729,
+     "end": 37.089
+    },
+    {
+     "w": "around",
+     "start": 37.089,
+     "end": 37.469
+    },
+    {
+     "w": "both",
+     "start": 37.469,
+     "end": 37.709
+    },
+    {
+     "w": "sides.",
+     "start": 37.709,
+     "end": 38.169
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "The British firing line is stretched thin. It falls back. And breaks.",
+   "start": 38.775,
+   "end": 43.03,
+   "words": [
+    {
+     "w": "The",
+     "start": 38.675,
+     "end": 38.835
+    },
+    {
+     "w": "British",
+     "start": 38.835,
+     "end": 39.055
+    },
+    {
+     "w": "firing",
+     "start": 39.055,
+     "end": 39.335
+    },
+    {
+     "w": "line",
+     "start": 39.335,
+     "end": 39.855
+    },
+    {
+     "w": "is",
+     "start": 39.855,
+     "end": 40.015
+    },
+    {
+     "w": "stretched",
+     "start": 40.015,
+     "end": 40.215
+    },
+    {
+     "w": "thin.",
+     "start": 40.215,
+     "end": 40.695
+    },
+    {
+     "w": "It",
+     "start": 41.255,
+     "end": 41.275
+    },
+    {
+     "w": "falls",
+     "start": 41.275,
+     "end": 41.555
+    },
+    {
+     "w": "back.",
+     "start": 41.555,
+     "end": 41.975
+    },
+    {
+     "w": "And",
+     "start": 41.975,
+     "end": 42.355
+    },
+    {
+     "w": "breaks.",
+     "start": 42.355,
+     "end": 42.615
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "Then, at about 2:30, the moon slides across the sun. A partial eclipse.",
+   "start": 43.363,
+   "end": 48.072,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 43.263,
+     "end": 43.503
+    },
+    {
+     "w": "at",
+     "start": 43.583,
+     "end": 43.703
+    },
+    {
+     "w": "about",
+     "start": 43.703,
+     "end": 43.923
+    },
+    {
+     "w": "2:30,",
+     "start": 43.923,
+     "end": 44.763
+    },
+    {
+     "w": "the",
+     "start": 44.763,
+     "end": 44.823
+    },
+    {
+     "w": "moon",
+     "start": 44.823,
+     "end": 45.003
+    },
+    {
+     "w": "slides",
+     "start": 45.003,
+     "end": 45.323
+    },
+    {
+     "w": "across",
+     "start": 45.323,
+     "end": 45.843
+    },
+    {
+     "w": "the",
+     "start": 45.843,
+     "end": 46.103
+    },
+    {
+     "w": "sun.",
+     "start": 46.103,
+     "end": 46.343
+    },
+    {
+     "w": "A",
+     "start": 46.943,
+     "end": 46.963
+    },
+    {
+     "w": "partial",
+     "start": 46.963,
+     "end": 47.263
+    },
+    {
+     "w": "eclipse.",
+     "start": 47.263,
+     "end": 47.703
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "One Zulu warrior remembered: \"The sun turned black in the middle of the battle.\"",
+   "start": 48.405,
+   "end": 52.903,
+   "words": [
+    {
+     "w": "One",
+     "start": 48.305,
+     "end": 48.565
+    },
+    {
+     "w": "Zulu",
+     "start": 48.565,
+     "end": 48.985
+    },
+    {
+     "w": "warrior",
+     "start": 48.985,
+     "end": 49.465
+    },
+    {
+     "w": "remembered:",
+     "start": 49.465,
+     "end": 49.885
+    },
+    {
+     "w": "\"The",
+     "start": 50.645,
+     "end": 50.685
+    },
+    {
+     "w": "sun",
+     "start": 50.685,
+     "end": 50.905
+    },
+    {
+     "w": "turned",
+     "start": 50.905,
+     "end": 51.265
+    },
+    {
+     "w": "black",
+     "start": 51.265,
+     "end": 51.645
+    },
+    {
+     "w": "in",
+     "start": 51.645,
+     "end": 51.925
+    },
+    {
+     "w": "the",
+     "start": 51.925,
+     "end": 52.005
+    },
+    {
+     "w": "middle",
+     "start": 52.005,
+     "end": 52.225
+    },
+    {
+     "w": "of",
+     "start": 52.225,
+     "end": 52.345
+    },
+    {
+     "w": "the",
+     "start": 52.345,
+     "end": 52.425
+    },
+    {
+     "w": "battle.\"",
+     "start": 52.425,
+     "end": 52.745
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "In the half-light, the horns close. The camp is surrounded.",
+   "start": 53.235,
+   "end": 56.544,
+   "words": [
+    {
+     "w": "In",
+     "start": 53.135,
+     "end": 53.315
+    },
+    {
+     "w": "the",
+     "start": 53.315,
+     "end": 53.415
+    },
+    {
+     "w": "half-light,",
+     "start": 53.415,
+     "end": 53.915
+    },
+    {
+     "w": "the",
+     "start": 53.915,
+     "end": 54.095
+    },
+    {
+     "w": "horns",
+     "start": 54.095,
+     "end": 54.335
+    },
+    {
+     "w": "close.",
+     "start": 54.335,
+     "end": 54.655
+    },
+    {
+     "w": "The",
+     "start": 55.295,
+     "end": 55.335
+    },
+    {
+     "w": "camp",
+     "start": 55.335,
+     "end": 55.555
+    },
+    {
+     "w": "is",
+     "start": 55.555,
+     "end": 55.775
+    },
+    {
+     "w": "surrounded.",
+     "start": 55.775,
+     "end": 56.155
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "Of about 1,800 men in the camp, more than 1,300 are killed.",
+   "start": 56.829,
+   "end": 61.307,
+   "words": [
+    {
+     "w": "Of",
+     "start": 56.729,
+     "end": 56.909
+    },
+    {
+     "w": "about",
+     "start": 56.909,
+     "end": 57.089
+    },
+    {
+     "w": "1,800",
+     "start": 57.089,
+     "end": 57.589
+    },
+    {
+     "w": "men",
+     "start": 57.589,
+     "end": 58.229
+    },
+    {
+     "w": "in",
+     "start": 58.229,
+     "end": 58.389
+    },
+    {
+     "w": "the",
+     "start": 58.389,
+     "end": 58.509
+    },
+    {
+     "w": "camp,",
+     "start": 58.509,
+     "end": 58.769
+    },
+    {
+     "w": "more",
+     "start": 59.309,
+     "end": 59.489
+    },
+    {
+     "w": "than",
+     "start": 59.489,
+     "end": 59.689
+    },
+    {
+     "w": "1,300",
+     "start": 59.689,
+     "end": 60.169
+    },
+    {
+     "w": "are",
+     "start": 60.169,
+     "end": 60.729
+    },
+    {
+     "w": "killed.",
+     "start": 60.729,
+     "end": 61.029
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "text": "One of the worst defeats in British colonial history.",
+   "start": 61.592,
+   "end": 64.677,
+   "words": [
+    {
+     "w": "One",
+     "start": 61.492,
+     "end": 61.692
+    },
+    {
+     "w": "of",
+     "start": 61.692,
+     "end": 61.792
+    },
+    {
+     "w": "the",
+     "start": 61.792,
+     "end": 61.892
+    },
+    {
+     "w": "worst",
+     "start": 61.892,
+     "end": 62.132
+    },
+    {
+     "w": "defeats",
+     "start": 62.132,
+     "end": 62.612
+    },
+    {
+     "w": "in",
+     "start": 62.612,
+     "end": 63.092
+    },
+    {
+     "w": "British",
+     "start": 63.092,
+     "end": 63.332
+    },
+    {
+     "w": "colonial",
+     "start": 63.332,
+     "end": 63.692
+    },
+    {
+     "w": "history.",
+     "start": 63.692,
+     "end": 64.272
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "text": "And it was fought while something was eating the sun.",
+   "start": 64.962,
+   "end": 67.498,
+   "words": [
+    {
+     "w": "And",
+     "start": 64.862,
+     "end": 65.042
+    },
+    {
+     "w": "it",
+     "start": 65.042,
+     "end": 65.122
+    },
+    {
+     "w": "was",
+     "start": 65.122,
+     "end": 65.222
+    },
+    {
+     "w": "fought",
+     "start": 65.222,
+     "end": 65.502
+    },
+    {
+     "w": "while",
+     "start": 65.502,
+     "end": 65.922
+    },
+    {
+     "w": "something",
+     "start": 65.922,
+     "end": 66.262
+    },
+    {
+     "w": "was",
+     "start": 66.262,
+     "end": 66.522
+    },
+    {
+     "w": "eating",
+     "start": 66.522,
+     "end": 66.762
+    },
+    {
+     "w": "the",
+     "start": 66.762,
+     "end": 67.002
+    },
+    {
+     "w": "sun.",
+     "start": 67.002,
+     "end": 67.222
+    }
+   ]
+  }
+ ]
+}

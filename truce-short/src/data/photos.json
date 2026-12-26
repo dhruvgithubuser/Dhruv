@@ -1,0 +1,95 @@
+{
+ "t_langemarck": {
+  "file": "t_langemarck.jpg",
+  "credit": "GERMAN NIGHT ASSAULT NEAR LANGEMARCK, 1914 · GEORG CARL KOCH",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PERIOD ILLUSTRATION"
+ },
+ "t_lancs": {
+  "file": "t_lancs.jpg",
+  "credit": "LANCASHIRE FUSILIERS BEFORE AN ATTACK, 1 JULY 1916 · ERNEST BROOKS",
+  "fx": 0.4,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "t_iwm": {
+  "file": "t_iwm.jpg",
+  "credit": "BRITISH AND GERMAN TROOPS IN NO MAN'S LAND, CHRISTMAS 1914 · IWM Q 50719",
+  "fx": 0.45,
+  "fy": 0.55,
+  "kind": "REAL PHOTO"
+ },
+ "t_memorial": {
+  "file": "t_memorial.jpg",
+  "credit": "CHRISTMAS TRUCE MEMORIAL, NATIONAL MEMORIAL ARBORETUM · DEFACTO, CC BY-SA 4.0",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "PHOTO · TODAY",
+  "color": true
+ },
+ "t_cheshire": {
+  "file": "t_cheshire.jpg",
+  "credit": "A BRITISH TRENCH, 1916 · JOHN WARWICK BROOKE, PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "t_lrb": {
+  "file": "t_lrb.jpg",
+  "credit": "LONDON RIFLE BRIGADE TROOPS IN A TRENCH, 1916 · JOHN WARWICK BROOKE",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "t_burial": {
+  "file": "t_burial.jpg",
+  "credit": "BRITISH AND GERMAN TROOPS BURY THE DEAD, CHRISTMAS 1914 · IWM Q 50720",
+  "fx": 0.55,
+  "fy": 0.6,
+  "kind": "REAL PHOTO"
+ },
+ "t_gertrench": {
+  "file": "t_gertrench.jpg",
+  "credit": "A GERMAN TRENCH ON THE WESTERN FRONT, 1915 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "t_nml": {
+  "file": "t_nml.jpg",
+  "credit": "NO MAN'S LAND, FLANDERS, 1919 · W. L. KING, PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "t_iln": {
+  "file": "t_iln.jpg",
+  "credit": "THE CHRISTMAS TRUCE IN THE ILLUSTRATED LONDON NEWS, JAN 1915 · A. C. MICHAEL",
+  "fx": 0.6,
+  "fy": 0.5,
+  "kind": "PERIOD ILLUSTRATION"
+ },
+ "t_swiss": {
+  "file": "t_swiss.jpg",
+  "credit": "THE LAST TRENCH OF THE WESTERN FRONT, AT THE SWISS BORDER · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.55,
+  "kind": "REAL PHOTO"
+ },
+ "t_cross": {
+  "file": "t_cross.jpg",
+  "credit": "A CROSS LEFT WHERE THE 1914 TRUCE TOOK PLACE, PLOEGSTEERT · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PHOTO · TODAY",
+  "color": true
+ },
+ "t_ypres": {
+  "file": "t_ypres.jpg",
+  "credit": "GERMAN SOLDIERS IN A TRENCH AT YPRES, DEC 1914 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.45,
+  "kind": "REAL PHOTO"
+ }
+}
