@@ -10,6 +10,65 @@
 - **Trend:** celebrity soldiers. David Niven's Short got 1.9M views (77× its channel's usual); Mel Brooks in WWII got 111K.
 - **Hook (hookscore.py):** 58 WORKABLE. "You've won an Oscar. One bad day over Germany, and you're dead, or a prisoner. Would you still volunteer to fly?"
 
+## ✅ REVISED SEO PACKAGE (final, use this one)
+**Primary keyword:** jimmy stewart bomber pilot (8.6K searches a month, competition 17, vidIQ overall 68)
+**Secondary keyword:** jimmy stewart ww2 bomber pilot (6K searches a month, competition 22, vidIQ overall 65)
+**Upload file:** `jimmy-short/output/jimmy-stewart-bomber-pilot-ww2.mp4` (the file name carries the keyword) · captions `jimmy-stewart-bomber-pilot-ww2.srt`
+
+### Title (title.py 100/100, 60 characters)
+```
+Jimmy Stewart, WW2 Bomber Pilot: 20 Missions After His Oscar
+```
+- It contains both keywords, opens with "Jimmy Stewart" (143K searches a month), and has a number.
+- Backup: *Jimmy Stewart: The Oscar Winner Who Bombed Berlin (WW2)* (100/100).
+
+### Cover text (re-rendered)
+**HOLLYWOOD TO BERLIN** (title.py 100/100, no repeated words), file `jimmy-short/output/cover-jimmy.jpg`
+
+### Description
+```
+Jimmy Stewart, bomber pilot: the Oscar-winning star flew 20 combat missions over Nazi Germany in a B-24 Liberator. This is the true story of Jimmy Stewart as a WW2 bomber pilot.
+
+Too skinny for the Army at first, Stewart put on weight and enlisted as a private in March 1941, the first major Hollywood star in uniform. After two years training pilots at home, he kept asking for combat. In November 1943 he arrived at RAF Tibenham in England as a squadron commander in the 445th Bomb Group, leading B-24 raids that included Bremen, Frankfurt and Berlin. As a bomber pilot he earned two Distinguished Flying Crosses and France's Croix de Guerre, rose from private to colonel in four years, and in 1959 became a brigadier general in the Air Force Reserve. His first film after the war: It's a Wonderful Life.
+
+Celebrity Soldiers #1 · Buried Chronicles: history never truly disappears.
+
+Jimmy Stewart bomber pilot · Jimmy Stewart WW2 bomber pilot · Jimmy Stewart WW2 · B-24 Liberator · 445th Bomb Group · 8th Air Force · It's a Wonderful Life
+
+Images: U.S. Army Air Forces / U.S. Air Force photographs (public domain); film stills from The Philadelphia Story (1940) and It's a Wonderful Life (1946), public domain. Map imagery: Sentinel-2 cloudless (s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0; routes approximate. Music: original score.
+Sources: National Museum of the USAF, "Brig. Gen. James M. Stewart"; Air & Space Forces Magazine, "Heroes and Leaders: Jimmy Stewart"; VA News, Veteran of the Day; HistoryNet.
+
+#JimmyStewart #BomberPilot #WW2
+```
+
+### Hashtags (3)
+```
+#JimmyStewart #BomberPilot #WW2
+```
+
+### Tags (primary first, then secondary, then close variants)
+```
+jimmy stewart bomber pilot, jimmy stewart ww2 bomber pilot, jimmy stewart, jimmy stewart ww2, jimmy stewart b-24, james stewart bomber pilot, jimmy stewart combat missions, jimmy stewart air force, jimmy stewart pilot, jimmy stewart story, jimmy stewart its a wonderful life, b-24 liberator, 445th bomb group, 8th air force, ww2 bomber pilot, celebrity soldiers, actors who served in ww2, golden age hollywood
+```
+
+### Pinned comment
+> Jimmy Stewart the bomber pilot is the story Hollywood rarely tells: 20 missions over Germany, after his Oscar. 🎖️
+> Which star should be Celebrity Soldiers #2? 👇
+
+### Ranking checklist
+- [ ] Upload `jimmy-stewart-bomber-pilot-ww2.mp4` (the keyword is in the file name).
+- [ ] Title as above. The keyword phrase sits in the first 40 characters.
+- [ ] The first description line starts with the primary keyword; the secondary is in sentence 2.
+- [ ] Hashtags: #JimmyStewart #BomberPilot #WW2. These three show above the title.
+- [ ] Upload the English captions (.srt). The narration says "Jimmy Stewart", which YouTube indexes.
+- [ ] Category: Education. Altered or synthetic content: Yes (AI narration).
+- [ ] Add to a new **Celebrity Soldiers** playlist. Put "Jimmy Stewart bomber pilot" in the playlist description.
+- [ ] Related video: Butch O'Hare (also an American pilot) to keep viewers on the channel.
+- [ ] Post Sun 27 Dec, 10:30 PM IST.
+- [ ] Reply to early comments in the first hour. Engagement helps the Shorts feed test the video wider.
+
+---
+
 ## vidIQ keyword research (27 Dec 2026)
 | Keyword | Monthly searches | Competition (lower = easier) | vidIQ overall |
 |---|---:|---:|---:|
@@ -30,7 +89,7 @@
 4. **"golden age hollywood"** (145K) and **"classic hollywood actors"** (33K) bring in the classic-film audience. Use them as tags.
 5. "celebrities who fought in ww2" and "actors who served in ww2" are tiny (<750) but low competition. Use them for the Celebrity Soldiers playlist description.
 
-## Titles (title.py)
+## Titles (earlier rounds, superseded by the revised package above)
 | | Title | Score |
 |---|---|---|
 | ★ | **Jimmy Stewart: The Oscar Winner Who Bombed Berlin (WW2)** *(keyword-led, NEW)* | **100** |
