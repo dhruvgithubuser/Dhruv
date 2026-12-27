@@ -70,3 +70,9 @@ jimmy stewart, jimmy stewart ww2, jimmy stewart bomber pilot, jimmy stewart b-24
 Vertical 9:16 cinematic poster, 1080x1920. Split composition. Top half: a glamorous 1940s Hollywood film set, a vintage movie camera, studio spotlights and a golden award statuette on a stand, warm amber light. Bottom half: the cockpit view of a WW2 four-engine bomber flying above clouds with dark flak bursts outside the windscreen, cold steel-blue light. A torn-paper edge divides the two halves. No people, no faces, no logos, no insignia. Film grain, high contrast, photorealistic.
 Add bold condensed white text "20 MISSIONS" on a red banner across the middle, and small gold text "HOLLYWOOD → COMBAT" below it.
 ```
+
+## More thumbnail prompts (Google Flow / ChatGPT-safe: no faces, no trademarked award design, no logos)
+1. ★ Hollywood → cockpit split: the 1940s film set with a generic star-shaped golden trophy (top), and a bomber cockpit with gloved hands in flak above a cloud-covered city (bottom), divided by a torn-paper edge.
+2. An empty director's chair with a flight jacket and leather cap, and a B-24 waiting in a misty English hangar behind it.
+3. A silver bomber formation in flak over a burning city at dusk (no markings).
+Text overlay: "20 MISSIONS" on a red banner · "HOLLYWOOD → COMBAT" in gold · tag "CELEBRITY SOLDIERS #1".
