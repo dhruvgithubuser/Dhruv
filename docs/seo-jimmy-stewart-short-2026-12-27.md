@@ -10,10 +10,32 @@
 - **Trend:** celebrity soldiers. David Niven's Short got 1.9M views (77× its channel's usual); Mel Brooks in WWII got 111K.
 - **Hook (hookscore.py):** 58 WORKABLE. "You've won an Oscar. One bad day over Germany, and you're dead, or a prisoner. Would you still volunteer to fly?"
 
+## vidIQ keyword research (27 Dec 2026)
+| Keyword | Monthly searches | Competition (lower = easier) | vidIQ overall |
+|---|---:|---:|---:|
+| **jimmy stewart** | **143,441** | 63 | 61 |
+| jimmy stewart story | 43,631 | 41 | 65 |
+| **jimmy stewart it's a wonderful life** | 29,260 | **34** | **67** |
+| jimmy stewart ww2 | 11,040 | 45 | 58 |
+| **jimmy stewart bomber pilot** | 8,633 | **17** | **68** |
+| jimmy stewart ww2 bomber pilot | 6,036 | 22 | 65 |
+| golden age hollywood | 144,721 | 44 | 69 |
+| classic hollywood actors | 33,057 | 41 | 64 |
+| jimmy stewart combat missions / brigadier general / combat pilot | <750 | 16–27 | 29–34 |
+
+**What the data says:**
+1. People search the name: "jimmy stewart" gets 143K a month. The original title never says it, so the title now leads with **Jimmy Stewart**.
+2. The best niche phrase is **"jimmy stewart bomber pilot"** (competition only 17, overall 68). Use it in the first description line and the tags.
+3. **"jimmy stewart it's a wonderful life"** (29K, competition 34) matches our ending. Put it in the description and the tags.
+4. **"golden age hollywood"** (145K) and **"classic hollywood actors"** (33K) bring in the classic-film audience. Use them as tags.
+5. "celebrities who fought in ww2" and "actors who served in ww2" are tiny (<750) but low competition. Use them for the Celebrity Soldiers playlist description.
+
 ## Titles (title.py)
 | | Title | Score |
 |---|---|---|
-| ★ | **The Oscar Winner Who Bombed Berlin (WW2)** | **100** |
+| ★ | **Jimmy Stewart: The Oscar Winner Who Bombed Berlin (WW2)** *(keyword-led, NEW)* | **100** |
+| 1b | The Oscar Winner Who Bombed Berlin (WW2) *(original, no name)* | 100 |
+| 1c | The Jimmy Stewart Story They Left Out (WW2 Bomber Pilot) | 100 |
 | 2 | This Oscar Winner Flew 20 Bombing Missions Over Germany | 98 |
 | 3 | Jimmy Stewart Flew 20 Missions Over Germany (1944) | 98 |
 | — | Hollywood's Jimmy Stewart Flew 20 Combat Missions Over Germany *(the plan's title: too long, 80)* | 80 |
@@ -22,7 +44,7 @@
 
 ## Description
 ```
-He'd just won an Oscar. Then Jimmy Stewart flew 20 combat missions over Nazi Germany.
+Jimmy Stewart, bomber pilot: he'd just won an Oscar, then flew 20 combat missions over Nazi Germany, years before It's a Wonderful Life.
 
 Too skinny for the Army at first, Stewart put on weight and enlisted as a private in March 1941, the first major Hollywood star in uniform. After two years training pilots at home, he kept asking for combat. In November 1943 he arrived at RAF Tibenham in England as a squadron commander in the 445th Bomb Group, flying B-24 Liberators on raids including Bremen, Frankfurt and Berlin. He earned two Distinguished Flying Crosses and France's Croix de Guerre, rose from private to colonel in four years, and became a brigadier general in the Air Force Reserve in 1959. His first film after the war: It's a Wonderful Life.
 
@@ -41,7 +63,7 @@ Sources: National Museum of the USAF, "Brig. Gen. James M. Stewart"; Air & Space
 
 ## Tags
 ```
-jimmy stewart, jimmy stewart ww2, jimmy stewart bomber pilot, jimmy stewart b-24, james stewart war hero, 445th bomb group, b-24 liberator, 8th air force, hollywood ww2, celebrity soldiers, its a wonderful life, oscar winner ww2, ww2 pilots, ww2 history shorts, american history, military history
+jimmy stewart, jimmy stewart bomber pilot, jimmy stewart ww2, jimmy stewart ww2 bomber pilot, jimmy stewart story, jimmy stewart its a wonderful life, jimmy stewart b-24, james stewart war hero, golden age hollywood, classic hollywood actors, 445th bomb group, b-24 liberator, 8th air force, celebrity soldiers, actors who served in ww2, oscar winner ww2, ww2 pilots, ww2 history shorts, american history, military history
 ```
 
 ## Pinned comment
