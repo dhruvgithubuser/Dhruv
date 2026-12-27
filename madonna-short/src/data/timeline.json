@@ -1,799 +1,817 @@
 {
  "fps": 30,
- "duration": 56.539,
+ "duration": 54.867,
  "voice": "kokoro am_michael/am_onyx blend (en-us)",
  "phrases": [
   {
    "scene": 1,
-   "text": "Your army is falling apart, and it's Christmas night, 1776. You have one attack left. What password do you give your men?",
+   "text": "You're a doctor in a frozen bunker at Stalingrad, Christmas 1942. Your patients are starving. What do you give them?",
    "start": 0.08,
-   "end": 8.359,
+   "end": 7.83,
    "words": [
     {
-     "w": "Your",
+     "w": "You're",
      "start": 0.0,
-     "end": 0.18
+     "end": 0.2
     },
     {
-     "w": "army",
-     "start": 0.18,
-     "end": 0.54
+     "w": "a",
+     "start": 0.2,
+     "end": 0.26
     },
     {
-     "w": "is",
-     "start": 0.54,
-     "end": 0.76
+     "w": "doctor",
+     "start": 0.26,
+     "end": 0.62
     },
     {
-     "w": "falling",
-     "start": 0.76,
-     "end": 1.02
+     "w": "in",
+     "start": 0.62,
+     "end": 0.8
     },
     {
-     "w": "apart,",
-     "start": 1.02,
-     "end": 1.58
+     "w": "a",
+     "start": 0.8,
+     "end": 0.86
     },
     {
-     "w": "and",
-     "start": 1.58,
-     "end": 1.74
+     "w": "frozen",
+     "start": 0.86,
+     "end": 1.1
     },
     {
-     "w": "it's",
-     "start": 1.74,
-     "end": 1.9
+     "w": "bunker",
+     "start": 1.1,
+     "end": 1.56
+    },
+    {
+     "w": "at",
+     "start": 1.56,
+     "end": 1.88
+    },
+    {
+     "w": "Stalingrad,",
+     "start": 1.88,
+     "end": 2.6
     },
     {
      "w": "Christmas",
-     "start": 1.9,
-     "end": 2.16
+     "start": 2.6,
+     "end": 3.14
     },
     {
-     "w": "night,",
-     "start": 2.16,
-     "end": 2.66
+     "w": "1942.",
+     "start": 3.14,
+     "end": 4.36
     },
     {
-     "w": "1776.",
-     "start": 3.08,
-     "end": 4.04
-    },
-    {
-     "w": "You",
-     "start": 4.92,
-     "end": 4.96
-    },
-    {
-     "w": "have",
-     "start": 4.96,
-     "end": 5.12
-    },
-    {
-     "w": "one",
-     "start": 5.12,
-     "end": 5.34
-    },
-    {
-     "w": "attack",
+     "w": "Your",
      "start": 5.34,
-     "end": 5.66
+     "end": 5.38
     },
     {
-     "w": "left.",
-     "start": 5.66,
-     "end": 5.98
+     "w": "patients",
+     "start": 5.38,
+     "end": 5.64
+    },
+    {
+     "w": "are",
+     "start": 5.64,
+     "end": 6.0
+    },
+    {
+     "w": "starving.",
+     "start": 6.0,
+     "end": 6.22
     },
     {
      "w": "What",
-     "start": 6.64,
-     "end": 6.74
-    },
-    {
-     "w": "password",
-     "start": 6.74,
-     "end": 7.16
+     "start": 7.0,
+     "end": 7.06
     },
     {
      "w": "do",
-     "start": 7.16,
-     "end": 7.48
+     "start": 7.06,
+     "end": 7.12
     },
     {
      "w": "you",
-     "start": 7.48,
-     "end": 7.58
+     "start": 7.12,
+     "end": 7.24
     },
     {
      "w": "give",
-     "start": 7.58,
-     "end": 7.74
+     "start": 7.24,
+     "end": 7.42
     },
     {
-     "w": "your",
-     "start": 7.74,
-     "end": 7.92
-    },
-    {
-     "w": "men?",
-     "start": 7.92,
-     "end": 8.1
+     "w": "them?",
+     "start": 7.42,
+     "end": 7.64
     }
    ]
   },
   {
    "scene": 2,
-   "text": "George Washington has lost New York and retreated across New Jersey. His men are freezing, and their enlistments end in days.",
-   "start": 8.699,
-   "end": 16.138,
+   "text": "The German 6th Army is trapped on the Volga. More than 200,000 men. Food is running out. Men are freezing to death.",
+   "start": 8.213,
+   "end": 15.733,
    "words": [
     {
-     "w": "George",
-     "start": 8.599,
-     "end": 8.879
+     "w": "The",
+     "start": 8.113,
+     "end": 8.273
     },
     {
-     "w": "Washington",
-     "start": 8.879,
-     "end": 9.399
+     "w": "German",
+     "start": 8.273,
+     "end": 8.533
     },
     {
-     "w": "has",
-     "start": 9.399,
-     "end": 9.759
+     "w": "6th",
+     "start": 8.533,
+     "end": 9.053
     },
     {
-     "w": "lost",
-     "start": 9.759,
-     "end": 10.059
+     "w": "Army",
+     "start": 9.053,
+     "end": 9.273
     },
     {
-     "w": "New",
-     "start": 10.059,
-     "end": 10.339
+     "w": "is",
+     "start": 9.273,
+     "end": 9.513
     },
     {
-     "w": "York",
-     "start": 10.339,
-     "end": 10.619
+     "w": "trapped",
+     "start": 9.513,
+     "end": 9.753
     },
     {
-     "w": "and",
-     "start": 10.619,
-     "end": 10.819
+     "w": "on",
+     "start": 9.753,
+     "end": 9.993
     },
     {
-     "w": "retreated",
-     "start": 10.819,
-     "end": 11.179
+     "w": "the",
+     "start": 9.993,
+     "end": 10.073
     },
     {
-     "w": "across",
-     "start": 11.179,
-     "end": 11.599
+     "w": "Volga.",
+     "start": 10.073,
+     "end": 10.493
     },
     {
-     "w": "New",
-     "start": 11.599,
-     "end": 11.839
+     "w": "More",
+     "start": 11.053,
+     "end": 11.053
     },
     {
-     "w": "Jersey.",
-     "start": 11.839,
-     "end": 12.239
+     "w": "than",
+     "start": 11.053,
+     "end": 11.213
     },
     {
-     "w": "His",
-     "start": 12.919,
-     "end": 12.959
+     "w": "200,000",
+     "start": 11.213,
+     "end": 12.193
     },
     {
-     "w": "men",
-     "start": 12.959,
-     "end": 13.179
+     "w": "men.",
+     "start": 12.193,
+     "end": 12.513
+    },
+    {
+     "w": "Food",
+     "start": 12.893,
+     "end": 13.073
+    },
+    {
+     "w": "is",
+     "start": 13.073,
+     "end": 13.353
+    },
+    {
+     "w": "running",
+     "start": 13.353,
+     "end": 13.553
+    },
+    {
+     "w": "out.",
+     "start": 13.553,
+     "end": 13.913
+    },
+    {
+     "w": "Men",
+     "start": 14.453,
+     "end": 14.453
     },
     {
      "w": "are",
-     "start": 13.179,
-     "end": 13.419
+     "start": 14.453,
+     "end": 14.653
     },
     {
-     "w": "freezing,",
-     "start": 13.419,
-     "end": 13.719
+     "w": "freezing",
+     "start": 14.653,
+     "end": 14.893
     },
     {
-     "w": "and",
-     "start": 13.719,
-     "end": 14.379
+     "w": "to",
+     "start": 14.893,
+     "end": 15.253
     },
     {
-     "w": "their",
-     "start": 14.379,
-     "end": 14.499
-    },
-    {
-     "w": "enlistments",
-     "start": 14.499,
-     "end": 15.019
-    },
-    {
-     "w": "end",
-     "start": 15.019,
-     "end": 15.319
-    },
-    {
-     "w": "in",
-     "start": 15.319,
-     "end": 15.519
-    },
-    {
-     "w": "days.",
-     "start": 15.519,
-     "end": 15.759
+     "w": "death.",
+     "start": 15.253,
+     "end": 15.473
     }
    ]
   },
   {
    "scene": 3,
-   "text": "Across the Delaware, in Trenton, about 1,400 Hessian soldiers wait out the winter.",
-   "start": 16.351,
-   "end": 21.606,
+   "text": "Army doctor Kurt Reuber is also a pastor. He finds a captured Soviet map, turns it over, and picks up a piece of charcoal.",
+   "start": 15.988,
+   "end": 23.6,
    "words": [
     {
-     "w": "Across",
-     "start": 16.251,
-     "end": 16.511
+     "w": "Army",
+     "start": 15.888,
+     "end": 16.208
     },
     {
-     "w": "the",
-     "start": 16.511,
-     "end": 16.791
+     "w": "doctor",
+     "start": 16.208,
+     "end": 16.948
     },
     {
-     "w": "Delaware,",
-     "start": 16.791,
-     "end": 17.011
+     "w": "Kurt",
+     "start": 16.948,
+     "end": 16.948
     },
     {
-     "w": "in",
-     "start": 17.011,
-     "end": 17.631
+     "w": "Reuber",
+     "start": 16.948,
+     "end": 17.328
     },
     {
-     "w": "Trenton,",
-     "start": 17.631,
-     "end": 18.151
+     "w": "is",
+     "start": 17.328,
+     "end": 17.668
     },
     {
-     "w": "about",
-     "start": 18.631,
-     "end": 18.731
+     "w": "also",
+     "start": 17.668,
+     "end": 18.008
     },
     {
-     "w": "1,400",
-     "start": 18.731,
-     "end": 19.611
+     "w": "a",
+     "start": 18.008,
+     "end": 18.128
     },
     {
-     "w": "Hessian",
-     "start": 19.611,
-     "end": 20.051
+     "w": "pastor.",
+     "start": 18.128,
+     "end": 18.388
     },
     {
-     "w": "soldiers",
-     "start": 20.051,
-     "end": 20.531
+     "w": "He",
+     "start": 19.188,
+     "end": 19.208
     },
     {
-     "w": "wait",
-     "start": 20.531,
-     "end": 20.831
+     "w": "finds",
+     "start": 19.208,
+     "end": 19.428
     },
     {
-     "w": "out",
-     "start": 20.831,
-     "end": 20.991
+     "w": "a",
+     "start": 19.428,
+     "end": 19.608
     },
     {
-     "w": "the",
-     "start": 20.991,
-     "end": 21.131
+     "w": "captured",
+     "start": 19.608,
+     "end": 19.968
     },
     {
-     "w": "winter.",
-     "start": 21.131,
-     "end": 21.291
+     "w": "Soviet",
+     "start": 19.968,
+     "end": 20.328
+    },
+    {
+     "w": "map,",
+     "start": 20.328,
+     "end": 20.748
+    },
+    {
+     "w": "turns",
+     "start": 21.188,
+     "end": 21.388
+    },
+    {
+     "w": "it",
+     "start": 21.388,
+     "end": 21.568
+    },
+    {
+     "w": "over,",
+     "start": 21.568,
+     "end": 21.808
+    },
+    {
+     "w": "and",
+     "start": 22.048,
+     "end": 22.068
+    },
+    {
+     "w": "picks",
+     "start": 22.068,
+     "end": 22.268
+    },
+    {
+     "w": "up",
+     "start": 22.268,
+     "end": 22.468
+    },
+    {
+     "w": "a",
+     "start": 22.468,
+     "end": 22.548
+    },
+    {
+     "w": "piece",
+     "start": 22.548,
+     "end": 22.768
+    },
+    {
+     "w": "of",
+     "start": 22.768,
+     "end": 22.908
+    },
+    {
+     "w": "charcoal.",
+     "start": 22.908,
+     "end": 23.168
     }
    ]
   },
   {
    "scene": 4,
-   "text": "So Washington crosses the river by night, nine miles upstream. 2,400 men. Rain turns to sleet, then snow. Some men's feet bleed into it.",
-   "start": 21.819,
-   "end": 31.079,
+   "text": "He draws a mother, holding her child, wrapped in a shawl.",
+   "start": 23.855,
+   "end": 26.59,
    "words": [
     {
-     "w": "So",
-     "start": 21.719,
-     "end": 21.939
+     "w": "He",
+     "start": 23.755,
+     "end": 23.915
     },
     {
-     "w": "Washington",
-     "start": 21.939,
-     "end": 22.359
+     "w": "draws",
+     "start": 23.915,
+     "end": 24.095
     },
     {
-     "w": "crosses",
-     "start": 22.359,
-     "end": 22.779
+     "w": "a",
+     "start": 24.095,
+     "end": 24.295
     },
     {
-     "w": "the",
-     "start": 22.779,
-     "end": 23.119
+     "w": "mother,",
+     "start": 24.295,
+     "end": 24.495
     },
     {
-     "w": "river",
-     "start": 23.119,
-     "end": 23.279
+     "w": "holding",
+     "start": 24.495,
+     "end": 24.835
     },
     {
-     "w": "by",
-     "start": 23.279,
-     "end": 23.539
+     "w": "her",
+     "start": 24.835,
+     "end": 25.075
     },
     {
-     "w": "night,",
-     "start": 23.539,
-     "end": 23.739
+     "w": "child,",
+     "start": 25.075,
+     "end": 25.455
     },
     {
-     "w": "nine",
-     "start": 23.739,
-     "end": 24.259
+     "w": "wrapped",
+     "start": 25.455,
+     "end": 25.775
     },
     {
-     "w": "miles",
-     "start": 24.259,
-     "end": 24.539
+     "w": "in",
+     "start": 25.775,
+     "end": 26.015
     },
     {
-     "w": "upstream.",
-     "start": 24.539,
-     "end": 24.939
+     "w": "a",
+     "start": 26.015,
+     "end": 26.075
     },
     {
-     "w": "2,400",
-     "start": 24.939,
-     "end": 26.039
-    },
-    {
-     "w": "men.",
-     "start": 26.039,
-     "end": 26.619
-    },
-    {
-     "w": "Rain",
-     "start": 27.399,
-     "end": 27.399
-    },
-    {
-     "w": "turns",
-     "start": 27.399,
-     "end": 27.799
-    },
-    {
-     "w": "to",
-     "start": 27.799,
-     "end": 28.039
-    },
-    {
-     "w": "sleet,",
-     "start": 28.039,
-     "end": 28.419
-    },
-    {
-     "w": "then",
-     "start": 28.419,
-     "end": 28.579
-    },
-    {
-     "w": "snow.",
-     "start": 28.579,
-     "end": 28.839
-    },
-    {
-     "w": "Some",
-     "start": 29.539,
-     "end": 29.579
-    },
-    {
-     "w": "men's",
-     "start": 29.579,
-     "end": 30.019
-    },
-    {
-     "w": "feet",
-     "start": 30.019,
-     "end": 30.199
-    },
-    {
-     "w": "bleed",
-     "start": 30.199,
-     "end": 30.459
-    },
-    {
-     "w": "into",
-     "start": 30.459,
-     "end": 30.859
-    },
-    {
-     "w": "it.",
-     "start": 30.859,
-     "end": 30.999
+     "w": "shawl.",
+     "start": 26.075,
+     "end": 26.495
     }
    ]
   },
   {
    "scene": 5,
-   "text": "Two other columns can't get across. He marches on anyway.",
-   "start": 31.334,
-   "end": 34.814,
+   "text": "Around it, three words. Light. Life. Love. Christmas in the Kessel, 1942.",
+   "start": 26.845,
+   "end": 31.894,
    "words": [
     {
-     "w": "Two",
-     "start": 31.234,
-     "end": 31.434
+     "w": "Around",
+     "start": 26.745,
+     "end": 27.045
     },
     {
-     "w": "other",
-     "start": 31.434,
-     "end": 31.674
+     "w": "it,",
+     "start": 27.045,
+     "end": 27.205
     },
     {
-     "w": "columns",
-     "start": 31.674,
-     "end": 31.954
+     "w": "three",
+     "start": 27.205,
+     "end": 27.405
     },
     {
-     "w": "can't",
-     "start": 31.954,
-     "end": 32.534
+     "w": "words.",
+     "start": 27.405,
+     "end": 27.765
     },
     {
-     "w": "get",
-     "start": 32.534,
-     "end": 32.614
+     "w": "Light.",
+     "start": 28.045,
+     "end": 28.185
     },
     {
-     "w": "across.",
-     "start": 32.614,
-     "end": 32.894
+     "w": "Life.",
+     "start": 28.905,
+     "end": 28.905
     },
     {
-     "w": "He",
-     "start": 33.594,
-     "end": 33.594
+     "w": "Love.",
+     "start": 29.145,
+     "end": 29.285
     },
     {
-     "w": "marches",
-     "start": 33.594,
-     "end": 33.814
+     "w": "Christmas",
+     "start": 29.725,
+     "end": 29.905
     },
     {
-     "w": "on",
-     "start": 33.814,
-     "end": 34.154
+     "w": "in",
+     "start": 29.905,
+     "end": 30.205
     },
     {
-     "w": "anyway.",
-     "start": 34.154,
-     "end": 34.514
+     "w": "the",
+     "start": 30.205,
+     "end": 30.305
+    },
+    {
+     "w": "Kessel,",
+     "start": 30.305,
+     "end": 30.505
+    },
+    {
+     "w": "1942.",
+     "start": 30.505,
+     "end": 31.685
     }
    ]
   },
   {
    "scene": 6,
-   "text": "Just after dawn, they hit Trenton. The Hessian commander, Colonel Rall, is mortally wounded. 896 Hessians are captured.",
-   "start": 35.069,
-   "end": 43.111,
+   "text": "He hangs it on the bunker wall.",
+   "start": 32.192,
+   "end": 33.939,
    "words": [
     {
-     "w": "Just",
-     "start": 34.969,
-     "end": 35.209
+     "w": "He",
+     "start": 32.092,
+     "end": 32.272
     },
     {
-     "w": "after",
-     "start": 35.209,
-     "end": 35.449
+     "w": "hangs",
+     "start": 32.272,
+     "end": 32.512
     },
     {
-     "w": "dawn,",
-     "start": 35.449,
-     "end": 35.749
+     "w": "it",
+     "start": 32.512,
+     "end": 32.792
     },
     {
-     "w": "they",
-     "start": 35.749,
-     "end": 36.089
+     "w": "on",
+     "start": 32.792,
+     "end": 32.992
     },
     {
-     "w": "hit",
-     "start": 36.089,
-     "end": 36.289
+     "w": "the",
+     "start": 32.992,
+     "end": 33.092
     },
     {
-     "w": "Trenton.",
-     "start": 36.289,
-     "end": 36.769
+     "w": "bunker",
+     "start": 33.092,
+     "end": 33.272
     },
     {
-     "w": "The",
-     "start": 37.329,
-     "end": 37.329
-    },
-    {
-     "w": "Hessian",
-     "start": 37.329,
-     "end": 37.629
-    },
-    {
-     "w": "commander,",
-     "start": 37.629,
-     "end": 38.089
-    },
-    {
-     "w": "Colonel",
-     "start": 38.089,
-     "end": 38.429
-    },
-    {
-     "w": "Rall,",
-     "start": 38.429,
-     "end": 38.989
-    },
-    {
-     "w": "is",
-     "start": 38.989,
-     "end": 39.289
-    },
-    {
-     "w": "mortally",
-     "start": 39.289,
-     "end": 39.749
-    },
-    {
-     "w": "wounded.",
-     "start": 39.749,
-     "end": 40.049
-    },
-    {
-     "w": "896",
-     "start": 40.869,
-     "end": 41.249
-    },
-    {
-     "w": "Hessians",
-     "start": 41.249,
-     "end": 42.329
-    },
-    {
-     "w": "are",
-     "start": 42.329,
-     "end": 42.509
-    },
-    {
-     "w": "captured.",
-     "start": 42.509,
-     "end": 42.709
+     "w": "wall.",
+     "start": 33.272,
+     "end": 33.692
     }
    ]
   },
   {
    "scene": 7,
-   "text": "Washington loses two men, on the march. One of his wounded is a young officer named James Monroe. A future president.",
-   "start": 43.408,
-   "end": 50.38,
+   "text": "Weeks later, the drawing leaves Stalingrad on one of the last planes out, with his letters home.",
+   "start": 34.322,
+   "end": 39.447,
    "words": [
     {
-     "w": "Washington",
-     "start": 43.308,
-     "end": 43.768
+     "w": "Weeks",
+     "start": 34.222,
+     "end": 34.402
     },
     {
-     "w": "loses",
-     "start": 43.768,
-     "end": 44.148
-    },
-    {
-     "w": "two",
-     "start": 44.148,
-     "end": 44.508
-    },
-    {
-     "w": "men,",
-     "start": 44.508,
-     "end": 44.808
-    },
-    {
-     "w": "on",
-     "start": 44.808,
-     "end": 45.108
+     "w": "later,",
+     "start": 34.402,
+     "end": 34.782
     },
     {
      "w": "the",
-     "start": 45.108,
-     "end": 45.228
+     "start": 34.842,
+     "end": 35.062
     },
     {
-     "w": "march.",
-     "start": 45.228,
-     "end": 45.488
+     "w": "drawing",
+     "start": 35.062,
+     "end": 35.342
     },
     {
-     "w": "One",
-     "start": 46.288,
-     "end": 46.288
+     "w": "leaves",
+     "start": 35.342,
+     "end": 35.682
+    },
+    {
+     "w": "Stalingrad",
+     "start": 35.682,
+     "end": 36.422
+    },
+    {
+     "w": "on",
+     "start": 36.422,
+     "end": 36.682
+    },
+    {
+     "w": "one",
+     "start": 36.682,
+     "end": 36.842
     },
     {
      "w": "of",
-     "start": 46.288,
-     "end": 46.388
+     "start": 36.842,
+     "end": 36.882
+    },
+    {
+     "w": "the",
+     "start": 36.882,
+     "end": 37.002
+    },
+    {
+     "w": "last",
+     "start": 37.002,
+     "end": 37.182
+    },
+    {
+     "w": "planes",
+     "start": 37.182,
+     "end": 37.582
+    },
+    {
+     "w": "out,",
+     "start": 37.582,
+     "end": 37.922
+    },
+    {
+     "w": "with",
+     "start": 38.362,
+     "end": 38.462
     },
     {
      "w": "his",
-     "start": 46.388,
-     "end": 46.488
+     "start": 38.462,
+     "end": 38.582
     },
     {
-     "w": "wounded",
-     "start": 46.488,
-     "end": 46.768
+     "w": "letters",
+     "start": 38.582,
+     "end": 38.802
     },
     {
-     "w": "is",
-     "start": 46.768,
-     "end": 47.048
-    },
-    {
-     "w": "a",
-     "start": 47.048,
-     "end": 47.148
-    },
-    {
-     "w": "young",
-     "start": 47.148,
-     "end": 47.288
-    },
-    {
-     "w": "officer",
-     "start": 47.288,
-     "end": 47.768
-    },
-    {
-     "w": "named",
-     "start": 47.768,
-     "end": 48.088
-    },
-    {
-     "w": "James",
-     "start": 48.088,
-     "end": 48.468
-    },
-    {
-     "w": "Monroe.",
-     "start": 48.468,
-     "end": 48.768
-    },
-    {
-     "w": "A",
-     "start": 49.348,
-     "end": 49.448
-    },
-    {
-     "w": "future",
-     "start": 49.448,
-     "end": 49.628
-    },
-    {
-     "w": "president.",
-     "start": 49.628,
-     "end": 50.188
+     "w": "home.",
+     "start": 38.802,
+     "end": 39.182
     }
    ]
   },
   {
    "scene": 8,
-   "text": "And the password? Dr. Benjamin Rush saw it, on a note in Washington's hand. Victory or Death.",
-   "start": 50.763,
-   "end": 56.389,
+   "text": "Reuber doesn't. He's taken prisoner, and dies in a Soviet camp in January 1944.",
+   "start": 39.787,
+   "end": 45.826,
    "words": [
     {
-     "w": "And",
-     "start": 50.763,
-     "end": 50.883
+     "w": "Reuber",
+     "start": 39.787,
+     "end": 40.187
     },
     {
-     "w": "the",
-     "start": 50.803,
-     "end": 50.903
+     "w": "doesn't.",
+     "start": 40.187,
+     "end": 40.567
     },
     {
-     "w": "password?",
-     "start": 50.903,
-     "end": 51.323
+     "w": "He's",
+     "start": 41.047,
+     "end": 41.147
     },
     {
-     "w": "Dr.",
-     "start": 51.643,
-     "end": 51.823
+     "w": "taken",
+     "start": 41.147,
+     "end": 41.407
     },
     {
-     "w": "Benjamin",
-     "start": 52.263,
-     "end": 52.263
+     "w": "prisoner,",
+     "start": 41.407,
+     "end": 41.627
     },
     {
-     "w": "Rush",
-     "start": 52.263,
-     "end": 52.543
+     "w": "and",
+     "start": 41.627,
+     "end": 42.207
     },
     {
-     "w": "saw",
-     "start": 52.543,
-     "end": 52.863
-    },
-    {
-     "w": "it,",
-     "start": 52.863,
-     "end": 53.043
-    },
-    {
-     "w": "on",
-     "start": 53.043,
-     "end": 53.183
-    },
-    {
-     "w": "a",
-     "start": 53.183,
-     "end": 53.263
-    },
-    {
-     "w": "note",
-     "start": 53.263,
-     "end": 53.443
+     "w": "dies",
+     "start": 42.207,
+     "end": 42.467
     },
     {
      "w": "in",
-     "start": 53.443,
-     "end": 53.583
+     "start": 42.467,
+     "end": 42.767
     },
     {
-     "w": "Washington's",
-     "start": 53.583,
-     "end": 54.263
+     "w": "a",
+     "start": 42.767,
+     "end": 42.827
     },
     {
-     "w": "hand.",
-     "start": 54.263,
-     "end": 54.523
+     "w": "Soviet",
+     "start": 42.827,
+     "end": 43.167
     },
     {
-     "w": "Victory",
-     "start": 55.383,
-     "end": 55.383
+     "w": "camp",
+     "start": 43.167,
+     "end": 43.507
     },
     {
-     "w": "or",
-     "start": 55.383,
-     "end": 55.823
+     "w": "in",
+     "start": 43.507,
+     "end": 43.707
     },
     {
-     "w": "Death.",
-     "start": 55.823,
-     "end": 56.083
+     "w": "January",
+     "start": 43.707,
+     "end": 44.127
+    },
+    {
+     "w": "1944.",
+     "start": 44.127,
+     "end": 45.267
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "Today, his Madonna hangs in Berlin's Kaiser Wilhelm Memorial Church, beside a tower the war left in ruins. Light. Life. Love.",
+   "start": 46.251,
+   "end": 54.717,
+   "words": [
+    {
+     "w": "Today,",
+     "start": 46.151,
+     "end": 46.451
+    },
+    {
+     "w": "his",
+     "start": 46.691,
+     "end": 46.731
+    },
+    {
+     "w": "Madonna",
+     "start": 46.731,
+     "end": 46.951
+    },
+    {
+     "w": "hangs",
+     "start": 46.951,
+     "end": 47.391
+    },
+    {
+     "w": "in",
+     "start": 47.391,
+     "end": 47.631
+    },
+    {
+     "w": "Berlin's",
+     "start": 47.631,
+     "end": 48.231
+    },
+    {
+     "w": "Kaiser",
+     "start": 48.231,
+     "end": 48.431
+    },
+    {
+     "w": "Wilhelm",
+     "start": 48.431,
+     "end": 48.891
+    },
+    {
+     "w": "Memorial",
+     "start": 48.891,
+     "end": 49.271
+    },
+    {
+     "w": "Church,",
+     "start": 49.271,
+     "end": 49.851
+    },
+    {
+     "w": "beside",
+     "start": 49.851,
+     "end": 50.431
+    },
+    {
+     "w": "a",
+     "start": 50.431,
+     "end": 50.671
+    },
+    {
+     "w": "tower",
+     "start": 50.671,
+     "end": 50.951
+    },
+    {
+     "w": "the",
+     "start": 50.951,
+     "end": 51.171
+    },
+    {
+     "w": "war",
+     "start": 51.171,
+     "end": 51.351
+    },
+    {
+     "w": "left",
+     "start": 51.351,
+     "end": 51.611
+    },
+    {
+     "w": "in",
+     "start": 51.611,
+     "end": 51.851
+    },
+    {
+     "w": "ruins.",
+     "start": 51.851,
+     "end": 52.031
+    },
+    {
+     "w": "Light.",
+     "start": 52.811,
+     "end": 52.891
+    },
+    {
+     "w": "Life.",
+     "start": 52.891,
+     "end": 54.431
+    },
+    {
+     "w": "Love.",
+     "start": 54.431,
+     "end": 54.651
     }
    ]
   }

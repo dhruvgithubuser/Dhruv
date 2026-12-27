@@ -1,0 +1,182 @@
+[
+ {
+  "file": "engine.wav",
+  "at": 0.0,
+  "volume": 0.4
+ },
+ {
+  "file": "explosion.wav",
+  "at": 3.24,
+  "volume": 0.45
+ },
+ {
+  "file": "mg.wav",
+  "at": 1.64,
+  "volume": 0.25
+ },
+ {
+  "file": "impact.wav",
+  "at": 3.34,
+  "volume": 0.35
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 4.73,
+  "volume": 0.3
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 6.733,
+  "volume": 0.3
+ },
+ {
+  "file": "type.wav",
+  "at": 8.173,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 12.133,
+  "volume": 0.45
+ },
+ {
+  "file": "type.wav",
+  "at": 14.113,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 14.933,
+  "volume": 0.35
+ },
+ {
+  "file": "type.wav",
+  "at": 15.591,
+  "volume": 0.3
+ },
+ {
+  "file": "engine.wav",
+  "at": 19.981,
+  "volume": 0.3
+ },
+ {
+  "file": "flyby.wav",
+  "at": 20.281,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 22.801,
+  "volume": 0.45
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 23.276,
+  "volume": 0.3
+ },
+ {
+  "file": "paper.wav",
+  "at": 23.476,
+  "volume": 0.3
+ },
+ {
+  "file": "marker.wav",
+  "at": 26.516,
+  "volume": 0.35
+ },
+ {
+  "file": "engine.wav",
+  "at": 28.556,
+  "volume": 0.35
+ },
+ {
+  "file": "flyby.wav",
+  "at": 30.262,
+  "volume": 0.35
+ },
+ {
+  "file": "explosion.wav",
+  "at": 30.862,
+  "volume": 0.3
+ },
+ {
+  "file": "flyby.wav",
+  "at": 30.682,
+  "volume": 0.3
+ },
+ {
+  "file": "explosion.wav",
+  "at": 31.282,
+  "volume": 0.3
+ },
+ {
+  "file": "flyby.wav",
+  "at": 30.902,
+  "volume": 0.4
+ },
+ {
+  "file": "explosion.wav",
+  "at": 31.502,
+  "volume": 0.4
+ },
+ {
+  "file": "engine.wav",
+  "at": 31.982,
+  "volume": 0.4
+ },
+ {
+  "file": "impact.wav",
+  "at": 33.682,
+  "volume": 0.45
+ },
+ {
+  "file": "ticks.wav",
+  "at": 33.782,
+  "volume": 0.25
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 36.229,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 36.529,
+  "volume": 0.35
+ },
+ {
+  "file": "stamp.wav",
+  "at": 38.989,
+  "volume": 0.35
+ },
+ {
+  "file": "impact.wav",
+  "at": 40.569,
+  "volume": 0.4
+ },
+ {
+  "file": "paper.wav",
+  "at": 42.091,
+  "volume": 0.3
+ },
+ {
+  "file": "type.wav",
+  "at": 44.911,
+  "volume": 0.3
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 48.176,
+  "volume": 0.3
+ },
+ {
+  "file": "impact.wav",
+  "at": 50.876,
+  "volume": 0.4
+ },
+ {
+  "file": "impact.wav",
+  "at": 54.2,
+  "volume": 0.4
+ }
+]
