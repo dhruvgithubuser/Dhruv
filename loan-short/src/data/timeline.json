@@ -1,0 +1,743 @@
+{
+ "fps": 30,
+ "duration": 56.494,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "You've just won a world war, and you're broke. So you borrow nearly $4 billion. How long would it take you to pay it back?",
+   "start": 0.08,
+   "end": 7.316,
+   "words": [
+    {
+     "w": "You've",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "w": "just",
+     "start": 0.2,
+     "end": 0.4
+    },
+    {
+     "w": "won",
+     "start": 0.4,
+     "end": 0.58
+    },
+    {
+     "w": "a",
+     "start": 0.58,
+     "end": 0.68
+    },
+    {
+     "w": "world",
+     "start": 0.68,
+     "end": 0.86
+    },
+    {
+     "w": "war,",
+     "start": 0.86,
+     "end": 1.3
+    },
+    {
+     "w": "and",
+     "start": 1.3,
+     "end": 1.54
+    },
+    {
+     "w": "you're",
+     "start": 1.54,
+     "end": 1.72
+    },
+    {
+     "w": "broke.",
+     "start": 1.72,
+     "end": 2.0
+    },
+    {
+     "w": "So",
+     "start": 2.62,
+     "end": 2.74
+    },
+    {
+     "w": "you",
+     "start": 2.74,
+     "end": 2.86
+    },
+    {
+     "w": "borrow",
+     "start": 2.86,
+     "end": 3.06
+    },
+    {
+     "w": "nearly",
+     "start": 3.06,
+     "end": 3.48
+    },
+    {
+     "w": "$4",
+     "start": 3.48,
+     "end": 3.9
+    },
+    {
+     "w": "billion.",
+     "start": 3.9,
+     "end": 4.34
+    },
+    {
+     "w": "How",
+     "start": 5.44,
+     "end": 5.5
+    },
+    {
+     "w": "long",
+     "start": 5.5,
+     "end": 5.74
+    },
+    {
+     "w": "would",
+     "start": 5.74,
+     "end": 6.0
+    },
+    {
+     "w": "it",
+     "start": 6.0,
+     "end": 6.08
+    },
+    {
+     "w": "take",
+     "start": 6.08,
+     "end": 6.26
+    },
+    {
+     "w": "you",
+     "start": 6.26,
+     "end": 6.46
+    },
+    {
+     "w": "to",
+     "start": 6.46,
+     "end": 6.54
+    },
+    {
+     "w": "pay",
+     "start": 6.54,
+     "end": 6.7
+    },
+    {
+     "w": "it",
+     "start": 6.7,
+     "end": 6.84
+    },
+    {
+     "w": "back?",
+     "start": 6.84,
+     "end": 7.02
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "August 1945. Days after Japan surrenders, America ends Lend-Lease, the aid that kept Britain fighting.",
+   "start": 7.699,
+   "end": 15.309,
+   "words": [
+    {
+     "w": "August",
+     "start": 7.599,
+     "end": 7.939
+    },
+    {
+     "w": "1945.",
+     "start": 7.939,
+     "end": 8.739
+    },
+    {
+     "w": "Days",
+     "start": 9.779,
+     "end": 9.959
+    },
+    {
+     "w": "after",
+     "start": 9.959,
+     "end": 10.259
+    },
+    {
+     "w": "Japan",
+     "start": 10.259,
+     "end": 10.639
+    },
+    {
+     "w": "surrenders,",
+     "start": 10.639,
+     "end": 11.419
+    },
+    {
+     "w": "America",
+     "start": 11.559,
+     "end": 11.899
+    },
+    {
+     "w": "ends",
+     "start": 11.899,
+     "end": 12.339
+    },
+    {
+     "w": "Lend-Lease,",
+     "start": 12.339,
+     "end": 13.499
+    },
+    {
+     "w": "the",
+     "start": 13.499,
+     "end": 13.519
+    },
+    {
+     "w": "aid",
+     "start": 13.519,
+     "end": 13.779
+    },
+    {
+     "w": "that",
+     "start": 13.779,
+     "end": 14.039
+    },
+    {
+     "w": "kept",
+     "start": 14.039,
+     "end": 14.259
+    },
+    {
+     "w": "Britain",
+     "start": 14.259,
+     "end": 14.519
+    },
+    {
+     "w": "fighting.",
+     "start": 14.519,
+     "end": 15.039
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "Britain is almost out of money. The economist John Maynard Keynes warns of a financial Dunkirk.",
+   "start": 15.564,
+   "end": 21.506,
+   "words": [
+    {
+     "w": "Britain",
+     "start": 15.464,
+     "end": 15.684
+    },
+    {
+     "w": "is",
+     "start": 15.684,
+     "end": 15.984
+    },
+    {
+     "w": "almost",
+     "start": 15.984,
+     "end": 16.284
+    },
+    {
+     "w": "out",
+     "start": 16.284,
+     "end": 16.584
+    },
+    {
+     "w": "of",
+     "start": 16.584,
+     "end": 16.704
+    },
+    {
+     "w": "money.",
+     "start": 16.704,
+     "end": 16.964
+    },
+    {
+     "w": "The",
+     "start": 17.644,
+     "end": 17.644
+    },
+    {
+     "w": "economist",
+     "start": 17.644,
+     "end": 18.044
+    },
+    {
+     "w": "John",
+     "start": 18.044,
+     "end": 18.484
+    },
+    {
+     "w": "Maynard",
+     "start": 18.484,
+     "end": 19.064
+    },
+    {
+     "w": "Keynes",
+     "start": 19.064,
+     "end": 19.304
+    },
+    {
+     "w": "warns",
+     "start": 19.304,
+     "end": 19.784
+    },
+    {
+     "w": "of",
+     "start": 19.784,
+     "end": 20.124
+    },
+    {
+     "w": "a",
+     "start": 20.124,
+     "end": 20.204
+    },
+    {
+     "w": "financial",
+     "start": 20.204,
+     "end": 20.564
+    },
+    {
+     "w": "Dunkirk.",
+     "start": 20.564,
+     "end": 21.324
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "Keynes heads to Washington. In December 1945, Britain signs for $3.75 billion, at 2%, over 50 years. Canada lends more than a billion more.",
+   "start": 21.804,
+   "end": 33.883,
+   "words": [
+    {
+     "w": "Keynes",
+     "start": 21.804,
+     "end": 22.204
+    },
+    {
+     "w": "heads",
+     "start": 22.204,
+     "end": 22.344
+    },
+    {
+     "w": "to",
+     "start": 22.344,
+     "end": 22.584
+    },
+    {
+     "w": "Washington.",
+     "start": 22.584,
+     "end": 23.024
+    },
+    {
+     "w": "In",
+     "start": 23.844,
+     "end": 23.844
+    },
+    {
+     "w": "December",
+     "start": 23.844,
+     "end": 24.024
+    },
+    {
+     "w": "1945,",
+     "start": 24.024,
+     "end": 25.264
+    },
+    {
+     "w": "Britain",
+     "start": 25.264,
+     "end": 25.964
+    },
+    {
+     "w": "signs",
+     "start": 25.964,
+     "end": 26.364
+    },
+    {
+     "w": "for",
+     "start": 26.364,
+     "end": 26.704
+    },
+    {
+     "w": "$3.75",
+     "start": 26.704,
+     "end": 27.684
+    },
+    {
+     "w": "billion,",
+     "start": 27.684,
+     "end": 28.364
+    },
+    {
+     "w": "at",
+     "start": 28.364,
+     "end": 29.384
+    },
+    {
+     "w": "2%,",
+     "start": 29.384,
+     "end": 29.584
+    },
+    {
+     "w": "over",
+     "start": 29.984,
+     "end": 30.464
+    },
+    {
+     "w": "50",
+     "start": 30.464,
+     "end": 30.764
+    },
+    {
+     "w": "years.",
+     "start": 30.764,
+     "end": 31.104
+    },
+    {
+     "w": "Canada",
+     "start": 32.044,
+     "end": 32.044
+    },
+    {
+     "w": "lends",
+     "start": 32.044,
+     "end": 32.344
+    },
+    {
+     "w": "more",
+     "start": 32.344,
+     "end": 32.784
+    },
+    {
+     "w": "than",
+     "start": 32.784,
+     "end": 32.964
+    },
+    {
+     "w": "a",
+     "start": 32.964,
+     "end": 33.044
+    },
+    {
+     "w": "billion",
+     "start": 33.044,
+     "end": 33.304
+    },
+    {
+     "w": "more.",
+     "start": 33.304,
+     "end": 33.644
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "The repayments begin. Six times, in hard years, Britain uses its right to put a payment off.",
+   "start": 34.181,
+   "end": 39.748,
+   "words": [
+    {
+     "w": "The",
+     "start": 34.081,
+     "end": 34.241
+    },
+    {
+     "w": "repayments",
+     "start": 34.241,
+     "end": 34.721
+    },
+    {
+     "w": "begin.",
+     "start": 34.721,
+     "end": 35.001
+    },
+    {
+     "w": "Six",
+     "start": 35.881,
+     "end": 35.881
+    },
+    {
+     "w": "times,",
+     "start": 35.881,
+     "end": 36.281
+    },
+    {
+     "w": "in",
+     "start": 36.281,
+     "end": 36.561
+    },
+    {
+     "w": "hard",
+     "start": 36.561,
+     "end": 36.781
+    },
+    {
+     "w": "years,",
+     "start": 36.781,
+     "end": 37.181
+    },
+    {
+     "w": "Britain",
+     "start": 37.181,
+     "end": 37.621
+    },
+    {
+     "w": "uses",
+     "start": 37.621,
+     "end": 38.041
+    },
+    {
+     "w": "its",
+     "start": 38.041,
+     "end": 38.301
+    },
+    {
+     "w": "right",
+     "start": 38.301,
+     "end": 38.541
+    },
+    {
+     "w": "to",
+     "start": 38.541,
+     "end": 38.781
+    },
+    {
+     "w": "put",
+     "start": 38.781,
+     "end": 38.921
+    },
+    {
+     "w": "a",
+     "start": 38.921,
+     "end": 38.961
+    },
+    {
+     "w": "payment",
+     "start": 38.961,
+     "end": 39.221
+    },
+    {
+     "w": "off.",
+     "start": 39.221,
+     "end": 39.521
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "So the last payment comes 61 years after the war. On 29 December 2006, Britain sends $83 million to America, and about $23 million to Canada.",
+   "start": 40.088,
+   "end": 51.51,
+   "words": [
+    {
+     "w": "So",
+     "start": 39.988,
+     "end": 40.168
+    },
+    {
+     "w": "the",
+     "start": 40.208,
+     "end": 40.288
+    },
+    {
+     "w": "last",
+     "start": 40.288,
+     "end": 40.468
+    },
+    {
+     "w": "payment",
+     "start": 40.468,
+     "end": 40.848
+    },
+    {
+     "w": "comes",
+     "start": 40.848,
+     "end": 41.128
+    },
+    {
+     "w": "61",
+     "start": 41.128,
+     "end": 41.528
+    },
+    {
+     "w": "years",
+     "start": 41.528,
+     "end": 42.048
+    },
+    {
+     "w": "after",
+     "start": 42.048,
+     "end": 42.408
+    },
+    {
+     "w": "the",
+     "start": 42.408,
+     "end": 42.568
+    },
+    {
+     "w": "war.",
+     "start": 42.568,
+     "end": 42.808
+    },
+    {
+     "w": "On",
+     "start": 43.608,
+     "end": 43.608
+    },
+    {
+     "w": "29",
+     "start": 43.608,
+     "end": 44.288
+    },
+    {
+     "w": "December",
+     "start": 44.288,
+     "end": 44.748
+    },
+    {
+     "w": "2006,",
+     "start": 44.888,
+     "end": 45.608
+    },
+    {
+     "w": "Britain",
+     "start": 46.128,
+     "end": 46.348
+    },
+    {
+     "w": "sends",
+     "start": 46.348,
+     "end": 46.708
+    },
+    {
+     "w": "$83",
+     "start": 46.708,
+     "end": 47.148
+    },
+    {
+     "w": "million",
+     "start": 47.148,
+     "end": 47.688
+    },
+    {
+     "w": "to",
+     "start": 48.188,
+     "end": 48.468
+    },
+    {
+     "w": "America,",
+     "start": 48.468,
+     "end": 48.808
+    },
+    {
+     "w": "and",
+     "start": 48.808,
+     "end": 49.448
+    },
+    {
+     "w": "about",
+     "start": 49.448,
+     "end": 49.588
+    },
+    {
+     "w": "$23",
+     "start": 49.588,
+     "end": 50.048
+    },
+    {
+     "w": "million",
+     "start": 50.048,
+     "end": 50.628
+    },
+    {
+     "w": "to",
+     "start": 50.628,
+     "end": 50.928
+    },
+    {
+     "w": "Canada.",
+     "start": 50.928,
+     "end": 51.208
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "Twenty years ago today, Britain finally paid off its Second World War loans.",
+   "start": 51.935,
+   "end": 56.344,
+   "words": [
+    {
+     "w": "Twenty",
+     "start": 51.935,
+     "end": 52.115
+    },
+    {
+     "w": "years",
+     "start": 52.115,
+     "end": 52.355
+    },
+    {
+     "w": "ago",
+     "start": 52.355,
+     "end": 52.575
+    },
+    {
+     "w": "today,",
+     "start": 52.575,
+     "end": 52.875
+    },
+    {
+     "w": "Britain",
+     "start": 53.315,
+     "end": 53.555
+    },
+    {
+     "w": "finally",
+     "start": 53.555,
+     "end": 54.155
+    },
+    {
+     "w": "paid",
+     "start": 54.155,
+     "end": 54.415
+    },
+    {
+     "w": "off",
+     "start": 54.415,
+     "end": 54.655
+    },
+    {
+     "w": "its",
+     "start": 54.655,
+     "end": 54.815
+    },
+    {
+     "w": "Second",
+     "start": 54.815,
+     "end": 55.075
+    },
+    {
+     "w": "World",
+     "start": 55.075,
+     "end": 55.395
+    },
+    {
+     "w": "War",
+     "start": 55.395,
+     "end": 55.715
+    },
+    {
+     "w": "loans.",
+     "start": 55.715,
+     "end": 55.975
+    }
+   ]
+  }
+ ]
+}
