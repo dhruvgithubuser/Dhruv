@@ -72,3 +72,11 @@ britain ww2 loan, britain paid off ww2 debt, anglo american loan, britain ww2 de
 Vertical 9:16 cinematic poster, 1080x1920. A worn leather 1940s ledger book open on a dark wooden desk under a single lamp, its pages filled with handwritten columns of figures; the final line is circled in red ink. Beside it, an old fountain pen, a stack of 1940s British banknotes tied with string, and a small brass desk calendar. Through a window behind, a foggy London skyline with a faint dome silhouette. Warm lamplight against cold blue shadows, film grain, shallow depth of field, photorealistic. No people, no faces, no logos, no readable text.
 Text to add afterwards: huge white "61" with a red banner "YEARS" under it, and a small gold box "1945 → 2006".
 ```
+
+---
+## Vox-style version (30 Dec 2026)
+- File: `loan-vox/output/britain-paid-off-its-last-ww2-loan-in-2006-vox.mp4` · cover `loan-vox/output/cover-loan-vox.jpg` · captions `.srt` with the same name.
+- The same narration and score; the visuals are rebuilt as an explainer: a paper background, cut-out real photos with credits, a yellow highlighter on key words, marker rings and underlines, a typed "terms" card (labelled as a summary, not the original document), a flat Natural Earth map, and a 1945→2006 timeline with the six deferred years.
+- The last line now says "**twenty years ago this week**" (not "today"), so it's accurate whether it posts on 29 or 30 December.
+- **Title / description / tags:** use the package above. In the description, change "Twenty years ago today." to "Twenty years ago this week."
+- **If the original cut is already posted:** post this one as an A/B test of the style, ideally on a later day with a different title, e.g. *"Why Britain Was Still Paying for WW2 in 2006 (Explained)"*. Don't upload two near-identical videos on the same day.

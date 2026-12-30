@@ -1,0 +1,167 @@
+[
+ {
+  "file": "rumble.wav",
+  "at": 0.0,
+  "volume": 0.2
+ },
+ {
+  "file": "type.wav",
+  "at": 0.3,
+  "volume": 0.3
+ },
+ {
+  "file": "impact.wav",
+  "at": 1.72,
+  "volume": 0.4
+ },
+ {
+  "file": "ticks.wav",
+  "at": 2.98,
+  "volume": 0.3
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 5.03,
+  "volume": 0.3
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 7.299,
+  "volume": 0.3
+ },
+ {
+  "file": "radio.wav",
+  "at": 7.499,
+  "volume": 0.25
+ },
+ {
+  "file": "type.wav",
+  "at": 7.599,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 12.339,
+  "volume": 0.45
+ },
+ {
+  "file": "paper.wav",
+  "at": 15.264,
+  "volume": 0.3
+ },
+ {
+  "file": "type.wav",
+  "at": 15.464,
+  "volume": 0.3
+ },
+ {
+  "file": "paper.wav",
+  "at": 19.064,
+  "volume": 0.25
+ },
+ {
+  "file": "impact.wav",
+  "at": 20.564,
+  "volume": 0.4
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 21.404,
+  "volume": 0.3
+ },
+ {
+  "file": "paper.wav",
+  "at": 21.604,
+  "volume": 0.3
+ },
+ {
+  "file": "engine.wav",
+  "at": 22.104,
+  "volume": 0.25
+ },
+ {
+  "file": "marker.wav",
+  "at": 22.584,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 26.704,
+  "volume": 0.45
+ },
+ {
+  "file": "ticks.wav",
+  "at": 26.804,
+  "volume": 0.25
+ },
+ {
+  "file": "type.wav",
+  "at": 31.944,
+  "volume": 0.3
+ },
+ {
+  "file": "clock.wav",
+  "at": 33.881,
+  "volume": 0.3
+ },
+ {
+  "file": "type.wav",
+  "at": 34.081,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 35.881,
+  "volume": 0.4
+ },
+ {
+  "file": "stamp.wav",
+  "at": 36.181,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 36.481,
+  "volume": 0.3
+ },
+ {
+  "file": "impact.wav",
+  "at": 41.128,
+  "volume": 0.45
+ },
+ {
+  "file": "ticks.wav",
+  "at": 41.228,
+  "volume": 0.25
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 43.308,
+  "volume": 0.3
+ },
+ {
+  "file": "paper.wav",
+  "at": 43.608,
+  "volume": 0.3
+ },
+ {
+  "file": "marker.wav",
+  "at": 48.468,
+  "volume": 0.3
+ },
+ {
+  "file": "marker.wav",
+  "at": 50.928,
+  "volume": 0.3
+ },
+ {
+  "file": "stamp.wav",
+  "at": 54.355,
+  "volume": 0.5
+ },
+ {
+  "file": "impact.wav",
+  "at": 58.2,
+  "volume": 0.4
+ }
+]
