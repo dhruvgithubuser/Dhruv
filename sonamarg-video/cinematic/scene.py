@@ -137,7 +137,7 @@ STORM=dict(bg=(.10,.15,.24),bs=1.0,sun=.9,scol=(.62,.76,1),az=2.2,el=.6,fog=(.14
 A,As=ramp([(0,1),(2.6,1.25),(3.5,.09),(7.5,.05)]); Aend=A(7.5)
 C,Cs=ramp([(0,3),(.9,3),(1.5,.06),(4.6,.05),(5.3,2.4),(6,2.6)]); DD,Ds=ramp([(0,.15),(1.1,.15),(1.9,13),(4.6,13),(5.3,.12),(7,.1)])
 E1,Es=ramp([(0,.2),(2.2,.2),(3,2.2),(3.8,2.2),(4.6,.12),(7,.12)]); F1,Fs=ramp([(0,1.6),(1.5,1.6),(2.6,.12),(8,.1)])
-def sA(t): u=A(t)/Aend; p=cr([(10,-330,95),(-12,-210,48),(14,-110,20),(9,-45,7.5),(6.2,-11.5,2.1),(5.2,-8.6,1.7)],u); k=cr([(0,-60,40),(-8,-60,18),(0,-10,8),(-3,4,3),(-3.5,4,2.0),(-3.3,4,1.9)],u); return dict(p=p,l=k,f=26,tau=A(t)*4,sp=As(t)*4,h=.14,dens=.45+.55*sm(3,4,t),dof=9.5,fs=2.8,**STORM)
+def sA(t): u=A(t)/Aend; p=cr([(10,-330,95),(-12,-210,48),(14,-110,20),(9,-45,7.5),(6.2,-11.5,2.1),(5.2,-8.6,1.7)],u); k=cr([(0,-60,40),(-8,-60,18),(0,-10,8),(-3,4,3),(-3.5,4,2.0),(-3.3,4,1.9)],u); return dict(p=p,l=k,f=26,tau=A(t)*4,sp=As(t)*4,h=.14,car=0,hot=(1 if t<5.5 else (.75 if int(t*24)%4<2 else .08) if t<5.95 else 0),dens=.45+.55*sm(3,4,t),dof=9.5,fs=2.8,**STORM)
 def sB(t): k=sm(0,5,t); q=sm(1.7,2.6,t); PLUG.location=(0,(1-q)*-.28,0); co.location=PLUG.location; BRB.inputs['Emission Strength'].default_value=5*(.35+.65*(math.sin(t*4.2)*.5+.5)); return dict(p=(.45-.35*k,-2.5+.7*k,PZ+2.7-.75*k),l=(.02,-.2+.25*k,PZ+.05),f=44,phone=1,dof=None,foc=(0,.12,PZ+.09),fs=.35,bg=(.02,.035,.07),bs=.6,sun=0,scol=(1,1,1),az=0,el=1,fog=(0,0,0),den=0,tau=t,sp=1,h=0)
 def sC(t): w=C(t); a=-2.35+.13*w+.028*t; R=6.3-.22*t; return dict(p=(math.cos(a)*R,math.sin(a)*R,1.25+.12*t),l=(0,0,.95),f=34,tau=w*2+3,sp=Cs(t)*2,h=.16+.03*w,dof=R-1.1,fs=1.6,car=1.25,**STORM)
 def sD(t): w=DD(t)/DD(7); fl_=1+.35*math.sin(DD(t)*2.1)*sm(1.4,2,t)*(1-sm(4.6,5.2,t)); q=dict(STORM); q['bs']*=fl_; q['sun']*=fl_; return dict(p=(.4+.25*t,-6.6+.12*t,1.75+.95*w),l=(.1,0,.95+.9*w),f=31,tau=DD(t)*1.3,sp=Ds(t)*1.3,h=.2+2.0*w,dof=5.8,fs=2.2,car=1.25*(1-.6*w),hot=1-.0*w,**q)
@@ -161,7 +161,7 @@ def setup(fr):
         for o in L: o.hide_render=not a.get('men')
         gx,gy=e.location.x,e.location.y; e.location.z=a['h']+.02; e.rotation_euler.x=-.22+.2*math.sin(a['tau']*1.9+i*1.7)
     if not phn: flakes(a['tau'],p,np.array([1.6,-.5,-1.5])*a['sp']-v,a.get('dens',1))
-def plan(): # every fast frame, every second slow-motion frame (post.py fills the rest by optical flow)
+def plan(): # quick pass: every fast frame, every second slow one (post.py can fill gaps by optical flow); use 0:960 for all
     out=[];n=0
     for f,d in SHOTS:
         m=int(round(d*FPS)); out+=[n+i for i in range(m) if i%2==0 or i==m-1 or f(min(i/FPS+.02,d-.01))['sp']>.9 and f is not sB]; n+=m

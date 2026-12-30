@@ -11,6 +11,7 @@ sp=np.interp(t,[0,2.6,3.5,7.5,7.51,12,12.01,12.9,13.5,16.6,17.3,18,18.01,19.1,19
 sp=np.convolve(sp,np.ones(4800)/4800,'same'); m+=nz(N,150,600)*sp*.05+nz(N,600,2600)*sp**2*.04
 drone=sum(np.sin(2*np.pi*f*t+p)*(.6+.4*np.sin(t*w)) for f,p,w in((41.2,0,.3),(61.7,1,.23),(82.4,2,.17)))*.022; m+=drone*np.interp(t,[0,2,30,34,40],[.4,1,1.2,.6,.3])
 [hit(s,g) for s,g in((3.3,.55),(7.5,.4),(13.3,.45),(18,.3),(23.2,.7),(25,.35),(29,.45),(34.4,.6))]
+u=np.arange(int(1.1*SR))/SR; add(m,5.5,np.sin(2*np.pi*np.cumsum(130*np.exp(-u*2.2)+30)/SR)*np.exp(-u*3)*.4) # hotel power fails
 [riser(a,b) for a,b in((.3,3.3),(11,12),(16.6,18),(19.6,23.2),(27,28.9),(31.6,34.4))]
 for i,s in enumerate(np.arange(8,12,.95)): add(m,s,np.sin(2*np.pi*1180*np.arange(3600)/SR)*np.hanning(3600)*.035) # low-battery blip
 for i,s in enumerate(np.arange(19.7,23.1,.34)): u=np.arange(int(.3*SR))/SR; add(m,s,np.sin(2*np.pi*52*u)*np.exp(-u*16)*(.18+.03*i)) # pulse under the burial

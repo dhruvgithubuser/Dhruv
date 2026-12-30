@@ -24,7 +24,7 @@ def grade(i):
     if z>.02 and not lock: im=sum(scale(im,1+.011*z*k) for k in range(5))/5
     q=cv2.resize(im,(W//4,h//4),interpolation=cv2.INTER_AREA); lum=q.max(2,keepdims=True); warm=np.clip((q[...,2:]-q[...,:1])*2.2,0,1); hi=q*np.clip((lum-.62)/.3,0,1)*(.25+.75*warm)
     bl=cv2.GaussianBlur(hi,(0,0),5)*.5+cv2.GaussianBlur(hi,(0,0),18)*.6+cv2.GaussianBlur(hi,(0,0),52)*.7; core=q*np.clip((lum-.8)/.2,0,1)*warm; st=cv2.blur(cv2.blur(core,(241,1)),(121,3))*np.float32([1.5,.75,.55])*1.1
-    im=1-(1-np.clip(im,0,1))*(1-np.clip(cv2.resize(bl+st,(W,h)),0,1))
+    im=1-(1-np.clip(im,0,1))*(1-np.clip(cv2.resize(bl*.42+st*.5,(W,h)),0,1))
     fr=.0016+.004*z; b,g,r=cv2.split(im.astype(np.float32)); im=np.dstack([scale(b,1-fr+.003),g,scale(r,1+fr)])
     L=(im@np.float32([.11,.59,.30]))[...,None]; im=L+(im-L)*1.12; im=im+np.float32([.035,.012,-.028])*(1-L)**2+np.float32([-.03,.008,.035])*L**2; im=np.clip(im,0,1); im=im*.62+.38*(im*im*(3-2*im)); im=im*vig
     for c in CUT[1:-1]: # flash through the cut
