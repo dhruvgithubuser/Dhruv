@@ -168,8 +168,8 @@ S[32] = doc(32, [{ id: 'kalinin_hit', m: { z0: 1.05, z1: 1.2 } }], () => <><I.Fl
 S[33] = doc(33, [{ id: 'gb_straddle', m: { z0: 1.0, z1: 1.15 } }, { id: 'gb_smoke', at: 'rolled', m: { z0: 1.2, z1: 1.35 } }], () => <><Stat at={wf(33, 'fifteen') - 2} to={15} suffix="+" label="HITS IN 40 MINUTES" top={170} out={wf(33, 'rolled')} /><Stamp at={wf(33, 'only') - 4} top="USS GAMBIER BAY" sub="THE ONLY U.S. CARRIER SUNK BY ENEMY GUNFIRE" /></>);
 S[34] = doc(34, [{ id: 'hoel', m: { z0: 1.1, z1: 1.25 } }, { id: 'sbr', at: 'samuel', m: { z0: 1.1, z1: 1.2 } }], () => <Stat at={wf(34, 'forty') - 2} to={40} suffix="+" label="HITS ON HOEL" top={170} out={wf(34, 'samuel')} />);
 S[35] = () => <SatMap lv="9" snow={false} note={NOTE} keys={[{ at: 0, cam: { c: [11.5, 126.3], z: 1.15 } }, { at: F(35), cam: { c: [11.5, 126.35], z: 1.3 } }]}
-  paths={[{ pts: [[11.75, 126.05], [11.55, 126.15], [11.42, 126.3]], color: RED, draw: [wf(35, 'cruiser') - 6, wf(35, 'cruiser') + 40], label: 'YAHAGI + DESTROYERS' }, { pts: [[11.55, 126.45], [11.5, 126.32]], color: NAVY, draw: [wf(35, 'threw') - 6, wf(35, 'threw') + 24], label: 'JOHNSTON', w: 12 }]}
-  marks={[{ at: [11.4, 126.55], label: 'ESCORT CARRIERS', t: 0, kind: 'hq' }]} />;
+  paths={[{ pts: [[11.85, 126.0], [11.7, 126.08], [11.58, 126.2]], color: RED, draw: [wf(35, 'cruiser') - 6, wf(35, 'cruiser') + 40], label: 'YAHAGI + DESTROYERS' }, { pts: [[11.15, 126.4], [11.42, 126.24]], color: NAVY, draw: [wf(35, 'threw') - 6, wf(35, 'threw') + 24], label: 'JOHNSTON', w: 12 }]}
+  marks={[{ at: [11.62, 126.72], label: 'ESCORT CARRIERS', t: 0, kind: 'hq' }]} />;
 S[36] = doc(36, [{ id: 'johnston', m: { z0: 1.15, z1: 1.3, x0: 0.5, x1: 0.45 } }], () => <Stamp at={wf(36, 'yukikaze') - 2} top="THE SALUTE" sub="DESTROYER YUKIKAZE · AS SURVIVORS AND JAPANESE ACCOUNTS RECALL" />);
 S[37] = doc(37, [{ id: 'evans44', m: { z0: 1.1, z1: 1.2, py: 0.28 } }], () => <Stat at={wf(37, 'hundred') - 4} to={186} prefix="" label="DIED WITH JOHNSTON (SOURCES: 186–187)" top={170} color="#e05a4a" />);
 
