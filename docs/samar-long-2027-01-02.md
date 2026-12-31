@@ -184,21 +184,20 @@ This documentary follows the Battle off Samar minute by minute: Halsey taking th
 
 CHAPTERS
 0:00 13 ships vs Yamato
-1:15 The trap: Halsey takes the bait
-2:35 Contact: Yamato opens fire
-3:50 USS Johnston charges alone
-5:10 The small boys attack
-6:30 The price: Gambier Bay, Hoel, Johnston, Roberts
-7:45 Why did Yamato turn back?
-9:10 After the battle and the deepest wrecks
-(These timestamps are estimates and will be updated from the final render.)
+0:59 The trap: Halsey takes the bait
+2:07 Contact: Yamato opens fire
+3:08 USS Johnston charges alone
+4:08 The small boys attack
+5:17 The price: Gambier Bay, Hoel, Johnston, Roberts
+6:09 Why did Yamato turn back?
+7:26 After the battle and the deepest wrecks
 
 Buried Chronicles: history never truly disappears.
 
 #BattleOffSamar #Yamato #WW2
 
 Sources: US Naval History and Heritage Command; US Naval Institute "Understanding Kurita's Mysterious Retreat"; The National WWII Museum; Guinness World Records (2022); Wikipedia "Battle off Samar".
-Images: US Navy / National Archives (public domain) unless credited on screen. Maps: Natural Earth. Music: original score.
+Images: U.S. Navy / National Archives / Naval History and Heritage Command and Imperial Japanese Navy photographs (public domain); wreck photos of USS Johnston and USS Samuel B. Roberts by Victor Vescovo (CC BY-SA 4.0). Maps: Sentinel-2 cloudless (s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0; ship tracks approximate. Music: original score.
 ```
 
 ### Tags (in this order), with competition from vidIQ
@@ -240,3 +239,12 @@ Cinematic 16:9 YouTube thumbnail, 1280x720. A colossal 1940s Japanese-style batt
 16:9 thumbnail background, 1280x720. Aged parchment map of the sea east of the Philippines, with thick red arrows from the top pointing down at a small cluster of blue ship icons near the bottom left. Burning ocean glow and smoke drifting across the map edges, dramatic dark vignette, cinematic lighting. No text, no flags, no logos.
 ```
 **Layout to add in Canva or CapCut:** "OUTGUNNED" in huge white condensed letters with a black outline, top left. Put a small red "13 vs 23" badge under it. Optionally add the battleship side with a red glow edge. Keep faces and real people out of it.
+
+
+---
+## Build notes (31 Dec 2026)
+- **Project:** `samar-1944/` (Remotion, 52 scenes). Narration is 8:47; the video runs about 9:00 with the end screen.
+- **Photos:** 49 real photos, each tagged and credited on screen. 46 are public domain (U.S. Navy/NARA/NHHC, IJN). The 3 wreck photos are CC BY-SA 4.0 (Victor Vescovo).
+- **Music:** an original score composed in code (E minor, 84 BPM), with 71 synthesized sound effects. No library or commercial tracks.
+- **Thumbnail:** `samar-1944/output/thumbnail-samar-1280x720.jpg`, "OUTGUNNED" plus a "13 vs 23" badge over the real 1941 trials photo of Yamato. The AI prompts above are for A/B testing.
+- **Captions:** the `.srt` sits next to the MP4.
