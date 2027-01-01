@@ -1,3 +1,27 @@
+# Timeline of the current cut (film seconds)
+
+| Start | End | Narration as spoken |
+|---|---|---|
+| 0.5 | 6.1 | Thursday, 31 December. Devastating news from Gurez. A village, buried under snow. |
+| 7.2 | 11.6 | High in the Himalayas, winter does not knock. It closes the door. |
+| 13.2 | 21.0 | This is India. In the far north, Jammu and Kashmir. Bandipora district. The Gurez Valley. And deeper still… Tulail. |
+| 21.6 | 25.1 | Here lies one small village. Gund Gul Sheikh. |
+| 26.4 | 30.3 | Fifteen feet of snow. No road. No mobile network. |
+| 30.9 | 37.4 | A neighbour says families stayed awake all night, shoes on, ready to run. But there was nowhere to go. |
+| 38.3 | 41.1 | Days earlier, around seven thirty in the morning… |
+| 42.5 | 44.1 | The mountain moved. |
+| 48.1 | 53.2 | House after house, buried. Seventy-one people inside, by one account. |
+| 55.7 | 60.0 | Then, silence. For days, the outside world did not know. |
+| 60.7 | 65.5 | On Thursday, one man, Abdul Qayoom, trekked through snow to find a signal. |
+| 66.4 | 73.0 | Bad weather grounded the helicopters. So the Army walked. Eight teams. Ten hours. Through the night. |
+| 74.4 | 80.8 | 107 rescued. 31 bodies found. 25 missing. Officials fear 60 dead. |
+| 81.7 | 84.2 | Among the living, a six-year-old boy. |
+| 85.4 | 89.2 | The search goes on. And Gurez waits, for its missing. |
+
+Cold open 0 to 6.5 s: the call from the ridge, then the buried roofs. End card from about 90 s.
+
+The table below describes each scene on its own clock (first cut, with the large titles since removed).
+
 # Master timeline
 
 Exact values live in `src/timeline.ts`. Titles, pins, hits and captions are keyed to spoken words through `w(line, word)`.

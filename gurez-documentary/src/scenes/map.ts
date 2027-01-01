@@ -22,14 +22,14 @@ export const drawMap = (ctx: Ctx, A: Assets, M: Meta, t: number, furn = 1) => {
   const pj = (p: readonly [number, number]) => project(c, p[0], p[1]);
   routeLine(ctx, c, 'bandipora_dawar', seg(t, T.band + 0.25, T.gurez + 0.1, E.sine), t); routeLine(ctx, c, 'dawar_village', seg(t, T.gurez + 0.25, T.tulail + 0.35, E.sine), t);
   // lettering
-  const l = (s: string, x: number, y: number, z: number, a: number, b: number, o = {}) => { const u = seg(t, a - 0.12, a + 0.36, E.lin) * (1 - seg(t, b - 0.28, b, E.sine)); ctx.save(); label(ctx, s, x, y, z, u, o); ctx.restore(); };
+  const l = (s: string, x: number, y: number, z: number, a: number, b: number, o = {}) => { const u = seg(t, a - 0.12, a + 0.36, E.lin) * (1 - seg(t, b - 0.28, b, E.sine)); ctx.save(); label(ctx, s, x, y, Math.max(32, z * 0.52), u, o); ctx.restore(); };
   let p = project(c, 79.2, 22.6); l('INDIA', p[0] - 20, p[1], 126, T.india - 0.15, T.india + 1.15, { track: 0.16 });
-  p = project(c, 75.1, 32.1); l('JAMMU &', p[0], p[1] - 60, 92, T.jk - 0.1, T.jk + 1.12, { track: 0.14 }); l('KASHMIR', p[0], p[1] + 46, 92, T.jk, T.jk + 1.12, { track: 0.14 });
-  p = project(c, 74.95, 34.30); l('BANDIPORA', p[0], p[1] + 190, 104, T.band - 0.1, T.band + 1.08, { track: 0.12 }); l('district', p[0], p[1] + 285, 60, T.band + 0.1, T.band + 1.08, { it: true, track: 0.06 });
+  p = project(c, 75.1, 32.1); l('JAMMU &', p[0], p[1] - 34, 92, T.jk - 0.1, T.jk + 1.12, { track: 0.14 }); l('KASHMIR', p[0], p[1] + 22, 92, T.jk, T.jk + 1.12, { track: 0.14 });
+  p = project(c, 74.95, 34.30); l('BANDIPORA', p[0], p[1] + 190, 104, T.band - 0.1, T.band + 1.08, { track: 0.12 }); l('district', p[0], p[1] + 242, 60, T.band + 0.1, T.band + 1.08, { it: true, track: 0.06 });
   p = pj(PLACE.bandipora); if (c.z < 11.6) { pin(ctx, p[0], p[1], t, T.band + 0.1, 0.62); l('Bandipora', p[0] + 44, p[1] + 20, 38, T.band + 0.2, T.gurez + 0.75, { it: true, align: 'l', track: 0.03 }); }
   p = pj(PLACE.dawar); pin(ctx, p[0], p[1], t, T.gurez - 0.1, 0.72); l('Dawar', p[0] - 40, p[1] - 150 + 30, 40, T.gurez, T.tulail + 0.1, { it: true, track: 0.03 });
   p = project(c, 74.86, 34.72); l('GUREZ VALLEY', p[0] + 20, p[1] - 90, 96, T.gurez - 0.1, T.gurez + 1.25, { track: 0.08 });
-  p = pj(V); l('TULAIL', p[0], p[1] - 420, 150, T.tulail - 0.15, 15.6, { track: 0.22 }); l('VALLEY', p[0], p[1] - 300, 62, T.tulail, 15.6, { track: 0.5 });
+  p = pj(V); l('TULAIL', p[0], p[1] - 420, 150, T.tulail - 0.15, 15.6, { track: 0.22 }); l('VALLEY', p[0], p[1] - 352, 62, T.tulail, 15.6, { track: 0.5 });
   const kr = project(c, 75.03, 34.5585); l('Kishanganga R.', kr[0] + 30, kr[1] + 58, 36, T.tulail - 0.1, 15.6, { it: true, col: '#2c5054', track: 0.05, rot: 0.33 });
   if (furn > 0) furniture(ctx, c, t, 6.3, furn);
   const v = c.v; motionBlur(ctx, 0, 0, clamp(v * 0.8, -0.12, 0.12), 9);

@@ -4,14 +4,15 @@ Figures are provisional. Re-check them before publishing.
 
 | In the film | Basis |
 |---|---|
-| Sunday 27 December, around 7:30 am | Abdul Qayoom of neighbouring Hussangam gives 7:24 to 7:40 am (Tribune, Kashmir Observer/PTI). Some outlets give 28 or 29 December. |
-| 71 people inside, "by one account" | Qayoom's account; not an official figure, so it is attributed. |
+| Thursday 31 December: the news | Authorities were alerted on Thursday morning, when Abdul Qayoom of neighbouring Hussangam trekked to a mobile signal and called (Tribune, Kashmir Observer/PTI). |
+| "Days earlier, around seven thirty" | Residents say the avalanche struck on 27 December, 7:24 to 7:40 am (Tribune, Kashmir Images). Wikipedia says 28 or 29 December. **No report found puts the avalanche itself on 31 December**, so the film does not say so; the end card gives the range. |
+| 71 people inside, "by one account" | Qayoom's account, not an official figure |
 | Families awake, shoes on | The same neighbour's account, paraphrased. No invented quotes. |
 | 15 feet of snow, no road, no mobile network | Press reports |
-| Outside world unaware for four days | Authorities learned on Thursday 31 December; The Federal says Wednesday 30. Neighbours reached the village before that. |
-| Helicopters grounded | The Air Force evacuated 36 people first; weather then stopped flights. |
-| Eight Army teams, ten hours, overnight | Army statements in press reports |
-| 107 rescued, 30 bodies, 26 missing, about 163 in the area | Army (Chinar Corps) initial count. Police said 31 dead, 25 missing. Ministers feared 60 or more. |
+| Helicopters grounded; eight Army teams, ten hours, overnight | The Air Force evacuated 36 people before weather stopped flights. Army statements in press reports. |
+| 107 rescued | Army (Chinar Corps) |
+| 31 bodies found, 25 missing | Police ground report, 1 January. The Army's earlier count was 30 and 26. |
+| Officials fear 60 dead | Chief Minister Omar Abdullah: around 60. Union Minister Jitendra Singh: could exceed 60. |
 | A six-year-old boy rescued | Press reports. He is a child, so the film does not name him. |
 
 Reporting: The Tribune, PTI, Kashmir Observer, The Week, Free Press Journal, ETV Bharat, The Federal.

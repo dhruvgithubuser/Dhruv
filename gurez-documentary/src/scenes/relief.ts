@@ -18,6 +18,6 @@ export const reliefScene = (ctx: Ctx, A: Assets, M: Meta, t: number) => {
   const p = reliefPoint(PLACE.village[0], PLACE.village[1], rise), nm = w(2, 5); pin(ctx, p[0], p[1], t, w(2, 2), 1 + 0.5 * d);
   const a = seg(t, nm - 0.1, nm + 0.7, E.lin) * (1 - seg(t, 19.2, 19.6)); if (a > 0) { // leader line + name plate
     const lx = p[0], ly = p[1] - 130 * (1 + 0.5 * d), L = E.out(clamp(a * 2)); ctx.strokeStyle = '#fff6e2'; ctx.lineWidth = 4; ctx.globalAlpha = clamp(a * 3); ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(lx, ly - 110 * L); ctx.stroke(); reset(ctx);
-    label(ctx, 'GUND GUL SHEIKH', W / 2, ly - 190, 88, a, { track: 0.03, col: '#ffffff', hc: 'rgba(18,36,70,.80)' }); label(ctx, '34.54° N   75.11° E', W / 2, ly - 278, 48, clamp(a * 1.4 - 0.4), { track: 0.08, col: '#ffe2b4', hc: 'rgba(18,36,70,.80)' }); }
+    label(ctx, 'GUND GUL SHEIKH', W / 2, ly - 178, 50, a, { track: 0.03, col: '#ffffff', hc: 'rgba(18,36,70,.80)' }); label(ctx, '34.54° N   75.11° E', W / 2, ly - 228, 32, clamp(a * 1.4 - 0.4), { track: 0.08, col: '#ffe2b4', hc: 'rgba(18,36,70,.80)' }); }
   snow(ctx, t, { intensity: 0.9 * s, wind: 240, fall: 300 }); whiteout(ctx, A, t, seg(t, 19.15, 19.9, E.in2), [196, 208, 224]); void rgb; void H;
 };
