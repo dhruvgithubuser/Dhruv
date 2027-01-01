@@ -1,0 +1,30 @@
+# Sources and editorial notes (as of 1 January 2027)
+
+Figures are provisional. Re-check them before publishing.
+
+| In the film | Basis |
+|---|---|
+| Sunday 27 December, around 7:30 am | Abdul Qayoom of neighbouring Hussangam gives 7:24 to 7:40 am (Tribune, Kashmir Observer/PTI). Some outlets give 28 or 29 December. |
+| 71 people inside, "by one account" | Qayoom's account; not an official figure, so it is attributed. |
+| Families awake, shoes on | The same neighbour's account, paraphrased. No invented quotes. |
+| 15 feet of snow, no road, no mobile network | Press reports |
+| Outside world unaware for four days | Authorities learned on Thursday 31 December; The Federal says Wednesday 30. Neighbours reached the village before that. |
+| Helicopters grounded | The Air Force evacuated 36 people first; weather then stopped flights. |
+| Eight Army teams, ten hours, overnight | Army statements in press reports |
+| 107 rescued, 30 bodies, 26 missing, about 163 in the area | Army (Chinar Corps) initial count. Police said 31 dead, 25 missing. Ministers feared 60 or more. |
+| A six-year-old boy rescued | Press reports. He is a child, so the film does not name him. |
+
+Reporting: The Tribune, PTI, Kashmir Observer, The Week, Free Press Journal, ETV Bharat, The Federal.
+
+## Illustration, not evidence
+- The avalanche is labelled on screen as a reconstruction. The slope, fracture and path are not those of the real event.
+- The village layout, helicopter, figures and night window are illustrations.
+- All sound is synthesized or library effects. Nothing is presented as authentic radio or field audio.
+- The narrator is a synthetic voice.
+
+## Map
+- Village position: GeoNames "Gundi Gul Shekh", 34.539 N, 75.114 E.
+- India and Jammu & Kashmir outlines: Datameet, following the Survey of India depiction. Parts of these borders are disputed; maps published elsewhere differ.
+- District: Overture Maps. Roads and rivers: OpenStreetMap contributors (ODbL) and Overture Maps.
+- Terrain: AWS Terrain Tiles. Heights are exaggerated in the 3D shot.
+- Fonts: Anton, Barlow Condensed, IM Fell English, Newsreader (SIL OFL).

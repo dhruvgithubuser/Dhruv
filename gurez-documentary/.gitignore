@@ -1,0 +1,8 @@
+node_modules/
+out/
+build/
+audio/vo/raw.wav
+*.tsbuildinfo
+__pycache__/
+audio/vo/[01][0-9].wav
+audio/sfx/

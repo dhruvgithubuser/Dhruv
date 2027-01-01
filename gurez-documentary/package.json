@@ -1,0 +1,27 @@
+{
+  "name": "gurez-documentary",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render": "node scripts/render.mjs final"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^6.0.2",
+    "@fontsource/barlow-condensed": "^6.0.2",
+    "@fontsource/im-fell-english": "^6.0.0",
+    "@fontsource/newsreader": "^6.0.3",
+    "@remotion/bundler": "^4.0.553",
+    "@remotion/cli": "^4.0.553",
+    "@remotion/renderer": "^4.0.553",
+    "@types/react": "^18.3.33",
+    "@types/three": "^0.188.0",
+    "gsap": "^3.15.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.553",
+    "three": "^0.188.0",
+    "typescript": "^7.1.2"
+  }
+}
