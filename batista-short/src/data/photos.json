@@ -1,0 +1,128 @@
+{
+ "phone": {
+  "file": "phone.jpg",
+  "credit": "BATISTA'S GOLD TELEPHONE, MUSEUM OF THE REVOLUTION, HAVANA · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PHOTO · TODAY"
+ },
+ "capitolio33": {
+  "file": "capitolio33.jpg",
+  "credit": "HAVANA AND THE CAPITOLIO, 1933 · POSTCARD (PD)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "che_sc": {
+  "file": "che_sc.jpg",
+  "credit": "CHE GUEVARA AFTER THE BATTLE OF SANTA CLARA, 1 JAN 1959 · CC0",
+  "fx": 0.5,
+  "fy": 0.3,
+  "kind": "REAL PHOTO"
+ },
+ "revmap": {
+  "file": "revmap.jpg",
+  "credit": "THE CUBAN REVOLUTION · MAP, CC BY-SA 3.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "MAP"
+ },
+ "b_1957": {
+  "file": "b_1957.jpg",
+  "credit": "BATISTA BESIDE A MAP OF THE SIERRA MAESTRA, MARCH 1957 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "REAL PHOTO"
+ },
+ "matos": {
+  "file": "matos.jpg",
+  "credit": "FIDEL CASTRO ENTERS HAVANA, 8 JAN 1959 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "REAL PHOTO"
+ },
+ "sierra": {
+  "file": "sierra.jpg",
+  "credit": "FIDEL CASTRO AND HIS MEN IN THE SIERRA MAESTRA · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "REAL PHOTO"
+ },
+ "prado": {
+  "file": "prado.jpg",
+  "credit": "PASEO DEL PRADO, HAVANA · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "train": {
+  "file": "train.jpg",
+  "credit": "THE ARMORED TRAIN DERAILED AT SANTA CLARA, NOW A MEMORIAL · JAMES EMERY, CC BY 2.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PHOTO · TODAY"
+ },
+ "casino": {
+  "file": "casino.jpg",
+  "credit": "RIOTERS BURN CASINO TABLES, HAVANA, 1 JAN 1959 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "camp1929": {
+  "file": "camp1929.jpg",
+  "credit": "CAMP COLUMBIA, HAVANA, FROM THE AIR, 1929 · DALLIN AERIAL SURVEYS (PD)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "b_1938": {
+  "file": "b_1938.jpg",
+  "credit": "FULGENCIO BATISTA, 1938 · HARRIS & EWING / LIBRARY OF CONGRESS (PD)",
+  "fx": 0.5,
+  "fy": 0.3,
+  "kind": "REAL PHOTO"
+ },
+ "b_welles": {
+  "file": "b_welles.jpg",
+  "credit": "BATISTA WELCOMED IN WASHINGTON, 10 NOV 1938 · HARRIS & EWING (PD)",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "REAL PHOTO"
+ },
+ "b_dc": {
+  "file": "b_dc.jpg",
+  "credit": "BATISTA WITH U.S. ARMY CHIEF OF STAFF MALIN CRAIG, WASHINGTON, 1938 · HARRIS & EWING (PD)",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "REAL PHOTO"
+ },
+ "castro_dc": {
+  "file": "castro_dc.jpg",
+  "credit": "FIDEL CASTRO IN WASHINGTON, APRIL 1959 · U.S. DEPARTMENT OF STATE (PD)",
+  "fx": 0.5,
+  "fy": 0.35,
+  "kind": "REAL PHOTO"
+ },
+ "entry": {
+  "file": "entry.jpg",
+  "credit": "CASTRO AND CIENFUEGOS ENTER HAVANA, 8 JAN 1959 · LUIS KORDA (PD)",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "REAL PHOTO"
+ },
+ "moncada": {
+  "file": "moncada.jpg",
+  "credit": "FIDEL CASTRO UNDER ARREST, 1953 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.35,
+  "kind": "REAL PHOTO"
+ },
+ "b_palace58": {
+  "file": "b_palace58.jpg",
+  "credit": "BATISTA IN THE PRESIDENTIAL PALACE, APRIL 1958 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "REAL PHOTO"
+ }
+}
