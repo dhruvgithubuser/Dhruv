@@ -1,0 +1,89 @@
+{
+ "a_ladd": {
+  "file": "a_ladd.jpg",
+  "credit": "LADD FIELD, FAIRBANKS, ABOUT 1943 · USAAF",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_p39nome": {
+  "file": "a_p39nome.jpg",
+  "credit": "A LEND-LEASE P-39 AIRACOBRA FOR THE USSR, NOME, ALASKA · USAAF / LIBRARY OF CONGRESS",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_memorial": {
+  "file": "a_memorial.jpg",
+  "credit": "THE ALSIB LEND-LEASE MEMORIAL, FAIRBANKS · JKBROOKS85, CC BY 2.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PHOTO · TODAY",
+  "color": true
+ },
+ "a_fdr": {
+  "file": "a_fdr.jpg",
+  "credit": "ROOSEVELT SIGNS THE LEND-LEASE ACT, 11 MARCH 1941 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_p63": {
+  "file": "a_p63.jpg",
+  "credit": "A P-63 KINGCOBRA IN RED AIR FORCE MARKINGS, 1944 · USAF",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_aleut": {
+  "file": "a_aleut.jpg",
+  "credit": "A P-39 SERVICED IN ARCTIC CONDITIONS, ALEUTIANS, 1944 · U.S. ARMY SIGNAL CORPS",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_iran": {
+  "file": "a_iran.jpg",
+  "credit": "AN A-20 BEFORE DELIVERY TO RUSSIA VIA IRAN, 1943 · NICK PARRINO",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_llmap": {
+  "file": "a_llmap.jpg",
+  "credit": "U.S. LEND-LEASE ROUTES TO THE USSR · U.S. STATE DEPARTMENT, 1946",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "MAP",
+  "color": true
+ },
+ "a_oym": {
+  "file": "a_oym.jpg",
+  "credit": "NEAR OYMYAKON, SIBERIA, FEB 2013 · MAARTEN TAKENS, CC BY-SA 2.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PHOTO · TODAY",
+  "color": true
+ },
+ "a_machin": {
+  "file": "a_machin.jpg",
+  "credit": "U.S. AND SOVIET AIRMEN, FAIRBANKS, OCT 1942 · DMITRY DEBABOV",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_nome": {
+  "file": "a_nome.jpg",
+  "credit": "A-20 BOMBERS AT NOME, WAITING TO FLY WEST ON ALSIB, 1943–44 · USAAF",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a_a20line": {
+  "file": "a_a20line.jpg",
+  "credit": "AN A-20 LEAVES THE LINE, LONG BEACH, 1942 · ALFRED T. PALMER",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ }
+}

@@ -1,0 +1,925 @@
+{
+ "fps": 30,
+ "duration": 66.256,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "You just sent 353 planes at Pearl Harbor. The US fleet is burning. Why would you ever turn around?",
+   "start": 0.08,
+   "end": 7.131,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "w": "just",
+     "start": 0.14,
+     "end": 0.26
+    },
+    {
+     "w": "sent",
+     "start": 0.26,
+     "end": 0.52
+    },
+    {
+     "w": "353",
+     "start": 0.52,
+     "end": 0.88
+    },
+    {
+     "w": "planes",
+     "start": 0.88,
+     "end": 2.22
+    },
+    {
+     "w": "at",
+     "start": 2.22,
+     "end": 2.5
+    },
+    {
+     "w": "Pearl",
+     "start": 2.5,
+     "end": 2.68
+    },
+    {
+     "w": "Harbor.",
+     "start": 2.68,
+     "end": 3.06
+    },
+    {
+     "w": "The",
+     "start": 3.72,
+     "end": 3.74
+    },
+    {
+     "w": "US",
+     "start": 3.74,
+     "end": 4.44
+    },
+    {
+     "w": "fleet",
+     "start": 4.44,
+     "end": 4.44
+    },
+    {
+     "w": "is",
+     "start": 4.44,
+     "end": 4.64
+    },
+    {
+     "w": "burning.",
+     "start": 4.64,
+     "end": 4.96
+    },
+    {
+     "w": "Why",
+     "start": 5.62,
+     "end": 5.68
+    },
+    {
+     "w": "would",
+     "start": 5.68,
+     "end": 5.82
+    },
+    {
+     "w": "you",
+     "start": 5.82,
+     "end": 5.96
+    },
+    {
+     "w": "ever",
+     "start": 5.96,
+     "end": 6.12
+    },
+    {
+     "w": "turn",
+     "start": 6.12,
+     "end": 6.4
+    },
+    {
+     "w": "around?",
+     "start": 6.4,
+     "end": 6.74
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "December 7th, 1941. Two waves. Four American battleships sunk.",
+   "start": 7.416,
+   "end": 12.469,
+   "words": [
+    {
+     "w": "December",
+     "start": 7.316,
+     "end": 7.616
+    },
+    {
+     "w": "7th,",
+     "start": 7.616,
+     "end": 8.276
+    },
+    {
+     "w": "1941.",
+     "start": 8.276,
+     "end": 8.836
+    },
+    {
+     "w": "Two",
+     "start": 9.696,
+     "end": 9.716
+    },
+    {
+     "w": "waves.",
+     "start": 9.716,
+     "end": 9.976
+    },
+    {
+     "w": "Four",
+     "start": 10.696,
+     "end": 10.696
+    },
+    {
+     "w": "American",
+     "start": 10.696,
+     "end": 11.216
+    },
+    {
+     "w": "battleships",
+     "start": 11.216,
+     "end": 11.876
+    },
+    {
+     "w": "sunk.",
+     "start": 11.876,
+     "end": 12.196
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "But the oil tanks, the repair yards and the submarine base are untouched. And the American carriers are out at sea.",
+   "start": 12.707,
+   "end": 19.558,
+   "words": [
+    {
+     "w": "But",
+     "start": 12.607,
+     "end": 12.767
+    },
+    {
+     "w": "the",
+     "start": 12.767,
+     "end": 12.887
+    },
+    {
+     "w": "oil",
+     "start": 12.887,
+     "end": 13.047
+    },
+    {
+     "w": "tanks,",
+     "start": 13.047,
+     "end": 13.447
+    },
+    {
+     "w": "the",
+     "start": 13.907,
+     "end": 14.007
+    },
+    {
+     "w": "repair",
+     "start": 14.007,
+     "end": 14.187
+    },
+    {
+     "w": "yards",
+     "start": 14.187,
+     "end": 14.587
+    },
+    {
+     "w": "and",
+     "start": 14.587,
+     "end": 14.887
+    },
+    {
+     "w": "the",
+     "start": 14.887,
+     "end": 14.987
+    },
+    {
+     "w": "submarine",
+     "start": 14.987,
+     "end": 15.347
+    },
+    {
+     "w": "base",
+     "start": 15.347,
+     "end": 15.747
+    },
+    {
+     "w": "are",
+     "start": 15.747,
+     "end": 16.047
+    },
+    {
+     "w": "untouched.",
+     "start": 16.047,
+     "end": 16.387
+    },
+    {
+     "w": "And",
+     "start": 17.387,
+     "end": 17.387
+    },
+    {
+     "w": "the",
+     "start": 17.387,
+     "end": 17.487
+    },
+    {
+     "w": "American",
+     "start": 17.487,
+     "end": 17.807
+    },
+    {
+     "w": "carriers",
+     "start": 17.807,
+     "end": 18.287
+    },
+    {
+     "w": "are",
+     "start": 18.287,
+     "end": 18.647
+    },
+    {
+     "w": "out",
+     "start": 18.647,
+     "end": 18.867
+    },
+    {
+     "w": "at",
+     "start": 18.867,
+     "end": 19.027
+    },
+    {
+     "w": "sea.",
+     "start": 19.027,
+     "end": 19.267
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "The man who has to decide is Admiral Chuichi Nagumo.",
+   "start": 19.843,
+   "end": 23.498,
+   "words": [
+    {
+     "w": "The",
+     "start": 19.743,
+     "end": 19.903
+    },
+    {
+     "w": "man",
+     "start": 19.903,
+     "end": 20.103
+    },
+    {
+     "w": "who",
+     "start": 20.103,
+     "end": 20.283
+    },
+    {
+     "w": "has",
+     "start": 20.283,
+     "end": 20.403
+    },
+    {
+     "w": "to",
+     "start": 20.403,
+     "end": 20.563
+    },
+    {
+     "w": "decide",
+     "start": 20.563,
+     "end": 21.043
+    },
+    {
+     "w": "is",
+     "start": 21.043,
+     "end": 21.603
+    },
+    {
+     "w": "Admiral",
+     "start": 21.603,
+     "end": 22.023
+    },
+    {
+     "w": "Chuichi",
+     "start": 22.023,
+     "end": 22.663
+    },
+    {
+     "w": "Nagumo.",
+     "start": 22.663,
+     "end": 23.243
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "His air leader, Mitsuo Fuchida, later claimed he urged a third strike. Historians doubt it. The planner, Minoru Genda, denied asking.",
+   "start": 23.735,
+   "end": 32.302,
+   "words": [
+    {
+     "w": "His",
+     "start": 23.635,
+     "end": 23.855
+    },
+    {
+     "w": "air",
+     "start": 23.855,
+     "end": 24.035
+    },
+    {
+     "w": "leader,",
+     "start": 24.035,
+     "end": 24.355
+    },
+    {
+     "w": "Mitsuo",
+     "start": 24.355,
+     "end": 24.875
+    },
+    {
+     "w": "Fuchida,",
+     "start": 24.875,
+     "end": 25.315
+    },
+    {
+     "w": "later",
+     "start": 25.315,
+     "end": 25.635
+    },
+    {
+     "w": "claimed",
+     "start": 25.635,
+     "end": 25.975
+    },
+    {
+     "w": "he",
+     "start": 25.975,
+     "end": 26.155
+    },
+    {
+     "w": "urged",
+     "start": 26.155,
+     "end": 26.415
+    },
+    {
+     "w": "a",
+     "start": 26.415,
+     "end": 26.595
+    },
+    {
+     "w": "third",
+     "start": 26.595,
+     "end": 26.835
+    },
+    {
+     "w": "strike.",
+     "start": 26.835,
+     "end": 27.315
+    },
+    {
+     "w": "Historians",
+     "start": 27.915,
+     "end": 28.335
+    },
+    {
+     "w": "doubt",
+     "start": 28.335,
+     "end": 28.735
+    },
+    {
+     "w": "it.",
+     "start": 28.735,
+     "end": 28.975
+    },
+    {
+     "w": "The",
+     "start": 29.515,
+     "end": 29.535
+    },
+    {
+     "w": "planner,",
+     "start": 29.535,
+     "end": 30.035
+    },
+    {
+     "w": "Minoru",
+     "start": 30.235,
+     "end": 30.715
+    },
+    {
+     "w": "Genda,",
+     "start": 30.715,
+     "end": 31.395
+    },
+    {
+     "w": "denied",
+     "start": 31.395,
+     "end": 31.615
+    },
+    {
+     "w": "asking.",
+     "start": 31.615,
+     "end": 31.975
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "Nagumo's fuel is at its limit. Two-thirds of his losses came in the second wave. A third would land in the dark.",
+   "start": 32.587,
+   "end": 39.807,
+   "words": [
+    {
+     "w": "Nagumo's",
+     "start": 32.487,
+     "end": 33.107
+    },
+    {
+     "w": "fuel",
+     "start": 33.107,
+     "end": 33.327
+    },
+    {
+     "w": "is",
+     "start": 33.327,
+     "end": 33.727
+    },
+    {
+     "w": "at",
+     "start": 33.727,
+     "end": 33.907
+    },
+    {
+     "w": "its",
+     "start": 33.907,
+     "end": 34.047
+    },
+    {
+     "w": "limit.",
+     "start": 34.047,
+     "end": 34.307
+    },
+    {
+     "w": "Two-thirds",
+     "start": 34.307,
+     "end": 35.367
+    },
+    {
+     "w": "of",
+     "start": 35.367,
+     "end": 35.567
+    },
+    {
+     "w": "his",
+     "start": 35.567,
+     "end": 35.667
+    },
+    {
+     "w": "losses",
+     "start": 35.667,
+     "end": 35.967
+    },
+    {
+     "w": "came",
+     "start": 35.967,
+     "end": 36.407
+    },
+    {
+     "w": "in",
+     "start": 36.407,
+     "end": 36.607
+    },
+    {
+     "w": "the",
+     "start": 36.607,
+     "end": 36.687
+    },
+    {
+     "w": "second",
+     "start": 36.687,
+     "end": 37.007
+    },
+    {
+     "w": "wave.",
+     "start": 37.007,
+     "end": 37.307
+    },
+    {
+     "w": "A",
+     "start": 37.987,
+     "end": 38.007
+    },
+    {
+     "w": "third",
+     "start": 38.007,
+     "end": 38.307
+    },
+    {
+     "w": "would",
+     "start": 38.307,
+     "end": 38.627
+    },
+    {
+     "w": "land",
+     "start": 38.627,
+     "end": 38.907
+    },
+    {
+     "w": "in",
+     "start": 38.907,
+     "end": 39.207
+    },
+    {
+     "w": "the",
+     "start": 39.207,
+     "end": 39.287
+    },
+    {
+     "w": "dark.",
+     "start": 39.287,
+     "end": 39.507
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "So he turns for home. Next morning, Yamamoto backs him.",
+   "start": 40.092,
+   "end": 43.665,
+   "words": [
+    {
+     "w": "So",
+     "start": 39.992,
+     "end": 40.212
+    },
+    {
+     "w": "he",
+     "start": 40.212,
+     "end": 40.312
+    },
+    {
+     "w": "turns",
+     "start": 40.312,
+     "end": 40.552
+    },
+    {
+     "w": "for",
+     "start": 40.552,
+     "end": 40.792
+    },
+    {
+     "w": "home.",
+     "start": 40.792,
+     "end": 41.032
+    },
+    {
+     "w": "Next",
+     "start": 41.812,
+     "end": 41.812
+    },
+    {
+     "w": "morning,",
+     "start": 41.812,
+     "end": 42.152
+    },
+    {
+     "w": "Yamamoto",
+     "start": 42.452,
+     "end": 42.632
+    },
+    {
+     "w": "backs",
+     "start": 42.632,
+     "end": 43.252
+    },
+    {
+     "w": "him.",
+     "start": 43.252,
+     "end": 43.492
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "May 1942. The shipyard Japan ignored repairs the carrier Yorktown in 72 hours.",
+   "start": 44.045,
+   "end": 50.862,
+   "words": [
+    {
+     "w": "May",
+     "start": 43.945,
+     "end": 44.205
+    },
+    {
+     "w": "1942.",
+     "start": 44.205,
+     "end": 45.145
+    },
+    {
+     "w": "The",
+     "start": 46.205,
+     "end": 46.205
+    },
+    {
+     "w": "shipyard",
+     "start": 46.205,
+     "end": 46.585
+    },
+    {
+     "w": "Japan",
+     "start": 46.585,
+     "end": 46.925
+    },
+    {
+     "w": "ignored",
+     "start": 46.925,
+     "end": 47.525
+    },
+    {
+     "w": "repairs",
+     "start": 47.525,
+     "end": 47.965
+    },
+    {
+     "w": "the",
+     "start": 47.965,
+     "end": 48.245
+    },
+    {
+     "w": "carrier",
+     "start": 48.245,
+     "end": 48.525
+    },
+    {
+     "w": "Yorktown",
+     "start": 48.525,
+     "end": 49.105
+    },
+    {
+     "w": "in",
+     "start": 49.105,
+     "end": 49.405
+    },
+    {
+     "w": "72",
+     "start": 49.405,
+     "end": 49.845
+    },
+    {
+     "w": "hours.",
+     "start": 49.845,
+     "end": 50.525
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "Days later, at Midway, Nagumo loses four carriers. All four had attacked Pearl Harbor.",
+   "start": 51.1,
+   "end": 56.643,
+   "words": [
+    {
+     "w": "Days",
+     "start": 51.0,
+     "end": 51.2
+    },
+    {
+     "w": "later,",
+     "start": 51.2,
+     "end": 51.56
+    },
+    {
+     "w": "at",
+     "start": 51.56,
+     "end": 51.78
+    },
+    {
+     "w": "Midway,",
+     "start": 51.78,
+     "end": 52.16
+    },
+    {
+     "w": "Nagumo",
+     "start": 52.56,
+     "end": 52.82
+    },
+    {
+     "w": "loses",
+     "start": 52.82,
+     "end": 53.22
+    },
+    {
+     "w": "four",
+     "start": 53.22,
+     "end": 53.54
+    },
+    {
+     "w": "carriers.",
+     "start": 53.54,
+     "end": 53.96
+    },
+    {
+     "w": "All",
+     "start": 54.76,
+     "end": 54.82
+    },
+    {
+     "w": "four",
+     "start": 54.82,
+     "end": 55.12
+    },
+    {
+     "w": "had",
+     "start": 55.12,
+     "end": 55.32
+    },
+    {
+     "w": "attacked",
+     "start": 55.32,
+     "end": 55.66
+    },
+    {
+     "w": "Pearl",
+     "start": 55.66,
+     "end": 55.96
+    },
+    {
+     "w": "Harbor.",
+     "start": 55.96,
+     "end": 56.36
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "Yamamoto later called it a great mistake. Nimitz said losing the yards and fuel would have prolonged the war two years.",
+   "start": 56.976,
+   "end": 64.16,
+   "words": [
+    {
+     "w": "Yamamoto",
+     "start": 56.876,
+     "end": 57.276
+    },
+    {
+     "w": "later",
+     "start": 57.276,
+     "end": 57.796
+    },
+    {
+     "w": "called",
+     "start": 57.796,
+     "end": 58.076
+    },
+    {
+     "w": "it",
+     "start": 58.076,
+     "end": 58.256
+    },
+    {
+     "w": "a",
+     "start": 58.256,
+     "end": 58.316
+    },
+    {
+     "w": "great",
+     "start": 58.316,
+     "end": 58.556
+    },
+    {
+     "w": "mistake.",
+     "start": 58.556,
+     "end": 59.136
+    },
+    {
+     "w": "Nimitz",
+     "start": 59.836,
+     "end": 60.076
+    },
+    {
+     "w": "said",
+     "start": 60.076,
+     "end": 60.336
+    },
+    {
+     "w": "losing",
+     "start": 60.336,
+     "end": 60.636
+    },
+    {
+     "w": "the",
+     "start": 60.636,
+     "end": 60.916
+    },
+    {
+     "w": "yards",
+     "start": 60.916,
+     "end": 61.256
+    },
+    {
+     "w": "and",
+     "start": 61.256,
+     "end": 61.596
+    },
+    {
+     "w": "fuel",
+     "start": 61.596,
+     "end": 61.876
+    },
+    {
+     "w": "would",
+     "start": 61.876,
+     "end": 62.236
+    },
+    {
+     "w": "have",
+     "start": 62.236,
+     "end": 62.316
+    },
+    {
+     "w": "prolonged",
+     "start": 62.316,
+     "end": 62.536
+    },
+    {
+     "w": "the",
+     "start": 62.536,
+     "end": 62.956
+    },
+    {
+     "w": "war",
+     "start": 62.956,
+     "end": 63.176
+    },
+    {
+     "w": "two",
+     "start": 63.176,
+     "end": 63.456
+    },
+    {
+     "w": "years.",
+     "start": 63.456,
+     "end": 63.836
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "So, would you have turned around?",
+   "start": 64.445,
+   "end": 66.106,
+   "words": [
+    {
+     "w": "So,",
+     "start": 64.345,
+     "end": 64.665
+    },
+    {
+     "w": "would",
+     "start": 64.825,
+     "end": 64.925
+    },
+    {
+     "w": "you",
+     "start": 64.925,
+     "end": 65.025
+    },
+    {
+     "w": "have",
+     "start": 65.025,
+     "end": 65.145
+    },
+    {
+     "w": "turned",
+     "start": 65.145,
+     "end": 65.365
+    },
+    {
+     "w": "around?",
+     "start": 65.365,
+     "end": 65.725
+    }
+   ]
+  }
+ ]
+}

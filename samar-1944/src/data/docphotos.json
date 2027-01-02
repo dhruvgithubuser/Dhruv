@@ -1,0 +1,215 @@
+{
+ "armada": {
+  "file": "armada.jpg",
+  "credit": "THE INVASION FLEET APPROACHES LEYTE, OCT 1944 · U.S. NAVY (PUBLIC DOMAIN)"
+ },
+ "avenger": {
+  "file": "avenger.jpg",
+  "credit": "A TBF AVENGER TAKES OFF, 1943 · LT. CHARLES W. KERLEE, U.S. NAVY (PUBLIC DOMAIN)"
+ },
+ "chikuma_leyte": {
+  "file": "chikuma_leyte.jpg",
+  "credit": "CHIKUMA UNDER AIR ATTACK, 25 OCT 1944 · U.S. NAVY (PUBLIC DOMAIN)"
+ },
+ "chikuma_nowaki": {
+  "file": "chikuma_nowaki.jpg",
+  "credit": "CHIKUMA SINKING, DESTROYER NOWAKI ALONGSIDE, 25 OCT 1944 · U.S. NAVY (PUBLIC DOMAIN)"
+ },
+ "copeland": {
+  "file": "copeland.jpg",
+  "credit": "LT. CDR. ROBERT W. COPELAND, c. 1944 · U.S. NAVY (PUBLIC DOMAIN)",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ "dd_smoke": {
+  "file": "dd_smoke.jpg",
+  "credit": "JOHNSTON AND HOEL MAKE SMOKE UNDER FIRE, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "evans44": {
+  "file": "evans44.jpg",
+  "credit": "CDR. ERNEST E. EVANS, c. 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)",
+  "fx": 0.5,
+  "fy": 0.28
+ },
+ "evans_comm": {
+  "file": "evans_comm.jpg",
+  "credit": "LT. CDR. ERNEST E. EVANS AT JOHNSTON'S COMMISSIONING, 27 OCT 1943 · U.S. NAVY / NARA (PUBLIC DOMAIN)",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ "fanshaw_straddle": {
+  "file": "fanshaw_straddle.jpg",
+  "credit": "FANSHAW BAY SURROUNDED BY SHELL SPLASHES, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "gb": {
+  "file": "gb.jpg",
+  "credit": "USS GAMBIER BAY (CVE-73) · U.S. NAVY (PUBLIC DOMAIN)"
+ },
+ "gb_smoke": {
+  "file": "gb_smoke.jpg",
+  "credit": "GAMBIER BAY AND ESCORTS MAKE SMOKE OFF SAMAR, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "gb_straddle": {
+  "file": "gb_straddle.jpg",
+  "credit": "GAMBIER BAY STRADDLED BY JAPANESE SHELLS, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "halsey": {
+  "file": "halsey.jpg",
+  "credit": "ADM. WILLIAM F. HALSEY, 1943 · U.S. NAVY / NARA (PUBLIC DOMAIN)",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ "heermann_smoke": {
+  "file": "heermann_smoke.jpg",
+  "credit": "HEERMANN AND A DESTROYER ESCORT MAKE SMOKE, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "hoel": {
+  "file": "hoel.jpg",
+  "credit": "USS HOEL (DD-533), AUGUST 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "johnston": {
+  "file": "johnston.jpg",
+  "credit": "USS JOHNSTON (DD-557), 27 OCT 1943 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "johnston_refuel": {
+  "file": "johnston_refuel.jpg",
+  "credit": "USS JOHNSTON, AUGUST 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "jw_bow": {
+  "file": "jw_bow.jpg",
+  "credit": "THE WRECK OF USS JOHNSTON, 6,460 M DOWN, 2021 · VICTOR VESCOVO / CC BY-SA 4.0",
+  "color": true
+ },
+ "jw_gun": {
+  "file": "jw_gun.jpg",
+  "credit": "USS JOHNSTON'S FORWARD GUN ON THE SEABED, 2021 · VICTOR VESCOVO / CC BY-SA 4.0",
+  "color": true
+ },
+ "kalinin_hit": {
+  "file": "kalinin_hit.jpg",
+  "credit": "KALININ BAY HIT BY A BATTLESHIP SHELL, 25 OCT 1944 · U.S. NAVY (PUBLIC DOMAIN)"
+ },
+ "kinkaid": {
+  "file": "kinkaid.jpg",
+  "credit": "VICE ADM. THOMAS C. KINKAID · U.S. NAVY / NARA (PUBLIC DOMAIN)",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ "kumano_bow": {
+  "file": "kumano_bow.jpg",
+  "credit": "KUMANO WITHOUT HER BOW, 26 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "kurita": {
+  "file": "kurita.jpg",
+  "credit": "VICE ADM. TAKEO KURITA · IJN (PUBLIC DOMAIN)",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ "kurita49": {
+  "file": "kurita49.jpg",
+  "credit": "TAKEO KURITA, 1949 · CARL MYDANS"
+ },
+ "leyte_beach": {
+  "file": "leyte_beach.jpg",
+  "credit": "U.S. TROOPS MOVE INLAND ON LEYTE, 20 OCT 1944 · U.S. ARMY SIGNAL CORPS (PUBLIC DOMAIN)"
+ },
+ "musashi_attack": {
+  "file": "musashi_attack.jpg",
+  "credit": "MUSASHI UNDER AIR ATTACK, SIBUYAN SEA, 24 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "musashi_brunei": {
+  "file": "musashi_brunei.jpg",
+  "credit": "MUSASHI LEAVES BRUNEI, 22 OCT 1944 · LT. TOBEI SHIRAISHI / IJN (PUBLIC DOMAIN)"
+ },
+ "musashi_sink": {
+  "file": "musashi_sink.jpg",
+  "credit": "MUSASHI DOWN BY THE BOW, 24 OCT 1944 · LT. TOBEI SHIRAISHI / IJN (PUBLIC DOMAIN)"
+ },
+ "nimitz_halsey": {
+  "file": "nimitz_halsey.jpg",
+  "credit": "ADMIRALS NIMITZ AND HALSEY, 1943 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "nimitz_sign": {
+  "file": "nimitz_sign.jpg",
+  "credit": "FLEET ADM. CHESTER W. NIMITZ, 2 SEPT 1945 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "noshiro": {
+  "file": "noshiro.jpg",
+  "credit": "A JAPANESE CRUISER UNDER AIR ATTACK, 24 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "princeton": {
+  "file": "princeton.jpg",
+  "credit": "USS PRINCETON BURNING, 24 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "sbr": {
+  "file": "sbr.jpg",
+  "credit": "USS SAMUEL B. ROBERTS, OCTOBER 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "sbr_wreck": {
+  "file": "sbr_wreck.jpg",
+  "credit": "HULL NUMBER 413: THE WRECK OF SAMUEL B. ROBERTS, 2022 · VICTOR VESCOVO / CC BY-SA 4.0",
+  "color": true
+ },
+ "sprague": {
+  "file": "sprague.jpg",
+  "credit": "REAR ADM. CLIFTON SPRAGUE ON FANSHAW BAY, 1945 · U.S. NAVY / NARA (PUBLIC DOMAIN)",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ "stlo": {
+  "file": "stlo.jpg",
+  "credit": "USS ST. LO (CVE-63) · U.S. NAVY (PUBLIC DOMAIN)"
+ },
+ "stlo_boom": {
+  "file": "stlo_boom.jpg",
+  "credit": "ST. LO EXPLODES AFTER A KAMIKAZE HIT, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "tbf_torp": {
+  "file": "tbf_torp.jpg",
+  "credit": "A TBF AVENGER DROPS A TORPEDO · U.S. NAVY (PUBLIC DOMAIN)"
+ },
+ "wp_kamikaze": {
+  "file": "wp_kamikaze.jpg",
+  "credit": "A KAMIKAZE DIVES ON WHITE PLAINS, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "wv_firing": {
+  "file": "wv_firing.jpg",
+  "credit": "USS WEST VIRGINIA FIRING AT SURIGAO STRAIT, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "y_air": {
+  "file": "y_air.jpg",
+  "credit": "YAMATO UNDER AIR ATTACK OFF SAMAR, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "y_bomb": {
+  "file": "y_bomb.jpg",
+  "credit": "YAMATO HIT BY A BOMB, SIBUYAN SEA, 24 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "y_brunei": {
+  "file": "y_brunei.jpg",
+  "credit": "MUSASHI AND YAMATO AT BRUNEI, 21 OCT 1944 · LT. TOBEI SHIRAISHI / IJN (PUBLIC DOMAIN)"
+ },
+ "y_chikuma": {
+  "file": "y_chikuma.jpg",
+  "credit": "YAMATO AND A HEAVY CRUISER OFF SAMAR, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "y_fire": {
+  "file": "y_fire.jpg",
+  "credit": "YAMATO FIRING ON WHITE PLAINS, 25 OCT 1944 · U.S. NAVY (PUBLIC DOMAIN)"
+ },
+ "y_trials": {
+  "file": "y_trials.jpg",
+  "credit": "YAMATO ON TRIALS, 20 OCT 1941 · HASUYA HIROHATA / IJN (PUBLIC DOMAIN)"
+ },
+ "y_truk": {
+  "file": "y_truk.jpg",
+  "credit": "YAMATO AT TRUK, 1943 · IJN PHOTOGRAPHER (PUBLIC DOMAIN)"
+ },
+ "zuikaku": {
+  "file": "zuikaku.jpg",
+  "credit": "OZAWA'S CARRIERS UNDER ATTACK OFF CAPE ENGAÑO, 25 OCT 1944 · U.S. NAVY / NARA (PUBLIC DOMAIN)"
+ },
+ "zuikaku_flag": {
+  "file": "zuikaku_flag.jpg",
+  "credit": "THE FLAG LOWERED ON ZUIKAKU, 25 OCT 1944 · IJN (PUBLIC DOMAIN)"
+ }
+}

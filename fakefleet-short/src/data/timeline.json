@@ -1,0 +1,748 @@
+{
+ "fps": 30,
+ "duration": 52.052,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "You're a U-boat captain. You torpedo a British battlecruiser. It was never real. Why?",
+   "start": 0.08,
+   "end": 5.14,
+   "words": [
+    {
+     "w": "You're",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "w": "a",
+     "start": 0.22,
+     "end": 0.3
+    },
+    {
+     "w": "U-boat",
+     "start": 0.3,
+     "end": 0.66
+    },
+    {
+     "w": "captain.",
+     "start": 0.66,
+     "end": 1.06
+    },
+    {
+     "w": "You",
+     "start": 1.7,
+     "end": 1.7
+    },
+    {
+     "w": "torpedo",
+     "start": 1.7,
+     "end": 1.9
+    },
+    {
+     "w": "a",
+     "start": 1.9,
+     "end": 2.3
+    },
+    {
+     "w": "British",
+     "start": 2.3,
+     "end": 2.44
+    },
+    {
+     "w": "battlecruiser.",
+     "start": 2.44,
+     "end": 3.48
+    },
+    {
+     "w": "It",
+     "start": 3.48,
+     "end": 3.5
+    },
+    {
+     "w": "was",
+     "start": 3.5,
+     "end": 3.6
+    },
+    {
+     "w": "never",
+     "start": 3.6,
+     "end": 3.84
+    },
+    {
+     "w": "real.",
+     "start": 3.84,
+     "end": 4.22
+    },
+    {
+     "w": "Why?",
+     "start": 4.22,
+     "end": 5.14
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "Late 1914. Winston Churchill, in charge of the Royal Navy, has an idea: a fleet of fake battleships.",
+   "start": 5.523,
+   "end": 12.556,
+   "words": [
+    {
+     "w": "Late",
+     "start": 5.423,
+     "end": 5.643
+    },
+    {
+     "w": "1914.",
+     "start": 5.643,
+     "end": 6.523
+    },
+    {
+     "w": "Winston",
+     "start": 7.083,
+     "end": 7.423
+    },
+    {
+     "w": "Churchill,",
+     "start": 7.423,
+     "end": 7.783
+    },
+    {
+     "w": "in",
+     "start": 7.783,
+     "end": 8.223
+    },
+    {
+     "w": "charge",
+     "start": 8.223,
+     "end": 8.483
+    },
+    {
+     "w": "of",
+     "start": 8.483,
+     "end": 8.743
+    },
+    {
+     "w": "the",
+     "start": 8.743,
+     "end": 8.823
+    },
+    {
+     "w": "Royal",
+     "start": 8.823,
+     "end": 9.003
+    },
+    {
+     "w": "Navy,",
+     "start": 9.003,
+     "end": 9.443
+    },
+    {
+     "w": "has",
+     "start": 9.443,
+     "end": 9.903
+    },
+    {
+     "w": "an",
+     "start": 9.903,
+     "end": 10.023
+    },
+    {
+     "w": "idea:",
+     "start": 10.023,
+     "end": 10.383
+    },
+    {
+     "w": "a",
+     "start": 10.963,
+     "end": 10.983
+    },
+    {
+     "w": "fleet",
+     "start": 10.983,
+     "end": 11.203
+    },
+    {
+     "w": "of",
+     "start": 11.203,
+     "end": 11.423
+    },
+    {
+     "w": "fake",
+     "start": 11.423,
+     "end": 11.623
+    },
+    {
+     "w": "battleships.",
+     "start": 11.623,
+     "end": 12.303
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "Britain's real battleships can't be everywhere at once. So about a dozen merchant ships are sent to Belfast, to be dressed up as warships.",
+   "start": 12.853,
+   "end": 20.636,
+   "words": [
+    {
+     "w": "Britain's",
+     "start": 12.753,
+     "end": 13.193
+    },
+    {
+     "w": "real",
+     "start": 13.193,
+     "end": 13.353
+    },
+    {
+     "w": "battleships",
+     "start": 13.353,
+     "end": 14.073
+    },
+    {
+     "w": "can't",
+     "start": 14.073,
+     "end": 14.493
+    },
+    {
+     "w": "be",
+     "start": 14.493,
+     "end": 14.593
+    },
+    {
+     "w": "everywhere",
+     "start": 14.593,
+     "end": 14.973
+    },
+    {
+     "w": "at",
+     "start": 14.973,
+     "end": 15.253
+    },
+    {
+     "w": "once.",
+     "start": 15.253,
+     "end": 15.453
+    },
+    {
+     "w": "So",
+     "start": 16.153,
+     "end": 16.253
+    },
+    {
+     "w": "about",
+     "start": 16.253,
+     "end": 16.433
+    },
+    {
+     "w": "a",
+     "start": 16.433,
+     "end": 16.433
+    },
+    {
+     "w": "dozen",
+     "start": 16.433,
+     "end": 16.873
+    },
+    {
+     "w": "merchant",
+     "start": 16.873,
+     "end": 17.153
+    },
+    {
+     "w": "ships",
+     "start": 17.153,
+     "end": 17.553
+    },
+    {
+     "w": "are",
+     "start": 17.553,
+     "end": 17.773
+    },
+    {
+     "w": "sent",
+     "start": 17.773,
+     "end": 17.973
+    },
+    {
+     "w": "to",
+     "start": 17.973,
+     "end": 18.153
+    },
+    {
+     "w": "Belfast,",
+     "start": 18.153,
+     "end": 18.373
+    },
+    {
+     "w": "to",
+     "start": 18.373,
+     "end": 19.133
+    },
+    {
+     "w": "be",
+     "start": 19.133,
+     "end": 19.253
+    },
+    {
+     "w": "dressed",
+     "start": 19.253,
+     "end": 19.433
+    },
+    {
+     "w": "up",
+     "start": 19.433,
+     "end": 19.693
+    },
+    {
+     "w": "as",
+     "start": 19.693,
+     "end": 19.893
+    },
+    {
+     "w": "warships.",
+     "start": 19.893,
+     "end": 20.113
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "Wooden turrets. Canvas guns. Tons of ballast, so they sit low in the water like the real thing. Their commander, Captain Herbert Haddock, had commanded the liner Olympic.",
+   "start": 20.933,
+   "end": 31.147,
+   "words": [
+    {
+     "w": "Wooden",
+     "start": 20.833,
+     "end": 21.053
+    },
+    {
+     "w": "turrets.",
+     "start": 21.053,
+     "end": 21.353
+    },
+    {
+     "w": "Canvas",
+     "start": 22.093,
+     "end": 22.273
+    },
+    {
+     "w": "guns.",
+     "start": 22.273,
+     "end": 22.613
+    },
+    {
+     "w": "Tons",
+     "start": 23.193,
+     "end": 23.353
+    },
+    {
+     "w": "of",
+     "start": 23.353,
+     "end": 23.593
+    },
+    {
+     "w": "ballast,",
+     "start": 23.593,
+     "end": 24.073
+    },
+    {
+     "w": "so",
+     "start": 24.073,
+     "end": 24.273
+    },
+    {
+     "w": "they",
+     "start": 24.273,
+     "end": 24.393
+    },
+    {
+     "w": "sit",
+     "start": 24.393,
+     "end": 24.633
+    },
+    {
+     "w": "low",
+     "start": 24.633,
+     "end": 24.953
+    },
+    {
+     "w": "in",
+     "start": 24.953,
+     "end": 25.173
+    },
+    {
+     "w": "the",
+     "start": 25.173,
+     "end": 25.273
+    },
+    {
+     "w": "water",
+     "start": 25.273,
+     "end": 25.573
+    },
+    {
+     "w": "like",
+     "start": 25.573,
+     "end": 25.833
+    },
+    {
+     "w": "the",
+     "start": 25.833,
+     "end": 25.993
+    },
+    {
+     "w": "real",
+     "start": 25.993,
+     "end": 26.173
+    },
+    {
+     "w": "thing.",
+     "start": 26.173,
+     "end": 26.553
+    },
+    {
+     "w": "Their",
+     "start": 27.313,
+     "end": 27.353
+    },
+    {
+     "w": "commander,",
+     "start": 27.353,
+     "end": 27.653
+    },
+    {
+     "w": "Captain",
+     "start": 28.053,
+     "end": 28.353
+    },
+    {
+     "w": "Herbert",
+     "start": 28.353,
+     "end": 28.593
+    },
+    {
+     "w": "Haddock,",
+     "start": 28.593,
+     "end": 28.973
+    },
+    {
+     "w": "had",
+     "start": 29.293,
+     "end": 29.373
+    },
+    {
+     "w": "commanded",
+     "start": 29.373,
+     "end": 29.693
+    },
+    {
+     "w": "the",
+     "start": 29.693,
+     "end": 30.053
+    },
+    {
+     "w": "liner",
+     "start": 30.053,
+     "end": 30.293
+    },
+    {
+     "w": "Olympic.",
+     "start": 30.293,
+     "end": 30.733
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "In May 1915, one of them, the liner Merion, was disguised as the battlecruiser HMS Tiger. In the Aegean Sea, the German submarine UB-8 torpedoed her.",
+   "start": 31.445,
+   "end": 42.237,
+   "words": [
+    {
+     "w": "In",
+     "start": 31.345,
+     "end": 31.525
+    },
+    {
+     "w": "May",
+     "start": 31.525,
+     "end": 31.665
+    },
+    {
+     "w": "1915,",
+     "start": 31.665,
+     "end": 32.305
+    },
+    {
+     "w": "one",
+     "start": 32.305,
+     "end": 32.845
+    },
+    {
+     "w": "of",
+     "start": 32.845,
+     "end": 32.945
+    },
+    {
+     "w": "them,",
+     "start": 32.945,
+     "end": 33.105
+    },
+    {
+     "w": "the",
+     "start": 33.205,
+     "end": 33.305
+    },
+    {
+     "w": "liner",
+     "start": 33.305,
+     "end": 33.625
+    },
+    {
+     "w": "Merion,",
+     "start": 33.625,
+     "end": 34.245
+    },
+    {
+     "w": "was",
+     "start": 34.245,
+     "end": 34.445
+    },
+    {
+     "w": "disguised",
+     "start": 34.445,
+     "end": 34.785
+    },
+    {
+     "w": "as",
+     "start": 34.785,
+     "end": 35.285
+    },
+    {
+     "w": "the",
+     "start": 35.285,
+     "end": 35.425
+    },
+    {
+     "w": "battlecruiser",
+     "start": 35.425,
+     "end": 36.065
+    },
+    {
+     "w": "HMS",
+     "start": 36.065,
+     "end": 37.045
+    },
+    {
+     "w": "Tiger.",
+     "start": 37.045,
+     "end": 37.085
+    },
+    {
+     "w": "In",
+     "start": 37.085,
+     "end": 37.505
+    },
+    {
+     "w": "the",
+     "start": 37.505,
+     "end": 37.625
+    },
+    {
+     "w": "Aegean",
+     "start": 37.625,
+     "end": 38.245
+    },
+    {
+     "w": "Sea,",
+     "start": 38.245,
+     "end": 38.865
+    },
+    {
+     "w": "the",
+     "start": 38.865,
+     "end": 38.965
+    },
+    {
+     "w": "German",
+     "start": 38.965,
+     "end": 39.205
+    },
+    {
+     "w": "submarine",
+     "start": 39.205,
+     "end": 39.705
+    },
+    {
+     "w": "UB-8",
+     "start": 39.705,
+     "end": 41.305
+    },
+    {
+     "w": "torpedoed",
+     "start": 41.305,
+     "end": 42.025
+    },
+    {
+     "w": "her.",
+     "start": 42.025,
+     "end": 42.105
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "The Germans had sunk a battlecruiser that didn't exist. The real Tiger was far away, in the North Sea.",
+   "start": 42.577,
+   "end": 48.362,
+   "words": [
+    {
+     "w": "The",
+     "start": 42.477,
+     "end": 42.637
+    },
+    {
+     "w": "Germans",
+     "start": 42.637,
+     "end": 42.897
+    },
+    {
+     "w": "had",
+     "start": 42.897,
+     "end": 43.197
+    },
+    {
+     "w": "sunk",
+     "start": 43.197,
+     "end": 43.377
+    },
+    {
+     "w": "a",
+     "start": 43.377,
+     "end": 43.517
+    },
+    {
+     "w": "battlecruiser",
+     "start": 43.517,
+     "end": 44.057
+    },
+    {
+     "w": "that",
+     "start": 44.057,
+     "end": 44.377
+    },
+    {
+     "w": "didn't",
+     "start": 44.377,
+     "end": 44.657
+    },
+    {
+     "w": "exist.",
+     "start": 44.657,
+     "end": 44.937
+    },
+    {
+     "w": "The",
+     "start": 45.657,
+     "end": 45.657
+    },
+    {
+     "w": "real",
+     "start": 45.657,
+     "end": 45.797
+    },
+    {
+     "w": "Tiger",
+     "start": 45.797,
+     "end": 46.177
+    },
+    {
+     "w": "was",
+     "start": 46.177,
+     "end": 46.497
+    },
+    {
+     "w": "far",
+     "start": 46.497,
+     "end": 46.757
+    },
+    {
+     "w": "away,",
+     "start": 46.757,
+     "end": 47.157
+    },
+    {
+     "w": "in",
+     "start": 47.157,
+     "end": 47.557
+    },
+    {
+     "w": "the",
+     "start": 47.557,
+     "end": 47.637
+    },
+    {
+     "w": "North",
+     "start": 47.637,
+     "end": 47.837
+    },
+    {
+     "w": "Sea.",
+     "start": 47.837,
+     "end": 48.117
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "And in 1939, Churchill built another fake fleet.",
+   "start": 48.66,
+   "end": 51.902,
+   "words": [
+    {
+     "w": "And",
+     "start": 48.56,
+     "end": 48.74
+    },
+    {
+     "w": "in",
+     "start": 48.74,
+     "end": 48.82
+    },
+    {
+     "w": "1939,",
+     "start": 48.82,
+     "end": 49.64
+    },
+    {
+     "w": "Churchill",
+     "start": 49.64,
+     "end": 50.23
+    },
+    {
+     "w": "built",
+     "start": 50.23,
+     "end": 50.82
+    },
+    {
+     "w": "another",
+     "start": 50.82,
+     "end": 51.12
+    },
+    {
+     "w": "fake",
+     "start": 51.12,
+     "end": 51.4
+    },
+    {
+     "w": "fleet.",
+     "start": 51.4,
+     "end": 51.7
+    }
+   ]
+  }
+ ]
+}

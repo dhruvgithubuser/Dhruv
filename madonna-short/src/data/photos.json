@@ -1,0 +1,82 @@
+{
+ "s_kessel": {
+  "file": "s_kessel.jpg",
+  "credit": "GERMAN SOLDIERS IN THE STALINGRAD POCKET, 1942 · BUNDESARCHIV BILD 183-R90142 / RJUMKIN / CC BY-SA 3.0 DE",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "s_kessel2": {
+  "file": "s_kessel2.jpg",
+  "credit": "THE STALINGRAD POCKET, JANUARY 1943 · BUNDESARCHIV BILD 183-E0406-0022-001 / CC BY-SA 3.0 DE",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "s_ruins": {
+  "file": "s_ruins.jpg",
+  "credit": "GERMAN SOLDIERS IN THE RUINS OF STALINGRAD, OCT 1942 · BUNDESARCHIV BILD 183-B22478 / CC BY-SA 3.0 DE",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "s_reuber": {
+  "file": "s_reuber.jpg",
+  "credit": "KURT REUBER, SELF-PORTRAIT DRAWN IN STALINGRAD · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL DRAWING",
+  "color": true
+ },
+ "s_madonna": {
+  "file": "s_madonna.jpg",
+  "credit": "THE STALINGRAD MADONNA, KURT REUBER, 1942 · PHOTO BISCUITSBEFOREBIAS / CC BY 4.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL DRAWING · 1942",
+  "color": true
+ },
+ "s_kwg": {
+  "file": "s_kwg.jpg",
+  "credit": "KAISER WILHELM MEMORIAL CHURCH, BERLIN · GERARDM / CC BY-SA 3.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PHOTO · TODAY",
+  "color": true
+ },
+ "s_ju52": {
+  "file": "s_ju52.jpg",
+  "credit": "A JU 52 TRANSPORT APPROACHING STALINGRAD, 1942 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "s_pows": {
+  "file": "s_pows.jpg",
+  "credit": "GERMAN PRISONERS OF WAR, STALINGRAD, 1943 · SOVIET MILITARY PHOTOGRAPHER / PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "s_pow_march": {
+  "file": "s_pow_march.jpg",
+  "credit": "A SOVIET SOLDIER MARCHES A GERMAN PRISONER, JAN 1943 · BUNDESARCHIV BILD 183-E0406-0022-011 / CC BY-SA 3.0 DE",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "s_inf": {
+  "file": "s_inf.jpg",
+  "credit": "GERMAN INFANTRY AND ASSAULT GUN, SEPT 1942 · BUNDESARCHIV BILD 183-B28822 / HERBER / CC BY-SA 3.0 DE",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "s_smoke": {
+  "file": "s_smoke.jpg",
+  "credit": "SMOKE OVER STALINGRAD AFTER BOMBING, AUG 1942 · BUNDESARCHIV BILD 183-B22081 / CC BY-SA 3.0 DE",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ }
+}

@@ -1,0 +1,8004 @@
+{
+ "fps": 30,
+ "duration": 610.032,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "Christmas Eve, 1942. On the frozen steppe of southern Russia, more than two hundred thousand German soldiers are trapped.",
+   "start": 0.35,
+   "end": 8.9,
+   "words": [
+    {
+     "w": "Christmas",
+     "start": 0.25,
+     "end": 0.61
+    },
+    {
+     "w": "Eve,",
+     "start": 0.61,
+     "end": 0.99
+    },
+    {
+     "w": "1942.",
+     "start": 1.63,
+     "end": 2.43
+    },
+    {
+     "w": "On",
+     "start": 3.51,
+     "end": 3.55
+    },
+    {
+     "w": "the",
+     "start": 3.55,
+     "end": 3.65
+    },
+    {
+     "w": "frozen",
+     "start": 3.65,
+     "end": 3.87
+    },
+    {
+     "w": "steppe",
+     "start": 3.87,
+     "end": 4.37
+    },
+    {
+     "w": "of",
+     "start": 4.37,
+     "end": 4.57
+    },
+    {
+     "w": "southern",
+     "start": 4.57,
+     "end": 4.79
+    },
+    {
+     "w": "Russia,",
+     "start": 4.79,
+     "end": 5.29
+    },
+    {
+     "w": "more",
+     "start": 5.69,
+     "end": 5.83
+    },
+    {
+     "w": "than",
+     "start": 5.83,
+     "end": 6.01
+    },
+    {
+     "w": "two",
+     "start": 6.01,
+     "end": 6.383
+    },
+    {
+     "w": "hundred",
+     "start": 6.383,
+     "end": 6.757
+    },
+    {
+     "w": "thousand",
+     "start": 6.757,
+     "end": 7.13
+    },
+    {
+     "w": "German",
+     "start": 7.13,
+     "end": 7.41
+    },
+    {
+     "w": "soldiers",
+     "start": 7.41,
+     "end": 7.79
+    },
+    {
+     "w": "are",
+     "start": 7.79,
+     "end": 8.29
+    },
+    {
+     "w": "trapped.",
+     "start": 8.29,
+     "end": 8.59
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "They are starving. The horses that pulled their guns have been eaten.",
+   "start": 9.45,
+   "end": 13.246,
+   "words": [
+    {
+     "w": "They",
+     "start": 9.35,
+     "end": 9.55
+    },
+    {
+     "w": "are",
+     "start": 9.55,
+     "end": 9.67
+    },
+    {
+     "w": "starving.",
+     "start": 9.67,
+     "end": 10.03
+    },
+    {
+     "w": "The",
+     "start": 10.79,
+     "end": 10.81
+    },
+    {
+     "w": "horses",
+     "start": 10.81,
+     "end": 11.11
+    },
+    {
+     "w": "that",
+     "start": 11.11,
+     "end": 11.49
+    },
+    {
+     "w": "pulled",
+     "start": 11.49,
+     "end": 11.69
+    },
+    {
+     "w": "their",
+     "start": 11.69,
+     "end": 11.93
+    },
+    {
+     "w": "guns",
+     "start": 11.93,
+     "end": 12.19
+    },
+    {
+     "w": "have",
+     "start": 12.19,
+     "end": 12.51
+    },
+    {
+     "w": "been",
+     "start": 12.51,
+     "end": 12.67
+    },
+    {
+     "w": "eaten.",
+     "start": 12.67,
+     "end": 12.89
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "A rescue army came within forty-eight kilometres. Then it turned back.",
+   "start": 13.796,
+   "end": 18.258,
+   "words": [
+    {
+     "w": "A",
+     "start": 13.696,
+     "end": 13.876
+    },
+    {
+     "w": "rescue",
+     "start": 13.876,
+     "end": 14.096
+    },
+    {
+     "w": "army",
+     "start": 14.096,
+     "end": 14.616
+    },
+    {
+     "w": "came",
+     "start": 14.616,
+     "end": 14.936
+    },
+    {
+     "w": "within",
+     "start": 14.936,
+     "end": 15.136
+    },
+    {
+     "w": "forty-eight",
+     "start": 15.136,
+     "end": 16.166
+    },
+    {
+     "w": "kilometres.",
+     "start": 16.166,
+     "end": 17.196
+    },
+    {
+     "w": "Then",
+     "start": 17.196,
+     "end": 17.336
+    },
+    {
+     "w": "it",
+     "start": 17.336,
+     "end": 17.456
+    },
+    {
+     "w": "turned",
+     "start": 17.456,
+     "end": 17.696
+    },
+    {
+     "w": "back.",
+     "start": 17.696,
+     "end": 17.996
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "And the man who could have ordered them out, Adolf Hitler, said no.",
+   "start": 18.808,
+   "end": 22.337,
+   "words": [
+    {
+     "w": "And",
+     "start": 18.708,
+     "end": 18.888
+    },
+    {
+     "w": "the",
+     "start": 18.888,
+     "end": 18.968
+    },
+    {
+     "w": "man",
+     "start": 18.968,
+     "end": 19.188
+    },
+    {
+     "w": "who",
+     "start": 19.188,
+     "end": 19.368
+    },
+    {
+     "w": "could",
+     "start": 19.368,
+     "end": 19.528
+    },
+    {
+     "w": "have",
+     "start": 19.528,
+     "end": 19.608
+    },
+    {
+     "w": "ordered",
+     "start": 19.608,
+     "end": 19.848
+    },
+    {
+     "w": "them",
+     "start": 19.848,
+     "end": 20.088
+    },
+    {
+     "w": "out,",
+     "start": 20.088,
+     "end": 20.348
+    },
+    {
+     "w": "Adolf",
+     "start": 20.688,
+     "end": 20.868
+    },
+    {
+     "w": "Hitler,",
+     "start": 20.868,
+     "end": 21.228
+    },
+    {
+     "w": "said",
+     "start": 21.708,
+     "end": 21.828
+    },
+    {
+     "w": "no.",
+     "start": 21.828,
+     "end": 22.108
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "Within six weeks, Germany's 6th Army would cease to exist. Of the tens of thousands marched into captivity, only about five thousand would ever see home again.",
+   "start": 22.887,
+   "end": 33.446,
+   "words": [
+    {
+     "w": "Within",
+     "start": 22.787,
+     "end": 23.027
+    },
+    {
+     "w": "six",
+     "start": 23.027,
+     "end": 23.367
+    },
+    {
+     "w": "weeks,",
+     "start": 23.367,
+     "end": 23.687
+    },
+    {
+     "w": "Germany's",
+     "start": 24.007,
+     "end": 24.727
+    },
+    {
+     "w": "6th",
+     "start": 24.727,
+     "end": 24.907
+    },
+    {
+     "w": "Army",
+     "start": 24.907,
+     "end": 25.447
+    },
+    {
+     "w": "would",
+     "start": 25.447,
+     "end": 25.667
+    },
+    {
+     "w": "cease",
+     "start": 25.667,
+     "end": 25.847
+    },
+    {
+     "w": "to",
+     "start": 25.847,
+     "end": 26.127
+    },
+    {
+     "w": "exist.",
+     "start": 26.127,
+     "end": 26.427
+    },
+    {
+     "w": "Of",
+     "start": 27.327,
+     "end": 27.407
+    },
+    {
+     "w": "the",
+     "start": 27.407,
+     "end": 27.527
+    },
+    {
+     "w": "tens",
+     "start": 27.527,
+     "end": 27.747
+    },
+    {
+     "w": "of",
+     "start": 27.747,
+     "end": 28.007
+    },
+    {
+     "w": "thousands",
+     "start": 28.007,
+     "end": 28.467
+    },
+    {
+     "w": "marched",
+     "start": 28.467,
+     "end": 28.887
+    },
+    {
+     "w": "into",
+     "start": 28.887,
+     "end": 29.227
+    },
+    {
+     "w": "captivity,",
+     "start": 29.227,
+     "end": 29.607
+    },
+    {
+     "w": "only",
+     "start": 30.427,
+     "end": 30.567
+    },
+    {
+     "w": "about",
+     "start": 30.567,
+     "end": 30.887
+    },
+    {
+     "w": "five",
+     "start": 30.887,
+     "end": 31.417
+    },
+    {
+     "w": "thousand",
+     "start": 31.417,
+     "end": 31.947
+    },
+    {
+     "w": "would",
+     "start": 31.947,
+     "end": 32.107
+    },
+    {
+     "w": "ever",
+     "start": 32.107,
+     "end": 32.327
+    },
+    {
+     "w": "see",
+     "start": 32.327,
+     "end": 32.587
+    },
+    {
+     "w": "home",
+     "start": 32.587,
+     "end": 32.827
+    },
+    {
+     "w": "again.",
+     "start": 32.827,
+     "end": 33.187
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "So how did the most powerful army in Europe die in the snow? And why did Hitler refuse to save it?",
+   "start": 33.996,
+   "end": 40.05,
+   "words": [
+    {
+     "w": "So",
+     "start": 33.896,
+     "end": 34.136
+    },
+    {
+     "w": "how",
+     "start": 34.136,
+     "end": 34.296
+    },
+    {
+     "w": "did",
+     "start": 34.296,
+     "end": 34.496
+    },
+    {
+     "w": "the",
+     "start": 34.496,
+     "end": 34.596
+    },
+    {
+     "w": "most",
+     "start": 34.596,
+     "end": 34.756
+    },
+    {
+     "w": "powerful",
+     "start": 34.756,
+     "end": 35.236
+    },
+    {
+     "w": "army",
+     "start": 35.236,
+     "end": 35.676
+    },
+    {
+     "w": "in",
+     "start": 35.676,
+     "end": 35.976
+    },
+    {
+     "w": "Europe",
+     "start": 35.976,
+     "end": 36.156
+    },
+    {
+     "w": "die",
+     "start": 36.156,
+     "end": 36.536
+    },
+    {
+     "w": "in",
+     "start": 36.536,
+     "end": 36.856
+    },
+    {
+     "w": "the",
+     "start": 36.856,
+     "end": 36.956
+    },
+    {
+     "w": "snow?",
+     "start": 36.956,
+     "end": 37.176
+    },
+    {
+     "w": "And",
+     "start": 38.056,
+     "end": 38.076
+    },
+    {
+     "w": "why",
+     "start": 38.076,
+     "end": 38.256
+    },
+    {
+     "w": "did",
+     "start": 38.256,
+     "end": 38.476
+    },
+    {
+     "w": "Hitler",
+     "start": 38.476,
+     "end": 38.676
+    },
+    {
+     "w": "refuse",
+     "start": 38.676,
+     "end": 39.216
+    },
+    {
+     "w": "to",
+     "start": 39.216,
+     "end": 39.516
+    },
+    {
+     "w": "save",
+     "start": 39.516,
+     "end": 39.776
+    },
+    {
+     "w": "it?",
+     "start": 39.776,
+     "end": 39.956
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "This is Stalingrad.",
+   "start": 40.6,
+   "end": 41.911,
+   "words": [
+    {
+     "w": "This",
+     "start": 40.5,
+     "end": 40.76
+    },
+    {
+     "w": "is",
+     "start": 40.76,
+     "end": 40.94
+    },
+    {
+     "w": "Stalingrad.",
+     "start": 40.94,
+     "end": 41.66
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "Summer, 1942. Hitler launches a vast offensive into southern Russia. The prize is the oil of the Caucasus, and on the Volga River, a city carrying Stalin's name.",
+   "start": 44.111,
+   "end": 55.952,
+   "words": [
+    {
+     "w": "Summer,",
+     "start": 44.011,
+     "end": 44.311
+    },
+    {
+     "w": "1942.",
+     "start": 44.311,
+     "end": 45.491
+    },
+    {
+     "w": "Hitler",
+     "start": 46.411,
+     "end": 46.451
+    },
+    {
+     "w": "launches",
+     "start": 46.451,
+     "end": 46.951
+    },
+    {
+     "w": "a",
+     "start": 46.951,
+     "end": 47.151
+    },
+    {
+     "w": "vast",
+     "start": 47.151,
+     "end": 47.411
+    },
+    {
+     "w": "offensive",
+     "start": 47.411,
+     "end": 48.051
+    },
+    {
+     "w": "into",
+     "start": 48.051,
+     "end": 48.251
+    },
+    {
+     "w": "southern",
+     "start": 48.251,
+     "end": 48.551
+    },
+    {
+     "w": "Russia.",
+     "start": 48.551,
+     "end": 48.911
+    },
+    {
+     "w": "The",
+     "start": 49.771,
+     "end": 49.791
+    },
+    {
+     "w": "prize",
+     "start": 49.791,
+     "end": 50.091
+    },
+    {
+     "w": "is",
+     "start": 50.091,
+     "end": 50.491
+    },
+    {
+     "w": "the",
+     "start": 50.491,
+     "end": 50.671
+    },
+    {
+     "w": "oil",
+     "start": 50.671,
+     "end": 50.951
+    },
+    {
+     "w": "of",
+     "start": 50.951,
+     "end": 51.211
+    },
+    {
+     "w": "the",
+     "start": 51.211,
+     "end": 51.311
+    },
+    {
+     "w": "Caucasus,",
+     "start": 51.311,
+     "end": 51.551
+    },
+    {
+     "w": "and",
+     "start": 51.551,
+     "end": 52.571
+    },
+    {
+     "w": "on",
+     "start": 52.571,
+     "end": 52.691
+    },
+    {
+     "w": "the",
+     "start": 52.691,
+     "end": 52.831
+    },
+    {
+     "w": "Volga",
+     "start": 52.831,
+     "end": 53.251
+    },
+    {
+     "w": "River,",
+     "start": 53.251,
+     "end": 53.491
+    },
+    {
+     "w": "a",
+     "start": 53.911,
+     "end": 53.991
+    },
+    {
+     "w": "city",
+     "start": 53.991,
+     "end": 54.251
+    },
+    {
+     "w": "carrying",
+     "start": 54.251,
+     "end": 54.731
+    },
+    {
+     "w": "Stalin's",
+     "start": 54.731,
+     "end": 55.471
+    },
+    {
+     "w": "name.",
+     "start": 55.471,
+     "end": 55.691
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "Stalingrad becomes an obsession for both men. Hitler wants it taken. Stalin orders it held at all costs.",
+   "start": 56.502,
+   "end": 63.63,
+   "words": [
+    {
+     "w": "Stalingrad",
+     "start": 56.402,
+     "end": 57.082
+    },
+    {
+     "w": "becomes",
+     "start": 57.082,
+     "end": 57.462
+    },
+    {
+     "w": "an",
+     "start": 57.462,
+     "end": 57.762
+    },
+    {
+     "w": "obsession",
+     "start": 57.762,
+     "end": 58.082
+    },
+    {
+     "w": "for",
+     "start": 58.082,
+     "end": 58.442
+    },
+    {
+     "w": "both",
+     "start": 58.442,
+     "end": 58.662
+    },
+    {
+     "w": "men.",
+     "start": 58.662,
+     "end": 59.022
+    },
+    {
+     "w": "Hitler",
+     "start": 59.722,
+     "end": 59.722
+    },
+    {
+     "w": "wants",
+     "start": 59.722,
+     "end": 60.062
+    },
+    {
+     "w": "it",
+     "start": 60.062,
+     "end": 60.242
+    },
+    {
+     "w": "taken.",
+     "start": 60.242,
+     "end": 60.502
+    },
+    {
+     "w": "Stalin",
+     "start": 60.502,
+     "end": 61.582
+    },
+    {
+     "w": "orders",
+     "start": 61.582,
+     "end": 61.822
+    },
+    {
+     "w": "it",
+     "start": 61.822,
+     "end": 62.182
+    },
+    {
+     "w": "held",
+     "start": 62.182,
+     "end": 62.342
+    },
+    {
+     "w": "at",
+     "start": 62.342,
+     "end": 62.562
+    },
+    {
+     "w": "all",
+     "start": 62.562,
+     "end": 62.782
+    },
+    {
+     "w": "costs.",
+     "start": 62.782,
+     "end": 63.182
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "On the twenty-third of August, the Luftwaffe bombs the city. Then General Friedrich Paulus and his 6th Army fight their way in, street by street, house by house.",
+   "start": 64.18,
+   "end": 74.35,
+   "words": [
+    {
+     "w": "On",
+     "start": 64.08,
+     "end": 64.28
+    },
+    {
+     "w": "the",
+     "start": 64.28,
+     "end": 64.34
+    },
+    {
+     "w": "twenty-third",
+     "start": 64.34,
+     "end": 64.88
+    },
+    {
+     "w": "of",
+     "start": 64.88,
+     "end": 64.94
+    },
+    {
+     "w": "August,",
+     "start": 64.94,
+     "end": 65.26
+    },
+    {
+     "w": "the",
+     "start": 65.66,
+     "end": 65.7
+    },
+    {
+     "w": "Luftwaffe",
+     "start": 65.7,
+     "end": 66.22
+    },
+    {
+     "w": "bombs",
+     "start": 66.22,
+     "end": 66.48
+    },
+    {
+     "w": "the",
+     "start": 66.48,
+     "end": 66.86
+    },
+    {
+     "w": "city.",
+     "start": 66.86,
+     "end": 67.08
+    },
+    {
+     "w": "Then",
+     "start": 68.08,
+     "end": 68.08
+    },
+    {
+     "w": "General",
+     "start": 68.08,
+     "end": 68.46
+    },
+    {
+     "w": "Friedrich",
+     "start": 68.46,
+     "end": 68.88
+    },
+    {
+     "w": "Paulus",
+     "start": 68.88,
+     "end": 69.58
+    },
+    {
+     "w": "and",
+     "start": 69.58,
+     "end": 69.78
+    },
+    {
+     "w": "his",
+     "start": 69.78,
+     "end": 69.92
+    },
+    {
+     "w": "6th",
+     "start": 69.92,
+     "end": 70.16
+    },
+    {
+     "w": "Army",
+     "start": 70.16,
+     "end": 70.62
+    },
+    {
+     "w": "fight",
+     "start": 70.62,
+     "end": 71.02
+    },
+    {
+     "w": "their",
+     "start": 71.02,
+     "end": 71.3
+    },
+    {
+     "w": "way",
+     "start": 71.3,
+     "end": 71.46
+    },
+    {
+     "w": "in,",
+     "start": 71.46,
+     "end": 71.76
+    },
+    {
+     "w": "street",
+     "start": 72.0,
+     "end": 72.22
+    },
+    {
+     "w": "by",
+     "start": 72.22,
+     "end": 72.48
+    },
+    {
+     "w": "street,",
+     "start": 72.48,
+     "end": 72.84
+    },
+    {
+     "w": "house",
+     "start": 73.24,
+     "end": 73.32
+    },
+    {
+     "w": "by",
+     "start": 73.32,
+     "end": 73.64
+    },
+    {
+     "w": "house.",
+     "start": 73.64,
+     "end": 74.04
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "Soldiers fight floor by floor, Germans and Soviets on alternate levels, firing at each other through holes in the floors.",
+   "start": 74.9,
+   "end": 82.921,
+   "words": [
+    {
+     "w": "Soldiers",
+     "start": 74.8,
+     "end": 75.28
+    },
+    {
+     "w": "fight",
+     "start": 75.28,
+     "end": 75.66
+    },
+    {
+     "w": "floor",
+     "start": 75.66,
+     "end": 76.0
+    },
+    {
+     "w": "by",
+     "start": 76.0,
+     "end": 76.3
+    },
+    {
+     "w": "floor,",
+     "start": 76.3,
+     "end": 76.72
+    },
+    {
+     "w": "Germans",
+     "start": 77.34,
+     "end": 77.54
+    },
+    {
+     "w": "and",
+     "start": 77.54,
+     "end": 77.96
+    },
+    {
+     "w": "Soviets",
+     "start": 77.96,
+     "end": 78.4
+    },
+    {
+     "w": "on",
+     "start": 78.4,
+     "end": 78.76
+    },
+    {
+     "w": "alternate",
+     "start": 78.76,
+     "end": 78.96
+    },
+    {
+     "w": "levels,",
+     "start": 78.96,
+     "end": 79.54
+    },
+    {
+     "w": "firing",
+     "start": 80.12,
+     "end": 80.48
+    },
+    {
+     "w": "at",
+     "start": 80.48,
+     "end": 80.84
+    },
+    {
+     "w": "each",
+     "start": 80.84,
+     "end": 80.98
+    },
+    {
+     "w": "other",
+     "start": 80.98,
+     "end": 81.14
+    },
+    {
+     "w": "through",
+     "start": 81.14,
+     "end": 81.44
+    },
+    {
+     "w": "holes",
+     "start": 81.44,
+     "end": 81.74
+    },
+    {
+     "w": "in",
+     "start": 81.74,
+     "end": 82.1
+    },
+    {
+     "w": "the",
+     "start": 82.1,
+     "end": 82.2
+    },
+    {
+     "w": "floors.",
+     "start": 82.2,
+     "end": 82.48
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "For the Soviets, the cost is beyond belief. The 13th Guards Rifle Division loses thirty percent of its men in its first twenty-four hours in the city. By the end, of ten thousand men, three hundred and twenty are left.",
+   "start": 83.471,
+   "end": 97.684,
+   "words": [
+    {
+     "w": "For",
+     "start": 83.371,
+     "end": 83.571
+    },
+    {
+     "w": "the",
+     "start": 83.571,
+     "end": 83.651
+    },
+    {
+     "w": "Soviets,",
+     "start": 83.651,
+     "end": 84.091
+    },
+    {
+     "w": "the",
+     "start": 84.391,
+     "end": 84.471
+    },
+    {
+     "w": "cost",
+     "start": 84.471,
+     "end": 84.691
+    },
+    {
+     "w": "is",
+     "start": 84.691,
+     "end": 85.031
+    },
+    {
+     "w": "beyond",
+     "start": 85.031,
+     "end": 85.371
+    },
+    {
+     "w": "belief.",
+     "start": 85.371,
+     "end": 85.831
+    },
+    {
+     "w": "The",
+     "start": 86.711,
+     "end": 86.731
+    },
+    {
+     "w": "13th",
+     "start": 86.731,
+     "end": 87.271
+    },
+    {
+     "w": "Guards",
+     "start": 87.271,
+     "end": 87.431
+    },
+    {
+     "w": "Rifle",
+     "start": 87.431,
+     "end": 87.891
+    },
+    {
+     "w": "Division",
+     "start": 87.891,
+     "end": 88.331
+    },
+    {
+     "w": "loses",
+     "start": 88.331,
+     "end": 88.811
+    },
+    {
+     "w": "thirty",
+     "start": 88.811,
+     "end": 89.291
+    },
+    {
+     "w": "percent",
+     "start": 89.291,
+     "end": 89.771
+    },
+    {
+     "w": "of",
+     "start": 89.771,
+     "end": 89.951
+    },
+    {
+     "w": "its",
+     "start": 89.951,
+     "end": 90.091
+    },
+    {
+     "w": "men",
+     "start": 90.091,
+     "end": 90.311
+    },
+    {
+     "w": "in",
+     "start": 90.311,
+     "end": 90.551
+    },
+    {
+     "w": "its",
+     "start": 90.551,
+     "end": 90.711
+    },
+    {
+     "w": "first",
+     "start": 90.711,
+     "end": 90.971
+    },
+    {
+     "w": "twenty-four",
+     "start": 90.971,
+     "end": 91.331
+    },
+    {
+     "w": "hours",
+     "start": 91.331,
+     "end": 92.031
+    },
+    {
+     "w": "in",
+     "start": 92.031,
+     "end": 92.311
+    },
+    {
+     "w": "the",
+     "start": 92.311,
+     "end": 92.411
+    },
+    {
+     "w": "city.",
+     "start": 92.411,
+     "end": 92.671
+    },
+    {
+     "w": "By",
+     "start": 93.491,
+     "end": 93.571
+    },
+    {
+     "w": "the",
+     "start": 93.571,
+     "end": 93.711
+    },
+    {
+     "w": "end,",
+     "start": 93.711,
+     "end": 94.011
+    },
+    {
+     "w": "of",
+     "start": 94.011,
+     "end": 94.411
+    },
+    {
+     "w": "ten",
+     "start": 94.411,
+     "end": 94.751
+    },
+    {
+     "w": "thousand",
+     "start": 94.751,
+     "end": 95.091
+    },
+    {
+     "w": "men,",
+     "start": 95.091,
+     "end": 95.551
+    },
+    {
+     "w": "three",
+     "start": 95.551,
+     "end": 95.676
+    },
+    {
+     "w": "hundred",
+     "start": 95.676,
+     "end": 95.801
+    },
+    {
+     "w": "and",
+     "start": 95.801,
+     "end": 95.926
+    },
+    {
+     "w": "twenty",
+     "start": 95.926,
+     "end": 96.051
+    },
+    {
+     "w": "are",
+     "start": 96.051,
+     "end": 97.111
+    },
+    {
+     "w": "left.",
+     "start": 97.111,
+     "end": 97.371
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "text": "Soviet reinforcements cross the Volga at night under constant German shellfire. Snipers hunt in the ruins, and the men carrying food and water to the front line are often their targets.",
+   "start": 98.234,
+   "end": 110.303,
+   "words": [
+    {
+     "w": "Soviet",
+     "start": 98.134,
+     "end": 98.634
+    },
+    {
+     "w": "reinforcements",
+     "start": 98.634,
+     "end": 99.234
+    },
+    {
+     "w": "cross",
+     "start": 99.234,
+     "end": 99.894
+    },
+    {
+     "w": "the",
+     "start": 99.894,
+     "end": 100.174
+    },
+    {
+     "w": "Volga",
+     "start": 100.174,
+     "end": 100.614
+    },
+    {
+     "w": "at",
+     "start": 100.614,
+     "end": 100.754
+    },
+    {
+     "w": "night",
+     "start": 100.754,
+     "end": 100.934
+    },
+    {
+     "w": "under",
+     "start": 100.934,
+     "end": 101.294
+    },
+    {
+     "w": "constant",
+     "start": 101.294,
+     "end": 101.814
+    },
+    {
+     "w": "German",
+     "start": 101.814,
+     "end": 102.154
+    },
+    {
+     "w": "shellfire.",
+     "start": 102.154,
+     "end": 103.754
+    },
+    {
+     "w": "Snipers",
+     "start": 103.754,
+     "end": 104.114
+    },
+    {
+     "w": "hunt",
+     "start": 104.114,
+     "end": 104.494
+    },
+    {
+     "w": "in",
+     "start": 104.494,
+     "end": 104.774
+    },
+    {
+     "w": "the",
+     "start": 104.774,
+     "end": 104.894
+    },
+    {
+     "w": "ruins,",
+     "start": 104.894,
+     "end": 105.094
+    },
+    {
+     "w": "and",
+     "start": 105.894,
+     "end": 105.994
+    },
+    {
+     "w": "the",
+     "start": 105.994,
+     "end": 106.114
+    },
+    {
+     "w": "men",
+     "start": 106.114,
+     "end": 106.254
+    },
+    {
+     "w": "carrying",
+     "start": 106.254,
+     "end": 106.634
+    },
+    {
+     "w": "food",
+     "start": 106.634,
+     "end": 107.094
+    },
+    {
+     "w": "and",
+     "start": 107.094,
+     "end": 107.414
+    },
+    {
+     "w": "water",
+     "start": 107.414,
+     "end": 107.734
+    },
+    {
+     "w": "to",
+     "start": 107.734,
+     "end": 107.974
+    },
+    {
+     "w": "the",
+     "start": 107.974,
+     "end": 108.054
+    },
+    {
+     "w": "front",
+     "start": 108.054,
+     "end": 108.274
+    },
+    {
+     "w": "line",
+     "start": 108.274,
+     "end": 108.554
+    },
+    {
+     "w": "are",
+     "start": 108.554,
+     "end": 108.874
+    },
+    {
+     "w": "often",
+     "start": 108.874,
+     "end": 109.254
+    },
+    {
+     "w": "their",
+     "start": 109.254,
+     "end": 109.494
+    },
+    {
+     "w": "targets.",
+     "start": 109.494,
+     "end": 109.794
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "text": "The Soviet commander in the city, Vasily Chuikov, remembered his men saying: this isn't hell. This is ten times worse than hell.",
+   "start": 110.853,
+   "end": 119.287,
+   "words": [
+    {
+     "w": "The",
+     "start": 110.753,
+     "end": 110.933
+    },
+    {
+     "w": "Soviet",
+     "start": 110.933,
+     "end": 111.293
+    },
+    {
+     "w": "commander",
+     "start": 111.293,
+     "end": 111.593
+    },
+    {
+     "w": "in",
+     "start": 111.593,
+     "end": 112.013
+    },
+    {
+     "w": "the",
+     "start": 112.013,
+     "end": 112.113
+    },
+    {
+     "w": "city,",
+     "start": 112.113,
+     "end": 112.453
+    },
+    {
+     "w": "Vasily",
+     "start": 112.793,
+     "end": 113.133
+    },
+    {
+     "w": "Chuikov,",
+     "start": 113.133,
+     "end": 113.933
+    },
+    {
+     "w": "remembered",
+     "start": 114.433,
+     "end": 114.653
+    },
+    {
+     "w": "his",
+     "start": 114.653,
+     "end": 114.953
+    },
+    {
+     "w": "men",
+     "start": 114.953,
+     "end": 115.153
+    },
+    {
+     "w": "saying:",
+     "start": 115.153,
+     "end": 115.593
+    },
+    {
+     "w": "this",
+     "start": 116.033,
+     "end": 116.073
+    },
+    {
+     "w": "isn't",
+     "start": 116.073,
+     "end": 116.393
+    },
+    {
+     "w": "hell.",
+     "start": 116.393,
+     "end": 116.553
+    },
+    {
+     "w": "This",
+     "start": 117.213,
+     "end": 117.413
+    },
+    {
+     "w": "is",
+     "start": 117.413,
+     "end": 117.573
+    },
+    {
+     "w": "ten",
+     "start": 117.573,
+     "end": 117.833
+    },
+    {
+     "w": "times",
+     "start": 117.833,
+     "end": 118.193
+    },
+    {
+     "w": "worse",
+     "start": 118.193,
+     "end": 118.533
+    },
+    {
+     "w": "than",
+     "start": 118.533,
+     "end": 118.793
+    },
+    {
+     "w": "hell.",
+     "start": 118.793,
+     "end": 119.073
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "text": "By November, the Germans hold most of the city. Victory seems weeks away. But the real danger isn't in the ruins. It's out on the open steppe.",
+   "start": 119.837,
+   "end": 129.402,
+   "words": [
+    {
+     "w": "By",
+     "start": 119.737,
+     "end": 119.937
+    },
+    {
+     "w": "November,",
+     "start": 119.937,
+     "end": 120.297
+    },
+    {
+     "w": "the",
+     "start": 120.557,
+     "end": 120.637
+    },
+    {
+     "w": "Germans",
+     "start": 120.637,
+     "end": 120.917
+    },
+    {
+     "w": "hold",
+     "start": 120.917,
+     "end": 121.297
+    },
+    {
+     "w": "most",
+     "start": 121.297,
+     "end": 121.677
+    },
+    {
+     "w": "of",
+     "start": 121.677,
+     "end": 121.877
+    },
+    {
+     "w": "the",
+     "start": 121.877,
+     "end": 121.957
+    },
+    {
+     "w": "city.",
+     "start": 121.957,
+     "end": 122.197
+    },
+    {
+     "w": "Victory",
+     "start": 123.077,
+     "end": 123.077
+    },
+    {
+     "w": "seems",
+     "start": 123.077,
+     "end": 123.497
+    },
+    {
+     "w": "weeks",
+     "start": 123.497,
+     "end": 123.817
+    },
+    {
+     "w": "away.",
+     "start": 123.817,
+     "end": 124.277
+    },
+    {
+     "w": "But",
+     "start": 124.697,
+     "end": 124.977
+    },
+    {
+     "w": "the",
+     "start": 124.977,
+     "end": 125.097
+    },
+    {
+     "w": "real",
+     "start": 125.097,
+     "end": 125.317
+    },
+    {
+     "w": "danger",
+     "start": 125.317,
+     "end": 125.777
+    },
+    {
+     "w": "isn't",
+     "start": 125.777,
+     "end": 126.397
+    },
+    {
+     "w": "in",
+     "start": 126.397,
+     "end": 126.557
+    },
+    {
+     "w": "the",
+     "start": 126.557,
+     "end": 126.657
+    },
+    {
+     "w": "ruins.",
+     "start": 126.657,
+     "end": 126.857
+    },
+    {
+     "w": "It's",
+     "start": 127.737,
+     "end": 127.837
+    },
+    {
+     "w": "out",
+     "start": 127.837,
+     "end": 128.077
+    },
+    {
+     "w": "on",
+     "start": 128.077,
+     "end": 128.337
+    },
+    {
+     "w": "the",
+     "start": 128.337,
+     "end": 128.437
+    },
+    {
+     "w": "open",
+     "start": 128.437,
+     "end": 128.637
+    },
+    {
+     "w": "steppe.",
+     "start": 128.637,
+     "end": 129.402
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "text": "Even nature turns on the invaders. Rats and mice swarm the ruins, and they chew through the wiring of German tanks.",
+   "start": 129.952,
+   "end": 137.632,
+   "words": [
+    {
+     "w": "Even",
+     "start": 129.852,
+     "end": 130.172
+    },
+    {
+     "w": "nature",
+     "start": 130.172,
+     "end": 130.432
+    },
+    {
+     "w": "turns",
+     "start": 130.432,
+     "end": 130.852
+    },
+    {
+     "w": "on",
+     "start": 130.852,
+     "end": 131.192
+    },
+    {
+     "w": "the",
+     "start": 131.192,
+     "end": 131.332
+    },
+    {
+     "w": "invaders.",
+     "start": 131.332,
+     "end": 131.572
+    },
+    {
+     "w": "Rats",
+     "start": 132.772,
+     "end": 132.772
+    },
+    {
+     "w": "and",
+     "start": 132.772,
+     "end": 133.072
+    },
+    {
+     "w": "mice",
+     "start": 133.072,
+     "end": 133.252
+    },
+    {
+     "w": "swarm",
+     "start": 133.252,
+     "end": 133.752
+    },
+    {
+     "w": "the",
+     "start": 133.752,
+     "end": 134.032
+    },
+    {
+     "w": "ruins,",
+     "start": 134.032,
+     "end": 134.212
+    },
+    {
+     "w": "and",
+     "start": 134.212,
+     "end": 135.032
+    },
+    {
+     "w": "they",
+     "start": 135.032,
+     "end": 135.132
+    },
+    {
+     "w": "chew",
+     "start": 135.132,
+     "end": 135.332
+    },
+    {
+     "w": "through",
+     "start": 135.332,
+     "end": 135.692
+    },
+    {
+     "w": "the",
+     "start": 135.692,
+     "end": 135.812
+    },
+    {
+     "w": "wiring",
+     "start": 135.812,
+     "end": 136.172
+    },
+    {
+     "w": "of",
+     "start": 136.172,
+     "end": 136.532
+    },
+    {
+     "w": "German",
+     "start": 136.532,
+     "end": 136.812
+    },
+    {
+     "w": "tanks.",
+     "start": 136.812,
+     "end": 137.192
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "text": "Paulus's flanks stretch for hundreds of kilometres. They're held not by Germans, but by Romanian armies, short of tanks and heavy anti-tank guns.",
+   "start": 138.732,
+   "end": 148.473,
+   "words": [
+    {
+     "w": "Paulus's",
+     "start": 138.732,
+     "end": 139.082
+    },
+    {
+     "w": "flanks",
+     "start": 139.082,
+     "end": 139.432
+    },
+    {
+     "w": "stretch",
+     "start": 139.432,
+     "end": 139.892
+    },
+    {
+     "w": "for",
+     "start": 139.892,
+     "end": 140.152
+    },
+    {
+     "w": "hundreds",
+     "start": 140.152,
+     "end": 140.492
+    },
+    {
+     "w": "of",
+     "start": 140.492,
+     "end": 140.732
+    },
+    {
+     "w": "kilometres.",
+     "start": 140.732,
+     "end": 142.052
+    },
+    {
+     "w": "They're",
+     "start": 142.052,
+     "end": 142.212
+    },
+    {
+     "w": "held",
+     "start": 142.212,
+     "end": 142.372
+    },
+    {
+     "w": "not",
+     "start": 142.372,
+     "end": 142.652
+    },
+    {
+     "w": "by",
+     "start": 142.652,
+     "end": 142.912
+    },
+    {
+     "w": "Germans,",
+     "start": 142.912,
+     "end": 143.192
+    },
+    {
+     "w": "but",
+     "start": 143.192,
+     "end": 143.752
+    },
+    {
+     "w": "by",
+     "start": 143.752,
+     "end": 143.972
+    },
+    {
+     "w": "Romanian",
+     "start": 143.972,
+     "end": 144.412
+    },
+    {
+     "w": "armies,",
+     "start": 144.412,
+     "end": 145.092
+    },
+    {
+     "w": "short",
+     "start": 145.772,
+     "end": 145.852
+    },
+    {
+     "w": "of",
+     "start": 145.852,
+     "end": 146.012
+    },
+    {
+     "w": "tanks",
+     "start": 146.012,
+     "end": 146.292
+    },
+    {
+     "w": "and",
+     "start": 146.292,
+     "end": 146.652
+    },
+    {
+     "w": "heavy",
+     "start": 146.652,
+     "end": 146.952
+    },
+    {
+     "w": "anti-tank",
+     "start": 146.952,
+     "end": 147.712
+    },
+    {
+     "w": "guns.",
+     "start": 147.712,
+     "end": 148.052
+    }
+   ]
+  },
+  {
+   "scene": 18,
+   "text": "Georgy Zhukov and Aleksandr Vasilevsky see the weakness. In secret, they mass whole armies north and south of the city.",
+   "start": 149.023,
+   "end": 156.931,
+   "words": [
+    {
+     "w": "Georgy",
+     "start": 149.023,
+     "end": 149.463
+    },
+    {
+     "w": "Zhukov",
+     "start": 149.463,
+     "end": 149.943
+    },
+    {
+     "w": "and",
+     "start": 149.943,
+     "end": 150.223
+    },
+    {
+     "w": "Aleksandr",
+     "start": 150.223,
+     "end": 150.703
+    },
+    {
+     "w": "Vasilevsky",
+     "start": 150.703,
+     "end": 151.423
+    },
+    {
+     "w": "see",
+     "start": 151.423,
+     "end": 151.823
+    },
+    {
+     "w": "the",
+     "start": 151.823,
+     "end": 151.983
+    },
+    {
+     "w": "weakness.",
+     "start": 151.983,
+     "end": 152.223
+    },
+    {
+     "w": "In",
+     "start": 153.143,
+     "end": 153.163
+    },
+    {
+     "w": "secret,",
+     "start": 153.163,
+     "end": 153.523
+    },
+    {
+     "w": "they",
+     "start": 154.063,
+     "end": 154.143
+    },
+    {
+     "w": "mass",
+     "start": 154.143,
+     "end": 154.363
+    },
+    {
+     "w": "whole",
+     "start": 154.363,
+     "end": 154.703
+    },
+    {
+     "w": "armies",
+     "start": 154.703,
+     "end": 155.143
+    },
+    {
+     "w": "north",
+     "start": 155.143,
+     "end": 155.563
+    },
+    {
+     "w": "and",
+     "start": 155.563,
+     "end": 155.863
+    },
+    {
+     "w": "south",
+     "start": 155.863,
+     "end": 156.063
+    },
+    {
+     "w": "of",
+     "start": 156.063,
+     "end": 156.323
+    },
+    {
+     "w": "the",
+     "start": 156.323,
+     "end": 156.443
+    },
+    {
+     "w": "city.",
+     "start": 156.443,
+     "end": 156.643
+    }
+   ]
+  },
+  {
+   "scene": 19,
+   "text": "German intelligence misses almost all of it. Zhukov later wrote that they failed to spot ten field armies, a tank army and four air armies.",
+   "start": 157.481,
+   "end": 166.887,
+   "words": [
+    {
+     "w": "German",
+     "start": 157.381,
+     "end": 157.701
+    },
+    {
+     "w": "intelligence",
+     "start": 157.701,
+     "end": 158.121
+    },
+    {
+     "w": "misses",
+     "start": 158.121,
+     "end": 158.661
+    },
+    {
+     "w": "almost",
+     "start": 158.661,
+     "end": 159.141
+    },
+    {
+     "w": "all",
+     "start": 159.141,
+     "end": 159.581
+    },
+    {
+     "w": "of",
+     "start": 159.581,
+     "end": 159.741
+    },
+    {
+     "w": "it.",
+     "start": 159.741,
+     "end": 159.881
+    },
+    {
+     "w": "Zhukov",
+     "start": 160.621,
+     "end": 160.921
+    },
+    {
+     "w": "later",
+     "start": 160.921,
+     "end": 161.201
+    },
+    {
+     "w": "wrote",
+     "start": 161.201,
+     "end": 161.501
+    },
+    {
+     "w": "that",
+     "start": 161.501,
+     "end": 161.721
+    },
+    {
+     "w": "they",
+     "start": 161.721,
+     "end": 161.881
+    },
+    {
+     "w": "failed",
+     "start": 161.881,
+     "end": 162.221
+    },
+    {
+     "w": "to",
+     "start": 162.221,
+     "end": 162.421
+    },
+    {
+     "w": "spot",
+     "start": 162.421,
+     "end": 162.661
+    },
+    {
+     "w": "ten",
+     "start": 162.661,
+     "end": 163.041
+    },
+    {
+     "w": "field",
+     "start": 163.041,
+     "end": 163.481
+    },
+    {
+     "w": "armies,",
+     "start": 163.481,
+     "end": 163.901
+    },
+    {
+     "w": "a",
+     "start": 164.561,
+     "end": 164.601
+    },
+    {
+     "w": "tank",
+     "start": 164.601,
+     "end": 164.781
+    },
+    {
+     "w": "army",
+     "start": 164.781,
+     "end": 165.301
+    },
+    {
+     "w": "and",
+     "start": 165.301,
+     "end": 165.521
+    },
+    {
+     "w": "four",
+     "start": 165.521,
+     "end": 165.841
+    },
+    {
+     "w": "air",
+     "start": 165.841,
+     "end": 166.121
+    },
+    {
+     "w": "armies.",
+     "start": 166.121,
+     "end": 166.541
+    }
+   ]
+  },
+  {
+   "scene": 20,
+   "text": "On the nineteenth of November, the Soviet guns open fire. Operation Uranus has begun.",
+   "start": 167.437,
+   "end": 173.503,
+   "words": [
+    {
+     "w": "On",
+     "start": 167.337,
+     "end": 167.537
+    },
+    {
+     "w": "the",
+     "start": 167.537,
+     "end": 167.617
+    },
+    {
+     "w": "nineteenth",
+     "start": 167.617,
+     "end": 168.257
+    },
+    {
+     "w": "of",
+     "start": 168.257,
+     "end": 168.257
+    },
+    {
+     "w": "November,",
+     "start": 168.257,
+     "end": 168.717
+    },
+    {
+     "w": "the",
+     "start": 169.097,
+     "end": 169.137
+    },
+    {
+     "w": "Soviet",
+     "start": 169.137,
+     "end": 169.497
+    },
+    {
+     "w": "guns",
+     "start": 169.497,
+     "end": 169.817
+    },
+    {
+     "w": "open",
+     "start": 169.817,
+     "end": 170.297
+    },
+    {
+     "w": "fire.",
+     "start": 170.297,
+     "end": 170.817
+    },
+    {
+     "w": "Operation",
+     "start": 172.057,
+     "end": 172.057
+    },
+    {
+     "w": "Uranus",
+     "start": 172.057,
+     "end": 172.717
+    },
+    {
+     "w": "has",
+     "start": 172.717,
+     "end": 172.897
+    },
+    {
+     "w": "begun.",
+     "start": 172.897,
+     "end": 173.157
+    }
+   ]
+  },
+  {
+   "scene": 21,
+   "text": "The Romanian lines break. Two Soviet pincers race across the snow.",
+   "start": 174.053,
+   "end": 178.664,
+   "words": [
+    {
+     "w": "The",
+     "start": 173.953,
+     "end": 174.133
+    },
+    {
+     "w": "Romanian",
+     "start": 174.133,
+     "end": 174.453
+    },
+    {
+     "w": "lines",
+     "start": 174.453,
+     "end": 174.973
+    },
+    {
+     "w": "break.",
+     "start": 174.973,
+     "end": 175.433
+    },
+    {
+     "w": "Two",
+     "start": 176.113,
+     "end": 176.173
+    },
+    {
+     "w": "Soviet",
+     "start": 176.173,
+     "end": 176.613
+    },
+    {
+     "w": "pincers",
+     "start": 176.613,
+     "end": 177.233
+    },
+    {
+     "w": "race",
+     "start": 177.233,
+     "end": 177.433
+    },
+    {
+     "w": "across",
+     "start": 177.433,
+     "end": 177.813
+    },
+    {
+     "w": "the",
+     "start": 177.813,
+     "end": 178.073
+    },
+    {
+     "w": "snow.",
+     "start": 178.073,
+     "end": 178.313
+    }
+   ]
+  },
+  {
+   "scene": 22,
+   "text": "On the twenty-third, they meet at the town of Kalach. The ring is closed.",
+   "start": 179.214,
+   "end": 183.381,
+   "words": [
+    {
+     "w": "On",
+     "start": 179.114,
+     "end": 179.314
+    },
+    {
+     "w": "the",
+     "start": 179.314,
+     "end": 179.394
+    },
+    {
+     "w": "twenty-third,",
+     "start": 179.394,
+     "end": 180.134
+    },
+    {
+     "w": "they",
+     "start": 180.134,
+     "end": 180.194
+    },
+    {
+     "w": "meet",
+     "start": 180.194,
+     "end": 180.374
+    },
+    {
+     "w": "at",
+     "start": 180.374,
+     "end": 180.514
+    },
+    {
+     "w": "the",
+     "start": 180.514,
+     "end": 180.594
+    },
+    {
+     "w": "town",
+     "start": 180.594,
+     "end": 180.854
+    },
+    {
+     "w": "of",
+     "start": 180.854,
+     "end": 180.994
+    },
+    {
+     "w": "Kalach.",
+     "start": 180.994,
+     "end": 181.494
+    },
+    {
+     "w": "The",
+     "start": 182.154,
+     "end": 182.214
+    },
+    {
+     "w": "ring",
+     "start": 182.214,
+     "end": 182.394
+    },
+    {
+     "w": "is",
+     "start": 182.394,
+     "end": 182.594
+    },
+    {
+     "w": "closed.",
+     "start": 182.594,
+     "end": 182.894
+    }
+   ]
+  },
+  {
+   "scene": 23,
+   "text": "Inside it: the entire 6th Army and part of the 4th Panzer Army. More than two hundred thousand men. Some estimates, counting Romanians and Soviet volunteers serving with the Germans, put it near three hundred thousand.",
+   "start": 183.931,
+   "end": 198.492,
+   "words": [
+    {
+     "w": "Inside",
+     "start": 183.831,
+     "end": 184.391
+    },
+    {
+     "w": "it:",
+     "start": 184.391,
+     "end": 184.571
+    },
+    {
+     "w": "the",
+     "start": 184.771,
+     "end": 184.891
+    },
+    {
+     "w": "entire",
+     "start": 184.891,
+     "end": 185.171
+    },
+    {
+     "w": "6th",
+     "start": 185.171,
+     "end": 185.891
+    },
+    {
+     "w": "Army",
+     "start": 185.891,
+     "end": 186.111
+    },
+    {
+     "w": "and",
+     "start": 186.111,
+     "end": 186.351
+    },
+    {
+     "w": "part",
+     "start": 186.351,
+     "end": 186.551
+    },
+    {
+     "w": "of",
+     "start": 186.551,
+     "end": 186.691
+    },
+    {
+     "w": "the",
+     "start": 186.691,
+     "end": 186.791
+    },
+    {
+     "w": "4th",
+     "start": 186.791,
+     "end": 187.171
+    },
+    {
+     "w": "Panzer",
+     "start": 187.171,
+     "end": 187.351
+    },
+    {
+     "w": "Army.",
+     "start": 187.351,
+     "end": 187.931
+    },
+    {
+     "w": "More",
+     "start": 188.411,
+     "end": 188.711
+    },
+    {
+     "w": "than",
+     "start": 188.711,
+     "end": 188.931
+    },
+    {
+     "w": "two",
+     "start": 188.931,
+     "end": 189.298
+    },
+    {
+     "w": "hundred",
+     "start": 189.298,
+     "end": 189.664
+    },
+    {
+     "w": "thousand",
+     "start": 189.664,
+     "end": 190.031
+    },
+    {
+     "w": "men.",
+     "start": 190.031,
+     "end": 190.291
+    },
+    {
+     "w": "Some",
+     "start": 190.951,
+     "end": 191.171
+    },
+    {
+     "w": "estimates,",
+     "start": 191.171,
+     "end": 191.531
+    },
+    {
+     "w": "counting",
+     "start": 192.131,
+     "end": 192.551
+    },
+    {
+     "w": "Romanians",
+     "start": 192.551,
+     "end": 193.351
+    },
+    {
+     "w": "and",
+     "start": 193.351,
+     "end": 193.591
+    },
+    {
+     "w": "Soviet",
+     "start": 193.591,
+     "end": 193.851
+    },
+    {
+     "w": "volunteers",
+     "start": 193.851,
+     "end": 194.631
+    },
+    {
+     "w": "serving",
+     "start": 194.631,
+     "end": 195.131
+    },
+    {
+     "w": "with",
+     "start": 195.131,
+     "end": 195.411
+    },
+    {
+     "w": "the",
+     "start": 195.411,
+     "end": 195.551
+    },
+    {
+     "w": "Germans,",
+     "start": 195.551,
+     "end": 195.871
+    },
+    {
+     "w": "put",
+     "start": 196.451,
+     "end": 196.651
+    },
+    {
+     "w": "it",
+     "start": 196.651,
+     "end": 196.731
+    },
+    {
+     "w": "near",
+     "start": 196.731,
+     "end": 196.911
+    },
+    {
+     "w": "three",
+     "start": 196.911,
+     "end": 197.438
+    },
+    {
+     "w": "hundred",
+     "start": 197.438,
+     "end": 197.965
+    },
+    {
+     "w": "thousand.",
+     "start": 197.965,
+     "end": 198.492
+    }
+   ]
+  },
+  {
+   "scene": 24,
+   "text": "Among them are between forty and sixty-five thousand Hiwis: Soviet prisoners and civilians recruited to work for the German army.",
+   "start": 199.042,
+   "end": 207.517,
+   "words": [
+    {
+     "w": "Among",
+     "start": 198.942,
+     "end": 199.182
+    },
+    {
+     "w": "them",
+     "start": 199.182,
+     "end": 199.442
+    },
+    {
+     "w": "are",
+     "start": 199.442,
+     "end": 199.642
+    },
+    {
+     "w": "between",
+     "start": 199.642,
+     "end": 199.962
+    },
+    {
+     "w": "forty",
+     "start": 199.962,
+     "end": 200.382
+    },
+    {
+     "w": "and",
+     "start": 200.382,
+     "end": 200.922
+    },
+    {
+     "w": "sixty-five",
+     "start": 200.922,
+     "end": 201.869
+    },
+    {
+     "w": "thousand",
+     "start": 201.869,
+     "end": 202.815
+    },
+    {
+     "w": "Hiwis:",
+     "start": 202.815,
+     "end": 203.762
+    },
+    {
+     "w": "Soviet",
+     "start": 203.762,
+     "end": 203.762
+    },
+    {
+     "w": "prisoners",
+     "start": 203.762,
+     "end": 204.122
+    },
+    {
+     "w": "and",
+     "start": 204.122,
+     "end": 204.602
+    },
+    {
+     "w": "civilians",
+     "start": 204.602,
+     "end": 204.922
+    },
+    {
+     "w": "recruited",
+     "start": 204.922,
+     "end": 205.602
+    },
+    {
+     "w": "to",
+     "start": 205.602,
+     "end": 205.982
+    },
+    {
+     "w": "work",
+     "start": 205.982,
+     "end": 206.202
+    },
+    {
+     "w": "for",
+     "start": 206.202,
+     "end": 206.422
+    },
+    {
+     "w": "the",
+     "start": 206.422,
+     "end": 206.522
+    },
+    {
+     "w": "German",
+     "start": 206.522,
+     "end": 206.762
+    },
+    {
+     "w": "army.",
+     "start": 206.762,
+     "end": 207.262
+    }
+   ]
+  },
+  {
+   "scene": 25,
+   "text": "Paulus's officers want to break out at once, while they still have fuel and strength.",
+   "start": 208.617,
+   "end": 213.409,
+   "words": [
+    {
+     "w": "Paulus's",
+     "start": 208.617,
+     "end": 209.077
+    },
+    {
+     "w": "officers",
+     "start": 209.077,
+     "end": 209.397
+    },
+    {
+     "w": "want",
+     "start": 209.397,
+     "end": 209.937
+    },
+    {
+     "w": "to",
+     "start": 209.937,
+     "end": 210.037
+    },
+    {
+     "w": "break",
+     "start": 210.037,
+     "end": 210.277
+    },
+    {
+     "w": "out",
+     "start": 210.277,
+     "end": 210.497
+    },
+    {
+     "w": "at",
+     "start": 210.497,
+     "end": 210.597
+    },
+    {
+     "w": "once,",
+     "start": 210.597,
+     "end": 210.797
+    },
+    {
+     "w": "while",
+     "start": 210.797,
+     "end": 211.477
+    },
+    {
+     "w": "they",
+     "start": 211.477,
+     "end": 211.617
+    },
+    {
+     "w": "still",
+     "start": 211.617,
+     "end": 211.877
+    },
+    {
+     "w": "have",
+     "start": 211.877,
+     "end": 212.097
+    },
+    {
+     "w": "fuel",
+     "start": 212.097,
+     "end": 212.397
+    },
+    {
+     "w": "and",
+     "start": 212.397,
+     "end": 212.757
+    },
+    {
+     "w": "strength.",
+     "start": 212.757,
+     "end": 213.137
+    }
+   ]
+  },
+  {
+   "scene": 26,
+   "text": "Hitler says no. From his headquarters in East Prussia, the Wolf's Lair, he forbids any breakout. The 6th Army will hold Stalingrad.",
+   "start": 213.959,
+   "end": 222.548,
+   "words": [
+    {
+     "w": "Hitler",
+     "start": 213.859,
+     "end": 214.099
+    },
+    {
+     "w": "says",
+     "start": 214.099,
+     "end": 214.519
+    },
+    {
+     "w": "no.",
+     "start": 214.519,
+     "end": 214.799
+    },
+    {
+     "w": "From",
+     "start": 215.519,
+     "end": 215.539
+    },
+    {
+     "w": "his",
+     "start": 215.539,
+     "end": 215.679
+    },
+    {
+     "w": "headquarters",
+     "start": 215.679,
+     "end": 216.079
+    },
+    {
+     "w": "in",
+     "start": 216.079,
+     "end": 216.479
+    },
+    {
+     "w": "East",
+     "start": 216.479,
+     "end": 216.679
+    },
+    {
+     "w": "Prussia,",
+     "start": 216.679,
+     "end": 217.119
+    },
+    {
+     "w": "the",
+     "start": 217.279,
+     "end": 217.339
+    },
+    {
+     "w": "Wolf's",
+     "start": 217.339,
+     "end": 217.739
+    },
+    {
+     "w": "Lair,",
+     "start": 217.739,
+     "end": 217.979
+    },
+    {
+     "w": "he",
+     "start": 218.359,
+     "end": 218.379
+    },
+    {
+     "w": "forbids",
+     "start": 218.379,
+     "end": 218.639
+    },
+    {
+     "w": "any",
+     "start": 218.639,
+     "end": 218.919
+    },
+    {
+     "w": "breakout.",
+     "start": 218.919,
+     "end": 219.239
+    },
+    {
+     "w": "The",
+     "start": 220.219,
+     "end": 220.239
+    },
+    {
+     "w": "6th",
+     "start": 220.239,
+     "end": 220.459
+    },
+    {
+     "w": "Army",
+     "start": 220.459,
+     "end": 220.919
+    },
+    {
+     "w": "will",
+     "start": 220.919,
+     "end": 221.239
+    },
+    {
+     "w": "hold",
+     "start": 221.239,
+     "end": 221.539
+    },
+    {
+     "w": "Stalingrad.",
+     "start": 221.539,
+     "end": 222.279
+    }
+   ]
+  },
+  {
+   "scene": 27,
+   "text": "Joseph Goebbels calls it a question of life or death. All of Germany's prestige depends on how it ends.",
+   "start": 223.098,
+   "end": 229.767,
+   "words": [
+    {
+     "w": "Joseph",
+     "start": 222.998,
+     "end": 223.418
+    },
+    {
+     "w": "Goebbels",
+     "start": 223.418,
+     "end": 223.878
+    },
+    {
+     "w": "calls",
+     "start": 223.878,
+     "end": 224.118
+    },
+    {
+     "w": "it",
+     "start": 224.118,
+     "end": 224.358
+    },
+    {
+     "w": "a",
+     "start": 224.358,
+     "end": 224.418
+    },
+    {
+     "w": "question",
+     "start": 224.418,
+     "end": 224.698
+    },
+    {
+     "w": "of",
+     "start": 224.698,
+     "end": 224.958
+    },
+    {
+     "w": "life",
+     "start": 224.958,
+     "end": 225.218
+    },
+    {
+     "w": "or",
+     "start": 225.218,
+     "end": 225.598
+    },
+    {
+     "w": "death.",
+     "start": 225.598,
+     "end": 225.898
+    },
+    {
+     "w": "All",
+     "start": 226.678,
+     "end": 226.738
+    },
+    {
+     "w": "of",
+     "start": 226.738,
+     "end": 226.898
+    },
+    {
+     "w": "Germany's",
+     "start": 226.898,
+     "end": 227.498
+    },
+    {
+     "w": "prestige",
+     "start": 227.498,
+     "end": 227.658
+    },
+    {
+     "w": "depends",
+     "start": 227.658,
+     "end": 228.238
+    },
+    {
+     "w": "on",
+     "start": 228.238,
+     "end": 228.698
+    },
+    {
+     "w": "how",
+     "start": 228.698,
+     "end": 228.938
+    },
+    {
+     "w": "it",
+     "start": 228.938,
+     "end": 229.098
+    },
+    {
+     "w": "ends.",
+     "start": 229.098,
+     "end": 229.418
+    }
+   ]
+  },
+  {
+   "scene": 28,
+   "text": "And there is one promise. Hermann G\u00f6ring, head of the Luftwaffe, says his air force can supply the army from the air.",
+   "start": 230.317,
+   "end": 237.264,
+   "words": [
+    {
+     "w": "And",
+     "start": 230.217,
+     "end": 230.417
+    },
+    {
+     "w": "there",
+     "start": 230.417,
+     "end": 230.517
+    },
+    {
+     "w": "is",
+     "start": 230.517,
+     "end": 230.677
+    },
+    {
+     "w": "one",
+     "start": 230.677,
+     "end": 230.897
+    },
+    {
+     "w": "promise.",
+     "start": 230.897,
+     "end": 231.397
+    },
+    {
+     "w": "Hermann",
+     "start": 231.397,
+     "end": 232.227
+    },
+    {
+     "w": "G\u00f6ring,",
+     "start": 232.227,
+     "end": 233.057
+    },
+    {
+     "w": "head",
+     "start": 233.057,
+     "end": 233.157
+    },
+    {
+     "w": "of",
+     "start": 233.157,
+     "end": 233.237
+    },
+    {
+     "w": "the",
+     "start": 233.237,
+     "end": 233.337
+    },
+    {
+     "w": "Luftwaffe,",
+     "start": 233.337,
+     "end": 233.877
+    },
+    {
+     "w": "says",
+     "start": 234.177,
+     "end": 234.417
+    },
+    {
+     "w": "his",
+     "start": 234.417,
+     "end": 234.577
+    },
+    {
+     "w": "air",
+     "start": 234.577,
+     "end": 234.797
+    },
+    {
+     "w": "force",
+     "start": 234.797,
+     "end": 235.137
+    },
+    {
+     "w": "can",
+     "start": 235.137,
+     "end": 235.397
+    },
+    {
+     "w": "supply",
+     "start": 235.397,
+     "end": 235.677
+    },
+    {
+     "w": "the",
+     "start": 235.677,
+     "end": 236.077
+    },
+    {
+     "w": "army",
+     "start": 236.077,
+     "end": 236.337
+    },
+    {
+     "w": "from",
+     "start": 236.337,
+     "end": 236.657
+    },
+    {
+     "w": "the",
+     "start": 236.657,
+     "end": 236.777
+    },
+    {
+     "w": "air.",
+     "start": 236.777,
+     "end": 236.997
+    }
+   ]
+  },
+  {
+   "scene": 29,
+   "text": "The army's staff work out what that means. To keep fighting, seven hundred and fifty tons of supplies a day. To hold its lines, five hundred. Just to stay alive, three hundred.",
+   "start": 237.814,
+   "end": 249.352,
+   "words": [
+    {
+     "w": "The",
+     "start": 237.714,
+     "end": 237.914
+    },
+    {
+     "w": "army's",
+     "start": 237.914,
+     "end": 238.094
+    },
+    {
+     "w": "staff",
+     "start": 238.094,
+     "end": 238.514
+    },
+    {
+     "w": "work",
+     "start": 238.514,
+     "end": 238.854
+    },
+    {
+     "w": "out",
+     "start": 238.854,
+     "end": 239.054
+    },
+    {
+     "w": "what",
+     "start": 239.054,
+     "end": 239.274
+    },
+    {
+     "w": "that",
+     "start": 239.274,
+     "end": 239.434
+    },
+    {
+     "w": "means.",
+     "start": 239.434,
+     "end": 239.754
+    },
+    {
+     "w": "To",
+     "start": 240.454,
+     "end": 240.554
+    },
+    {
+     "w": "keep",
+     "start": 240.554,
+     "end": 240.734
+    },
+    {
+     "w": "fighting,",
+     "start": 240.734,
+     "end": 241.274
+    },
+    {
+     "w": "seven",
+     "start": 241.274,
+     "end": 241.409
+    },
+    {
+     "w": "hundred",
+     "start": 241.409,
+     "end": 241.544
+    },
+    {
+     "w": "and",
+     "start": 241.544,
+     "end": 241.679
+    },
+    {
+     "w": "fifty",
+     "start": 241.679,
+     "end": 241.814
+    },
+    {
+     "w": "tons",
+     "start": 241.814,
+     "end": 243.014
+    },
+    {
+     "w": "of",
+     "start": 243.014,
+     "end": 243.234
+    },
+    {
+     "w": "supplies",
+     "start": 243.234,
+     "end": 243.594
+    },
+    {
+     "w": "a",
+     "start": 243.594,
+     "end": 243.954
+    },
+    {
+     "w": "day.",
+     "start": 243.954,
+     "end": 244.174
+    },
+    {
+     "w": "To",
+     "start": 244.714,
+     "end": 244.914
+    },
+    {
+     "w": "hold",
+     "start": 244.914,
+     "end": 245.134
+    },
+    {
+     "w": "its",
+     "start": 245.134,
+     "end": 245.314
+    },
+    {
+     "w": "lines,",
+     "start": 245.314,
+     "end": 245.634
+    },
+    {
+     "w": "five",
+     "start": 245.634,
+     "end": 245.944
+    },
+    {
+     "w": "hundred.",
+     "start": 245.944,
+     "end": 246.254
+    },
+    {
+     "w": "Just",
+     "start": 246.254,
+     "end": 247.354
+    },
+    {
+     "w": "to",
+     "start": 247.354,
+     "end": 247.574
+    },
+    {
+     "w": "stay",
+     "start": 247.574,
+     "end": 247.794
+    },
+    {
+     "w": "alive,",
+     "start": 247.794,
+     "end": 248.114
+    },
+    {
+     "w": "three",
+     "start": 248.114,
+     "end": 248.733
+    },
+    {
+     "w": "hundred.",
+     "start": 248.733,
+     "end": 249.352
+    }
+   ]
+  },
+  {
+   "scene": 30,
+   "text": "The Luftwaffe never comes close. Across the whole airlift, it averages around one hundred tons a day.",
+   "start": 249.902,
+   "end": 256.288,
+   "words": [
+    {
+     "w": "The",
+     "start": 249.802,
+     "end": 249.982
+    },
+    {
+     "w": "Luftwaffe",
+     "start": 249.982,
+     "end": 250.542
+    },
+    {
+     "w": "never",
+     "start": 250.542,
+     "end": 250.782
+    },
+    {
+     "w": "comes",
+     "start": 250.782,
+     "end": 251.122
+    },
+    {
+     "w": "close.",
+     "start": 251.122,
+     "end": 251.562
+    },
+    {
+     "w": "Across",
+     "start": 252.522,
+     "end": 252.522
+    },
+    {
+     "w": "the",
+     "start": 252.522,
+     "end": 252.802
+    },
+    {
+     "w": "whole",
+     "start": 252.802,
+     "end": 252.982
+    },
+    {
+     "w": "airlift,",
+     "start": 252.982,
+     "end": 253.542
+    },
+    {
+     "w": "it",
+     "start": 253.862,
+     "end": 253.922
+    },
+    {
+     "w": "averages",
+     "start": 253.922,
+     "end": 254.262
+    },
+    {
+     "w": "around",
+     "start": 254.262,
+     "end": 254.702
+    },
+    {
+     "w": "one",
+     "start": 254.702,
+     "end": 254.942
+    },
+    {
+     "w": "hundred",
+     "start": 254.942,
+     "end": 255.182
+    },
+    {
+     "w": "tons",
+     "start": 255.182,
+     "end": 255.542
+    },
+    {
+     "w": "a",
+     "start": 255.542,
+     "end": 255.862
+    },
+    {
+     "w": "day.",
+     "start": 255.862,
+     "end": 256.042
+    }
+   ]
+  },
+  {
+   "scene": 31,
+   "text": "By the end, it will have lost nearly five hundred aircraft trying. Inside the pocket, the army begins to starve.",
+   "start": 256.838,
+   "end": 263.919,
+   "words": [
+    {
+     "w": "By",
+     "start": 256.738,
+     "end": 256.918
+    },
+    {
+     "w": "the",
+     "start": 256.918,
+     "end": 257.038
+    },
+    {
+     "w": "end,",
+     "start": 257.038,
+     "end": 257.318
+    },
+    {
+     "w": "it",
+     "start": 257.538,
+     "end": 257.578
+    },
+    {
+     "w": "will",
+     "start": 257.578,
+     "end": 257.698
+    },
+    {
+     "w": "have",
+     "start": 257.698,
+     "end": 257.818
+    },
+    {
+     "w": "lost",
+     "start": 257.818,
+     "end": 258.078
+    },
+    {
+     "w": "nearly",
+     "start": 258.078,
+     "end": 258.418
+    },
+    {
+     "w": "five",
+     "start": 258.418,
+     "end": 258.678
+    },
+    {
+     "w": "hundred",
+     "start": 258.678,
+     "end": 258.938
+    },
+    {
+     "w": "aircraft",
+     "start": 258.938,
+     "end": 259.538
+    },
+    {
+     "w": "trying.",
+     "start": 259.538,
+     "end": 260.158
+    },
+    {
+     "w": "Inside",
+     "start": 260.978,
+     "end": 261.198
+    },
+    {
+     "w": "the",
+     "start": 261.198,
+     "end": 261.578
+    },
+    {
+     "w": "pocket,",
+     "start": 261.578,
+     "end": 261.958
+    },
+    {
+     "w": "the",
+     "start": 262.218,
+     "end": 262.238
+    },
+    {
+     "w": "army",
+     "start": 262.238,
+     "end": 262.498
+    },
+    {
+     "w": "begins",
+     "start": 262.498,
+     "end": 262.918
+    },
+    {
+     "w": "to",
+     "start": 262.918,
+     "end": 263.178
+    },
+    {
+     "w": "starve.",
+     "start": 263.178,
+     "end": 263.538
+    }
+   ]
+  },
+  {
+   "scene": 32,
+   "text": "Those who do leave by air are mostly the wounded. Around thirty-five thousand are flown out before the airfields fall.",
+   "start": 264.469,
+   "end": 271.692,
+   "words": [
+    {
+     "w": "Those",
+     "start": 264.369,
+     "end": 264.609
+    },
+    {
+     "w": "who",
+     "start": 264.609,
+     "end": 264.829
+    },
+    {
+     "w": "do",
+     "start": 264.829,
+     "end": 264.989
+    },
+    {
+     "w": "leave",
+     "start": 264.989,
+     "end": 265.269
+    },
+    {
+     "w": "by",
+     "start": 265.269,
+     "end": 265.569
+    },
+    {
+     "w": "air",
+     "start": 265.569,
+     "end": 265.929
+    },
+    {
+     "w": "are",
+     "start": 265.929,
+     "end": 266.249
+    },
+    {
+     "w": "mostly",
+     "start": 266.249,
+     "end": 266.609
+    },
+    {
+     "w": "the",
+     "start": 266.609,
+     "end": 266.849
+    },
+    {
+     "w": "wounded.",
+     "start": 266.849,
+     "end": 267.109
+    },
+    {
+     "w": "Around",
+     "start": 268.069,
+     "end": 268.069
+    },
+    {
+     "w": "thirty-five",
+     "start": 268.069,
+     "end": 268.769
+    },
+    {
+     "w": "thousand",
+     "start": 268.769,
+     "end": 269.469
+    },
+    {
+     "w": "are",
+     "start": 269.469,
+     "end": 269.609
+    },
+    {
+     "w": "flown",
+     "start": 269.609,
+     "end": 269.829
+    },
+    {
+     "w": "out",
+     "start": 269.829,
+     "end": 270.129
+    },
+    {
+     "w": "before",
+     "start": 270.129,
+     "end": 270.469
+    },
+    {
+     "w": "the",
+     "start": 270.469,
+     "end": 270.629
+    },
+    {
+     "w": "airfields",
+     "start": 270.629,
+     "end": 271.049
+    },
+    {
+     "w": "fall.",
+     "start": 271.049,
+     "end": 271.389
+    }
+   ]
+  },
+  {
+   "scene": 33,
+   "text": "There is one last hope: Field Marshal Erich von Manstein. On the twelfth of December, his relief force attacks from Kotelnikovo, around one hundred and sixty kilometres to the south.",
+   "start": 272.792,
+   "end": 284.763,
+   "words": [
+    {
+     "w": "There",
+     "start": 272.692,
+     "end": 272.872
+    },
+    {
+     "w": "is",
+     "start": 272.872,
+     "end": 273.012
+    },
+    {
+     "w": "one",
+     "start": 273.012,
+     "end": 273.232
+    },
+    {
+     "w": "last",
+     "start": 273.232,
+     "end": 273.472
+    },
+    {
+     "w": "hope:",
+     "start": 273.472,
+     "end": 273.872
+    },
+    {
+     "w": "Field",
+     "start": 274.712,
+     "end": 274.712
+    },
+    {
+     "w": "Marshal",
+     "start": 274.712,
+     "end": 275.012
+    },
+    {
+     "w": "Erich",
+     "start": 275.012,
+     "end": 275.752
+    },
+    {
+     "w": "von",
+     "start": 275.752,
+     "end": 275.952
+    },
+    {
+     "w": "Manstein.",
+     "start": 275.952,
+     "end": 276.532
+    },
+    {
+     "w": "On",
+     "start": 277.392,
+     "end": 277.552
+    },
+    {
+     "w": "the",
+     "start": 277.552,
+     "end": 277.652
+    },
+    {
+     "w": "twelfth",
+     "start": 277.652,
+     "end": 278.092
+    },
+    {
+     "w": "of",
+     "start": 278.092,
+     "end": 278.092
+    },
+    {
+     "w": "December,",
+     "start": 278.092,
+     "end": 278.592
+    },
+    {
+     "w": "his",
+     "start": 278.912,
+     "end": 278.972
+    },
+    {
+     "w": "relief",
+     "start": 278.972,
+     "end": 279.272
+    },
+    {
+     "w": "force",
+     "start": 279.272,
+     "end": 279.672
+    },
+    {
+     "w": "attacks",
+     "start": 279.672,
+     "end": 280.052
+    },
+    {
+     "w": "from",
+     "start": 280.052,
+     "end": 280.412
+    },
+    {
+     "w": "Kotelnikovo,",
+     "start": 280.412,
+     "end": 281.212
+    },
+    {
+     "w": "around",
+     "start": 281.212,
+     "end": 281.872
+    },
+    {
+     "w": "one",
+     "start": 281.872,
+     "end": 282.224
+    },
+    {
+     "w": "hundred",
+     "start": 282.224,
+     "end": 282.576
+    },
+    {
+     "w": "and",
+     "start": 282.576,
+     "end": 282.928
+    },
+    {
+     "w": "sixty",
+     "start": 282.928,
+     "end": 283.28
+    },
+    {
+     "w": "kilometres",
+     "start": 283.28,
+     "end": 283.632
+    },
+    {
+     "w": "to",
+     "start": 283.632,
+     "end": 284.052
+    },
+    {
+     "w": "the",
+     "start": 284.052,
+     "end": 284.132
+    },
+    {
+     "w": "south.",
+     "start": 284.132,
+     "end": 284.432
+    }
+   ]
+  },
+  {
+   "scene": 34,
+   "text": "Hermann Hoth's panzers grind north through the snow. By the nineteenth of December, they reach the Myshkova River, just forty-eight kilometres from the pocket.",
+   "start": 285.313,
+   "end": 294.685,
+   "words": [
+    {
+     "w": "Hermann",
+     "start": 285.213,
+     "end": 285.733
+    },
+    {
+     "w": "Hoth's",
+     "start": 285.733,
+     "end": 285.973
+    },
+    {
+     "w": "panzers",
+     "start": 285.973,
+     "end": 286.513
+    },
+    {
+     "w": "grind",
+     "start": 286.513,
+     "end": 286.773
+    },
+    {
+     "w": "north",
+     "start": 286.773,
+     "end": 287.353
+    },
+    {
+     "w": "through",
+     "start": 287.353,
+     "end": 287.633
+    },
+    {
+     "w": "the",
+     "start": 287.633,
+     "end": 287.753
+    },
+    {
+     "w": "snow.",
+     "start": 287.753,
+     "end": 288.013
+    },
+    {
+     "w": "By",
+     "start": 288.933,
+     "end": 289.013
+    },
+    {
+     "w": "the",
+     "start": 289.013,
+     "end": 289.133
+    },
+    {
+     "w": "nineteenth",
+     "start": 289.133,
+     "end": 289.693
+    },
+    {
+     "w": "of",
+     "start": 289.693,
+     "end": 289.693
+    },
+    {
+     "w": "December,",
+     "start": 289.693,
+     "end": 290.173
+    },
+    {
+     "w": "they",
+     "start": 290.413,
+     "end": 290.433
+    },
+    {
+     "w": "reach",
+     "start": 290.433,
+     "end": 290.653
+    },
+    {
+     "w": "the",
+     "start": 290.653,
+     "end": 290.873
+    },
+    {
+     "w": "Myshkova",
+     "start": 290.873,
+     "end": 291.353
+    },
+    {
+     "w": "River,",
+     "start": 291.353,
+     "end": 291.713
+    },
+    {
+     "w": "just",
+     "start": 292.113,
+     "end": 292.413
+    },
+    {
+     "w": "forty-eight",
+     "start": 292.413,
+     "end": 292.893
+    },
+    {
+     "w": "kilometres",
+     "start": 292.893,
+     "end": 293.373
+    },
+    {
+     "w": "from",
+     "start": 293.373,
+     "end": 294.013
+    },
+    {
+     "w": "the",
+     "start": 294.013,
+     "end": 294.153
+    },
+    {
+     "w": "pocket.",
+     "start": 294.153,
+     "end": 294.433
+    }
+   ]
+  },
+  {
+   "scene": 35,
+   "text": "Manstein knows this is the moment. On the eighteenth, he pleads with Hitler to let the 6th Army break out towards him. Hitler refuses.",
+   "start": 295.235,
+   "end": 304.11,
+   "words": [
+    {
+     "w": "Manstein",
+     "start": 295.135,
+     "end": 295.675
+    },
+    {
+     "w": "knows",
+     "start": 295.675,
+     "end": 296.035
+    },
+    {
+     "w": "this",
+     "start": 296.035,
+     "end": 296.395
+    },
+    {
+     "w": "is",
+     "start": 296.395,
+     "end": 296.555
+    },
+    {
+     "w": "the",
+     "start": 296.555,
+     "end": 296.715
+    },
+    {
+     "w": "moment.",
+     "start": 296.715,
+     "end": 297.115
+    },
+    {
+     "w": "On",
+     "start": 297.835,
+     "end": 297.915
+    },
+    {
+     "w": "the",
+     "start": 297.915,
+     "end": 298.035
+    },
+    {
+     "w": "eighteenth,",
+     "start": 298.035,
+     "end": 298.855
+    },
+    {
+     "w": "he",
+     "start": 298.855,
+     "end": 298.895
+    },
+    {
+     "w": "pleads",
+     "start": 298.895,
+     "end": 299.375
+    },
+    {
+     "w": "with",
+     "start": 299.375,
+     "end": 299.495
+    },
+    {
+     "w": "Hitler",
+     "start": 299.495,
+     "end": 299.695
+    },
+    {
+     "w": "to",
+     "start": 299.695,
+     "end": 300.055
+    },
+    {
+     "w": "let",
+     "start": 300.055,
+     "end": 300.215
+    },
+    {
+     "w": "the",
+     "start": 300.215,
+     "end": 300.375
+    },
+    {
+     "w": "6th",
+     "start": 300.375,
+     "end": 300.815
+    },
+    {
+     "w": "Army",
+     "start": 300.815,
+     "end": 301.035
+    },
+    {
+     "w": "break",
+     "start": 301.035,
+     "end": 301.415
+    },
+    {
+     "w": "out",
+     "start": 301.415,
+     "end": 301.615
+    },
+    {
+     "w": "towards",
+     "start": 301.615,
+     "end": 301.975
+    },
+    {
+     "w": "him.",
+     "start": 301.975,
+     "end": 302.235
+    },
+    {
+     "w": "Hitler",
+     "start": 303.055,
+     "end": 303.055
+    },
+    {
+     "w": "refuses.",
+     "start": 303.055,
+     "end": 303.475
+    }
+   ]
+  },
+  {
+   "scene": 36,
+   "text": "And Paulus hesitates. His tanks have fuel for barely thirty kilometres, not enough to close the gap.",
+   "start": 304.66,
+   "end": 311.211,
+   "words": [
+    {
+     "w": "And",
+     "start": 304.56,
+     "end": 304.76
+    },
+    {
+     "w": "Paulus",
+     "start": 304.76,
+     "end": 305.24
+    },
+    {
+     "w": "hesitates.",
+     "start": 305.24,
+     "end": 305.72
+    },
+    {
+     "w": "His",
+     "start": 306.5,
+     "end": 306.62
+    },
+    {
+     "w": "tanks",
+     "start": 306.62,
+     "end": 306.84
+    },
+    {
+     "w": "have",
+     "start": 306.84,
+     "end": 307.18
+    },
+    {
+     "w": "fuel",
+     "start": 307.18,
+     "end": 307.46
+    },
+    {
+     "w": "for",
+     "start": 307.46,
+     "end": 307.8
+    },
+    {
+     "w": "barely",
+     "start": 307.8,
+     "end": 308.04
+    },
+    {
+     "w": "thirty",
+     "start": 308.04,
+     "end": 308.79
+    },
+    {
+     "w": "kilometres,",
+     "start": 308.79,
+     "end": 309.54
+    },
+    {
+     "w": "not",
+     "start": 309.54,
+     "end": 309.78
+    },
+    {
+     "w": "enough",
+     "start": 309.78,
+     "end": 309.98
+    },
+    {
+     "w": "to",
+     "start": 309.98,
+     "end": 310.2
+    },
+    {
+     "w": "close",
+     "start": 310.2,
+     "end": 310.42
+    },
+    {
+     "w": "the",
+     "start": 310.42,
+     "end": 310.7
+    },
+    {
+     "w": "gap.",
+     "start": 310.7,
+     "end": 310.94
+    }
+   ]
+  },
+  {
+   "scene": 37,
+   "text": "The breakout even has a code name: Thunderclap. It can only begin on explicit orders. The order never comes.",
+   "start": 311.761,
+   "end": 318.78,
+   "words": [
+    {
+     "w": "The",
+     "start": 311.661,
+     "end": 311.821
+    },
+    {
+     "w": "breakout",
+     "start": 311.821,
+     "end": 312.041
+    },
+    {
+     "w": "even",
+     "start": 312.041,
+     "end": 312.601
+    },
+    {
+     "w": "has",
+     "start": 312.601,
+     "end": 312.801
+    },
+    {
+     "w": "a",
+     "start": 312.801,
+     "end": 312.941
+    },
+    {
+     "w": "code",
+     "start": 312.941,
+     "end": 313.121
+    },
+    {
+     "w": "name:",
+     "start": 313.121,
+     "end": 313.501
+    },
+    {
+     "w": "Thunderclap.",
+     "start": 313.901,
+     "end": 314.521
+    },
+    {
+     "w": "It",
+     "start": 315.021,
+     "end": 315.081
+    },
+    {
+     "w": "can",
+     "start": 315.081,
+     "end": 315.201
+    },
+    {
+     "w": "only",
+     "start": 315.201,
+     "end": 315.521
+    },
+    {
+     "w": "begin",
+     "start": 315.521,
+     "end": 315.861
+    },
+    {
+     "w": "on",
+     "start": 315.861,
+     "end": 316.101
+    },
+    {
+     "w": "explicit",
+     "start": 316.101,
+     "end": 316.481
+    },
+    {
+     "w": "orders.",
+     "start": 316.481,
+     "end": 316.941
+    },
+    {
+     "w": "The",
+     "start": 317.541,
+     "end": 317.541
+    },
+    {
+     "w": "order",
+     "start": 317.541,
+     "end": 317.741
+    },
+    {
+     "w": "never",
+     "start": 317.741,
+     "end": 317.981
+    },
+    {
+     "w": "comes.",
+     "start": 317.981,
+     "end": 318.381
+    }
+   ]
+  },
+  {
+   "scene": 38,
+   "text": "Then, far to the north-west, the Soviets strike again. Operation Little Saturn smashes the Italian army on the Don and threatens everything behind Manstein.",
+   "start": 319.33,
+   "end": 329.664,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 319.23,
+     "end": 319.53
+    },
+    {
+     "w": "far",
+     "start": 319.53,
+     "end": 319.83
+    },
+    {
+     "w": "to",
+     "start": 319.83,
+     "end": 320.07
+    },
+    {
+     "w": "the",
+     "start": 320.07,
+     "end": 320.17
+    },
+    {
+     "w": "north-west,",
+     "start": 320.17,
+     "end": 320.43
+    },
+    {
+     "w": "the",
+     "start": 321.17,
+     "end": 321.21
+    },
+    {
+     "w": "Soviets",
+     "start": 321.21,
+     "end": 321.61
+    },
+    {
+     "w": "strike",
+     "start": 321.61,
+     "end": 321.97
+    },
+    {
+     "w": "again.",
+     "start": 321.97,
+     "end": 322.39
+    },
+    {
+     "w": "Operation",
+     "start": 323.71,
+     "end": 323.71
+    },
+    {
+     "w": "Little",
+     "start": 323.71,
+     "end": 323.95
+    },
+    {
+     "w": "Saturn",
+     "start": 323.95,
+     "end": 324.39
+    },
+    {
+     "w": "smashes",
+     "start": 324.39,
+     "end": 325.07
+    },
+    {
+     "w": "the",
+     "start": 325.07,
+     "end": 325.33
+    },
+    {
+     "w": "Italian",
+     "start": 325.33,
+     "end": 325.69
+    },
+    {
+     "w": "army",
+     "start": 325.69,
+     "end": 326.11
+    },
+    {
+     "w": "on",
+     "start": 326.11,
+     "end": 326.41
+    },
+    {
+     "w": "the",
+     "start": 326.41,
+     "end": 326.51
+    },
+    {
+     "w": "Don",
+     "start": 326.51,
+     "end": 326.75
+    },
+    {
+     "w": "and",
+     "start": 326.75,
+     "end": 327.41
+    },
+    {
+     "w": "threatens",
+     "start": 327.41,
+     "end": 327.63
+    },
+    {
+     "w": "everything",
+     "start": 327.63,
+     "end": 328.17
+    },
+    {
+     "w": "behind",
+     "start": 328.17,
+     "end": 328.71
+    },
+    {
+     "w": "Manstein.",
+     "start": 328.71,
+     "end": 329.35
+    }
+   ]
+  },
+  {
+   "scene": 39,
+   "text": "That winter on the Don, Italy and Hungary between them lose more than two hundred thousand men killed, wounded or captured.",
+   "start": 330.214,
+   "end": 338.145,
+   "words": [
+    {
+     "w": "That",
+     "start": 330.114,
+     "end": 330.334
+    },
+    {
+     "w": "winter",
+     "start": 330.334,
+     "end": 330.534
+    },
+    {
+     "w": "on",
+     "start": 330.534,
+     "end": 330.854
+    },
+    {
+     "w": "the",
+     "start": 330.854,
+     "end": 330.994
+    },
+    {
+     "w": "Don,",
+     "start": 330.994,
+     "end": 331.794
+    },
+    {
+     "w": "Italy",
+     "start": 331.794,
+     "end": 331.874
+    },
+    {
+     "w": "and",
+     "start": 331.874,
+     "end": 332.214
+    },
+    {
+     "w": "Hungary",
+     "start": 332.214,
+     "end": 332.534
+    },
+    {
+     "w": "between",
+     "start": 332.534,
+     "end": 332.834
+    },
+    {
+     "w": "them",
+     "start": 332.834,
+     "end": 333.234
+    },
+    {
+     "w": "lose",
+     "start": 333.234,
+     "end": 333.734
+    },
+    {
+     "w": "more",
+     "start": 333.734,
+     "end": 334.134
+    },
+    {
+     "w": "than",
+     "start": 334.134,
+     "end": 334.314
+    },
+    {
+     "w": "two",
+     "start": 334.314,
+     "end": 334.674
+    },
+    {
+     "w": "hundred",
+     "start": 334.674,
+     "end": 335.034
+    },
+    {
+     "w": "thousand",
+     "start": 335.034,
+     "end": 335.394
+    },
+    {
+     "w": "men",
+     "start": 335.394,
+     "end": 335.614
+    },
+    {
+     "w": "killed,",
+     "start": 335.614,
+     "end": 336.054
+    },
+    {
+     "w": "wounded",
+     "start": 336.654,
+     "end": 336.914
+    },
+    {
+     "w": "or",
+     "start": 336.914,
+     "end": 337.414
+    },
+    {
+     "w": "captured.",
+     "start": 337.414,
+     "end": 337.714
+    }
+   ]
+  },
+  {
+   "scene": 40,
+   "text": "By the twenty-third of December, Winter Storm is over. Hoth's men turn back. For the soldiers in the pocket, the last road home has closed. And it is Christmas.",
+   "start": 338.695,
+   "end": 348.546,
+   "words": [
+    {
+     "w": "By",
+     "start": 338.595,
+     "end": 338.775
+    },
+    {
+     "w": "the",
+     "start": 338.775,
+     "end": 338.875
+    },
+    {
+     "w": "twenty-third",
+     "start": 338.875,
+     "end": 339.475
+    },
+    {
+     "w": "of",
+     "start": 339.475,
+     "end": 339.495
+    },
+    {
+     "w": "December,",
+     "start": 339.495,
+     "end": 339.995
+    },
+    {
+     "w": "Winter",
+     "start": 340.135,
+     "end": 340.235
+    },
+    {
+     "w": "Storm",
+     "start": 340.235,
+     "end": 340.635
+    },
+    {
+     "w": "is",
+     "start": 340.635,
+     "end": 341.015
+    },
+    {
+     "w": "over.",
+     "start": 341.015,
+     "end": 341.295
+    },
+    {
+     "w": "Hoth's",
+     "start": 341.295,
+     "end": 342.175
+    },
+    {
+     "w": "men",
+     "start": 342.175,
+     "end": 342.415
+    },
+    {
+     "w": "turn",
+     "start": 342.415,
+     "end": 342.715
+    },
+    {
+     "w": "back.",
+     "start": 342.715,
+     "end": 343.075
+    },
+    {
+     "w": "For",
+     "start": 343.775,
+     "end": 343.795
+    },
+    {
+     "w": "the",
+     "start": 343.795,
+     "end": 343.895
+    },
+    {
+     "w": "soldiers",
+     "start": 343.895,
+     "end": 344.275
+    },
+    {
+     "w": "in",
+     "start": 344.275,
+     "end": 344.635
+    },
+    {
+     "w": "the",
+     "start": 344.635,
+     "end": 344.715
+    },
+    {
+     "w": "pocket,",
+     "start": 344.715,
+     "end": 345.115
+    },
+    {
+     "w": "the",
+     "start": 345.335,
+     "end": 345.375
+    },
+    {
+     "w": "last",
+     "start": 345.375,
+     "end": 345.595
+    },
+    {
+     "w": "road",
+     "start": 345.595,
+     "end": 345.935
+    },
+    {
+     "w": "home",
+     "start": 345.935,
+     "end": 346.195
+    },
+    {
+     "w": "has",
+     "start": 346.195,
+     "end": 346.415
+    },
+    {
+     "w": "closed.",
+     "start": 346.415,
+     "end": 346.675
+    },
+    {
+     "w": "And",
+     "start": 347.495,
+     "end": 347.555
+    },
+    {
+     "w": "it",
+     "start": 347.555,
+     "end": 347.655
+    },
+    {
+     "w": "is",
+     "start": 347.655,
+     "end": 347.755
+    },
+    {
+     "w": "Christmas.",
+     "start": 347.755,
+     "end": 348.055
+    }
+   ]
+  },
+  {
+   "scene": 41,
+   "text": "Christmas Eve, 1942. Inside the pocket, men are dying of hunger, cold and disease. Frostbite turns to gangrene. Amputations are common.",
+   "start": 349.646,
+   "end": 360.273,
+   "words": [
+    {
+     "w": "Christmas",
+     "start": 349.546,
+     "end": 349.906
+    },
+    {
+     "w": "Eve,",
+     "start": 349.906,
+     "end": 350.266
+    },
+    {
+     "w": "1942.",
+     "start": 350.586,
+     "end": 351.406
+    },
+    {
+     "w": "Inside",
+     "start": 352.426,
+     "end": 352.426
+    },
+    {
+     "w": "the",
+     "start": 352.426,
+     "end": 352.726
+    },
+    {
+     "w": "pocket,",
+     "start": 352.726,
+     "end": 353.106
+    },
+    {
+     "w": "men",
+     "start": 353.106,
+     "end": 353.386
+    },
+    {
+     "w": "are",
+     "start": 353.386,
+     "end": 353.566
+    },
+    {
+     "w": "dying",
+     "start": 353.566,
+     "end": 353.866
+    },
+    {
+     "w": "of",
+     "start": 353.866,
+     "end": 354.066
+    },
+    {
+     "w": "hunger,",
+     "start": 354.066,
+     "end": 354.566
+    },
+    {
+     "w": "cold",
+     "start": 354.706,
+     "end": 354.926
+    },
+    {
+     "w": "and",
+     "start": 355.206,
+     "end": 355.306
+    },
+    {
+     "w": "disease.",
+     "start": 355.306,
+     "end": 355.586
+    },
+    {
+     "w": "Frostbite",
+     "start": 356.706,
+     "end": 357.006
+    },
+    {
+     "w": "turns",
+     "start": 357.006,
+     "end": 357.346
+    },
+    {
+     "w": "to",
+     "start": 357.346,
+     "end": 357.686
+    },
+    {
+     "w": "gangrene.",
+     "start": 357.686,
+     "end": 358.166
+    },
+    {
+     "w": "Amputations",
+     "start": 358.706,
+     "end": 359.206
+    },
+    {
+     "w": "are",
+     "start": 359.206,
+     "end": 359.606
+    },
+    {
+     "w": "common.",
+     "start": 359.606,
+     "end": 359.906
+    }
+   ]
+  },
+  {
+   "scene": 42,
+   "text": "A soldier later described a house where, in the porch, lay the skeleton of a horse, with only a few scraps of meat still clinging to its ribs.",
+   "start": 360.823,
+   "end": 369.58,
+   "words": [
+    {
+     "w": "A",
+     "start": 360.723,
+     "end": 360.883
+    },
+    {
+     "w": "soldier",
+     "start": 360.883,
+     "end": 361.343
+    },
+    {
+     "w": "later",
+     "start": 361.343,
+     "end": 361.643
+    },
+    {
+     "w": "described",
+     "start": 361.643,
+     "end": 362.023
+    },
+    {
+     "w": "a",
+     "start": 362.023,
+     "end": 362.343
+    },
+    {
+     "w": "house",
+     "start": 362.343,
+     "end": 362.663
+    },
+    {
+     "w": "where,",
+     "start": 362.663,
+     "end": 362.903
+    },
+    {
+     "w": "in",
+     "start": 363.083,
+     "end": 363.163
+    },
+    {
+     "w": "the",
+     "start": 363.163,
+     "end": 363.263
+    },
+    {
+     "w": "porch,",
+     "start": 363.263,
+     "end": 363.563
+    },
+    {
+     "w": "lay",
+     "start": 364.103,
+     "end": 364.263
+    },
+    {
+     "w": "the",
+     "start": 364.263,
+     "end": 364.423
+    },
+    {
+     "w": "skeleton",
+     "start": 364.423,
+     "end": 364.763
+    },
+    {
+     "w": "of",
+     "start": 364.763,
+     "end": 365.103
+    },
+    {
+     "w": "a",
+     "start": 365.103,
+     "end": 365.183
+    },
+    {
+     "w": "horse,",
+     "start": 365.183,
+     "end": 365.543
+    },
+    {
+     "w": "with",
+     "start": 366.143,
+     "end": 366.243
+    },
+    {
+     "w": "only",
+     "start": 366.243,
+     "end": 366.563
+    },
+    {
+     "w": "a",
+     "start": 366.563,
+     "end": 366.763
+    },
+    {
+     "w": "few",
+     "start": 366.763,
+     "end": 366.963
+    },
+    {
+     "w": "scraps",
+     "start": 366.963,
+     "end": 367.203
+    },
+    {
+     "w": "of",
+     "start": 367.203,
+     "end": 367.523
+    },
+    {
+     "w": "meat",
+     "start": 367.523,
+     "end": 367.743
+    },
+    {
+     "w": "still",
+     "start": 367.743,
+     "end": 368.123
+    },
+    {
+     "w": "clinging",
+     "start": 368.123,
+     "end": 368.403
+    },
+    {
+     "w": "to",
+     "start": 368.403,
+     "end": 368.743
+    },
+    {
+     "w": "its",
+     "start": 368.743,
+     "end": 368.903
+    },
+    {
+     "w": "ribs.",
+     "start": 368.903,
+     "end": 369.163
+    }
+   ]
+  },
+  {
+   "scene": 43,
+   "text": "In a bunker, a German army doctor named Kurt Reuber, also a Protestant pastor, takes a piece of charcoal and the back of a captured Soviet map.",
+   "start": 370.13,
+   "end": 379.775,
+   "words": [
+    {
+     "w": "In",
+     "start": 370.03,
+     "end": 370.21
+    },
+    {
+     "w": "a",
+     "start": 370.21,
+     "end": 370.27
+    },
+    {
+     "w": "bunker,",
+     "start": 370.27,
+     "end": 370.53
+    },
+    {
+     "w": "a",
+     "start": 370.97,
+     "end": 371.09
+    },
+    {
+     "w": "German",
+     "start": 371.09,
+     "end": 371.39
+    },
+    {
+     "w": "army",
+     "start": 371.39,
+     "end": 371.71
+    },
+    {
+     "w": "doctor",
+     "start": 371.71,
+     "end": 372.17
+    },
+    {
+     "w": "named",
+     "start": 372.17,
+     "end": 372.63
+    },
+    {
+     "w": "Kurt",
+     "start": 372.63,
+     "end": 372.93
+    },
+    {
+     "w": "Reuber,",
+     "start": 372.93,
+     "end": 373.79
+    },
+    {
+     "w": "also",
+     "start": 373.79,
+     "end": 374.41
+    },
+    {
+     "w": "a",
+     "start": 374.41,
+     "end": 374.57
+    },
+    {
+     "w": "Protestant",
+     "start": 374.57,
+     "end": 374.99
+    },
+    {
+     "w": "pastor,",
+     "start": 374.99,
+     "end": 375.41
+    },
+    {
+     "w": "takes",
+     "start": 376.01,
+     "end": 376.25
+    },
+    {
+     "w": "a",
+     "start": 376.25,
+     "end": 376.39
+    },
+    {
+     "w": "piece",
+     "start": 376.39,
+     "end": 376.59
+    },
+    {
+     "w": "of",
+     "start": 376.59,
+     "end": 376.75
+    },
+    {
+     "w": "charcoal",
+     "start": 376.75,
+     "end": 376.99
+    },
+    {
+     "w": "and",
+     "start": 376.99,
+     "end": 377.51
+    },
+    {
+     "w": "the",
+     "start": 377.51,
+     "end": 377.61
+    },
+    {
+     "w": "back",
+     "start": 377.61,
+     "end": 377.85
+    },
+    {
+     "w": "of",
+     "start": 377.85,
+     "end": 378.09
+    },
+    {
+     "w": "a",
+     "start": 378.09,
+     "end": 378.17
+    },
+    {
+     "w": "captured",
+     "start": 378.17,
+     "end": 378.55
+    },
+    {
+     "w": "Soviet",
+     "start": 378.55,
+     "end": 378.97
+    },
+    {
+     "w": "map.",
+     "start": 378.97,
+     "end": 379.47
+    }
+   ]
+  },
+  {
+   "scene": 44,
+   "text": "He draws a mother holding her child, wrapped in a shawl. Around it he writes three words. Light. Life. Love. Christmas in the Kessel, 1942.",
+   "start": 380.325,
+   "end": 390.187,
+   "words": [
+    {
+     "w": "He",
+     "start": 380.225,
+     "end": 380.405
+    },
+    {
+     "w": "draws",
+     "start": 380.405,
+     "end": 380.605
+    },
+    {
+     "w": "a",
+     "start": 380.605,
+     "end": 380.805
+    },
+    {
+     "w": "mother",
+     "start": 380.805,
+     "end": 380.965
+    },
+    {
+     "w": "holding",
+     "start": 380.965,
+     "end": 381.285
+    },
+    {
+     "w": "her",
+     "start": 381.285,
+     "end": 381.505
+    },
+    {
+     "w": "child,",
+     "start": 381.505,
+     "end": 381.925
+    },
+    {
+     "w": "wrapped",
+     "start": 381.925,
+     "end": 382.185
+    },
+    {
+     "w": "in",
+     "start": 382.185,
+     "end": 382.465
+    },
+    {
+     "w": "a",
+     "start": 382.465,
+     "end": 382.525
+    },
+    {
+     "w": "shawl.",
+     "start": 382.525,
+     "end": 383.065
+    },
+    {
+     "w": "Around",
+     "start": 383.465,
+     "end": 383.685
+    },
+    {
+     "w": "it",
+     "start": 383.685,
+     "end": 383.885
+    },
+    {
+     "w": "he",
+     "start": 383.885,
+     "end": 383.985
+    },
+    {
+     "w": "writes",
+     "start": 383.985,
+     "end": 384.205
+    },
+    {
+     "w": "three",
+     "start": 384.205,
+     "end": 384.505
+    },
+    {
+     "w": "words.",
+     "start": 384.505,
+     "end": 384.925
+    },
+    {
+     "w": "Light.",
+     "start": 385.385,
+     "end": 385.525
+    },
+    {
+     "w": "Life.",
+     "start": 386.525,
+     "end": 386.525
+    },
+    {
+     "w": "Love.",
+     "start": 386.825,
+     "end": 387.205
+    },
+    {
+     "w": "Christmas",
+     "start": 387.585,
+     "end": 387.865
+    },
+    {
+     "w": "in",
+     "start": 387.865,
+     "end": 388.205
+    },
+    {
+     "w": "the",
+     "start": 388.205,
+     "end": 388.305
+    },
+    {
+     "w": "Kessel,",
+     "start": 388.305,
+     "end": 388.545
+    },
+    {
+     "w": "1942.",
+     "start": 388.545,
+     "end": 389.385
+    }
+   ]
+  },
+  {
+   "scene": 45,
+   "text": "The drawing leaves Stalingrad on one of the last planes out. Today it hangs in the Kaiser Wilhelm Memorial Church in Berlin.",
+   "start": 390.737,
+   "end": 398.578,
+   "words": [
+    {
+     "w": "The",
+     "start": 390.637,
+     "end": 390.797
+    },
+    {
+     "w": "drawing",
+     "start": 390.797,
+     "end": 391.057
+    },
+    {
+     "w": "leaves",
+     "start": 391.057,
+     "end": 391.417
+    },
+    {
+     "w": "Stalingrad",
+     "start": 391.417,
+     "end": 392.197
+    },
+    {
+     "w": "on",
+     "start": 392.197,
+     "end": 392.597
+    },
+    {
+     "w": "one",
+     "start": 392.597,
+     "end": 392.757
+    },
+    {
+     "w": "of",
+     "start": 392.757,
+     "end": 392.817
+    },
+    {
+     "w": "the",
+     "start": 392.817,
+     "end": 392.937
+    },
+    {
+     "w": "last",
+     "start": 392.937,
+     "end": 393.137
+    },
+    {
+     "w": "planes",
+     "start": 393.137,
+     "end": 393.557
+    },
+    {
+     "w": "out.",
+     "start": 393.557,
+     "end": 393.897
+    },
+    {
+     "w": "Today",
+     "start": 394.817,
+     "end": 394.817
+    },
+    {
+     "w": "it",
+     "start": 394.817,
+     "end": 395.037
+    },
+    {
+     "w": "hangs",
+     "start": 395.037,
+     "end": 395.377
+    },
+    {
+     "w": "in",
+     "start": 395.377,
+     "end": 395.617
+    },
+    {
+     "w": "the",
+     "start": 395.617,
+     "end": 395.717
+    },
+    {
+     "w": "Kaiser",
+     "start": 395.717,
+     "end": 395.997
+    },
+    {
+     "w": "Wilhelm",
+     "start": 395.997,
+     "end": 396.517
+    },
+    {
+     "w": "Memorial",
+     "start": 396.517,
+     "end": 396.997
+    },
+    {
+     "w": "Church",
+     "start": 396.997,
+     "end": 397.577
+    },
+    {
+     "w": "in",
+     "start": 397.577,
+     "end": 397.917
+    },
+    {
+     "w": "Berlin.",
+     "start": 397.917,
+     "end": 398.117
+    }
+   ]
+  },
+  {
+   "scene": 46,
+   "text": "That Christmas, thousands of men write home. Historians have since studied more than eleven thousand letters sent from the pocket. For many families, they would be the last.",
+   "start": 399.128,
+   "end": 409.358,
+   "words": [
+    {
+     "w": "That",
+     "start": 399.028,
+     "end": 399.248
+    },
+    {
+     "w": "Christmas,",
+     "start": 399.248,
+     "end": 399.568
+    },
+    {
+     "w": "thousands",
+     "start": 399.568,
+     "end": 400.348
+    },
+    {
+     "w": "of",
+     "start": 400.348,
+     "end": 400.608
+    },
+    {
+     "w": "men",
+     "start": 400.608,
+     "end": 400.828
+    },
+    {
+     "w": "write",
+     "start": 400.828,
+     "end": 401.088
+    },
+    {
+     "w": "home.",
+     "start": 401.088,
+     "end": 401.388
+    },
+    {
+     "w": "Historians",
+     "start": 402.188,
+     "end": 402.688
+    },
+    {
+     "w": "have",
+     "start": 402.688,
+     "end": 402.988
+    },
+    {
+     "w": "since",
+     "start": 402.988,
+     "end": 403.168
+    },
+    {
+     "w": "studied",
+     "start": 403.168,
+     "end": 403.628
+    },
+    {
+     "w": "more",
+     "start": 403.628,
+     "end": 403.948
+    },
+    {
+     "w": "than",
+     "start": 403.948,
+     "end": 404.168
+    },
+    {
+     "w": "eleven",
+     "start": 404.168,
+     "end": 404.618
+    },
+    {
+     "w": "thousand",
+     "start": 404.618,
+     "end": 405.068
+    },
+    {
+     "w": "letters",
+     "start": 405.068,
+     "end": 405.448
+    },
+    {
+     "w": "sent",
+     "start": 405.448,
+     "end": 405.728
+    },
+    {
+     "w": "from",
+     "start": 405.728,
+     "end": 405.948
+    },
+    {
+     "w": "the",
+     "start": 405.948,
+     "end": 406.068
+    },
+    {
+     "w": "pocket.",
+     "start": 406.068,
+     "end": 406.388
+    },
+    {
+     "w": "For",
+     "start": 407.108,
+     "end": 407.148
+    },
+    {
+     "w": "many",
+     "start": 407.148,
+     "end": 407.288
+    },
+    {
+     "w": "families,",
+     "start": 407.288,
+     "end": 407.848
+    },
+    {
+     "w": "they",
+     "start": 408.248,
+     "end": 408.348
+    },
+    {
+     "w": "would",
+     "start": 408.348,
+     "end": 408.468
+    },
+    {
+     "w": "be",
+     "start": 408.468,
+     "end": 408.608
+    },
+    {
+     "w": "the",
+     "start": 408.608,
+     "end": 408.728
+    },
+    {
+     "w": "last.",
+     "start": 408.728,
+     "end": 408.968
+    }
+   ]
+  },
+  {
+   "scene": 47,
+   "text": "Back in Germany, the public is told almost nothing. The positive news reports quietly stop. The truth won't be announced until the end of January.",
+   "start": 409.908,
+   "end": 419.647,
+   "words": [
+    {
+     "w": "Back",
+     "start": 409.808,
+     "end": 410.048
+    },
+    {
+     "w": "in",
+     "start": 410.048,
+     "end": 410.268
+    },
+    {
+     "w": "Germany,",
+     "start": 410.268,
+     "end": 410.728
+    },
+    {
+     "w": "the",
+     "start": 411.088,
+     "end": 411.148
+    },
+    {
+     "w": "public",
+     "start": 411.148,
+     "end": 411.428
+    },
+    {
+     "w": "is",
+     "start": 411.428,
+     "end": 411.648
+    },
+    {
+     "w": "told",
+     "start": 411.648,
+     "end": 411.888
+    },
+    {
+     "w": "almost",
+     "start": 411.888,
+     "end": 412.328
+    },
+    {
+     "w": "nothing.",
+     "start": 412.328,
+     "end": 412.688
+    },
+    {
+     "w": "The",
+     "start": 413.588,
+     "end": 413.608
+    },
+    {
+     "w": "positive",
+     "start": 413.608,
+     "end": 414.028
+    },
+    {
+     "w": "news",
+     "start": 414.028,
+     "end": 414.388
+    },
+    {
+     "w": "reports",
+     "start": 414.388,
+     "end": 414.948
+    },
+    {
+     "w": "quietly",
+     "start": 414.948,
+     "end": 415.508
+    },
+    {
+     "w": "stop.",
+     "start": 415.508,
+     "end": 416.048
+    },
+    {
+     "w": "The",
+     "start": 416.728,
+     "end": 416.808
+    },
+    {
+     "w": "truth",
+     "start": 416.808,
+     "end": 417.068
+    },
+    {
+     "w": "won't",
+     "start": 417.068,
+     "end": 417.468
+    },
+    {
+     "w": "be",
+     "start": 417.468,
+     "end": 417.548
+    },
+    {
+     "w": "announced",
+     "start": 417.548,
+     "end": 417.868
+    },
+    {
+     "w": "until",
+     "start": 417.868,
+     "end": 418.308
+    },
+    {
+     "w": "the",
+     "start": 418.308,
+     "end": 418.468
+    },
+    {
+     "w": "end",
+     "start": 418.468,
+     "end": 418.688
+    },
+    {
+     "w": "of",
+     "start": 418.688,
+     "end": 418.808
+    },
+    {
+     "w": "January.",
+     "start": 418.808,
+     "end": 419.248
+    }
+   ]
+  },
+  {
+   "scene": 48,
+   "text": "In early January, Soviet envoys and loudspeakers offer surrender terms. They're refused.",
+   "start": 420.747,
+   "end": 426.62,
+   "words": [
+    {
+     "w": "In",
+     "start": 420.647,
+     "end": 420.827
+    },
+    {
+     "w": "early",
+     "start": 420.827,
+     "end": 421.027
+    },
+    {
+     "w": "January,",
+     "start": 421.027,
+     "end": 421.627
+    },
+    {
+     "w": "Soviet",
+     "start": 421.907,
+     "end": 422.347
+    },
+    {
+     "w": "envoys",
+     "start": 422.347,
+     "end": 422.867
+    },
+    {
+     "w": "and",
+     "start": 422.867,
+     "end": 423.127
+    },
+    {
+     "w": "loudspeakers",
+     "start": 423.127,
+     "end": 423.787
+    },
+    {
+     "w": "offer",
+     "start": 423.787,
+     "end": 424.087
+    },
+    {
+     "w": "surrender",
+     "start": 424.087,
+     "end": 424.427
+    },
+    {
+     "w": "terms.",
+     "start": 424.427,
+     "end": 424.867
+    },
+    {
+     "w": "They're",
+     "start": 425.667,
+     "end": 425.767
+    },
+    {
+     "w": "refused.",
+     "start": 425.767,
+     "end": 426.067
+    }
+   ]
+  },
+  {
+   "scene": 49,
+   "text": "On the tenth of January, Operation Ring begins, with nearly seven thousand guns, launchers and mortars.",
+   "start": 427.17,
+   "end": 433.69,
+   "words": [
+    {
+     "w": "On",
+     "start": 427.07,
+     "end": 427.27
+    },
+    {
+     "w": "the",
+     "start": 427.27,
+     "end": 427.33
+    },
+    {
+     "w": "tenth",
+     "start": 427.33,
+     "end": 427.65
+    },
+    {
+     "w": "of",
+     "start": 427.65,
+     "end": 427.65
+    },
+    {
+     "w": "January,",
+     "start": 427.65,
+     "end": 428.15
+    },
+    {
+     "w": "Operation",
+     "start": 428.35,
+     "end": 428.93
+    },
+    {
+     "w": "Ring",
+     "start": 428.93,
+     "end": 429.11
+    },
+    {
+     "w": "begins,",
+     "start": 429.11,
+     "end": 429.53
+    },
+    {
+     "w": "with",
+     "start": 429.53,
+     "end": 430.33
+    },
+    {
+     "w": "nearly",
+     "start": 430.33,
+     "end": 430.59
+    },
+    {
+     "w": "seven",
+     "start": 430.59,
+     "end": 431.09
+    },
+    {
+     "w": "thousand",
+     "start": 431.09,
+     "end": 431.59
+    },
+    {
+     "w": "guns,",
+     "start": 431.59,
+     "end": 431.89
+    },
+    {
+     "w": "launchers",
+     "start": 432.41,
+     "end": 432.59
+    },
+    {
+     "w": "and",
+     "start": 433.01,
+     "end": 433.03
+    },
+    {
+     "w": "mortars.",
+     "start": 433.03,
+     "end": 433.57
+    }
+   ]
+  },
+  {
+   "scene": 50,
+   "text": "The pocket shrinks. On the sixteenth, the main airfield at Pitomnik falls. By the twenty-second, the last one at Gumrak. No more supplies come in. No more wounded go out.",
+   "start": 434.24,
+   "end": 445.343,
+   "words": [
+    {
+     "w": "The",
+     "start": 434.14,
+     "end": 434.32
+    },
+    {
+     "w": "pocket",
+     "start": 434.32,
+     "end": 434.62
+    },
+    {
+     "w": "shrinks.",
+     "start": 434.62,
+     "end": 435.14
+    },
+    {
+     "w": "On",
+     "start": 435.88,
+     "end": 435.88
+    },
+    {
+     "w": "the",
+     "start": 435.88,
+     "end": 435.98
+    },
+    {
+     "w": "sixteenth,",
+     "start": 435.98,
+     "end": 436.68
+    },
+    {
+     "w": "the",
+     "start": 436.68,
+     "end": 436.74
+    },
+    {
+     "w": "main",
+     "start": 436.74,
+     "end": 436.96
+    },
+    {
+     "w": "airfield",
+     "start": 436.96,
+     "end": 437.56
+    },
+    {
+     "w": "at",
+     "start": 437.56,
+     "end": 437.74
+    },
+    {
+     "w": "Pitomnik",
+     "start": 437.74,
+     "end": 438.22
+    },
+    {
+     "w": "falls.",
+     "start": 438.22,
+     "end": 438.52
+    },
+    {
+     "w": "By",
+     "start": 439.16,
+     "end": 439.32
+    },
+    {
+     "w": "the",
+     "start": 439.32,
+     "end": 439.44
+    },
+    {
+     "w": "twenty-second,",
+     "start": 439.44,
+     "end": 440.2
+    },
+    {
+     "w": "the",
+     "start": 440.2,
+     "end": 440.26
+    },
+    {
+     "w": "last",
+     "start": 440.26,
+     "end": 440.46
+    },
+    {
+     "w": "one",
+     "start": 440.46,
+     "end": 440.8
+    },
+    {
+     "w": "at",
+     "start": 440.8,
+     "end": 440.96
+    },
+    {
+     "w": "Gumrak.",
+     "start": 440.96,
+     "end": 441.92
+    },
+    {
+     "w": "No",
+     "start": 441.92,
+     "end": 442.04
+    },
+    {
+     "w": "more",
+     "start": 442.04,
+     "end": 442.32
+    },
+    {
+     "w": "supplies",
+     "start": 442.32,
+     "end": 442.64
+    },
+    {
+     "w": "come",
+     "start": 442.64,
+     "end": 443.14
+    },
+    {
+     "w": "in.",
+     "start": 443.14,
+     "end": 443.38
+    },
+    {
+     "w": "No",
+     "start": 443.88,
+     "end": 444.0
+    },
+    {
+     "w": "more",
+     "start": 444.0,
+     "end": 444.32
+    },
+    {
+     "w": "wounded",
+     "start": 444.32,
+     "end": 444.58
+    },
+    {
+     "w": "go",
+     "start": 444.58,
+     "end": 444.9
+    },
+    {
+     "w": "out.",
+     "start": 444.9,
+     "end": 445.14
+    }
+   ]
+  },
+  {
+   "scene": 51,
+   "text": "On the twenty-eighth, the pocket is split in three.",
+   "start": 445.893,
+   "end": 448.521,
+   "words": [
+    {
+     "w": "On",
+     "start": 445.793,
+     "end": 446.013
+    },
+    {
+     "w": "the",
+     "start": 446.013,
+     "end": 446.093
+    },
+    {
+     "w": "twenty-eighth,",
+     "start": 446.093,
+     "end": 446.933
+    },
+    {
+     "w": "the",
+     "start": 446.933,
+     "end": 446.953
+    },
+    {
+     "w": "pocket",
+     "start": 446.953,
+     "end": 447.193
+    },
+    {
+     "w": "is",
+     "start": 447.193,
+     "end": 447.493
+    },
+    {
+     "w": "split",
+     "start": 447.493,
+     "end": 447.733
+    },
+    {
+     "w": "in",
+     "start": 447.733,
+     "end": 447.933
+    },
+    {
+     "w": "three.",
+     "start": 447.933,
+     "end": 448.253
+    }
+   ]
+  },
+  {
+   "scene": 52,
+   "text": "Then Hitler sends Paulus a promotion. He makes him a field marshal. No German field marshal had ever surrendered. The message is clear.",
+   "start": 449.071,
+   "end": 457.771,
+   "words": [
+    {
+     "w": "Then",
+     "start": 448.971,
+     "end": 449.231
+    },
+    {
+     "w": "Hitler",
+     "start": 449.231,
+     "end": 449.411
+    },
+    {
+     "w": "sends",
+     "start": 449.411,
+     "end": 449.971
+    },
+    {
+     "w": "Paulus",
+     "start": 449.971,
+     "end": 450.471
+    },
+    {
+     "w": "a",
+     "start": 450.471,
+     "end": 450.571
+    },
+    {
+     "w": "promotion.",
+     "start": 450.571,
+     "end": 450.791
+    },
+    {
+     "w": "He",
+     "start": 451.651,
+     "end": 451.671
+    },
+    {
+     "w": "makes",
+     "start": 451.671,
+     "end": 451.831
+    },
+    {
+     "w": "him",
+     "start": 451.831,
+     "end": 452.031
+    },
+    {
+     "w": "a",
+     "start": 452.031,
+     "end": 452.091
+    },
+    {
+     "w": "field",
+     "start": 452.091,
+     "end": 452.411
+    },
+    {
+     "w": "marshal.",
+     "start": 452.411,
+     "end": 453.011
+    },
+    {
+     "w": "No",
+     "start": 453.591,
+     "end": 453.631
+    },
+    {
+     "w": "German",
+     "start": 453.631,
+     "end": 453.951
+    },
+    {
+     "w": "field",
+     "start": 453.951,
+     "end": 454.311
+    },
+    {
+     "w": "marshal",
+     "start": 454.311,
+     "end": 454.931
+    },
+    {
+     "w": "had",
+     "start": 454.931,
+     "end": 455.091
+    },
+    {
+     "w": "ever",
+     "start": 455.091,
+     "end": 455.371
+    },
+    {
+     "w": "surrendered.",
+     "start": 455.371,
+     "end": 455.791
+    },
+    {
+     "w": "The",
+     "start": 456.431,
+     "end": 456.511
+    },
+    {
+     "w": "message",
+     "start": 456.511,
+     "end": 456.751
+    },
+    {
+     "w": "is",
+     "start": 456.751,
+     "end": 457.131
+    },
+    {
+     "w": "clear.",
+     "start": 457.131,
+     "end": 457.411
+    }
+   ]
+  },
+  {
+   "scene": 53,
+   "text": "Paulus doesn't take the hint. On the thirty-first of January, he surrenders.",
+   "start": 458.321,
+   "end": 463.009,
+   "words": [
+    {
+     "w": "Paulus",
+     "start": 458.321,
+     "end": 458.681
+    },
+    {
+     "w": "doesn't",
+     "start": 458.681,
+     "end": 459.021
+    },
+    {
+     "w": "take",
+     "start": 459.021,
+     "end": 459.221
+    },
+    {
+     "w": "the",
+     "start": 459.221,
+     "end": 459.441
+    },
+    {
+     "w": "hint.",
+     "start": 459.441,
+     "end": 459.661
+    },
+    {
+     "w": "On",
+     "start": 460.421,
+     "end": 460.421
+    },
+    {
+     "w": "the",
+     "start": 460.421,
+     "end": 460.521
+    },
+    {
+     "w": "thirty-first",
+     "start": 460.521,
+     "end": 461.281
+    },
+    {
+     "w": "of",
+     "start": 461.281,
+     "end": 461.341
+    },
+    {
+     "w": "January,",
+     "start": 461.341,
+     "end": 461.781
+    },
+    {
+     "w": "he",
+     "start": 462.121,
+     "end": 462.161
+    },
+    {
+     "w": "surrenders.",
+     "start": 462.161,
+     "end": 462.881
+    }
+   ]
+  },
+  {
+   "scene": 54,
+   "text": "On the second of February, the last Germans in the northern pocket lay down their arms. The 6th Army is the first of Hitler's field armies ever to surrender.",
+   "start": 463.559,
+   "end": 473.606,
+   "words": [
+    {
+     "w": "On",
+     "start": 463.459,
+     "end": 463.639
+    },
+    {
+     "w": "the",
+     "start": 463.639,
+     "end": 463.719
+    },
+    {
+     "w": "second",
+     "start": 463.719,
+     "end": 464.059
+    },
+    {
+     "w": "of",
+     "start": 464.059,
+     "end": 464.119
+    },
+    {
+     "w": "February,",
+     "start": 464.119,
+     "end": 464.499
+    },
+    {
+     "w": "the",
+     "start": 465.019,
+     "end": 465.099
+    },
+    {
+     "w": "last",
+     "start": 465.099,
+     "end": 465.299
+    },
+    {
+     "w": "Germans",
+     "start": 465.299,
+     "end": 465.699
+    },
+    {
+     "w": "in",
+     "start": 465.699,
+     "end": 466.159
+    },
+    {
+     "w": "the",
+     "start": 466.159,
+     "end": 466.279
+    },
+    {
+     "w": "northern",
+     "start": 466.279,
+     "end": 466.519
+    },
+    {
+     "w": "pocket",
+     "start": 466.519,
+     "end": 466.979
+    },
+    {
+     "w": "lay",
+     "start": 466.979,
+     "end": 467.399
+    },
+    {
+     "w": "down",
+     "start": 467.399,
+     "end": 467.719
+    },
+    {
+     "w": "their",
+     "start": 467.719,
+     "end": 467.899
+    },
+    {
+     "w": "arms.",
+     "start": 467.899,
+     "end": 468.259
+    },
+    {
+     "w": "The",
+     "start": 469.179,
+     "end": 469.239
+    },
+    {
+     "w": "6th",
+     "start": 469.239,
+     "end": 469.679
+    },
+    {
+     "w": "Army",
+     "start": 469.679,
+     "end": 469.879
+    },
+    {
+     "w": "is",
+     "start": 469.879,
+     "end": 470.279
+    },
+    {
+     "w": "the",
+     "start": 470.279,
+     "end": 470.419
+    },
+    {
+     "w": "first",
+     "start": 470.419,
+     "end": 470.719
+    },
+    {
+     "w": "of",
+     "start": 470.719,
+     "end": 470.959
+    },
+    {
+     "w": "Hitler's",
+     "start": 470.959,
+     "end": 471.479
+    },
+    {
+     "w": "field",
+     "start": 471.479,
+     "end": 471.679
+    },
+    {
+     "w": "armies",
+     "start": 471.679,
+     "end": 472.219
+    },
+    {
+     "w": "ever",
+     "start": 472.219,
+     "end": 472.679
+    },
+    {
+     "w": "to",
+     "start": 472.679,
+     "end": 472.939
+    },
+    {
+     "w": "surrender.",
+     "start": 472.939,
+     "end": 473.159
+    }
+   ]
+  },
+  {
+   "scene": 55,
+   "text": "By one count, of everyone trapped in November, around sixty thousand have died inside the pocket.",
+   "start": 474.156,
+   "end": 480.11,
+   "words": [
+    {
+     "w": "By",
+     "start": 474.056,
+     "end": 474.256
+    },
+    {
+     "w": "one",
+     "start": 474.256,
+     "end": 474.496
+    },
+    {
+     "w": "count,",
+     "start": 474.496,
+     "end": 474.856
+    },
+    {
+     "w": "of",
+     "start": 474.856,
+     "end": 475.196
+    },
+    {
+     "w": "everyone",
+     "start": 475.196,
+     "end": 475.556
+    },
+    {
+     "w": "trapped",
+     "start": 475.556,
+     "end": 475.936
+    },
+    {
+     "w": "in",
+     "start": 475.936,
+     "end": 476.196
+    },
+    {
+     "w": "November,",
+     "start": 476.196,
+     "end": 476.516
+    },
+    {
+     "w": "around",
+     "start": 477.156,
+     "end": 477.316
+    },
+    {
+     "w": "sixty",
+     "start": 477.316,
+     "end": 477.856
+    },
+    {
+     "w": "thousand",
+     "start": 477.856,
+     "end": 478.396
+    },
+    {
+     "w": "have",
+     "start": 478.396,
+     "end": 478.556
+    },
+    {
+     "w": "died",
+     "start": 478.556,
+     "end": 478.856
+    },
+    {
+     "w": "inside",
+     "start": 478.856,
+     "end": 479.276
+    },
+    {
+     "w": "the",
+     "start": 479.276,
+     "end": 479.576
+    },
+    {
+     "w": "pocket.",
+     "start": 479.576,
+     "end": 479.936
+    }
+   ]
+  },
+  {
+   "scene": 56,
+   "text": "In Germany, the regular radio programmes stop. State radio plays the slow movement of Bruckner's Seventh Symphony, then announces the defeat.",
+   "start": 480.66,
+   "end": 489.786,
+   "words": [
+    {
+     "w": "In",
+     "start": 480.56,
+     "end": 480.76
+    },
+    {
+     "w": "Germany,",
+     "start": 480.76,
+     "end": 481.16
+    },
+    {
+     "w": "the",
+     "start": 481.54,
+     "end": 481.62
+    },
+    {
+     "w": "regular",
+     "start": 481.62,
+     "end": 481.9
+    },
+    {
+     "w": "radio",
+     "start": 481.9,
+     "end": 482.32
+    },
+    {
+     "w": "programmes",
+     "start": 482.32,
+     "end": 483.3
+    },
+    {
+     "w": "stop.",
+     "start": 483.3,
+     "end": 484.28
+    },
+    {
+     "w": "State",
+     "start": 484.28,
+     "end": 484.28
+    },
+    {
+     "w": "radio",
+     "start": 484.28,
+     "end": 484.72
+    },
+    {
+     "w": "plays",
+     "start": 484.72,
+     "end": 485.06
+    },
+    {
+     "w": "the",
+     "start": 485.06,
+     "end": 485.32
+    },
+    {
+     "w": "slow",
+     "start": 485.32,
+     "end": 485.54
+    },
+    {
+     "w": "movement",
+     "start": 485.54,
+     "end": 486.04
+    },
+    {
+     "w": "of",
+     "start": 486.04,
+     "end": 486.32
+    },
+    {
+     "w": "Bruckner's",
+     "start": 486.32,
+     "end": 486.9
+    },
+    {
+     "w": "Seventh",
+     "start": 486.9,
+     "end": 487.76
+    },
+    {
+     "w": "Symphony,",
+     "start": 487.76,
+     "end": 487.76
+    },
+    {
+     "w": "then",
+     "start": 488.24,
+     "end": 488.38
+    },
+    {
+     "w": "announces",
+     "start": 488.38,
+     "end": 488.86
+    },
+    {
+     "w": "the",
+     "start": 488.86,
+     "end": 489.18
+    },
+    {
+     "w": "defeat.",
+     "start": 489.18,
+     "end": 489.42
+    }
+   ]
+  },
+  {
+   "scene": 57,
+   "text": "Around ninety-one thousand Germans walk into Soviet captivity: exhausted, starving, many already sick. Half are dead by spring, from hunger, typhus and the cold.",
+   "start": 490.886,
+   "end": 501.691,
+   "words": [
+    {
+     "w": "Around",
+     "start": 490.786,
+     "end": 491.046
+    },
+    {
+     "w": "ninety-one",
+     "start": 491.046,
+     "end": 491.596
+    },
+    {
+     "w": "thousand",
+     "start": 491.596,
+     "end": 492.146
+    },
+    {
+     "w": "Germans",
+     "start": 492.146,
+     "end": 492.466
+    },
+    {
+     "w": "walk",
+     "start": 492.466,
+     "end": 492.926
+    },
+    {
+     "w": "into",
+     "start": 492.926,
+     "end": 493.146
+    },
+    {
+     "w": "Soviet",
+     "start": 493.146,
+     "end": 493.586
+    },
+    {
+     "w": "captivity:",
+     "start": 493.586,
+     "end": 493.986
+    },
+    {
+     "w": "exhausted,",
+     "start": 494.826,
+     "end": 495.206
+    },
+    {
+     "w": "starving,",
+     "start": 495.746,
+     "end": 495.926
+    },
+    {
+     "w": "many",
+     "start": 496.386,
+     "end": 496.466
+    },
+    {
+     "w": "already",
+     "start": 496.466,
+     "end": 496.826
+    },
+    {
+     "w": "sick.",
+     "start": 496.826,
+     "end": 497.226
+    },
+    {
+     "w": "Half",
+     "start": 498.026,
+     "end": 498.166
+    },
+    {
+     "w": "are",
+     "start": 498.166,
+     "end": 498.326
+    },
+    {
+     "w": "dead",
+     "start": 498.326,
+     "end": 498.526
+    },
+    {
+     "w": "by",
+     "start": 498.526,
+     "end": 498.766
+    },
+    {
+     "w": "spring,",
+     "start": 498.766,
+     "end": 499.106
+    },
+    {
+     "w": "from",
+     "start": 499.106,
+     "end": 499.706
+    },
+    {
+     "w": "hunger,",
+     "start": 499.706,
+     "end": 500.146
+    },
+    {
+     "w": "typhus",
+     "start": 500.326,
+     "end": 500.786
+    },
+    {
+     "w": "and",
+     "start": 500.906,
+     "end": 500.946
+    },
+    {
+     "w": "the",
+     "start": 500.946,
+     "end": 501.046
+    },
+    {
+     "w": "cold.",
+     "start": 501.046,
+     "end": 501.266
+    }
+   ]
+  },
+  {
+   "scene": 58,
+   "text": "Paulus survives. He later testifies at Nuremberg, for the prosecution.",
+   "start": 502.241,
+   "end": 507.021,
+   "words": [
+    {
+     "w": "Paulus",
+     "start": 502.141,
+     "end": 502.601
+    },
+    {
+     "w": "survives.",
+     "start": 502.601,
+     "end": 502.901
+    },
+    {
+     "w": "He",
+     "start": 503.921,
+     "end": 503.941
+    },
+    {
+     "w": "later",
+     "start": 503.941,
+     "end": 504.161
+    },
+    {
+     "w": "testifies",
+     "start": 504.161,
+     "end": 504.761
+    },
+    {
+     "w": "at",
+     "start": 504.761,
+     "end": 505.061
+    },
+    {
+     "w": "Nuremberg,",
+     "start": 505.061,
+     "end": 505.561
+    },
+    {
+     "w": "for",
+     "start": 505.561,
+     "end": 506.001
+    },
+    {
+     "w": "the",
+     "start": 506.001,
+     "end": 506.101
+    },
+    {
+     "w": "prosecution.",
+     "start": 506.101,
+     "end": 506.581
+    }
+   ]
+  },
+  {
+   "scene": 59,
+   "text": "For the others, the war doesn't end in 1945. Only in 1955, after the West German chancellor Konrad Adenauer pleads in Moscow, do the last survivors come home. Of the ninety-one thousand, about five to six thousand.",
+   "start": 507.571,
+   "end": 524.28,
+   "words": [
+    {
+     "w": "For",
+     "start": 507.471,
+     "end": 507.671
+    },
+    {
+     "w": "the",
+     "start": 507.671,
+     "end": 507.791
+    },
+    {
+     "w": "others,",
+     "start": 507.791,
+     "end": 508.011
+    },
+    {
+     "w": "the",
+     "start": 508.291,
+     "end": 508.351
+    },
+    {
+     "w": "war",
+     "start": 508.351,
+     "end": 508.591
+    },
+    {
+     "w": "doesn't",
+     "start": 508.591,
+     "end": 509.031
+    },
+    {
+     "w": "end",
+     "start": 509.031,
+     "end": 509.311
+    },
+    {
+     "w": "in",
+     "start": 509.311,
+     "end": 509.511
+    },
+    {
+     "w": "1945.",
+     "start": 509.511,
+     "end": 510.211
+    },
+    {
+     "w": "Only",
+     "start": 511.531,
+     "end": 511.811
+    },
+    {
+     "w": "in",
+     "start": 511.811,
+     "end": 511.951
+    },
+    {
+     "w": "1955,",
+     "start": 511.951,
+     "end": 512.731
+    },
+    {
+     "w": "after",
+     "start": 513.071,
+     "end": 513.951
+    },
+    {
+     "w": "the",
+     "start": 513.951,
+     "end": 514.111
+    },
+    {
+     "w": "West",
+     "start": 514.111,
+     "end": 514.291
+    },
+    {
+     "w": "German",
+     "start": 514.291,
+     "end": 514.651
+    },
+    {
+     "w": "chancellor",
+     "start": 514.651,
+     "end": 515.271
+    },
+    {
+     "w": "Konrad",
+     "start": 515.271,
+     "end": 515.991
+    },
+    {
+     "w": "Adenauer",
+     "start": 515.991,
+     "end": 516.711
+    },
+    {
+     "w": "pleads",
+     "start": 516.711,
+     "end": 517.191
+    },
+    {
+     "w": "in",
+     "start": 517.191,
+     "end": 517.371
+    },
+    {
+     "w": "Moscow,",
+     "start": 517.371,
+     "end": 517.631
+    },
+    {
+     "w": "do",
+     "start": 518.291,
+     "end": 518.491
+    },
+    {
+     "w": "the",
+     "start": 518.491,
+     "end": 518.611
+    },
+    {
+     "w": "last",
+     "start": 518.611,
+     "end": 518.851
+    },
+    {
+     "w": "survivors",
+     "start": 518.851,
+     "end": 519.291
+    },
+    {
+     "w": "come",
+     "start": 519.291,
+     "end": 519.771
+    },
+    {
+     "w": "home.",
+     "start": 519.771,
+     "end": 520.151
+    },
+    {
+     "w": "Of",
+     "start": 520.971,
+     "end": 520.991
+    },
+    {
+     "w": "the",
+     "start": 520.991,
+     "end": 521.091
+    },
+    {
+     "w": "ninety-one",
+     "start": 521.091,
+     "end": 521.741
+    },
+    {
+     "w": "thousand,",
+     "start": 521.741,
+     "end": 522.391
+    },
+    {
+     "w": "about",
+     "start": 522.391,
+     "end": 522.571
+    },
+    {
+     "w": "five",
+     "start": 522.571,
+     "end": 523.171
+    },
+    {
+     "w": "to",
+     "start": 523.171,
+     "end": 523.271
+    },
+    {
+     "w": "six",
+     "start": 523.271,
+     "end": 523.775
+    },
+    {
+     "w": "thousand.",
+     "start": 523.775,
+     "end": 524.28
+    }
+   ]
+  },
+  {
+   "scene": 60,
+   "text": "So why did Hitler lose Stalingrad? Not through one mistake, but a chain of them.",
+   "start": 524.83,
+   "end": 529.823,
+   "words": [
+    {
+     "w": "So",
+     "start": 524.73,
+     "end": 524.97
+    },
+    {
+     "w": "why",
+     "start": 524.97,
+     "end": 525.23
+    },
+    {
+     "w": "did",
+     "start": 525.23,
+     "end": 525.43
+    },
+    {
+     "w": "Hitler",
+     "start": 525.43,
+     "end": 525.59
+    },
+    {
+     "w": "lose",
+     "start": 525.59,
+     "end": 526.17
+    },
+    {
+     "w": "Stalingrad?",
+     "start": 526.17,
+     "end": 526.75
+    },
+    {
+     "w": "Not",
+     "start": 527.43,
+     "end": 527.53
+    },
+    {
+     "w": "through",
+     "start": 527.53,
+     "end": 527.83
+    },
+    {
+     "w": "one",
+     "start": 527.83,
+     "end": 528.07
+    },
+    {
+     "w": "mistake,",
+     "start": 528.07,
+     "end": 528.49
+    },
+    {
+     "w": "but",
+     "start": 528.49,
+     "end": 528.85
+    },
+    {
+     "w": "a",
+     "start": 528.85,
+     "end": 528.93
+    },
+    {
+     "w": "chain",
+     "start": 528.93,
+     "end": 529.15
+    },
+    {
+     "w": "of",
+     "start": 529.15,
+     "end": 529.45
+    },
+    {
+     "w": "them.",
+     "start": 529.45,
+     "end": 529.63
+    }
+   ]
+  },
+  {
+   "scene": 61,
+   "text": "One: he drove his strongest army deep into a city and left its flanks to weaker allies. Two: his intelligence missed whole armies gathering in plain sight.",
+   "start": 530.373,
+   "end": 540.67,
+   "words": [
+    {
+     "w": "One:",
+     "start": 530.273,
+     "end": 530.573
+    },
+    {
+     "w": "he",
+     "start": 530.773,
+     "end": 530.853
+    },
+    {
+     "w": "drove",
+     "start": 530.853,
+     "end": 531.013
+    },
+    {
+     "w": "his",
+     "start": 531.013,
+     "end": 531.273
+    },
+    {
+     "w": "strongest",
+     "start": 531.273,
+     "end": 531.573
+    },
+    {
+     "w": "army",
+     "start": 531.573,
+     "end": 532.133
+    },
+    {
+     "w": "deep",
+     "start": 532.133,
+     "end": 532.453
+    },
+    {
+     "w": "into",
+     "start": 532.453,
+     "end": 532.773
+    },
+    {
+     "w": "a",
+     "start": 532.773,
+     "end": 532.893
+    },
+    {
+     "w": "city",
+     "start": 532.893,
+     "end": 533.173
+    },
+    {
+     "w": "and",
+     "start": 533.173,
+     "end": 533.733
+    },
+    {
+     "w": "left",
+     "start": 533.733,
+     "end": 533.893
+    },
+    {
+     "w": "its",
+     "start": 533.893,
+     "end": 534.153
+    },
+    {
+     "w": "flanks",
+     "start": 534.153,
+     "end": 534.513
+    },
+    {
+     "w": "to",
+     "start": 534.513,
+     "end": 534.713
+    },
+    {
+     "w": "weaker",
+     "start": 534.713,
+     "end": 534.873
+    },
+    {
+     "w": "allies.",
+     "start": 534.873,
+     "end": 535.393
+    },
+    {
+     "w": "Two:",
+     "start": 536.473,
+     "end": 536.473
+    },
+    {
+     "w": "his",
+     "start": 536.933,
+     "end": 537.253
+    },
+    {
+     "w": "intelligence",
+     "start": 537.253,
+     "end": 537.673
+    },
+    {
+     "w": "missed",
+     "start": 537.673,
+     "end": 538.113
+    },
+    {
+     "w": "whole",
+     "start": 538.113,
+     "end": 538.433
+    },
+    {
+     "w": "armies",
+     "start": 538.433,
+     "end": 538.973
+    },
+    {
+     "w": "gathering",
+     "start": 538.973,
+     "end": 539.473
+    },
+    {
+     "w": "in",
+     "start": 539.473,
+     "end": 539.773
+    },
+    {
+     "w": "plain",
+     "start": 539.773,
+     "end": 539.993
+    },
+    {
+     "w": "sight.",
+     "start": 539.993,
+     "end": 540.433
+    }
+   ]
+  },
+  {
+   "scene": 62,
+   "text": "Three: when the trap closed, he forbade a breakout while the army still had strength. Four: he trusted a promise the Luftwaffe could not keep.",
+   "start": 541.22,
+   "end": 549.869,
+   "words": [
+    {
+     "w": "Three:",
+     "start": 541.12,
+     "end": 541.48
+    },
+    {
+     "w": "when",
+     "start": 541.72,
+     "end": 541.8
+    },
+    {
+     "w": "the",
+     "start": 541.8,
+     "end": 541.92
+    },
+    {
+     "w": "trap",
+     "start": 541.92,
+     "end": 542.12
+    },
+    {
+     "w": "closed,",
+     "start": 542.12,
+     "end": 542.46
+    },
+    {
+     "w": "he",
+     "start": 543.0,
+     "end": 543.02
+    },
+    {
+     "w": "forbade",
+     "start": 543.02,
+     "end": 543.4
+    },
+    {
+     "w": "a",
+     "start": 543.4,
+     "end": 543.46
+    },
+    {
+     "w": "breakout",
+     "start": 543.46,
+     "end": 543.78
+    },
+    {
+     "w": "while",
+     "start": 543.78,
+     "end": 544.22
+    },
+    {
+     "w": "the",
+     "start": 544.22,
+     "end": 544.36
+    },
+    {
+     "w": "army",
+     "start": 544.36,
+     "end": 544.66
+    },
+    {
+     "w": "still",
+     "start": 544.66,
+     "end": 545.04
+    },
+    {
+     "w": "had",
+     "start": 545.04,
+     "end": 545.26
+    },
+    {
+     "w": "strength.",
+     "start": 545.26,
+     "end": 545.58
+    },
+    {
+     "w": "Four:",
+     "start": 546.68,
+     "end": 546.68
+    },
+    {
+     "w": "he",
+     "start": 547.1,
+     "end": 547.32
+    },
+    {
+     "w": "trusted",
+     "start": 547.32,
+     "end": 547.56
+    },
+    {
+     "w": "a",
+     "start": 547.56,
+     "end": 547.78
+    },
+    {
+     "w": "promise",
+     "start": 547.78,
+     "end": 548.12
+    },
+    {
+     "w": "the",
+     "start": 548.12,
+     "end": 548.4
+    },
+    {
+     "w": "Luftwaffe",
+     "start": 548.4,
+     "end": 548.9
+    },
+    {
+     "w": "could",
+     "start": 548.9,
+     "end": 549.1
+    },
+    {
+     "w": "not",
+     "start": 549.1,
+     "end": 549.3
+    },
+    {
+     "w": "keep.",
+     "start": 549.3,
+     "end": 549.58
+    }
+   ]
+  },
+  {
+   "scene": 63,
+   "text": "And five: when rescue came within forty-eight kilometres, he still said no.",
+   "start": 550.419,
+   "end": 555.139,
+   "words": [
+    {
+     "w": "And",
+     "start": 550.319,
+     "end": 550.519
+    },
+    {
+     "w": "five:",
+     "start": 550.519,
+     "end": 550.799
+    },
+    {
+     "w": "when",
+     "start": 551.139,
+     "end": 551.299
+    },
+    {
+     "w": "rescue",
+     "start": 551.299,
+     "end": 551.519
+    },
+    {
+     "w": "came",
+     "start": 551.519,
+     "end": 551.959
+    },
+    {
+     "w": "within",
+     "start": 551.959,
+     "end": 552.179
+    },
+    {
+     "w": "forty-eight",
+     "start": 552.179,
+     "end": 553.129
+    },
+    {
+     "w": "kilometres,",
+     "start": 553.129,
+     "end": 554.079
+    },
+    {
+     "w": "he",
+     "start": 554.079,
+     "end": 554.139
+    },
+    {
+     "w": "still",
+     "start": 554.139,
+     "end": 554.379
+    },
+    {
+     "w": "said",
+     "start": 554.379,
+     "end": 554.619
+    },
+    {
+     "w": "no.",
+     "start": 554.619,
+     "end": 554.899
+    }
+   ]
+  },
+  {
+   "scene": 64,
+   "text": "Each of these was a choice. And at every step, Hitler chose prestige over his soldiers.",
+   "start": 555.689,
+   "end": 561.125,
+   "words": [
+    {
+     "w": "Each",
+     "start": 555.589,
+     "end": 555.869
+    },
+    {
+     "w": "of",
+     "start": 555.869,
+     "end": 555.989
+    },
+    {
+     "w": "these",
+     "start": 555.989,
+     "end": 556.149
+    },
+    {
+     "w": "was",
+     "start": 556.149,
+     "end": 556.429
+    },
+    {
+     "w": "a",
+     "start": 556.429,
+     "end": 556.569
+    },
+    {
+     "w": "choice.",
+     "start": 556.569,
+     "end": 556.809
+    },
+    {
+     "w": "And",
+     "start": 557.469,
+     "end": 557.729
+    },
+    {
+     "w": "at",
+     "start": 557.729,
+     "end": 557.809
+    },
+    {
+     "w": "every",
+     "start": 557.809,
+     "end": 558.069
+    },
+    {
+     "w": "step,",
+     "start": 558.069,
+     "end": 558.509
+    },
+    {
+     "w": "Hitler",
+     "start": 558.509,
+     "end": 558.829
+    },
+    {
+     "w": "chose",
+     "start": 558.829,
+     "end": 559.349
+    },
+    {
+     "w": "prestige",
+     "start": 559.349,
+     "end": 559.489
+    },
+    {
+     "w": "over",
+     "start": 559.489,
+     "end": 560.149
+    },
+    {
+     "w": "his",
+     "start": 560.149,
+     "end": 560.289
+    },
+    {
+     "w": "soldiers.",
+     "start": 560.289,
+     "end": 560.629
+    }
+   ]
+  },
+  {
+   "scene": 65,
+   "text": "The cost was staggering. The Soviet Union suffered more than a million casualties. Germany and its allies lost hundreds of thousands. It was the deadliest battle of the Second World War.",
+   "start": 561.675,
+   "end": 573.658,
+   "words": [
+    {
+     "w": "The",
+     "start": 561.575,
+     "end": 561.755
+    },
+    {
+     "w": "cost",
+     "start": 561.755,
+     "end": 562.015
+    },
+    {
+     "w": "was",
+     "start": 562.015,
+     "end": 562.295
+    },
+    {
+     "w": "staggering.",
+     "start": 562.295,
+     "end": 562.755
+    },
+    {
+     "w": "The",
+     "start": 563.575,
+     "end": 563.595
+    },
+    {
+     "w": "Soviet",
+     "start": 563.595,
+     "end": 563.895
+    },
+    {
+     "w": "Union",
+     "start": 563.895,
+     "end": 564.355
+    },
+    {
+     "w": "suffered",
+     "start": 564.355,
+     "end": 564.815
+    },
+    {
+     "w": "more",
+     "start": 564.815,
+     "end": 565.235
+    },
+    {
+     "w": "than",
+     "start": 565.235,
+     "end": 565.475
+    },
+    {
+     "w": "a",
+     "start": 565.475,
+     "end": 565.555
+    },
+    {
+     "w": "million",
+     "start": 565.555,
+     "end": 565.895
+    },
+    {
+     "w": "casualties.",
+     "start": 565.895,
+     "end": 566.395
+    },
+    {
+     "w": "Germany",
+     "start": 567.375,
+     "end": 567.775
+    },
+    {
+     "w": "and",
+     "start": 567.775,
+     "end": 568.075
+    },
+    {
+     "w": "its",
+     "start": 568.075,
+     "end": 568.215
+    },
+    {
+     "w": "allies",
+     "start": 568.215,
+     "end": 568.515
+    },
+    {
+     "w": "lost",
+     "start": 568.515,
+     "end": 569.055
+    },
+    {
+     "w": "hundreds",
+     "start": 569.055,
+     "end": 569.495
+    },
+    {
+     "w": "of",
+     "start": 569.495,
+     "end": 569.735
+    },
+    {
+     "w": "thousands.",
+     "start": 569.735,
+     "end": 570.115
+    },
+    {
+     "w": "It",
+     "start": 570.855,
+     "end": 570.955
+    },
+    {
+     "w": "was",
+     "start": 570.955,
+     "end": 571.075
+    },
+    {
+     "w": "the",
+     "start": 571.075,
+     "end": 571.215
+    },
+    {
+     "w": "deadliest",
+     "start": 571.215,
+     "end": 571.515
+    },
+    {
+     "w": "battle",
+     "start": 571.515,
+     "end": 572.075
+    },
+    {
+     "w": "of",
+     "start": 572.075,
+     "end": 572.355
+    },
+    {
+     "w": "the",
+     "start": 572.355,
+     "end": 572.455
+    },
+    {
+     "w": "Second",
+     "start": 572.455,
+     "end": 572.755
+    },
+    {
+     "w": "World",
+     "start": 572.755,
+     "end": 573.035
+    },
+    {
+     "w": "War.",
+     "start": 573.035,
+     "end": 573.455
+    }
+   ]
+  },
+  {
+   "scene": 66,
+   "text": "On the day it ended, an American journalist wrote that Stalingrad was the Marne, Verdun and the Second Marne of the last war, rolled into one.",
+   "start": 574.208,
+   "end": 583.342,
+   "words": [
+    {
+     "w": "On",
+     "start": 574.108,
+     "end": 574.308
+    },
+    {
+     "w": "the",
+     "start": 574.308,
+     "end": 574.408
+    },
+    {
+     "w": "day",
+     "start": 574.408,
+     "end": 574.608
+    },
+    {
+     "w": "it",
+     "start": 574.608,
+     "end": 574.828
+    },
+    {
+     "w": "ended,",
+     "start": 574.828,
+     "end": 575.168
+    },
+    {
+     "w": "an",
+     "start": 575.688,
+     "end": 575.748
+    },
+    {
+     "w": "American",
+     "start": 575.748,
+     "end": 576.068
+    },
+    {
+     "w": "journalist",
+     "start": 576.068,
+     "end": 576.488
+    },
+    {
+     "w": "wrote",
+     "start": 576.488,
+     "end": 577.008
+    },
+    {
+     "w": "that",
+     "start": 577.008,
+     "end": 577.268
+    },
+    {
+     "w": "Stalingrad",
+     "start": 577.268,
+     "end": 578.008
+    },
+    {
+     "w": "was",
+     "start": 578.008,
+     "end": 578.268
+    },
+    {
+     "w": "the",
+     "start": 578.268,
+     "end": 578.428
+    },
+    {
+     "w": "Marne,",
+     "start": 578.428,
+     "end": 578.988
+    },
+    {
+     "w": "Verdun",
+     "start": 578.988,
+     "end": 579.848
+    },
+    {
+     "w": "and",
+     "start": 579.848,
+     "end": 580.048
+    },
+    {
+     "w": "the",
+     "start": 580.048,
+     "end": 580.168
+    },
+    {
+     "w": "Second",
+     "start": 580.168,
+     "end": 580.468
+    },
+    {
+     "w": "Marne",
+     "start": 580.468,
+     "end": 580.888
+    },
+    {
+     "w": "of",
+     "start": 580.888,
+     "end": 580.988
+    },
+    {
+     "w": "the",
+     "start": 580.988,
+     "end": 581.088
+    },
+    {
+     "w": "last",
+     "start": 581.088,
+     "end": 581.268
+    },
+    {
+     "w": "war,",
+     "start": 581.268,
+     "end": 581.708
+    },
+    {
+     "w": "rolled",
+     "start": 581.708,
+     "end": 582.388
+    },
+    {
+     "w": "into",
+     "start": 582.388,
+     "end": 582.868
+    },
+    {
+     "w": "one.",
+     "start": 582.868,
+     "end": 583.128
+    }
+   ]
+  },
+  {
+   "scene": 67,
+   "text": "The tide on the Eastern Front had turned. The road that began on the Volga would end, two years later, in Berlin.",
+   "start": 583.892,
+   "end": 591.072,
+   "words": [
+    {
+     "w": "The",
+     "start": 583.792,
+     "end": 583.972
+    },
+    {
+     "w": "tide",
+     "start": 583.972,
+     "end": 584.232
+    },
+    {
+     "w": "on",
+     "start": 584.232,
+     "end": 584.532
+    },
+    {
+     "w": "the",
+     "start": 584.532,
+     "end": 584.652
+    },
+    {
+     "w": "Eastern",
+     "start": 584.652,
+     "end": 585.012
+    },
+    {
+     "w": "Front",
+     "start": 585.012,
+     "end": 585.312
+    },
+    {
+     "w": "had",
+     "start": 585.312,
+     "end": 585.512
+    },
+    {
+     "w": "turned.",
+     "start": 585.512,
+     "end": 585.772
+    },
+    {
+     "w": "The",
+     "start": 586.632,
+     "end": 586.712
+    },
+    {
+     "w": "road",
+     "start": 586.712,
+     "end": 586.952
+    },
+    {
+     "w": "that",
+     "start": 586.952,
+     "end": 587.232
+    },
+    {
+     "w": "began",
+     "start": 587.232,
+     "end": 587.572
+    },
+    {
+     "w": "on",
+     "start": 587.572,
+     "end": 587.852
+    },
+    {
+     "w": "the",
+     "start": 587.852,
+     "end": 587.972
+    },
+    {
+     "w": "Volga",
+     "start": 587.972,
+     "end": 588.432
+    },
+    {
+     "w": "would",
+     "start": 588.432,
+     "end": 588.592
+    },
+    {
+     "w": "end,",
+     "start": 588.592,
+     "end": 588.892
+    },
+    {
+     "w": "two",
+     "start": 588.892,
+     "end": 589.472
+    },
+    {
+     "w": "years",
+     "start": 589.472,
+     "end": 589.752
+    },
+    {
+     "w": "later,",
+     "start": 589.752,
+     "end": 590.132
+    },
+    {
+     "w": "in",
+     "start": 590.132,
+     "end": 590.392
+    },
+    {
+     "w": "Berlin.",
+     "start": 590.392,
+     "end": 590.572
+    }
+   ]
+  },
+  {
+   "scene": 68,
+   "text": "And in a Berlin church, a charcoal Madonna drawn on the back of a map still carries three words, written by a doctor in a frozen bunker at Christmas, 1942. Light. Life. Love.",
+   "start": 591.622,
+   "end": 604.05,
+   "words": [
+    {
+     "w": "And",
+     "start": 591.522,
+     "end": 591.702
+    },
+    {
+     "w": "in",
+     "start": 591.702,
+     "end": 591.782
+    },
+    {
+     "w": "a",
+     "start": 591.782,
+     "end": 591.842
+    },
+    {
+     "w": "Berlin",
+     "start": 591.842,
+     "end": 592.022
+    },
+    {
+     "w": "church,",
+     "start": 592.022,
+     "end": 592.522
+    },
+    {
+     "w": "a",
+     "start": 592.902,
+     "end": 592.922
+    },
+    {
+     "w": "charcoal",
+     "start": 592.922,
+     "end": 593.262
+    },
+    {
+     "w": "Madonna",
+     "start": 593.262,
+     "end": 593.622
+    },
+    {
+     "w": "drawn",
+     "start": 593.622,
+     "end": 594.162
+    },
+    {
+     "w": "on",
+     "start": 594.162,
+     "end": 594.422
+    },
+    {
+     "w": "the",
+     "start": 594.422,
+     "end": 594.522
+    },
+    {
+     "w": "back",
+     "start": 594.522,
+     "end": 594.722
+    },
+    {
+     "w": "of",
+     "start": 594.722,
+     "end": 594.862
+    },
+    {
+     "w": "a",
+     "start": 594.862,
+     "end": 594.942
+    },
+    {
+     "w": "map",
+     "start": 594.942,
+     "end": 595.102
+    },
+    {
+     "w": "still",
+     "start": 595.102,
+     "end": 595.382
+    },
+    {
+     "w": "carries",
+     "start": 595.382,
+     "end": 595.742
+    },
+    {
+     "w": "three",
+     "start": 595.742,
+     "end": 596.042
+    },
+    {
+     "w": "words,",
+     "start": 596.042,
+     "end": 596.502
+    },
+    {
+     "w": "written",
+     "start": 596.502,
+     "end": 597.122
+    },
+    {
+     "w": "by",
+     "start": 597.122,
+     "end": 597.382
+    },
+    {
+     "w": "a",
+     "start": 597.382,
+     "end": 597.502
+    },
+    {
+     "w": "doctor",
+     "start": 597.502,
+     "end": 597.802
+    },
+    {
+     "w": "in",
+     "start": 597.802,
+     "end": 598.102
+    },
+    {
+     "w": "a",
+     "start": 598.102,
+     "end": 598.182
+    },
+    {
+     "w": "frozen",
+     "start": 598.182,
+     "end": 598.402
+    },
+    {
+     "w": "bunker",
+     "start": 598.402,
+     "end": 598.862
+    },
+    {
+     "w": "at",
+     "start": 598.862,
+     "end": 599.182
+    },
+    {
+     "w": "Christmas,",
+     "start": 599.182,
+     "end": 599.522
+    },
+    {
+     "w": "1942.",
+     "start": 600.082,
+     "end": 600.562
+    },
+    {
+     "w": "Light.",
+     "start": 601.742,
+     "end": 601.902
+    },
+    {
+     "w": "Life.",
+     "start": 603.002,
+     "end": 603.002
+    },
+    {
+     "w": "Love.",
+     "start": 603.722,
+     "end": 603.722
+    }
+   ]
+  },
+  {
+   "scene": 69,
+   "text": "Subscribe to Buried Chronicles. History never truly disappears.",
+   "start": 604.6,
+   "end": 609.032,
+   "words": [
+    {
+     "w": "Subscribe",
+     "start": 604.5,
+     "end": 604.94
+    },
+    {
+     "w": "to",
+     "start": 604.94,
+     "end": 605.38
+    },
+    {
+     "w": "Buried",
+     "start": 605.38,
+     "end": 605.74
+    },
+    {
+     "w": "Chronicles.",
+     "start": 605.74,
+     "end": 605.98
+    },
+    {
+     "w": "History",
+     "start": 606.88,
+     "end": 607.04
+    },
+    {
+     "w": "never",
+     "start": 607.04,
+     "end": 607.58
+    },
+    {
+     "w": "truly",
+     "start": 607.58,
+     "end": 607.94
+    },
+    {
+     "w": "disappears.",
+     "start": 607.94,
+     "end": 608.4
+    }
+   ]
+  }
+ ]
+}

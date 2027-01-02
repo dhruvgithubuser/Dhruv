@@ -1,0 +1,801 @@
+{
+ "fps": 30,
+ "duration": 56.539,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "Your army is falling apart, and it's Christmas night, 1776. You have one attack left. What password do you give your men?",
+   "start": 0.08,
+   "end": 8.359,
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "w": "army",
+     "start": 0.18,
+     "end": 0.54
+    },
+    {
+     "w": "is",
+     "start": 0.54,
+     "end": 0.76
+    },
+    {
+     "w": "falling",
+     "start": 0.76,
+     "end": 1.02
+    },
+    {
+     "w": "apart,",
+     "start": 1.02,
+     "end": 1.58
+    },
+    {
+     "w": "and",
+     "start": 1.58,
+     "end": 1.74
+    },
+    {
+     "w": "it's",
+     "start": 1.74,
+     "end": 1.9
+    },
+    {
+     "w": "Christmas",
+     "start": 1.9,
+     "end": 2.16
+    },
+    {
+     "w": "night,",
+     "start": 2.16,
+     "end": 2.66
+    },
+    {
+     "w": "1776.",
+     "start": 3.08,
+     "end": 4.04
+    },
+    {
+     "w": "You",
+     "start": 4.92,
+     "end": 4.96
+    },
+    {
+     "w": "have",
+     "start": 4.96,
+     "end": 5.12
+    },
+    {
+     "w": "one",
+     "start": 5.12,
+     "end": 5.34
+    },
+    {
+     "w": "attack",
+     "start": 5.34,
+     "end": 5.66
+    },
+    {
+     "w": "left.",
+     "start": 5.66,
+     "end": 5.98
+    },
+    {
+     "w": "What",
+     "start": 6.64,
+     "end": 6.74
+    },
+    {
+     "w": "password",
+     "start": 6.74,
+     "end": 7.16
+    },
+    {
+     "w": "do",
+     "start": 7.16,
+     "end": 7.48
+    },
+    {
+     "w": "you",
+     "start": 7.48,
+     "end": 7.58
+    },
+    {
+     "w": "give",
+     "start": 7.58,
+     "end": 7.74
+    },
+    {
+     "w": "your",
+     "start": 7.74,
+     "end": 7.92
+    },
+    {
+     "w": "men?",
+     "start": 7.92,
+     "end": 8.1
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "George Washington has lost New York and retreated across New Jersey. His men are freezing, and their enlistments end in days.",
+   "start": 8.699,
+   "end": 16.138,
+   "words": [
+    {
+     "w": "George",
+     "start": 8.599,
+     "end": 8.879
+    },
+    {
+     "w": "Washington",
+     "start": 8.879,
+     "end": 9.399
+    },
+    {
+     "w": "has",
+     "start": 9.399,
+     "end": 9.759
+    },
+    {
+     "w": "lost",
+     "start": 9.759,
+     "end": 10.059
+    },
+    {
+     "w": "New",
+     "start": 10.059,
+     "end": 10.339
+    },
+    {
+     "w": "York",
+     "start": 10.339,
+     "end": 10.619
+    },
+    {
+     "w": "and",
+     "start": 10.619,
+     "end": 10.819
+    },
+    {
+     "w": "retreated",
+     "start": 10.819,
+     "end": 11.179
+    },
+    {
+     "w": "across",
+     "start": 11.179,
+     "end": 11.599
+    },
+    {
+     "w": "New",
+     "start": 11.599,
+     "end": 11.839
+    },
+    {
+     "w": "Jersey.",
+     "start": 11.839,
+     "end": 12.239
+    },
+    {
+     "w": "His",
+     "start": 12.919,
+     "end": 12.959
+    },
+    {
+     "w": "men",
+     "start": 12.959,
+     "end": 13.179
+    },
+    {
+     "w": "are",
+     "start": 13.179,
+     "end": 13.419
+    },
+    {
+     "w": "freezing,",
+     "start": 13.419,
+     "end": 13.719
+    },
+    {
+     "w": "and",
+     "start": 13.719,
+     "end": 14.379
+    },
+    {
+     "w": "their",
+     "start": 14.379,
+     "end": 14.499
+    },
+    {
+     "w": "enlistments",
+     "start": 14.499,
+     "end": 15.019
+    },
+    {
+     "w": "end",
+     "start": 15.019,
+     "end": 15.319
+    },
+    {
+     "w": "in",
+     "start": 15.319,
+     "end": 15.519
+    },
+    {
+     "w": "days.",
+     "start": 15.519,
+     "end": 15.759
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "Across the Delaware, in Trenton, about 1,400 Hessian soldiers wait out the winter.",
+   "start": 16.351,
+   "end": 21.606,
+   "words": [
+    {
+     "w": "Across",
+     "start": 16.251,
+     "end": 16.511
+    },
+    {
+     "w": "the",
+     "start": 16.511,
+     "end": 16.791
+    },
+    {
+     "w": "Delaware,",
+     "start": 16.791,
+     "end": 17.011
+    },
+    {
+     "w": "in",
+     "start": 17.011,
+     "end": 17.631
+    },
+    {
+     "w": "Trenton,",
+     "start": 17.631,
+     "end": 18.151
+    },
+    {
+     "w": "about",
+     "start": 18.631,
+     "end": 18.731
+    },
+    {
+     "w": "1,400",
+     "start": 18.731,
+     "end": 19.611
+    },
+    {
+     "w": "Hessian",
+     "start": 19.611,
+     "end": 20.051
+    },
+    {
+     "w": "soldiers",
+     "start": 20.051,
+     "end": 20.531
+    },
+    {
+     "w": "wait",
+     "start": 20.531,
+     "end": 20.831
+    },
+    {
+     "w": "out",
+     "start": 20.831,
+     "end": 20.991
+    },
+    {
+     "w": "the",
+     "start": 20.991,
+     "end": 21.131
+    },
+    {
+     "w": "winter.",
+     "start": 21.131,
+     "end": 21.291
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "So Washington crosses the river by night, nine miles upstream. 2,400 men. Rain turns to sleet, then snow. Some men's feet bleed into it.",
+   "start": 21.819,
+   "end": 31.079,
+   "words": [
+    {
+     "w": "So",
+     "start": 21.719,
+     "end": 21.939
+    },
+    {
+     "w": "Washington",
+     "start": 21.939,
+     "end": 22.359
+    },
+    {
+     "w": "crosses",
+     "start": 22.359,
+     "end": 22.779
+    },
+    {
+     "w": "the",
+     "start": 22.779,
+     "end": 23.119
+    },
+    {
+     "w": "river",
+     "start": 23.119,
+     "end": 23.279
+    },
+    {
+     "w": "by",
+     "start": 23.279,
+     "end": 23.539
+    },
+    {
+     "w": "night,",
+     "start": 23.539,
+     "end": 23.739
+    },
+    {
+     "w": "nine",
+     "start": 23.739,
+     "end": 24.259
+    },
+    {
+     "w": "miles",
+     "start": 24.259,
+     "end": 24.539
+    },
+    {
+     "w": "upstream.",
+     "start": 24.539,
+     "end": 24.939
+    },
+    {
+     "w": "2,400",
+     "start": 24.939,
+     "end": 26.039
+    },
+    {
+     "w": "men.",
+     "start": 26.039,
+     "end": 26.619
+    },
+    {
+     "w": "Rain",
+     "start": 27.399,
+     "end": 27.399
+    },
+    {
+     "w": "turns",
+     "start": 27.399,
+     "end": 27.799
+    },
+    {
+     "w": "to",
+     "start": 27.799,
+     "end": 28.039
+    },
+    {
+     "w": "sleet,",
+     "start": 28.039,
+     "end": 28.419
+    },
+    {
+     "w": "then",
+     "start": 28.419,
+     "end": 28.579
+    },
+    {
+     "w": "snow.",
+     "start": 28.579,
+     "end": 28.839
+    },
+    {
+     "w": "Some",
+     "start": 29.539,
+     "end": 29.579
+    },
+    {
+     "w": "men's",
+     "start": 29.579,
+     "end": 30.019
+    },
+    {
+     "w": "feet",
+     "start": 30.019,
+     "end": 30.199
+    },
+    {
+     "w": "bleed",
+     "start": 30.199,
+     "end": 30.459
+    },
+    {
+     "w": "into",
+     "start": 30.459,
+     "end": 30.859
+    },
+    {
+     "w": "it.",
+     "start": 30.859,
+     "end": 30.999
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "Two other columns can't get across. He marches on anyway.",
+   "start": 31.334,
+   "end": 34.814,
+   "words": [
+    {
+     "w": "Two",
+     "start": 31.234,
+     "end": 31.434
+    },
+    {
+     "w": "other",
+     "start": 31.434,
+     "end": 31.674
+    },
+    {
+     "w": "columns",
+     "start": 31.674,
+     "end": 31.954
+    },
+    {
+     "w": "can't",
+     "start": 31.954,
+     "end": 32.534
+    },
+    {
+     "w": "get",
+     "start": 32.534,
+     "end": 32.614
+    },
+    {
+     "w": "across.",
+     "start": 32.614,
+     "end": 32.894
+    },
+    {
+     "w": "He",
+     "start": 33.594,
+     "end": 33.594
+    },
+    {
+     "w": "marches",
+     "start": 33.594,
+     "end": 33.814
+    },
+    {
+     "w": "on",
+     "start": 33.814,
+     "end": 34.154
+    },
+    {
+     "w": "anyway.",
+     "start": 34.154,
+     "end": 34.514
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "Just after dawn, they hit Trenton. The Hessian commander, Colonel Rall, is mortally wounded. 896 Hessians are captured.",
+   "start": 35.069,
+   "end": 43.111,
+   "words": [
+    {
+     "w": "Just",
+     "start": 34.969,
+     "end": 35.209
+    },
+    {
+     "w": "after",
+     "start": 35.209,
+     "end": 35.449
+    },
+    {
+     "w": "dawn,",
+     "start": 35.449,
+     "end": 35.749
+    },
+    {
+     "w": "they",
+     "start": 35.749,
+     "end": 36.089
+    },
+    {
+     "w": "hit",
+     "start": 36.089,
+     "end": 36.289
+    },
+    {
+     "w": "Trenton.",
+     "start": 36.289,
+     "end": 36.769
+    },
+    {
+     "w": "The",
+     "start": 37.329,
+     "end": 37.329
+    },
+    {
+     "w": "Hessian",
+     "start": 37.329,
+     "end": 37.629
+    },
+    {
+     "w": "commander,",
+     "start": 37.629,
+     "end": 38.089
+    },
+    {
+     "w": "Colonel",
+     "start": 38.089,
+     "end": 38.429
+    },
+    {
+     "w": "Rall,",
+     "start": 38.429,
+     "end": 38.989
+    },
+    {
+     "w": "is",
+     "start": 38.989,
+     "end": 39.289
+    },
+    {
+     "w": "mortally",
+     "start": 39.289,
+     "end": 39.749
+    },
+    {
+     "w": "wounded.",
+     "start": 39.749,
+     "end": 40.049
+    },
+    {
+     "w": "896",
+     "start": 40.869,
+     "end": 41.249
+    },
+    {
+     "w": "Hessians",
+     "start": 41.249,
+     "end": 42.329
+    },
+    {
+     "w": "are",
+     "start": 42.329,
+     "end": 42.509
+    },
+    {
+     "w": "captured.",
+     "start": 42.509,
+     "end": 42.709
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "Washington loses two men, on the march. One of his wounded is a young officer named James Monroe. A future president.",
+   "start": 43.408,
+   "end": 50.38,
+   "words": [
+    {
+     "w": "Washington",
+     "start": 43.308,
+     "end": 43.768
+    },
+    {
+     "w": "loses",
+     "start": 43.768,
+     "end": 44.148
+    },
+    {
+     "w": "two",
+     "start": 44.148,
+     "end": 44.508
+    },
+    {
+     "w": "men,",
+     "start": 44.508,
+     "end": 44.808
+    },
+    {
+     "w": "on",
+     "start": 44.808,
+     "end": 45.108
+    },
+    {
+     "w": "the",
+     "start": 45.108,
+     "end": 45.228
+    },
+    {
+     "w": "march.",
+     "start": 45.228,
+     "end": 45.488
+    },
+    {
+     "w": "One",
+     "start": 46.288,
+     "end": 46.288
+    },
+    {
+     "w": "of",
+     "start": 46.288,
+     "end": 46.388
+    },
+    {
+     "w": "his",
+     "start": 46.388,
+     "end": 46.488
+    },
+    {
+     "w": "wounded",
+     "start": 46.488,
+     "end": 46.768
+    },
+    {
+     "w": "is",
+     "start": 46.768,
+     "end": 47.048
+    },
+    {
+     "w": "a",
+     "start": 47.048,
+     "end": 47.148
+    },
+    {
+     "w": "young",
+     "start": 47.148,
+     "end": 47.288
+    },
+    {
+     "w": "officer",
+     "start": 47.288,
+     "end": 47.768
+    },
+    {
+     "w": "named",
+     "start": 47.768,
+     "end": 48.088
+    },
+    {
+     "w": "James",
+     "start": 48.088,
+     "end": 48.468
+    },
+    {
+     "w": "Monroe.",
+     "start": 48.468,
+     "end": 48.768
+    },
+    {
+     "w": "A",
+     "start": 49.348,
+     "end": 49.448
+    },
+    {
+     "w": "future",
+     "start": 49.448,
+     "end": 49.628
+    },
+    {
+     "w": "president.",
+     "start": 49.628,
+     "end": 50.188
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "And the password? Dr. Benjamin Rush saw it, on a note in Washington's hand. Victory or Death.",
+   "start": 50.763,
+   "end": 56.389,
+   "words": [
+    {
+     "w": "And",
+     "start": 50.763,
+     "end": 50.883
+    },
+    {
+     "w": "the",
+     "start": 50.803,
+     "end": 50.903
+    },
+    {
+     "w": "password?",
+     "start": 50.903,
+     "end": 51.323
+    },
+    {
+     "w": "Dr.",
+     "start": 51.643,
+     "end": 51.823
+    },
+    {
+     "w": "Benjamin",
+     "start": 52.263,
+     "end": 52.263
+    },
+    {
+     "w": "Rush",
+     "start": 52.263,
+     "end": 52.543
+    },
+    {
+     "w": "saw",
+     "start": 52.543,
+     "end": 52.863
+    },
+    {
+     "w": "it,",
+     "start": 52.863,
+     "end": 53.043
+    },
+    {
+     "w": "on",
+     "start": 53.043,
+     "end": 53.183
+    },
+    {
+     "w": "a",
+     "start": 53.183,
+     "end": 53.263
+    },
+    {
+     "w": "note",
+     "start": 53.263,
+     "end": 53.443
+    },
+    {
+     "w": "in",
+     "start": 53.443,
+     "end": 53.583
+    },
+    {
+     "w": "Washington's",
+     "start": 53.583,
+     "end": 54.263
+    },
+    {
+     "w": "hand.",
+     "start": 54.263,
+     "end": 54.523
+    },
+    {
+     "w": "Victory",
+     "start": 55.383,
+     "end": 55.383
+    },
+    {
+     "w": "or",
+     "start": 55.383,
+     "end": 55.823
+    },
+    {
+     "w": "Death.",
+     "start": 55.823,
+     "end": 56.083
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+[
+ {
+  "file": "wind.wav",
+  "at": 0.0,
+  "volume": 0.45
+ },
+ {
+  "file": "engine.wav",
+  "at": 0.2,
+  "volume": 0.25
+ },
+ {
+  "file": "impact.wav",
+  "at": 5.1,
+  "volume": 0.35
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 6.12,
+  "volume": 0.3
+ },
+ {
+  "file": "wind.wav",
+  "at": 7.4,
+  "volume": 0.4
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 8.37,
+  "volume": 0.25
+ },
+ {
+  "file": "type.wav",
+  "at": 8.52,
+  "volume": 0.3
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 13.69,
+  "volume": 0.3
+ },
+ {
+  "file": "impact.wav",
+  "at": 14.91,
+  "volume": 0.35
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 15.193,
+  "volume": 0.35
+ },
+ {
+  "file": "paper.wav",
+  "at": 15.393,
+  "volume": 0.3
+ },
+ {
+  "file": "flyby.wav",
+  "at": 15.893,
+  "volume": 0.35
+ },
+ {
+  "file": "stamp.wav",
+  "at": 18.113,
+  "volume": 0.4
+ },
+ {
+  "file": "radio.wav",
+  "at": 19.371,
+  "volume": 0.3
+ },
+ {
+  "file": "type.wav",
+  "at": 19.421,
+  "volume": 0.3
+ },
+ {
+  "file": "engine.wav",
+  "at": 21.491,
+  "volume": 0.35
+ },
+ {
+  "file": "stamp.wav",
+  "at": 21.991,
+  "volume": 0.45
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 25.28,
+  "volume": 0.35
+ },
+ {
+  "file": "flyby.wav",
+  "at": 25.78,
+  "volume": 0.4
+ },
+ {
+  "file": "flyby.wav",
+  "at": 28.78,
+  "volume": 0.35
+ },
+ {
+  "file": "wind.wav",
+  "at": 31.64,
+  "volume": 0.5
+ },
+ {
+  "file": "impact.wav",
+  "at": 34.561,
+  "volume": 0.45
+ },
+ {
+  "file": "ticks.wav",
+  "at": 34.661,
+  "volume": 0.25
+ },
+ {
+  "file": "stamp.wav",
+  "at": 39.121,
+  "volume": 0.5
+ },
+ {
+  "file": "radio.wav",
+  "at": 41.325,
+  "volume": 0.4
+ },
+ {
+  "file": "impact.wav",
+  "at": 45.525,
+  "volume": 0.5
+ },
+ {
+  "file": "stamp.wav",
+  "at": 48.725,
+  "volume": 0.45
+ },
+ {
+  "file": "paper.wav",
+  "at": 49.507,
+  "volume": 0.3
+ },
+ {
+  "file": "whoosh.wav",
+  "at": 52.597,
+  "volume": 0.3
+ },
+ {
+  "file": "rumble.wav",
+  "at": 52.847,
+  "volume": 0.3
+ },
+ {
+  "file": "wind.wav",
+  "at": 54.135,
+  "volume": 0.45
+ },
+ {
+  "file": "impact.wav",
+  "at": 54.435,
+  "volume": 0.35
+ },
+ {
+  "file": "impact.wav",
+  "at": 58.45,
+  "volume": 0.45
+ }
+]

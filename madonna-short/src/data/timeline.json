@@ -1,0 +1,819 @@
+{
+ "fps": 30,
+ "duration": 54.867,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "You're a doctor in a frozen bunker at Stalingrad, Christmas 1942. Your patients are starving. What do you give them?",
+   "start": 0.08,
+   "end": 7.83,
+   "words": [
+    {
+     "w": "You're",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "w": "a",
+     "start": 0.2,
+     "end": 0.26
+    },
+    {
+     "w": "doctor",
+     "start": 0.26,
+     "end": 0.62
+    },
+    {
+     "w": "in",
+     "start": 0.62,
+     "end": 0.8
+    },
+    {
+     "w": "a",
+     "start": 0.8,
+     "end": 0.86
+    },
+    {
+     "w": "frozen",
+     "start": 0.86,
+     "end": 1.1
+    },
+    {
+     "w": "bunker",
+     "start": 1.1,
+     "end": 1.56
+    },
+    {
+     "w": "at",
+     "start": 1.56,
+     "end": 1.88
+    },
+    {
+     "w": "Stalingrad,",
+     "start": 1.88,
+     "end": 2.6
+    },
+    {
+     "w": "Christmas",
+     "start": 2.6,
+     "end": 3.14
+    },
+    {
+     "w": "1942.",
+     "start": 3.14,
+     "end": 4.36
+    },
+    {
+     "w": "Your",
+     "start": 5.34,
+     "end": 5.38
+    },
+    {
+     "w": "patients",
+     "start": 5.38,
+     "end": 5.64
+    },
+    {
+     "w": "are",
+     "start": 5.64,
+     "end": 6.0
+    },
+    {
+     "w": "starving.",
+     "start": 6.0,
+     "end": 6.22
+    },
+    {
+     "w": "What",
+     "start": 7.0,
+     "end": 7.06
+    },
+    {
+     "w": "do",
+     "start": 7.06,
+     "end": 7.12
+    },
+    {
+     "w": "you",
+     "start": 7.12,
+     "end": 7.24
+    },
+    {
+     "w": "give",
+     "start": 7.24,
+     "end": 7.42
+    },
+    {
+     "w": "them?",
+     "start": 7.42,
+     "end": 7.64
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "The German 6th Army is trapped on the Volga. More than 200,000 men. Food is running out. Men are freezing to death.",
+   "start": 8.213,
+   "end": 15.733,
+   "words": [
+    {
+     "w": "The",
+     "start": 8.113,
+     "end": 8.273
+    },
+    {
+     "w": "German",
+     "start": 8.273,
+     "end": 8.533
+    },
+    {
+     "w": "6th",
+     "start": 8.533,
+     "end": 9.053
+    },
+    {
+     "w": "Army",
+     "start": 9.053,
+     "end": 9.273
+    },
+    {
+     "w": "is",
+     "start": 9.273,
+     "end": 9.513
+    },
+    {
+     "w": "trapped",
+     "start": 9.513,
+     "end": 9.753
+    },
+    {
+     "w": "on",
+     "start": 9.753,
+     "end": 9.993
+    },
+    {
+     "w": "the",
+     "start": 9.993,
+     "end": 10.073
+    },
+    {
+     "w": "Volga.",
+     "start": 10.073,
+     "end": 10.493
+    },
+    {
+     "w": "More",
+     "start": 11.053,
+     "end": 11.053
+    },
+    {
+     "w": "than",
+     "start": 11.053,
+     "end": 11.213
+    },
+    {
+     "w": "200,000",
+     "start": 11.213,
+     "end": 12.193
+    },
+    {
+     "w": "men.",
+     "start": 12.193,
+     "end": 12.513
+    },
+    {
+     "w": "Food",
+     "start": 12.893,
+     "end": 13.073
+    },
+    {
+     "w": "is",
+     "start": 13.073,
+     "end": 13.353
+    },
+    {
+     "w": "running",
+     "start": 13.353,
+     "end": 13.553
+    },
+    {
+     "w": "out.",
+     "start": 13.553,
+     "end": 13.913
+    },
+    {
+     "w": "Men",
+     "start": 14.453,
+     "end": 14.453
+    },
+    {
+     "w": "are",
+     "start": 14.453,
+     "end": 14.653
+    },
+    {
+     "w": "freezing",
+     "start": 14.653,
+     "end": 14.893
+    },
+    {
+     "w": "to",
+     "start": 14.893,
+     "end": 15.253
+    },
+    {
+     "w": "death.",
+     "start": 15.253,
+     "end": 15.473
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "Army doctor Kurt Reuber is also a pastor. He finds a captured Soviet map, turns it over, and picks up a piece of charcoal.",
+   "start": 15.988,
+   "end": 23.6,
+   "words": [
+    {
+     "w": "Army",
+     "start": 15.888,
+     "end": 16.208
+    },
+    {
+     "w": "doctor",
+     "start": 16.208,
+     "end": 16.948
+    },
+    {
+     "w": "Kurt",
+     "start": 16.948,
+     "end": 16.948
+    },
+    {
+     "w": "Reuber",
+     "start": 16.948,
+     "end": 17.328
+    },
+    {
+     "w": "is",
+     "start": 17.328,
+     "end": 17.668
+    },
+    {
+     "w": "also",
+     "start": 17.668,
+     "end": 18.008
+    },
+    {
+     "w": "a",
+     "start": 18.008,
+     "end": 18.128
+    },
+    {
+     "w": "pastor.",
+     "start": 18.128,
+     "end": 18.388
+    },
+    {
+     "w": "He",
+     "start": 19.188,
+     "end": 19.208
+    },
+    {
+     "w": "finds",
+     "start": 19.208,
+     "end": 19.428
+    },
+    {
+     "w": "a",
+     "start": 19.428,
+     "end": 19.608
+    },
+    {
+     "w": "captured",
+     "start": 19.608,
+     "end": 19.968
+    },
+    {
+     "w": "Soviet",
+     "start": 19.968,
+     "end": 20.328
+    },
+    {
+     "w": "map,",
+     "start": 20.328,
+     "end": 20.748
+    },
+    {
+     "w": "turns",
+     "start": 21.188,
+     "end": 21.388
+    },
+    {
+     "w": "it",
+     "start": 21.388,
+     "end": 21.568
+    },
+    {
+     "w": "over,",
+     "start": 21.568,
+     "end": 21.808
+    },
+    {
+     "w": "and",
+     "start": 22.048,
+     "end": 22.068
+    },
+    {
+     "w": "picks",
+     "start": 22.068,
+     "end": 22.268
+    },
+    {
+     "w": "up",
+     "start": 22.268,
+     "end": 22.468
+    },
+    {
+     "w": "a",
+     "start": 22.468,
+     "end": 22.548
+    },
+    {
+     "w": "piece",
+     "start": 22.548,
+     "end": 22.768
+    },
+    {
+     "w": "of",
+     "start": 22.768,
+     "end": 22.908
+    },
+    {
+     "w": "charcoal.",
+     "start": 22.908,
+     "end": 23.168
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "He draws a mother, holding her child, wrapped in a shawl.",
+   "start": 23.855,
+   "end": 26.59,
+   "words": [
+    {
+     "w": "He",
+     "start": 23.755,
+     "end": 23.915
+    },
+    {
+     "w": "draws",
+     "start": 23.915,
+     "end": 24.095
+    },
+    {
+     "w": "a",
+     "start": 24.095,
+     "end": 24.295
+    },
+    {
+     "w": "mother,",
+     "start": 24.295,
+     "end": 24.495
+    },
+    {
+     "w": "holding",
+     "start": 24.495,
+     "end": 24.835
+    },
+    {
+     "w": "her",
+     "start": 24.835,
+     "end": 25.075
+    },
+    {
+     "w": "child,",
+     "start": 25.075,
+     "end": 25.455
+    },
+    {
+     "w": "wrapped",
+     "start": 25.455,
+     "end": 25.775
+    },
+    {
+     "w": "in",
+     "start": 25.775,
+     "end": 26.015
+    },
+    {
+     "w": "a",
+     "start": 26.015,
+     "end": 26.075
+    },
+    {
+     "w": "shawl.",
+     "start": 26.075,
+     "end": 26.495
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "Around it, three words. Light. Life. Love. Christmas in the Kessel, 1942.",
+   "start": 26.845,
+   "end": 31.894,
+   "words": [
+    {
+     "w": "Around",
+     "start": 26.745,
+     "end": 27.045
+    },
+    {
+     "w": "it,",
+     "start": 27.045,
+     "end": 27.205
+    },
+    {
+     "w": "three",
+     "start": 27.205,
+     "end": 27.405
+    },
+    {
+     "w": "words.",
+     "start": 27.405,
+     "end": 27.765
+    },
+    {
+     "w": "Light.",
+     "start": 28.045,
+     "end": 28.185
+    },
+    {
+     "w": "Life.",
+     "start": 28.905,
+     "end": 28.905
+    },
+    {
+     "w": "Love.",
+     "start": 29.145,
+     "end": 29.285
+    },
+    {
+     "w": "Christmas",
+     "start": 29.725,
+     "end": 29.905
+    },
+    {
+     "w": "in",
+     "start": 29.905,
+     "end": 30.205
+    },
+    {
+     "w": "the",
+     "start": 30.205,
+     "end": 30.305
+    },
+    {
+     "w": "Kessel,",
+     "start": 30.305,
+     "end": 30.505
+    },
+    {
+     "w": "1942.",
+     "start": 30.505,
+     "end": 31.685
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "He hangs it on the bunker wall.",
+   "start": 32.192,
+   "end": 33.939,
+   "words": [
+    {
+     "w": "He",
+     "start": 32.092,
+     "end": 32.272
+    },
+    {
+     "w": "hangs",
+     "start": 32.272,
+     "end": 32.512
+    },
+    {
+     "w": "it",
+     "start": 32.512,
+     "end": 32.792
+    },
+    {
+     "w": "on",
+     "start": 32.792,
+     "end": 32.992
+    },
+    {
+     "w": "the",
+     "start": 32.992,
+     "end": 33.092
+    },
+    {
+     "w": "bunker",
+     "start": 33.092,
+     "end": 33.272
+    },
+    {
+     "w": "wall.",
+     "start": 33.272,
+     "end": 33.692
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "Weeks later, the drawing leaves Stalingrad on one of the last planes out, with his letters home.",
+   "start": 34.322,
+   "end": 39.447,
+   "words": [
+    {
+     "w": "Weeks",
+     "start": 34.222,
+     "end": 34.402
+    },
+    {
+     "w": "later,",
+     "start": 34.402,
+     "end": 34.782
+    },
+    {
+     "w": "the",
+     "start": 34.842,
+     "end": 35.062
+    },
+    {
+     "w": "drawing",
+     "start": 35.062,
+     "end": 35.342
+    },
+    {
+     "w": "leaves",
+     "start": 35.342,
+     "end": 35.682
+    },
+    {
+     "w": "Stalingrad",
+     "start": 35.682,
+     "end": 36.422
+    },
+    {
+     "w": "on",
+     "start": 36.422,
+     "end": 36.682
+    },
+    {
+     "w": "one",
+     "start": 36.682,
+     "end": 36.842
+    },
+    {
+     "w": "of",
+     "start": 36.842,
+     "end": 36.882
+    },
+    {
+     "w": "the",
+     "start": 36.882,
+     "end": 37.002
+    },
+    {
+     "w": "last",
+     "start": 37.002,
+     "end": 37.182
+    },
+    {
+     "w": "planes",
+     "start": 37.182,
+     "end": 37.582
+    },
+    {
+     "w": "out,",
+     "start": 37.582,
+     "end": 37.922
+    },
+    {
+     "w": "with",
+     "start": 38.362,
+     "end": 38.462
+    },
+    {
+     "w": "his",
+     "start": 38.462,
+     "end": 38.582
+    },
+    {
+     "w": "letters",
+     "start": 38.582,
+     "end": 38.802
+    },
+    {
+     "w": "home.",
+     "start": 38.802,
+     "end": 39.182
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "Reuber doesn't. He's taken prisoner, and dies in a Soviet camp in January 1944.",
+   "start": 39.787,
+   "end": 45.826,
+   "words": [
+    {
+     "w": "Reuber",
+     "start": 39.787,
+     "end": 40.187
+    },
+    {
+     "w": "doesn't.",
+     "start": 40.187,
+     "end": 40.567
+    },
+    {
+     "w": "He's",
+     "start": 41.047,
+     "end": 41.147
+    },
+    {
+     "w": "taken",
+     "start": 41.147,
+     "end": 41.407
+    },
+    {
+     "w": "prisoner,",
+     "start": 41.407,
+     "end": 41.627
+    },
+    {
+     "w": "and",
+     "start": 41.627,
+     "end": 42.207
+    },
+    {
+     "w": "dies",
+     "start": 42.207,
+     "end": 42.467
+    },
+    {
+     "w": "in",
+     "start": 42.467,
+     "end": 42.767
+    },
+    {
+     "w": "a",
+     "start": 42.767,
+     "end": 42.827
+    },
+    {
+     "w": "Soviet",
+     "start": 42.827,
+     "end": 43.167
+    },
+    {
+     "w": "camp",
+     "start": 43.167,
+     "end": 43.507
+    },
+    {
+     "w": "in",
+     "start": 43.507,
+     "end": 43.707
+    },
+    {
+     "w": "January",
+     "start": 43.707,
+     "end": 44.127
+    },
+    {
+     "w": "1944.",
+     "start": 44.127,
+     "end": 45.267
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "Today, his Madonna hangs in Berlin's Kaiser Wilhelm Memorial Church, beside a tower the war left in ruins. Light. Life. Love.",
+   "start": 46.251,
+   "end": 54.717,
+   "words": [
+    {
+     "w": "Today,",
+     "start": 46.151,
+     "end": 46.451
+    },
+    {
+     "w": "his",
+     "start": 46.691,
+     "end": 46.731
+    },
+    {
+     "w": "Madonna",
+     "start": 46.731,
+     "end": 46.951
+    },
+    {
+     "w": "hangs",
+     "start": 46.951,
+     "end": 47.391
+    },
+    {
+     "w": "in",
+     "start": 47.391,
+     "end": 47.631
+    },
+    {
+     "w": "Berlin's",
+     "start": 47.631,
+     "end": 48.231
+    },
+    {
+     "w": "Kaiser",
+     "start": 48.231,
+     "end": 48.431
+    },
+    {
+     "w": "Wilhelm",
+     "start": 48.431,
+     "end": 48.891
+    },
+    {
+     "w": "Memorial",
+     "start": 48.891,
+     "end": 49.271
+    },
+    {
+     "w": "Church,",
+     "start": 49.271,
+     "end": 49.851
+    },
+    {
+     "w": "beside",
+     "start": 49.851,
+     "end": 50.431
+    },
+    {
+     "w": "a",
+     "start": 50.431,
+     "end": 50.671
+    },
+    {
+     "w": "tower",
+     "start": 50.671,
+     "end": 50.951
+    },
+    {
+     "w": "the",
+     "start": 50.951,
+     "end": 51.171
+    },
+    {
+     "w": "war",
+     "start": 51.171,
+     "end": 51.351
+    },
+    {
+     "w": "left",
+     "start": 51.351,
+     "end": 51.611
+    },
+    {
+     "w": "in",
+     "start": 51.611,
+     "end": 51.851
+    },
+    {
+     "w": "ruins.",
+     "start": 51.851,
+     "end": 52.031
+    },
+    {
+     "w": "Light.",
+     "start": 52.811,
+     "end": 52.891
+    },
+    {
+     "w": "Life.",
+     "start": 52.891,
+     "end": 54.431
+    },
+    {
+     "w": "Love.",
+     "start": 54.431,
+     "end": 54.651
+    }
+   ]
+  }
+ ]
+}

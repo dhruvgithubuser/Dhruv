@@ -1,0 +1,115 @@
+{
+ "letter": {
+  "file": "letter.jpg",
+  "credit": "McAULIFFE'S CHRISTMAS MESSAGE, 24 DEC 1944, REPRINTING THE DEMAND AND THE REPLY · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL DOCUMENT"
+ },
+ "mcauliffe": {
+  "file": "mcauliffe.jpg",
+  "credit": "ANTHONY McAULIFFE, LATER IN HIS CAREER · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.3,
+  "kind": "REAL PHOTO"
+ },
+ "d_mcaugl": {
+  "file": "d_mcaugl.jpg",
+  "credit": "McAULIFFE (CENTRE) BRIEFS GLIDER PILOTS, SEPT 1944 · U.S. AIR FORCE",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "REAL PHOTO"
+ },
+ "d_28bast": {
+  "file": "d_28bast.jpg",
+  "credit": "AMERICAN TROOPS IN BASTOGNE, 20 DEC 1944 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "REAL PHOTO"
+ },
+ "d_hole": {
+  "file": "d_hole.jpg",
+  "credit": "A U.S. FOXHOLE IN THE ARDENNES, DEC 1944 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "d_germg": {
+  "file": "d_germg.jpg",
+  "credit": "GERMAN SOLDIER, ARDENNES, DEC 1944 · CAPTURED GERMAN PHOTO, U.S. NARA",
+  "fx": 0.5,
+  "fy": 0.25,
+  "kind": "REAL PHOTO"
+ },
+ "d_mcmonument": {
+  "file": "d_mcmonument.jpg",
+  "credit": "THE McAULIFFE MONUMENT, BASTOGNE, 2023 · STEPHENCDICKSON, CC BY-SA 4.0",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "PHOTO · TODAY",
+  "color": true
+ },
+ "d_101rcv": {
+  "file": "d_101rcv.jpg",
+  "credit": "SUPPLIES PARACHUTE INTO BASTOGNE, 26 DEC 1944 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "patton_mcauliffe": {
+  "file": "patton_mcauliffe.jpg",
+  "credit": "PATTON DECORATES McAULIFFE FOR THE DEFENSE OF BASTOGNE · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.4,
+  "kind": "REAL PHOTO"
+ },
+ "d_ottersbach": {
+  "file": "d_ottersbach.jpg",
+  "credit": "A 327TH GLIDER INFANTRYMAN NEAR FOY, BELGIUM, JAN 1945 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.35,
+  "kind": "REAL PHOTO"
+ },
+ "cmhmap": {
+  "file": "cmhmap.jpg",
+  "credit": "THE BASTOGNE PERIMETER, 19–23 DEC 1944 · U.S. ARMY CMH",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "MAP"
+ },
+ "cobraking": {
+  "file": "cobraking.jpg",
+  "credit": "COBRA KING, FIRST TANK INTO BASTOGNE, 26 DEC 1944 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "xmasdinner": {
+  "file": "xmasdinner.jpg",
+  "credit": "McAULIFFE AND HIS STAFF, HEINTZ BARRACKS, 25 DEC 1944 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.45,
+  "kind": "REAL PHOTO"
+ },
+ "krinkelt": {
+  "file": "krinkelt.jpg",
+  "credit": "U.S. TROOPS IN THE SNOW, ARDENNES, DEC 1944 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "tds": {
+  "file": "tds.jpg",
+  "credit": "U.S. TANK DESTROYERS IN THE FOG, ARDENNES, 20 DEC 1944 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "airdrop": {
+  "file": "airdrop.jpg",
+  "credit": "C-47s DROP SUPPLIES OVER BASTOGNE, DEC 1944 · U.S. ARMY",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ }
+}

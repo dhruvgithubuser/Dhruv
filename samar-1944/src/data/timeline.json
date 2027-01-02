@@ -1,0 +1,6958 @@
+{
+ "fps": 30,
+ "duration": 527.094,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "Thirteen small ships, against the biggest battleship ever built. By every rule of naval war, you lose. So why did Yamato run? At dawn on the 25th of October 1944, an American pilot radioed something nobody wanted to hear.",
+   "start": 0.35,
+   "end": 16.835,
+   "words": [
+    {
+     "w": "Thirteen",
+     "start": 0.35,
+     "end": 0.63
+    },
+    {
+     "w": "small",
+     "start": 0.63,
+     "end": 1.03
+    },
+    {
+     "w": "ships,",
+     "start": 1.03,
+     "end": 1.49
+    },
+    {
+     "w": "against",
+     "start": 1.49,
+     "end": 2.05
+    },
+    {
+     "w": "the",
+     "start": 2.05,
+     "end": 2.33
+    },
+    {
+     "w": "biggest",
+     "start": 2.33,
+     "end": 2.61
+    },
+    {
+     "w": "battleship",
+     "start": 2.61,
+     "end": 3.29
+    },
+    {
+     "w": "ever",
+     "start": 3.29,
+     "end": 3.53
+    },
+    {
+     "w": "built.",
+     "start": 3.53,
+     "end": 3.89
+    },
+    {
+     "w": "By",
+     "start": 4.63,
+     "end": 4.69
+    },
+    {
+     "w": "every",
+     "start": 4.69,
+     "end": 4.95
+    },
+    {
+     "w": "rule",
+     "start": 4.95,
+     "end": 5.35
+    },
+    {
+     "w": "of",
+     "start": 5.35,
+     "end": 5.51
+    },
+    {
+     "w": "naval",
+     "start": 5.51,
+     "end": 5.67
+    },
+    {
+     "w": "war,",
+     "start": 5.67,
+     "end": 6.21
+    },
+    {
+     "w": "you",
+     "start": 6.21,
+     "end": 6.45
+    },
+    {
+     "w": "lose.",
+     "start": 6.45,
+     "end": 6.69
+    },
+    {
+     "w": "So",
+     "start": 7.53,
+     "end": 7.61
+    },
+    {
+     "w": "why",
+     "start": 7.61,
+     "end": 7.85
+    },
+    {
+     "w": "did",
+     "start": 7.85,
+     "end": 8.05
+    },
+    {
+     "w": "Yamato",
+     "start": 8.05,
+     "end": 8.55
+    },
+    {
+     "w": "run?",
+     "start": 8.55,
+     "end": 9.09
+    },
+    {
+     "w": "At",
+     "start": 9.79,
+     "end": 9.85
+    },
+    {
+     "w": "dawn",
+     "start": 9.85,
+     "end": 10.13
+    },
+    {
+     "w": "on",
+     "start": 10.13,
+     "end": 10.51
+    },
+    {
+     "w": "the",
+     "start": 10.51,
+     "end": 10.59
+    },
+    {
+     "w": "25th",
+     "start": 10.59,
+     "end": 11.75
+    },
+    {
+     "w": "of",
+     "start": 11.75,
+     "end": 11.75
+    },
+    {
+     "w": "October",
+     "start": 11.75,
+     "end": 11.75
+    },
+    {
+     "w": "1944,",
+     "start": 11.75,
+     "end": 12.51
+    },
+    {
+     "w": "an",
+     "start": 13.27,
+     "end": 13.47
+    },
+    {
+     "w": "American",
+     "start": 13.47,
+     "end": 13.85
+    },
+    {
+     "w": "pilot",
+     "start": 13.85,
+     "end": 14.29
+    },
+    {
+     "w": "radioed",
+     "start": 14.29,
+     "end": 15.09
+    },
+    {
+     "w": "something",
+     "start": 15.09,
+     "end": 15.29
+    },
+    {
+     "w": "nobody",
+     "start": 15.29,
+     "end": 15.71
+    },
+    {
+     "w": "wanted",
+     "start": 15.71,
+     "end": 16.19
+    },
+    {
+     "w": "to",
+     "start": 16.19,
+     "end": 16.43
+    },
+    {
+     "w": "hear.",
+     "start": 16.43,
+     "end": 16.65
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "'I can see pagoda masts. I see the biggest meatball flag on the biggest battleship I ever saw.'",
+   "start": 17.285,
+   "end": 23.355,
+   "words": [
+    {
+     "w": "'I",
+     "start": 17.285,
+     "end": 17.405
+    },
+    {
+     "w": "can",
+     "start": 17.385,
+     "end": 17.525
+    },
+    {
+     "w": "see",
+     "start": 17.525,
+     "end": 17.785
+    },
+    {
+     "w": "pagoda",
+     "start": 17.785,
+     "end": 18.245
+    },
+    {
+     "w": "masts.",
+     "start": 18.245,
+     "end": 18.785
+    },
+    {
+     "w": "I",
+     "start": 19.485,
+     "end": 19.505
+    },
+    {
+     "w": "see",
+     "start": 19.505,
+     "end": 19.705
+    },
+    {
+     "w": "the",
+     "start": 19.705,
+     "end": 19.825
+    },
+    {
+     "w": "biggest",
+     "start": 19.825,
+     "end": 20.145
+    },
+    {
+     "w": "meatball",
+     "start": 20.145,
+     "end": 20.685
+    },
+    {
+     "w": "flag",
+     "start": 20.685,
+     "end": 21.045
+    },
+    {
+     "w": "on",
+     "start": 21.045,
+     "end": 21.305
+    },
+    {
+     "w": "the",
+     "start": 21.305,
+     "end": 21.425
+    },
+    {
+     "w": "biggest",
+     "start": 21.425,
+     "end": 21.685
+    },
+    {
+     "w": "battleship",
+     "start": 21.685,
+     "end": 22.405
+    },
+    {
+     "w": "I",
+     "start": 22.405,
+     "end": 22.565
+    },
+    {
+     "w": "ever",
+     "start": 22.565,
+     "end": 22.785
+    },
+    {
+     "w": "saw.'",
+     "start": 22.785,
+     "end": 23.355
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "That battleship was Yamato, the largest ever built. Behind her came three more battleships, eight cruisers and eleven destroyers.",
+   "start": 23.805,
+   "end": 32.328,
+   "words": [
+    {
+     "w": "That",
+     "start": 23.705,
+     "end": 23.925
+    },
+    {
+     "w": "battleship",
+     "start": 23.925,
+     "end": 24.485
+    },
+    {
+     "w": "was",
+     "start": 24.485,
+     "end": 24.685
+    },
+    {
+     "w": "Yamato,",
+     "start": 24.685,
+     "end": 25.225
+    },
+    {
+     "w": "the",
+     "start": 25.745,
+     "end": 25.845
+    },
+    {
+     "w": "largest",
+     "start": 25.845,
+     "end": 26.205
+    },
+    {
+     "w": "ever",
+     "start": 26.205,
+     "end": 26.545
+    },
+    {
+     "w": "built.",
+     "start": 26.545,
+     "end": 26.845
+    },
+    {
+     "w": "Behind",
+     "start": 27.645,
+     "end": 27.845
+    },
+    {
+     "w": "her",
+     "start": 27.845,
+     "end": 28.145
+    },
+    {
+     "w": "came",
+     "start": 28.145,
+     "end": 28.345
+    },
+    {
+     "w": "three",
+     "start": 28.345,
+     "end": 28.665
+    },
+    {
+     "w": "more",
+     "start": 28.665,
+     "end": 28.925
+    },
+    {
+     "w": "battleships,",
+     "start": 28.925,
+     "end": 29.565
+    },
+    {
+     "w": "eight",
+     "start": 30.045,
+     "end": 30.165
+    },
+    {
+     "w": "cruisers",
+     "start": 30.165,
+     "end": 30.645
+    },
+    {
+     "w": "and",
+     "start": 30.645,
+     "end": 30.945
+    },
+    {
+     "w": "eleven",
+     "start": 30.945,
+     "end": 31.245
+    },
+    {
+     "w": "destroyers.",
+     "start": 31.245,
+     "end": 32.105
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "Between them and the American invasion beaches stood thirteen small ships. Six of them were escort carriers, built on merchant hulls. The rest were destroyers. Not one carried a gun bigger than five inches.",
+   "start": 32.778,
+   "end": 45.886,
+   "words": [
+    {
+     "w": "Between",
+     "start": 32.678,
+     "end": 32.958
+    },
+    {
+     "w": "them",
+     "start": 32.958,
+     "end": 33.318
+    },
+    {
+     "w": "and",
+     "start": 33.318,
+     "end": 33.558
+    },
+    {
+     "w": "the",
+     "start": 33.558,
+     "end": 33.678
+    },
+    {
+     "w": "American",
+     "start": 33.678,
+     "end": 34.038
+    },
+    {
+     "w": "invasion",
+     "start": 34.038,
+     "end": 34.398
+    },
+    {
+     "w": "beaches",
+     "start": 34.398,
+     "end": 34.958
+    },
+    {
+     "w": "stood",
+     "start": 34.958,
+     "end": 35.338
+    },
+    {
+     "w": "thirteen",
+     "start": 35.338,
+     "end": 35.698
+    },
+    {
+     "w": "small",
+     "start": 35.698,
+     "end": 36.218
+    },
+    {
+     "w": "ships.",
+     "start": 36.218,
+     "end": 36.638
+    },
+    {
+     "w": "Six",
+     "start": 37.358,
+     "end": 37.538
+    },
+    {
+     "w": "of",
+     "start": 37.538,
+     "end": 37.778
+    },
+    {
+     "w": "them",
+     "start": 37.778,
+     "end": 37.938
+    },
+    {
+     "w": "were",
+     "start": 37.938,
+     "end": 38.138
+    },
+    {
+     "w": "escort",
+     "start": 38.138,
+     "end": 38.418
+    },
+    {
+     "w": "carriers,",
+     "start": 38.418,
+     "end": 38.978
+    },
+    {
+     "w": "built",
+     "start": 38.978,
+     "end": 39.518
+    },
+    {
+     "w": "on",
+     "start": 39.518,
+     "end": 39.778
+    },
+    {
+     "w": "merchant",
+     "start": 39.778,
+     "end": 40.018
+    },
+    {
+     "w": "hulls.",
+     "start": 40.018,
+     "end": 40.678
+    },
+    {
+     "w": "The",
+     "start": 41.158,
+     "end": 41.238
+    },
+    {
+     "w": "rest",
+     "start": 41.238,
+     "end": 41.418
+    },
+    {
+     "w": "were",
+     "start": 41.418,
+     "end": 41.758
+    },
+    {
+     "w": "destroyers.",
+     "start": 41.758,
+     "end": 42.518
+    },
+    {
+     "w": "Not",
+     "start": 43.058,
+     "end": 43.198
+    },
+    {
+     "w": "one",
+     "start": 43.198,
+     "end": 43.458
+    },
+    {
+     "w": "carried",
+     "start": 43.458,
+     "end": 43.798
+    },
+    {
+     "w": "a",
+     "start": 43.798,
+     "end": 43.958
+    },
+    {
+     "w": "gun",
+     "start": 43.958,
+     "end": 44.198
+    },
+    {
+     "w": "bigger",
+     "start": 44.198,
+     "end": 44.538
+    },
+    {
+     "w": "than",
+     "start": 44.538,
+     "end": 44.818
+    },
+    {
+     "w": "five",
+     "start": 44.818,
+     "end": 45.178
+    },
+    {
+     "w": "inches.",
+     "start": 45.178,
+     "end": 45.558
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "They should have been wiped out by breakfast. Instead, three hours later, the most powerful fleet Japan had left turned around and went home. This is how it happened, and why historians still argue about it.",
+   "start": 46.336,
+   "end": 58.585,
+   "words": [
+    {
+     "w": "They",
+     "start": 46.236,
+     "end": 46.416
+    },
+    {
+     "w": "should",
+     "start": 46.416,
+     "end": 46.556
+    },
+    {
+     "w": "have",
+     "start": 46.556,
+     "end": 46.636
+    },
+    {
+     "w": "been",
+     "start": 46.636,
+     "end": 46.756
+    },
+    {
+     "w": "wiped",
+     "start": 46.756,
+     "end": 46.956
+    },
+    {
+     "w": "out",
+     "start": 46.956,
+     "end": 47.256
+    },
+    {
+     "w": "by",
+     "start": 47.256,
+     "end": 47.476
+    },
+    {
+     "w": "breakfast.",
+     "start": 47.476,
+     "end": 47.796
+    },
+    {
+     "w": "Instead,",
+     "start": 48.976,
+     "end": 48.976
+    },
+    {
+     "w": "three",
+     "start": 49.036,
+     "end": 49.436
+    },
+    {
+     "w": "hours",
+     "start": 49.436,
+     "end": 49.756
+    },
+    {
+     "w": "later,",
+     "start": 49.756,
+     "end": 50.156
+    },
+    {
+     "w": "the",
+     "start": 50.496,
+     "end": 50.536
+    },
+    {
+     "w": "most",
+     "start": 50.536,
+     "end": 50.696
+    },
+    {
+     "w": "powerful",
+     "start": 50.696,
+     "end": 51.176
+    },
+    {
+     "w": "fleet",
+     "start": 51.176,
+     "end": 51.596
+    },
+    {
+     "w": "Japan",
+     "start": 51.596,
+     "end": 51.896
+    },
+    {
+     "w": "had",
+     "start": 51.896,
+     "end": 52.356
+    },
+    {
+     "w": "left",
+     "start": 52.356,
+     "end": 52.536
+    },
+    {
+     "w": "turned",
+     "start": 52.536,
+     "end": 52.916
+    },
+    {
+     "w": "around",
+     "start": 52.916,
+     "end": 53.256
+    },
+    {
+     "w": "and",
+     "start": 53.256,
+     "end": 53.556
+    },
+    {
+     "w": "went",
+     "start": 53.556,
+     "end": 53.696
+    },
+    {
+     "w": "home.",
+     "start": 53.696,
+     "end": 53.996
+    },
+    {
+     "w": "This",
+     "start": 54.796,
+     "end": 54.936
+    },
+    {
+     "w": "is",
+     "start": 54.936,
+     "end": 55.056
+    },
+    {
+     "w": "how",
+     "start": 55.056,
+     "end": 55.276
+    },
+    {
+     "w": "it",
+     "start": 55.276,
+     "end": 55.456
+    },
+    {
+     "w": "happened,",
+     "start": 55.456,
+     "end": 55.776
+    },
+    {
+     "w": "and",
+     "start": 56.196,
+     "end": 56.356
+    },
+    {
+     "w": "why",
+     "start": 56.356,
+     "end": 56.556
+    },
+    {
+     "w": "historians",
+     "start": 56.556,
+     "end": 56.916
+    },
+    {
+     "w": "still",
+     "start": 56.916,
+     "end": 57.576
+    },
+    {
+     "w": "argue",
+     "start": 57.576,
+     "end": 57.876
+    },
+    {
+     "w": "about",
+     "start": 57.876,
+     "end": 58.376
+    },
+    {
+     "w": "it.",
+     "start": 58.376,
+     "end": 58.496
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "To understand Samar, you have to understand the bait.",
+   "start": 60.185,
+   "end": 63.538,
+   "words": [
+    {
+     "w": "To",
+     "start": 60.085,
+     "end": 60.285
+    },
+    {
+     "w": "understand",
+     "start": 60.285,
+     "end": 60.705
+    },
+    {
+     "w": "Samar,",
+     "start": 60.705,
+     "end": 61.945
+    },
+    {
+     "w": "you",
+     "start": 61.945,
+     "end": 62.025
+    },
+    {
+     "w": "have",
+     "start": 62.025,
+     "end": 62.185
+    },
+    {
+     "w": "to",
+     "start": 62.185,
+     "end": 62.345
+    },
+    {
+     "w": "understand",
+     "start": 62.345,
+     "end": 62.865
+    },
+    {
+     "w": "the",
+     "start": 62.865,
+     "end": 63.045
+    },
+    {
+     "w": "bait.",
+     "start": 63.045,
+     "end": 63.245
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "In October 1944, a hundred and thirty thousand American soldiers had landed on Leyte. Japan's answer was a plan called Sh\u014d-Go: one last throw of the dice.",
+   "start": 63.988,
+   "end": 75.669,
+   "words": [
+    {
+     "w": "In",
+     "start": 63.888,
+     "end": 64.068
+    },
+    {
+     "w": "October",
+     "start": 64.068,
+     "end": 64.388
+    },
+    {
+     "w": "1944,",
+     "start": 64.388,
+     "end": 65.468
+    },
+    {
+     "w": "a",
+     "start": 65.468,
+     "end": 65.908
+    },
+    {
+     "w": "hundred",
+     "start": 65.908,
+     "end": 66.348
+    },
+    {
+     "w": "and",
+     "start": 66.348,
+     "end": 66.788
+    },
+    {
+     "w": "thirty",
+     "start": 66.788,
+     "end": 67.228
+    },
+    {
+     "w": "thousand",
+     "start": 67.228,
+     "end": 67.668
+    },
+    {
+     "w": "American",
+     "start": 67.668,
+     "end": 67.888
+    },
+    {
+     "w": "soldiers",
+     "start": 67.888,
+     "end": 68.648
+    },
+    {
+     "w": "had",
+     "start": 68.648,
+     "end": 68.928
+    },
+    {
+     "w": "landed",
+     "start": 68.928,
+     "end": 69.228
+    },
+    {
+     "w": "on",
+     "start": 69.228,
+     "end": 69.528
+    },
+    {
+     "w": "Leyte.",
+     "start": 69.528,
+     "end": 71.028
+    },
+    {
+     "w": "Japan's",
+     "start": 71.028,
+     "end": 71.288
+    },
+    {
+     "w": "answer",
+     "start": 71.288,
+     "end": 71.688
+    },
+    {
+     "w": "was",
+     "start": 71.688,
+     "end": 71.888
+    },
+    {
+     "w": "a",
+     "start": 71.888,
+     "end": 71.988
+    },
+    {
+     "w": "plan",
+     "start": 71.988,
+     "end": 72.328
+    },
+    {
+     "w": "called",
+     "start": 72.328,
+     "end": 72.708
+    },
+    {
+     "w": "Sh\u014d-Go:",
+     "start": 72.708,
+     "end": 73.748
+    },
+    {
+     "w": "one",
+     "start": 73.748,
+     "end": 73.988
+    },
+    {
+     "w": "last",
+     "start": 73.988,
+     "end": 74.248
+    },
+    {
+     "w": "throw",
+     "start": 74.248,
+     "end": 74.668
+    },
+    {
+     "w": "of",
+     "start": 74.668,
+     "end": 74.928
+    },
+    {
+     "w": "the",
+     "start": 74.928,
+     "end": 75.048
+    },
+    {
+     "w": "dice.",
+     "start": 75.048,
+     "end": 75.268
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "Admiral Ozawa would sail south with Japan's last carriers, nearly empty of planes. Their job was to be seen, and to drag Admiral Halsey's mighty Third Fleet away.",
+   "start": 76.119,
+   "end": 87.478,
+   "words": [
+    {
+     "w": "Admiral",
+     "start": 76.019,
+     "end": 76.399
+    },
+    {
+     "w": "Ozawa",
+     "start": 76.399,
+     "end": 77.079
+    },
+    {
+     "w": "would",
+     "start": 77.079,
+     "end": 77.479
+    },
+    {
+     "w": "sail",
+     "start": 77.479,
+     "end": 77.679
+    },
+    {
+     "w": "south",
+     "start": 77.679,
+     "end": 78.019
+    },
+    {
+     "w": "with",
+     "start": 78.019,
+     "end": 78.399
+    },
+    {
+     "w": "Japan's",
+     "start": 78.399,
+     "end": 78.939
+    },
+    {
+     "w": "last",
+     "start": 78.939,
+     "end": 79.139
+    },
+    {
+     "w": "carriers,",
+     "start": 79.139,
+     "end": 79.579
+    },
+    {
+     "w": "nearly",
+     "start": 80.179,
+     "end": 80.359
+    },
+    {
+     "w": "empty",
+     "start": 80.359,
+     "end": 80.739
+    },
+    {
+     "w": "of",
+     "start": 80.739,
+     "end": 80.959
+    },
+    {
+     "w": "planes.",
+     "start": 80.959,
+     "end": 81.199
+    },
+    {
+     "w": "Their",
+     "start": 82.239,
+     "end": 82.399
+    },
+    {
+     "w": "job",
+     "start": 82.399,
+     "end": 82.679
+    },
+    {
+     "w": "was",
+     "start": 82.679,
+     "end": 83.019
+    },
+    {
+     "w": "to",
+     "start": 83.019,
+     "end": 83.199
+    },
+    {
+     "w": "be",
+     "start": 83.199,
+     "end": 83.319
+    },
+    {
+     "w": "seen,",
+     "start": 83.319,
+     "end": 83.599
+    },
+    {
+     "w": "and",
+     "start": 83.599,
+     "end": 84.299
+    },
+    {
+     "w": "to",
+     "start": 84.299,
+     "end": 84.419
+    },
+    {
+     "w": "drag",
+     "start": 84.419,
+     "end": 84.659
+    },
+    {
+     "w": "Admiral",
+     "start": 84.659,
+     "end": 85.219
+    },
+    {
+     "w": "Halsey's",
+     "start": 85.219,
+     "end": 85.919
+    },
+    {
+     "w": "mighty",
+     "start": 85.919,
+     "end": 86.119
+    },
+    {
+     "w": "Third",
+     "start": 86.119,
+     "end": 86.559
+    },
+    {
+     "w": "Fleet",
+     "start": 86.559,
+     "end": 86.859
+    },
+    {
+     "w": "away.",
+     "start": 86.859,
+     "end": 87.199
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "While Halsey chased the decoy, two battle fleets would close on Leyte Gulf like pincers, one from the south, one from the north through the San Bernardino Strait.",
+   "start": 87.928,
+   "end": 98.216,
+   "words": [
+    {
+     "w": "While",
+     "start": 87.828,
+     "end": 88.048
+    },
+    {
+     "w": "Halsey",
+     "start": 88.048,
+     "end": 88.468
+    },
+    {
+     "w": "chased",
+     "start": 88.468,
+     "end": 88.628
+    },
+    {
+     "w": "the",
+     "start": 88.628,
+     "end": 88.928
+    },
+    {
+     "w": "decoy,",
+     "start": 88.928,
+     "end": 89.328
+    },
+    {
+     "w": "two",
+     "start": 89.848,
+     "end": 89.948
+    },
+    {
+     "w": "battle",
+     "start": 89.948,
+     "end": 90.228
+    },
+    {
+     "w": "fleets",
+     "start": 90.228,
+     "end": 90.628
+    },
+    {
+     "w": "would",
+     "start": 90.628,
+     "end": 90.908
+    },
+    {
+     "w": "close",
+     "start": 90.908,
+     "end": 91.208
+    },
+    {
+     "w": "on",
+     "start": 91.208,
+     "end": 91.588
+    },
+    {
+     "w": "Leyte",
+     "start": 91.588,
+     "end": 92.248
+    },
+    {
+     "w": "Gulf",
+     "start": 92.248,
+     "end": 92.408
+    },
+    {
+     "w": "like",
+     "start": 92.408,
+     "end": 92.708
+    },
+    {
+     "w": "pincers,",
+     "start": 92.708,
+     "end": 93.288
+    },
+    {
+     "w": "one",
+     "start": 93.728,
+     "end": 94.028
+    },
+    {
+     "w": "from",
+     "start": 94.028,
+     "end": 94.248
+    },
+    {
+     "w": "the",
+     "start": 94.248,
+     "end": 94.388
+    },
+    {
+     "w": "south,",
+     "start": 94.388,
+     "end": 94.628
+    },
+    {
+     "w": "one",
+     "start": 95.188,
+     "end": 95.508
+    },
+    {
+     "w": "from",
+     "start": 95.508,
+     "end": 95.708
+    },
+    {
+     "w": "the",
+     "start": 95.708,
+     "end": 95.848
+    },
+    {
+     "w": "north",
+     "start": 95.848,
+     "end": 96.108
+    },
+    {
+     "w": "through",
+     "start": 96.108,
+     "end": 96.528
+    },
+    {
+     "w": "the",
+     "start": 96.528,
+     "end": 96.668
+    },
+    {
+     "w": "San",
+     "start": 96.668,
+     "end": 96.868
+    },
+    {
+     "w": "Bernardino",
+     "start": 96.868,
+     "end": 97.328
+    },
+    {
+     "w": "Strait.",
+     "start": 97.328,
+     "end": 97.848
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "Kurita's fleet was hit hard on the way in. Submarines sank his flagship, and US aircraft sank Yamato's giant sister, Musashi. For a moment, it looked like he was retreating.",
+   "start": 98.666,
+   "end": 110.981,
+   "words": [
+    {
+     "w": "Kurita's",
+     "start": 98.566,
+     "end": 99.326
+    },
+    {
+     "w": "fleet",
+     "start": 99.326,
+     "end": 99.526
+    },
+    {
+     "w": "was",
+     "start": 99.526,
+     "end": 99.806
+    },
+    {
+     "w": "hit",
+     "start": 99.806,
+     "end": 100.006
+    },
+    {
+     "w": "hard",
+     "start": 100.006,
+     "end": 100.386
+    },
+    {
+     "w": "on",
+     "start": 100.386,
+     "end": 100.626
+    },
+    {
+     "w": "the",
+     "start": 100.626,
+     "end": 100.746
+    },
+    {
+     "w": "way",
+     "start": 100.746,
+     "end": 100.886
+    },
+    {
+     "w": "in.",
+     "start": 100.886,
+     "end": 101.146
+    },
+    {
+     "w": "Submarines",
+     "start": 101.146,
+     "end": 102.246
+    },
+    {
+     "w": "sank",
+     "start": 102.246,
+     "end": 102.666
+    },
+    {
+     "w": "his",
+     "start": 102.666,
+     "end": 102.966
+    },
+    {
+     "w": "flagship,",
+     "start": 102.966,
+     "end": 103.386
+    },
+    {
+     "w": "and",
+     "start": 103.386,
+     "end": 103.886
+    },
+    {
+     "w": "US",
+     "start": 103.886,
+     "end": 104.786
+    },
+    {
+     "w": "aircraft",
+     "start": 104.786,
+     "end": 104.786
+    },
+    {
+     "w": "sank",
+     "start": 104.786,
+     "end": 105.146
+    },
+    {
+     "w": "Yamato's",
+     "start": 105.146,
+     "end": 106.166
+    },
+    {
+     "w": "giant",
+     "start": 106.166,
+     "end": 106.406
+    },
+    {
+     "w": "sister,",
+     "start": 106.406,
+     "end": 107.066
+    },
+    {
+     "w": "Musashi.",
+     "start": 107.366,
+     "end": 107.806
+    },
+    {
+     "w": "For",
+     "start": 108.526,
+     "end": 108.786
+    },
+    {
+     "w": "a",
+     "start": 108.786,
+     "end": 108.866
+    },
+    {
+     "w": "moment,",
+     "start": 108.866,
+     "end": 109.206
+    },
+    {
+     "w": "it",
+     "start": 109.426,
+     "end": 109.526
+    },
+    {
+     "w": "looked",
+     "start": 109.526,
+     "end": 109.686
+    },
+    {
+     "w": "like",
+     "start": 109.686,
+     "end": 109.886
+    },
+    {
+     "w": "he",
+     "start": 109.886,
+     "end": 110.046
+    },
+    {
+     "w": "was",
+     "start": 110.046,
+     "end": 110.166
+    },
+    {
+     "w": "retreating.",
+     "start": 110.166,
+     "end": 110.526
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "Halsey took the bait. That night he led his entire fleet north after Ozawa's carriers, and left the strait unguarded.",
+   "start": 111.431,
+   "end": 119.105,
+   "words": [
+    {
+     "w": "Halsey",
+     "start": 111.431,
+     "end": 111.791
+    },
+    {
+     "w": "took",
+     "start": 111.791,
+     "end": 112.011
+    },
+    {
+     "w": "the",
+     "start": 112.011,
+     "end": 112.151
+    },
+    {
+     "w": "bait.",
+     "start": 112.151,
+     "end": 112.371
+    },
+    {
+     "w": "That",
+     "start": 113.151,
+     "end": 113.251
+    },
+    {
+     "w": "night",
+     "start": 113.251,
+     "end": 113.491
+    },
+    {
+     "w": "he",
+     "start": 113.491,
+     "end": 113.671
+    },
+    {
+     "w": "led",
+     "start": 113.671,
+     "end": 113.831
+    },
+    {
+     "w": "his",
+     "start": 113.831,
+     "end": 114.031
+    },
+    {
+     "w": "entire",
+     "start": 114.031,
+     "end": 114.331
+    },
+    {
+     "w": "fleet",
+     "start": 114.331,
+     "end": 114.831
+    },
+    {
+     "w": "north",
+     "start": 114.831,
+     "end": 115.151
+    },
+    {
+     "w": "after",
+     "start": 115.151,
+     "end": 115.631
+    },
+    {
+     "w": "Ozawa's",
+     "start": 115.631,
+     "end": 116.491
+    },
+    {
+     "w": "carriers,",
+     "start": 116.491,
+     "end": 116.791
+    },
+    {
+     "w": "and",
+     "start": 117.331,
+     "end": 117.491
+    },
+    {
+     "w": "left",
+     "start": 117.491,
+     "end": 117.651
+    },
+    {
+     "w": "the",
+     "start": 117.651,
+     "end": 117.871
+    },
+    {
+     "w": "strait",
+     "start": 117.871,
+     "end": 118.111
+    },
+    {
+     "w": "unguarded.",
+     "start": 118.111,
+     "end": 118.891
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "At three in the morning, Kurita's ships slipped through it and turned south. Nobody was waiting for them, except Taffy 3.",
+   "start": 119.555,
+   "end": 127.0,
+   "words": [
+    {
+     "w": "At",
+     "start": 119.455,
+     "end": 119.655
+    },
+    {
+     "w": "three",
+     "start": 119.655,
+     "end": 119.895
+    },
+    {
+     "w": "in",
+     "start": 119.895,
+     "end": 120.035
+    },
+    {
+     "w": "the",
+     "start": 120.035,
+     "end": 120.095
+    },
+    {
+     "w": "morning,",
+     "start": 120.095,
+     "end": 120.495
+    },
+    {
+     "w": "Kurita's",
+     "start": 120.495,
+     "end": 121.395
+    },
+    {
+     "w": "ships",
+     "start": 121.395,
+     "end": 121.575
+    },
+    {
+     "w": "slipped",
+     "start": 121.575,
+     "end": 121.935
+    },
+    {
+     "w": "through",
+     "start": 121.935,
+     "end": 122.235
+    },
+    {
+     "w": "it",
+     "start": 122.235,
+     "end": 122.415
+    },
+    {
+     "w": "and",
+     "start": 122.415,
+     "end": 122.535
+    },
+    {
+     "w": "turned",
+     "start": 122.535,
+     "end": 122.755
+    },
+    {
+     "w": "south.",
+     "start": 122.755,
+     "end": 123.075
+    },
+    {
+     "w": "Nobody",
+     "start": 123.935,
+     "end": 124.135
+    },
+    {
+     "w": "was",
+     "start": 124.135,
+     "end": 124.475
+    },
+    {
+     "w": "waiting",
+     "start": 124.475,
+     "end": 124.795
+    },
+    {
+     "w": "for",
+     "start": 124.795,
+     "end": 125.055
+    },
+    {
+     "w": "them,",
+     "start": 125.055,
+     "end": 125.255
+    },
+    {
+     "w": "except",
+     "start": 125.575,
+     "end": 125.835
+    },
+    {
+     "w": "Taffy",
+     "start": 125.835,
+     "end": 126.415
+    },
+    {
+     "w": "3.",
+     "start": 126.415,
+     "end": 127.0
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "text": "Taffy 3 was a support group. Its job was to bomb the beaches and hunt submarines, not to fight battleships.",
+   "start": 128.0,
+   "end": 135.512,
+   "words": [
+    {
+     "w": "Taffy",
+     "start": 127.9,
+     "end": 128.38
+    },
+    {
+     "w": "3",
+     "start": 128.38,
+     "end": 128.66
+    },
+    {
+     "w": "was",
+     "start": 128.66,
+     "end": 128.98
+    },
+    {
+     "w": "a",
+     "start": 128.98,
+     "end": 129.12
+    },
+    {
+     "w": "support",
+     "start": 129.12,
+     "end": 129.3
+    },
+    {
+     "w": "group.",
+     "start": 129.3,
+     "end": 129.74
+    },
+    {
+     "w": "Its",
+     "start": 130.52,
+     "end": 130.52
+    },
+    {
+     "w": "job",
+     "start": 130.52,
+     "end": 130.84
+    },
+    {
+     "w": "was",
+     "start": 130.84,
+     "end": 131.18
+    },
+    {
+     "w": "to",
+     "start": 131.18,
+     "end": 131.36
+    },
+    {
+     "w": "bomb",
+     "start": 131.36,
+     "end": 131.56
+    },
+    {
+     "w": "the",
+     "start": 131.56,
+     "end": 131.9
+    },
+    {
+     "w": "beaches",
+     "start": 131.9,
+     "end": 132.18
+    },
+    {
+     "w": "and",
+     "start": 132.18,
+     "end": 132.54
+    },
+    {
+     "w": "hunt",
+     "start": 132.54,
+     "end": 132.74
+    },
+    {
+     "w": "submarines,",
+     "start": 132.74,
+     "end": 133.26
+    },
+    {
+     "w": "not",
+     "start": 133.94,
+     "end": 134.08
+    },
+    {
+     "w": "to",
+     "start": 134.08,
+     "end": 134.26
+    },
+    {
+     "w": "fight",
+     "start": 134.26,
+     "end": 134.5
+    },
+    {
+     "w": "battleships.",
+     "start": 134.5,
+     "end": 135.18
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "text": "Its commander, Rear Admiral Clifton Sprague, didn't believe the sighting at first. Then the shells started falling.",
+   "start": 135.962,
+   "end": 143.004,
+   "words": [
+    {
+     "w": "Its",
+     "start": 135.862,
+     "end": 136.102
+    },
+    {
+     "w": "commander,",
+     "start": 136.102,
+     "end": 136.382
+    },
+    {
+     "w": "Rear",
+     "start": 136.862,
+     "end": 136.942
+    },
+    {
+     "w": "Admiral",
+     "start": 136.942,
+     "end": 137.422
+    },
+    {
+     "w": "Clifton",
+     "start": 137.422,
+     "end": 137.982
+    },
+    {
+     "w": "Sprague,",
+     "start": 137.982,
+     "end": 138.402
+    },
+    {
+     "w": "didn't",
+     "start": 138.762,
+     "end": 139.042
+    },
+    {
+     "w": "believe",
+     "start": 139.042,
+     "end": 139.342
+    },
+    {
+     "w": "the",
+     "start": 139.342,
+     "end": 139.582
+    },
+    {
+     "w": "sighting",
+     "start": 139.582,
+     "end": 139.882
+    },
+    {
+     "w": "at",
+     "start": 139.882,
+     "end": 140.162
+    },
+    {
+     "w": "first.",
+     "start": 140.162,
+     "end": 140.382
+    },
+    {
+     "w": "Then",
+     "start": 141.342,
+     "end": 141.342
+    },
+    {
+     "w": "the",
+     "start": 141.342,
+     "end": 141.502
+    },
+    {
+     "w": "shells",
+     "start": 141.502,
+     "end": 141.702
+    },
+    {
+     "w": "started",
+     "start": 141.702,
+     "end": 142.262
+    },
+    {
+     "w": "falling.",
+     "start": 142.262,
+     "end": 142.582
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "text": "At about seven o'clock, Yamato opened fire from seventeen miles away. Her shells were packed with coloured dye so each ship could see its own splashes. The Americans watched columns of red, yellow and green water rise around their carriers.",
+   "start": 143.454,
+   "end": 159.099,
+   "words": [
+    {
+     "w": "At",
+     "start": 143.354,
+     "end": 143.534
+    },
+    {
+     "w": "about",
+     "start": 143.534,
+     "end": 143.694
+    },
+    {
+     "w": "seven",
+     "start": 143.694,
+     "end": 144.394
+    },
+    {
+     "w": "o'clock,",
+     "start": 144.394,
+     "end": 145.094
+    },
+    {
+     "w": "Yamato",
+     "start": 145.094,
+     "end": 145.394
+    },
+    {
+     "w": "opened",
+     "start": 145.394,
+     "end": 146.054
+    },
+    {
+     "w": "fire",
+     "start": 146.054,
+     "end": 146.394
+    },
+    {
+     "w": "from",
+     "start": 146.394,
+     "end": 146.754
+    },
+    {
+     "w": "seventeen",
+     "start": 146.754,
+     "end": 147.114
+    },
+    {
+     "w": "miles",
+     "start": 147.114,
+     "end": 147.454
+    },
+    {
+     "w": "away.",
+     "start": 147.454,
+     "end": 147.854
+    },
+    {
+     "w": "Her",
+     "start": 148.694,
+     "end": 148.754
+    },
+    {
+     "w": "shells",
+     "start": 148.754,
+     "end": 148.954
+    },
+    {
+     "w": "were",
+     "start": 148.954,
+     "end": 149.254
+    },
+    {
+     "w": "packed",
+     "start": 149.254,
+     "end": 149.494
+    },
+    {
+     "w": "with",
+     "start": 149.494,
+     "end": 149.774
+    },
+    {
+     "w": "coloured",
+     "start": 149.774,
+     "end": 150.074
+    },
+    {
+     "w": "dye",
+     "start": 150.074,
+     "end": 150.434
+    },
+    {
+     "w": "so",
+     "start": 150.434,
+     "end": 150.814
+    },
+    {
+     "w": "each",
+     "start": 150.814,
+     "end": 151.034
+    },
+    {
+     "w": "ship",
+     "start": 151.034,
+     "end": 151.334
+    },
+    {
+     "w": "could",
+     "start": 151.334,
+     "end": 151.514
+    },
+    {
+     "w": "see",
+     "start": 151.514,
+     "end": 151.754
+    },
+    {
+     "w": "its",
+     "start": 151.754,
+     "end": 151.914
+    },
+    {
+     "w": "own",
+     "start": 151.914,
+     "end": 152.094
+    },
+    {
+     "w": "splashes.",
+     "start": 152.094,
+     "end": 152.614
+    },
+    {
+     "w": "The",
+     "start": 153.474,
+     "end": 153.534
+    },
+    {
+     "w": "Americans",
+     "start": 153.534,
+     "end": 153.854
+    },
+    {
+     "w": "watched",
+     "start": 153.854,
+     "end": 154.354
+    },
+    {
+     "w": "columns",
+     "start": 154.354,
+     "end": 154.954
+    },
+    {
+     "w": "of",
+     "start": 154.954,
+     "end": 155.274
+    },
+    {
+     "w": "red,",
+     "start": 155.274,
+     "end": 155.514
+    },
+    {
+     "w": "yellow",
+     "start": 156.074,
+     "end": 156.334
+    },
+    {
+     "w": "and",
+     "start": 156.334,
+     "end": 156.614
+    },
+    {
+     "w": "green",
+     "start": 156.614,
+     "end": 156.834
+    },
+    {
+     "w": "water",
+     "start": 156.834,
+     "end": 157.314
+    },
+    {
+     "w": "rise",
+     "start": 157.314,
+     "end": 157.714
+    },
+    {
+     "w": "around",
+     "start": 157.714,
+     "end": 158.114
+    },
+    {
+     "w": "their",
+     "start": 158.114,
+     "end": 158.334
+    },
+    {
+     "w": "carriers.",
+     "start": 158.334,
+     "end": 158.594
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "text": "Sprague had seconds to decide. His carriers could make eighteen knots. The Japanese cruisers could make thirty. He couldn't outrun them.",
+   "start": 159.549,
+   "end": 168.196,
+   "words": [
+    {
+     "w": "Sprague",
+     "start": 159.449,
+     "end": 159.889
+    },
+    {
+     "w": "had",
+     "start": 159.889,
+     "end": 160.109
+    },
+    {
+     "w": "seconds",
+     "start": 160.109,
+     "end": 160.329
+    },
+    {
+     "w": "to",
+     "start": 160.329,
+     "end": 160.769
+    },
+    {
+     "w": "decide.",
+     "start": 160.769,
+     "end": 161.089
+    },
+    {
+     "w": "His",
+     "start": 161.849,
+     "end": 161.869
+    },
+    {
+     "w": "carriers",
+     "start": 161.869,
+     "end": 162.269
+    },
+    {
+     "w": "could",
+     "start": 162.269,
+     "end": 162.609
+    },
+    {
+     "w": "make",
+     "start": 162.609,
+     "end": 162.829
+    },
+    {
+     "w": "eighteen",
+     "start": 162.829,
+     "end": 163.249
+    },
+    {
+     "w": "knots.",
+     "start": 163.249,
+     "end": 163.709
+    },
+    {
+     "w": "The",
+     "start": 164.509,
+     "end": 164.549
+    },
+    {
+     "w": "Japanese",
+     "start": 164.549,
+     "end": 165.009
+    },
+    {
+     "w": "cruisers",
+     "start": 165.009,
+     "end": 165.609
+    },
+    {
+     "w": "could",
+     "start": 165.609,
+     "end": 165.889
+    },
+    {
+     "w": "make",
+     "start": 165.889,
+     "end": 166.109
+    },
+    {
+     "w": "thirty.",
+     "start": 166.109,
+     "end": 167.029
+    },
+    {
+     "w": "He",
+     "start": 167.029,
+     "end": 167.089
+    },
+    {
+     "w": "couldn't",
+     "start": 167.089,
+     "end": 167.349
+    },
+    {
+     "w": "outrun",
+     "start": 167.349,
+     "end": 167.749
+    },
+    {
+     "w": "them.",
+     "start": 167.749,
+     "end": 167.989
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "text": "So he did three things. He turned into a rain squall. He launched every plane he had, armed or not. And he ordered his escorts to hide the carriers behind smoke.",
+   "start": 168.646,
+   "end": 178.943,
+   "words": [
+    {
+     "w": "So",
+     "start": 168.546,
+     "end": 168.786
+    },
+    {
+     "w": "he",
+     "start": 168.786,
+     "end": 168.886
+    },
+    {
+     "w": "did",
+     "start": 168.886,
+     "end": 169.026
+    },
+    {
+     "w": "three",
+     "start": 169.026,
+     "end": 169.286
+    },
+    {
+     "w": "things.",
+     "start": 169.286,
+     "end": 169.746
+    },
+    {
+     "w": "He",
+     "start": 170.466,
+     "end": 170.486
+    },
+    {
+     "w": "turned",
+     "start": 170.486,
+     "end": 170.706
+    },
+    {
+     "w": "into",
+     "start": 170.706,
+     "end": 171.006
+    },
+    {
+     "w": "a",
+     "start": 171.006,
+     "end": 171.126
+    },
+    {
+     "w": "rain",
+     "start": 171.126,
+     "end": 171.306
+    },
+    {
+     "w": "squall.",
+     "start": 171.306,
+     "end": 171.946
+    },
+    {
+     "w": "He",
+     "start": 172.406,
+     "end": 172.426
+    },
+    {
+     "w": "launched",
+     "start": 172.426,
+     "end": 172.626
+    },
+    {
+     "w": "every",
+     "start": 172.626,
+     "end": 173.006
+    },
+    {
+     "w": "plane",
+     "start": 173.006,
+     "end": 173.426
+    },
+    {
+     "w": "he",
+     "start": 173.426,
+     "end": 173.606
+    },
+    {
+     "w": "had,",
+     "start": 173.606,
+     "end": 173.926
+    },
+    {
+     "w": "armed",
+     "start": 174.186,
+     "end": 174.446
+    },
+    {
+     "w": "or",
+     "start": 174.446,
+     "end": 174.786
+    },
+    {
+     "w": "not.",
+     "start": 174.786,
+     "end": 175.086
+    },
+    {
+     "w": "And",
+     "start": 175.726,
+     "end": 175.766
+    },
+    {
+     "w": "he",
+     "start": 175.766,
+     "end": 175.846
+    },
+    {
+     "w": "ordered",
+     "start": 175.846,
+     "end": 176.086
+    },
+    {
+     "w": "his",
+     "start": 176.086,
+     "end": 176.286
+    },
+    {
+     "w": "escorts",
+     "start": 176.286,
+     "end": 176.746
+    },
+    {
+     "w": "to",
+     "start": 176.746,
+     "end": 177.006
+    },
+    {
+     "w": "hide",
+     "start": 177.006,
+     "end": 177.206
+    },
+    {
+     "w": "the",
+     "start": 177.206,
+     "end": 177.366
+    },
+    {
+     "w": "carriers",
+     "start": 177.366,
+     "end": 177.686
+    },
+    {
+     "w": "behind",
+     "start": 177.686,
+     "end": 178.166
+    },
+    {
+     "w": "smoke.",
+     "start": 178.166,
+     "end": 178.546
+    }
+   ]
+  },
+  {
+   "scene": 18,
+   "text": "Some of those pilots flew at battleships carrying depth charges, or nothing at all, making dummy runs just to draw fire.",
+   "start": 179.393,
+   "end": 187.374,
+   "words": [
+    {
+     "w": "Some",
+     "start": 179.293,
+     "end": 179.553
+    },
+    {
+     "w": "of",
+     "start": 179.553,
+     "end": 179.653
+    },
+    {
+     "w": "those",
+     "start": 179.653,
+     "end": 179.833
+    },
+    {
+     "w": "pilots",
+     "start": 179.833,
+     "end": 180.133
+    },
+    {
+     "w": "flew",
+     "start": 180.133,
+     "end": 180.613
+    },
+    {
+     "w": "at",
+     "start": 180.613,
+     "end": 180.793
+    },
+    {
+     "w": "battleships",
+     "start": 180.793,
+     "end": 181.333
+    },
+    {
+     "w": "carrying",
+     "start": 181.333,
+     "end": 181.693
+    },
+    {
+     "w": "depth",
+     "start": 181.693,
+     "end": 182.073
+    },
+    {
+     "w": "charges,",
+     "start": 182.073,
+     "end": 182.453
+    },
+    {
+     "w": "or",
+     "start": 183.193,
+     "end": 183.393
+    },
+    {
+     "w": "nothing",
+     "start": 183.393,
+     "end": 183.853
+    },
+    {
+     "w": "at",
+     "start": 183.853,
+     "end": 184.053
+    },
+    {
+     "w": "all,",
+     "start": 184.053,
+     "end": 184.353
+    },
+    {
+     "w": "making",
+     "start": 184.773,
+     "end": 185.133
+    },
+    {
+     "w": "dummy",
+     "start": 185.133,
+     "end": 185.393
+    },
+    {
+     "w": "runs",
+     "start": 185.393,
+     "end": 185.793
+    },
+    {
+     "w": "just",
+     "start": 185.793,
+     "end": 186.253
+    },
+    {
+     "w": "to",
+     "start": 186.253,
+     "end": 186.473
+    },
+    {
+     "w": "draw",
+     "start": 186.473,
+     "end": 186.713
+    },
+    {
+     "w": "fire.",
+     "start": 186.713,
+     "end": 187.013
+    }
+   ]
+  },
+  {
+   "scene": 19,
+   "text": "One captain didn't wait for orders.",
+   "start": 188.374,
+   "end": 190.532,
+   "words": [
+    {
+     "w": "One",
+     "start": 188.274,
+     "end": 188.534
+    },
+    {
+     "w": "captain",
+     "start": 188.534,
+     "end": 188.894
+    },
+    {
+     "w": "didn't",
+     "start": 188.894,
+     "end": 189.414
+    },
+    {
+     "w": "wait",
+     "start": 189.414,
+     "end": 189.574
+    },
+    {
+     "w": "for",
+     "start": 189.574,
+     "end": 189.834
+    },
+    {
+     "w": "orders.",
+     "start": 189.834,
+     "end": 190.154
+    }
+   ]
+  },
+  {
+   "scene": 20,
+   "text": "Commander Ernest Evans, of Cherokee and Creek descent, had told his crew on the day his ship was commissioned exactly who he was.",
+   "start": 190.982,
+   "end": 199.073,
+   "words": [
+    {
+     "w": "Commander",
+     "start": 190.882,
+     "end": 191.282
+    },
+    {
+     "w": "Ernest",
+     "start": 191.282,
+     "end": 191.602
+    },
+    {
+     "w": "Evans,",
+     "start": 191.602,
+     "end": 192.062
+    },
+    {
+     "w": "of",
+     "start": 192.062,
+     "end": 192.682
+    },
+    {
+     "w": "Cherokee",
+     "start": 192.682,
+     "end": 192.942
+    },
+    {
+     "w": "and",
+     "start": 192.942,
+     "end": 193.562
+    },
+    {
+     "w": "Creek",
+     "start": 193.562,
+     "end": 193.762
+    },
+    {
+     "w": "descent,",
+     "start": 193.762,
+     "end": 194.282
+    },
+    {
+     "w": "had",
+     "start": 194.282,
+     "end": 194.982
+    },
+    {
+     "w": "told",
+     "start": 194.982,
+     "end": 195.222
+    },
+    {
+     "w": "his",
+     "start": 195.222,
+     "end": 195.422
+    },
+    {
+     "w": "crew",
+     "start": 195.422,
+     "end": 195.642
+    },
+    {
+     "w": "on",
+     "start": 195.642,
+     "end": 195.922
+    },
+    {
+     "w": "the",
+     "start": 195.922,
+     "end": 196.042
+    },
+    {
+     "w": "day",
+     "start": 196.042,
+     "end": 196.242
+    },
+    {
+     "w": "his",
+     "start": 196.242,
+     "end": 196.462
+    },
+    {
+     "w": "ship",
+     "start": 196.462,
+     "end": 196.742
+    },
+    {
+     "w": "was",
+     "start": 196.742,
+     "end": 196.942
+    },
+    {
+     "w": "commissioned",
+     "start": 196.942,
+     "end": 197.202
+    },
+    {
+     "w": "exactly",
+     "start": 197.202,
+     "end": 197.942
+    },
+    {
+     "w": "who",
+     "start": 197.942,
+     "end": 198.382
+    },
+    {
+     "w": "he",
+     "start": 198.382,
+     "end": 198.522
+    },
+    {
+     "w": "was.",
+     "start": 198.522,
+     "end": 198.822
+    }
+   ]
+  },
+  {
+   "scene": 21,
+   "text": "His crew remembered him saying: 'This is going to be a fighting ship. I intend to go in harm's way, and anyone who doesn't want to go along had better get off right now.'",
+   "start": 199.523,
+   "end": 209.505,
+   "words": [
+    {
+     "w": "His",
+     "start": 199.423,
+     "end": 199.643
+    },
+    {
+     "w": "crew",
+     "start": 199.643,
+     "end": 199.903
+    },
+    {
+     "w": "remembered",
+     "start": 199.903,
+     "end": 200.363
+    },
+    {
+     "w": "him",
+     "start": 200.363,
+     "end": 200.663
+    },
+    {
+     "w": "saying:",
+     "start": 200.663,
+     "end": 201.003
+    },
+    {
+     "w": "'This",
+     "start": 201.003,
+     "end": 201.743
+    },
+    {
+     "w": "is",
+     "start": 201.743,
+     "end": 201.863
+    },
+    {
+     "w": "going",
+     "start": 201.863,
+     "end": 202.083
+    },
+    {
+     "w": "to",
+     "start": 202.083,
+     "end": 202.303
+    },
+    {
+     "w": "be",
+     "start": 202.303,
+     "end": 202.423
+    },
+    {
+     "w": "a",
+     "start": 202.423,
+     "end": 202.543
+    },
+    {
+     "w": "fighting",
+     "start": 202.543,
+     "end": 202.863
+    },
+    {
+     "w": "ship.",
+     "start": 202.863,
+     "end": 203.323
+    },
+    {
+     "w": "I",
+     "start": 203.983,
+     "end": 204.083
+    },
+    {
+     "w": "intend",
+     "start": 204.083,
+     "end": 204.263
+    },
+    {
+     "w": "to",
+     "start": 204.263,
+     "end": 204.583
+    },
+    {
+     "w": "go",
+     "start": 204.583,
+     "end": 204.743
+    },
+    {
+     "w": "in",
+     "start": 204.743,
+     "end": 204.903
+    },
+    {
+     "w": "harm's",
+     "start": 204.903,
+     "end": 205.343
+    },
+    {
+     "w": "way,",
+     "start": 205.343,
+     "end": 205.563
+    },
+    {
+     "w": "and",
+     "start": 205.563,
+     "end": 206.043
+    },
+    {
+     "w": "anyone",
+     "start": 206.043,
+     "end": 206.403
+    },
+    {
+     "w": "who",
+     "start": 206.403,
+     "end": 206.663
+    },
+    {
+     "w": "doesn't",
+     "start": 206.663,
+     "end": 206.983
+    },
+    {
+     "w": "want",
+     "start": 206.983,
+     "end": 207.123
+    },
+    {
+     "w": "to",
+     "start": 207.123,
+     "end": 207.243
+    },
+    {
+     "w": "go",
+     "start": 207.243,
+     "end": 207.403
+    },
+    {
+     "w": "along",
+     "start": 207.403,
+     "end": 207.683
+    },
+    {
+     "w": "had",
+     "start": 207.683,
+     "end": 208.043
+    },
+    {
+     "w": "better",
+     "start": 208.043,
+     "end": 208.283
+    },
+    {
+     "w": "get",
+     "start": 208.283,
+     "end": 208.503
+    },
+    {
+     "w": "off",
+     "start": 208.503,
+     "end": 208.683
+    },
+    {
+     "w": "right",
+     "start": 208.683,
+     "end": 208.923
+    },
+    {
+     "w": "now.'",
+     "start": 208.923,
+     "end": 209.505
+    }
+   ]
+  },
+  {
+   "scene": 22,
+   "text": "Now the destroyer Johnston turned and charged straight at the Japanese fleet, alone.",
+   "start": 209.955,
+   "end": 215.068,
+   "words": [
+    {
+     "w": "Now",
+     "start": 209.855,
+     "end": 210.115
+    },
+    {
+     "w": "the",
+     "start": 210.115,
+     "end": 210.315
+    },
+    {
+     "w": "destroyer",
+     "start": 210.315,
+     "end": 210.655
+    },
+    {
+     "w": "Johnston",
+     "start": 210.655,
+     "end": 211.115
+    },
+    {
+     "w": "turned",
+     "start": 211.115,
+     "end": 211.655
+    },
+    {
+     "w": "and",
+     "start": 211.655,
+     "end": 212.035
+    },
+    {
+     "w": "charged",
+     "start": 212.035,
+     "end": 212.395
+    },
+    {
+     "w": "straight",
+     "start": 212.395,
+     "end": 212.855
+    },
+    {
+     "w": "at",
+     "start": 212.855,
+     "end": 213.055
+    },
+    {
+     "w": "the",
+     "start": 213.055,
+     "end": 213.135
+    },
+    {
+     "w": "Japanese",
+     "start": 213.135,
+     "end": 213.575
+    },
+    {
+     "w": "fleet,",
+     "start": 213.575,
+     "end": 213.935
+    },
+    {
+     "w": "alone.",
+     "start": 214.475,
+     "end": 214.715
+    }
+   ]
+  },
+  {
+   "scene": 23,
+   "text": "Battleship shells bracketed her as she ran in. At five miles she fired all ten of her torpedoes. One hit the heavy cruiser Kumano and blew her bow clean off. A second cruiser stopped to help, and both were out of the battle.",
+   "start": 215.518,
+   "end": 229.716,
+   "words": [
+    {
+     "w": "Battleship",
+     "start": 215.418,
+     "end": 216.018
+    },
+    {
+     "w": "shells",
+     "start": 216.018,
+     "end": 216.238
+    },
+    {
+     "w": "bracketed",
+     "start": 216.238,
+     "end": 217.038
+    },
+    {
+     "w": "her",
+     "start": 217.038,
+     "end": 217.178
+    },
+    {
+     "w": "as",
+     "start": 217.178,
+     "end": 217.338
+    },
+    {
+     "w": "she",
+     "start": 217.338,
+     "end": 217.458
+    },
+    {
+     "w": "ran",
+     "start": 217.458,
+     "end": 217.658
+    },
+    {
+     "w": "in.",
+     "start": 217.658,
+     "end": 217.918
+    },
+    {
+     "w": "At",
+     "start": 218.598,
+     "end": 218.638
+    },
+    {
+     "w": "five",
+     "start": 218.638,
+     "end": 218.898
+    },
+    {
+     "w": "miles",
+     "start": 218.898,
+     "end": 219.258
+    },
+    {
+     "w": "she",
+     "start": 219.258,
+     "end": 219.618
+    },
+    {
+     "w": "fired",
+     "start": 219.618,
+     "end": 219.858
+    },
+    {
+     "w": "all",
+     "start": 219.858,
+     "end": 220.278
+    },
+    {
+     "w": "ten",
+     "start": 220.278,
+     "end": 220.618
+    },
+    {
+     "w": "of",
+     "start": 220.618,
+     "end": 220.798
+    },
+    {
+     "w": "her",
+     "start": 220.798,
+     "end": 220.838
+    },
+    {
+     "w": "torpedoes.",
+     "start": 220.838,
+     "end": 221.438
+    },
+    {
+     "w": "One",
+     "start": 222.238,
+     "end": 222.238
+    },
+    {
+     "w": "hit",
+     "start": 222.238,
+     "end": 222.478
+    },
+    {
+     "w": "the",
+     "start": 222.478,
+     "end": 222.658
+    },
+    {
+     "w": "heavy",
+     "start": 222.658,
+     "end": 222.878
+    },
+    {
+     "w": "cruiser",
+     "start": 222.878,
+     "end": 223.278
+    },
+    {
+     "w": "Kumano",
+     "start": 223.278,
+     "end": 223.898
+    },
+    {
+     "w": "and",
+     "start": 223.898,
+     "end": 224.378
+    },
+    {
+     "w": "blew",
+     "start": 224.378,
+     "end": 224.578
+    },
+    {
+     "w": "her",
+     "start": 224.578,
+     "end": 224.778
+    },
+    {
+     "w": "bow",
+     "start": 224.778,
+     "end": 224.998
+    },
+    {
+     "w": "clean",
+     "start": 224.998,
+     "end": 225.238
+    },
+    {
+     "w": "off.",
+     "start": 225.238,
+     "end": 225.638
+    },
+    {
+     "w": "A",
+     "start": 226.318,
+     "end": 226.398
+    },
+    {
+     "w": "second",
+     "start": 226.398,
+     "end": 226.698
+    },
+    {
+     "w": "cruiser",
+     "start": 226.698,
+     "end": 226.938
+    },
+    {
+     "w": "stopped",
+     "start": 226.938,
+     "end": 227.358
+    },
+    {
+     "w": "to",
+     "start": 227.358,
+     "end": 227.698
+    },
+    {
+     "w": "help,",
+     "start": 227.698,
+     "end": 227.898
+    },
+    {
+     "w": "and",
+     "start": 227.898,
+     "end": 228.298
+    },
+    {
+     "w": "both",
+     "start": 228.298,
+     "end": 228.558
+    },
+    {
+     "w": "were",
+     "start": 228.558,
+     "end": 228.858
+    },
+    {
+     "w": "out",
+     "start": 228.858,
+     "end": 229.038
+    },
+    {
+     "w": "of",
+     "start": 229.038,
+     "end": 229.138
+    },
+    {
+     "w": "the",
+     "start": 229.138,
+     "end": 229.238
+    },
+    {
+     "w": "battle.",
+     "start": 229.238,
+     "end": 229.458
+    }
+   ]
+  },
+  {
+   "scene": 24,
+   "text": "Then Yamato found her. Three of the biggest shells ever fired at a destroyer tore through Johnston's stern. More hit her bridge, and Evans lost two fingers. He wrapped his hand and kept fighting.",
+   "start": 230.166,
+   "end": 242.573,
+   "words": [
+    {
+     "w": "Then",
+     "start": 230.066,
+     "end": 230.306
+    },
+    {
+     "w": "Yamato",
+     "start": 230.306,
+     "end": 230.766
+    },
+    {
+     "w": "found",
+     "start": 230.766,
+     "end": 231.426
+    },
+    {
+     "w": "her.",
+     "start": 231.426,
+     "end": 231.626
+    },
+    {
+     "w": "Three",
+     "start": 232.366,
+     "end": 232.366
+    },
+    {
+     "w": "of",
+     "start": 232.366,
+     "end": 232.506
+    },
+    {
+     "w": "the",
+     "start": 232.506,
+     "end": 232.606
+    },
+    {
+     "w": "biggest",
+     "start": 232.606,
+     "end": 232.926
+    },
+    {
+     "w": "shells",
+     "start": 232.926,
+     "end": 233.226
+    },
+    {
+     "w": "ever",
+     "start": 233.226,
+     "end": 233.646
+    },
+    {
+     "w": "fired",
+     "start": 233.646,
+     "end": 234.006
+    },
+    {
+     "w": "at",
+     "start": 234.006,
+     "end": 234.306
+    },
+    {
+     "w": "a",
+     "start": 234.306,
+     "end": 234.406
+    },
+    {
+     "w": "destroyer",
+     "start": 234.406,
+     "end": 234.746
+    },
+    {
+     "w": "tore",
+     "start": 234.746,
+     "end": 235.206
+    },
+    {
+     "w": "through",
+     "start": 235.206,
+     "end": 235.606
+    },
+    {
+     "w": "Johnston's",
+     "start": 235.606,
+     "end": 235.986
+    },
+    {
+     "w": "stern.",
+     "start": 235.986,
+     "end": 236.586
+    },
+    {
+     "w": "More",
+     "start": 236.586,
+     "end": 237.506
+    },
+    {
+     "w": "hit",
+     "start": 237.506,
+     "end": 237.766
+    },
+    {
+     "w": "her",
+     "start": 237.766,
+     "end": 237.906
+    },
+    {
+     "w": "bridge,",
+     "start": 237.906,
+     "end": 238.246
+    },
+    {
+     "w": "and",
+     "start": 238.246,
+     "end": 238.566
+    },
+    {
+     "w": "Evans",
+     "start": 238.566,
+     "end": 238.766
+    },
+    {
+     "w": "lost",
+     "start": 238.766,
+     "end": 239.246
+    },
+    {
+     "w": "two",
+     "start": 239.246,
+     "end": 239.566
+    },
+    {
+     "w": "fingers.",
+     "start": 239.566,
+     "end": 240.006
+    },
+    {
+     "w": "He",
+     "start": 240.726,
+     "end": 240.746
+    },
+    {
+     "w": "wrapped",
+     "start": 240.746,
+     "end": 240.906
+    },
+    {
+     "w": "his",
+     "start": 240.906,
+     "end": 241.166
+    },
+    {
+     "w": "hand",
+     "start": 241.166,
+     "end": 241.486
+    },
+    {
+     "w": "and",
+     "start": 241.486,
+     "end": 241.666
+    },
+    {
+     "w": "kept",
+     "start": 241.666,
+     "end": 241.866
+    },
+    {
+     "w": "fighting.",
+     "start": 241.866,
+     "end": 242.286
+    }
+   ]
+  },
+  {
+   "scene": 25,
+   "text": "Johnston limped into a rain squall to patch herself up. She wasn't finished.",
+   "start": 243.023,
+   "end": 247.847,
+   "words": [
+    {
+     "w": "Johnston",
+     "start": 242.923,
+     "end": 243.383
+    },
+    {
+     "w": "limped",
+     "start": 243.383,
+     "end": 244.003
+    },
+    {
+     "w": "into",
+     "start": 244.003,
+     "end": 244.183
+    },
+    {
+     "w": "a",
+     "start": 244.183,
+     "end": 244.323
+    },
+    {
+     "w": "rain",
+     "start": 244.323,
+     "end": 244.523
+    },
+    {
+     "w": "squall",
+     "start": 244.523,
+     "end": 245.103
+    },
+    {
+     "w": "to",
+     "start": 245.103,
+     "end": 245.263
+    },
+    {
+     "w": "patch",
+     "start": 245.263,
+     "end": 245.443
+    },
+    {
+     "w": "herself",
+     "start": 245.443,
+     "end": 245.883
+    },
+    {
+     "w": "up.",
+     "start": 245.883,
+     "end": 246.223
+    },
+    {
+     "w": "She",
+     "start": 246.763,
+     "end": 246.843
+    },
+    {
+     "w": "wasn't",
+     "start": 246.843,
+     "end": 247.163
+    },
+    {
+     "w": "finished.",
+     "start": 247.163,
+     "end": 247.503
+    }
+   ]
+  },
+  {
+   "scene": 26,
+   "text": "At sixteen minutes past seven, Sprague gave the order every destroyer man understood: attack.",
+   "start": 248.847,
+   "end": 254.996,
+   "words": [
+    {
+     "w": "At",
+     "start": 248.747,
+     "end": 248.967
+    },
+    {
+     "w": "sixteen",
+     "start": 248.967,
+     "end": 249.227
+    },
+    {
+     "w": "minutes",
+     "start": 249.227,
+     "end": 249.547
+    },
+    {
+     "w": "past",
+     "start": 249.547,
+     "end": 249.847
+    },
+    {
+     "w": "seven,",
+     "start": 249.847,
+     "end": 250.367
+    },
+    {
+     "w": "Sprague",
+     "start": 250.687,
+     "end": 251.067
+    },
+    {
+     "w": "gave",
+     "start": 251.067,
+     "end": 251.387
+    },
+    {
+     "w": "the",
+     "start": 251.387,
+     "end": 251.527
+    },
+    {
+     "w": "order",
+     "start": 251.527,
+     "end": 251.747
+    },
+    {
+     "w": "every",
+     "start": 251.747,
+     "end": 252.127
+    },
+    {
+     "w": "destroyer",
+     "start": 252.127,
+     "end": 252.487
+    },
+    {
+     "w": "man",
+     "start": 252.487,
+     "end": 253.027
+    },
+    {
+     "w": "understood:",
+     "start": 253.027,
+     "end": 253.407
+    },
+    {
+     "w": "attack.",
+     "start": 253.407,
+     "end": 254.996
+    }
+   ]
+  },
+  {
+   "scene": 27,
+   "text": "Hoel and Heermann went in next. Behind them came the smallest warship in the fight: the destroyer escort Samuel B. Roberts, built to hunt submarines.",
+   "start": 255.446,
+   "end": 265.305,
+   "words": [
+    {
+     "w": "Hoel",
+     "start": 255.446,
+     "end": 255.606
+    },
+    {
+     "w": "and",
+     "start": 255.606,
+     "end": 255.806
+    },
+    {
+     "w": "Heermann",
+     "start": 255.806,
+     "end": 256.186
+    },
+    {
+     "w": "went",
+     "start": 256.186,
+     "end": 256.466
+    },
+    {
+     "w": "in",
+     "start": 256.466,
+     "end": 256.606
+    },
+    {
+     "w": "next.",
+     "start": 256.606,
+     "end": 256.826
+    },
+    {
+     "w": "Behind",
+     "start": 257.666,
+     "end": 257.826
+    },
+    {
+     "w": "them",
+     "start": 257.826,
+     "end": 258.126
+    },
+    {
+     "w": "came",
+     "start": 258.126,
+     "end": 258.346
+    },
+    {
+     "w": "the",
+     "start": 258.346,
+     "end": 258.586
+    },
+    {
+     "w": "smallest",
+     "start": 258.586,
+     "end": 258.866
+    },
+    {
+     "w": "warship",
+     "start": 258.866,
+     "end": 259.606
+    },
+    {
+     "w": "in",
+     "start": 259.606,
+     "end": 259.726
+    },
+    {
+     "w": "the",
+     "start": 259.726,
+     "end": 259.826
+    },
+    {
+     "w": "fight:",
+     "start": 259.826,
+     "end": 260.126
+    },
+    {
+     "w": "the",
+     "start": 260.726,
+     "end": 260.746
+    },
+    {
+     "w": "destroyer",
+     "start": 260.746,
+     "end": 261.046
+    },
+    {
+     "w": "escort",
+     "start": 261.046,
+     "end": 261.766
+    },
+    {
+     "w": "Samuel",
+     "start": 261.766,
+     "end": 262.106
+    },
+    {
+     "w": "B.",
+     "start": 262.106,
+     "end": 262.566
+    },
+    {
+     "w": "Roberts,",
+     "start": 263.346,
+     "end": 263.346
+    },
+    {
+     "w": "built",
+     "start": 263.346,
+     "end": 263.846
+    },
+    {
+     "w": "to",
+     "start": 263.846,
+     "end": 264.086
+    },
+    {
+     "w": "hunt",
+     "start": 264.086,
+     "end": 264.246
+    },
+    {
+     "w": "submarines.",
+     "start": 264.246,
+     "end": 264.706
+    }
+   ]
+  },
+  {
+   "scene": 28,
+   "text": "Her captain, Lieutenant Commander Robert Copeland, told his crew they were going into a fight against overwhelming odds, from which survival could not be expected.",
+   "start": 265.755,
+   "end": 275.38,
+   "words": [
+    {
+     "w": "Her",
+     "start": 265.655,
+     "end": 265.855
+    },
+    {
+     "w": "captain,",
+     "start": 265.855,
+     "end": 266.275
+    },
+    {
+     "w": "Lieutenant",
+     "start": 266.495,
+     "end": 266.835
+    },
+    {
+     "w": "Commander",
+     "start": 266.835,
+     "end": 267.035
+    },
+    {
+     "w": "Robert",
+     "start": 267.035,
+     "end": 267.755
+    },
+    {
+     "w": "Copeland,",
+     "start": 267.755,
+     "end": 268.195
+    },
+    {
+     "w": "told",
+     "start": 268.635,
+     "end": 269.035
+    },
+    {
+     "w": "his",
+     "start": 269.035,
+     "end": 269.235
+    },
+    {
+     "w": "crew",
+     "start": 269.235,
+     "end": 269.495
+    },
+    {
+     "w": "they",
+     "start": 269.495,
+     "end": 269.835
+    },
+    {
+     "w": "were",
+     "start": 269.835,
+     "end": 269.915
+    },
+    {
+     "w": "going",
+     "start": 269.915,
+     "end": 270.155
+    },
+    {
+     "w": "into",
+     "start": 270.155,
+     "end": 270.435
+    },
+    {
+     "w": "a",
+     "start": 270.435,
+     "end": 270.575
+    },
+    {
+     "w": "fight",
+     "start": 270.575,
+     "end": 270.855
+    },
+    {
+     "w": "against",
+     "start": 270.855,
+     "end": 271.215
+    },
+    {
+     "w": "overwhelming",
+     "start": 271.215,
+     "end": 271.755
+    },
+    {
+     "w": "odds,",
+     "start": 271.755,
+     "end": 272.435
+    },
+    {
+     "w": "from",
+     "start": 273.055,
+     "end": 273.175
+    },
+    {
+     "w": "which",
+     "start": 273.175,
+     "end": 273.375
+    },
+    {
+     "w": "survival",
+     "start": 273.375,
+     "end": 273.755
+    },
+    {
+     "w": "could",
+     "start": 273.755,
+     "end": 274.175
+    },
+    {
+     "w": "not",
+     "start": 274.175,
+     "end": 274.435
+    },
+    {
+     "w": "be",
+     "start": 274.435,
+     "end": 274.635
+    },
+    {
+     "w": "expected.",
+     "start": 274.635,
+     "end": 275.015
+    }
+   ]
+  },
+  {
+   "scene": 29,
+   "text": "Hoel's torpedoes did something nobody expected. To dodge them, Yamato turned away north, and ran from the battle for precious minutes, taking Admiral Kurita with her.",
+   "start": 275.83,
+   "end": 286.951,
+   "words": [
+    {
+     "w": "Hoel's",
+     "start": 275.83,
+     "end": 276.17
+    },
+    {
+     "w": "torpedoes",
+     "start": 276.17,
+     "end": 276.75
+    },
+    {
+     "w": "did",
+     "start": 276.75,
+     "end": 276.97
+    },
+    {
+     "w": "something",
+     "start": 276.97,
+     "end": 277.23
+    },
+    {
+     "w": "nobody",
+     "start": 277.23,
+     "end": 277.71
+    },
+    {
+     "w": "expected.",
+     "start": 277.71,
+     "end": 278.33
+    },
+    {
+     "w": "To",
+     "start": 279.23,
+     "end": 279.27
+    },
+    {
+     "w": "dodge",
+     "start": 279.27,
+     "end": 279.57
+    },
+    {
+     "w": "them,",
+     "start": 279.57,
+     "end": 280.01
+    },
+    {
+     "w": "Yamato",
+     "start": 280.37,
+     "end": 280.91
+    },
+    {
+     "w": "turned",
+     "start": 280.91,
+     "end": 281.29
+    },
+    {
+     "w": "away",
+     "start": 281.29,
+     "end": 281.61
+    },
+    {
+     "w": "north,",
+     "start": 281.61,
+     "end": 281.87
+    },
+    {
+     "w": "and",
+     "start": 281.87,
+     "end": 282.33
+    },
+    {
+     "w": "ran",
+     "start": 282.33,
+     "end": 282.51
+    },
+    {
+     "w": "from",
+     "start": 282.51,
+     "end": 282.83
+    },
+    {
+     "w": "the",
+     "start": 282.83,
+     "end": 282.95
+    },
+    {
+     "w": "battle",
+     "start": 282.95,
+     "end": 283.17
+    },
+    {
+     "w": "for",
+     "start": 283.17,
+     "end": 283.47
+    },
+    {
+     "w": "precious",
+     "start": 283.47,
+     "end": 283.75
+    },
+    {
+     "w": "minutes,",
+     "start": 283.75,
+     "end": 284.17
+    },
+    {
+     "w": "taking",
+     "start": 284.71,
+     "end": 285.07
+    },
+    {
+     "w": "Admiral",
+     "start": 285.07,
+     "end": 285.43
+    },
+    {
+     "w": "Kurita",
+     "start": 285.43,
+     "end": 286.27
+    },
+    {
+     "w": "with",
+     "start": 286.27,
+     "end": 286.65
+    },
+    {
+     "w": "her.",
+     "start": 286.65,
+     "end": 286.81
+    }
+   ]
+  },
+  {
+   "scene": 30,
+   "text": "Samuel B. Roberts closed so near the cruiser Chikuma that the Japanese guns couldn't aim low enough to hit her. Her engineers pushed the engines far past their limits. When she ran out of high-explosive shells, she fired armour-piercing, then practice rounds, then star shells, and set Chikuma's decks on fire.",
+   "start": 287.401,
+   "end": 307.418,
+   "words": [
+    {
+     "w": "Samuel",
+     "start": 287.301,
+     "end": 287.741
+    },
+    {
+     "w": "B.",
+     "start": 287.741,
+     "end": 288.001
+    },
+    {
+     "w": "Roberts",
+     "start": 289.101,
+     "end": 289.101
+    },
+    {
+     "w": "closed",
+     "start": 289.101,
+     "end": 289.421
+    },
+    {
+     "w": "so",
+     "start": 289.421,
+     "end": 289.781
+    },
+    {
+     "w": "near",
+     "start": 289.781,
+     "end": 290.061
+    },
+    {
+     "w": "the",
+     "start": 290.061,
+     "end": 290.261
+    },
+    {
+     "w": "cruiser",
+     "start": 290.261,
+     "end": 290.501
+    },
+    {
+     "w": "Chikuma",
+     "start": 290.501,
+     "end": 291.301
+    },
+    {
+     "w": "that",
+     "start": 291.301,
+     "end": 291.541
+    },
+    {
+     "w": "the",
+     "start": 291.541,
+     "end": 291.661
+    },
+    {
+     "w": "Japanese",
+     "start": 291.661,
+     "end": 292.121
+    },
+    {
+     "w": "guns",
+     "start": 292.121,
+     "end": 292.441
+    },
+    {
+     "w": "couldn't",
+     "start": 292.441,
+     "end": 292.961
+    },
+    {
+     "w": "aim",
+     "start": 292.961,
+     "end": 293.081
+    },
+    {
+     "w": "low",
+     "start": 293.081,
+     "end": 293.321
+    },
+    {
+     "w": "enough",
+     "start": 293.321,
+     "end": 293.641
+    },
+    {
+     "w": "to",
+     "start": 293.641,
+     "end": 293.801
+    },
+    {
+     "w": "hit",
+     "start": 293.801,
+     "end": 294.001
+    },
+    {
+     "w": "her.",
+     "start": 294.001,
+     "end": 294.201
+    },
+    {
+     "w": "Her",
+     "start": 294.881,
+     "end": 294.901
+    },
+    {
+     "w": "engineers",
+     "start": 294.901,
+     "end": 295.241
+    },
+    {
+     "w": "pushed",
+     "start": 295.241,
+     "end": 295.681
+    },
+    {
+     "w": "the",
+     "start": 295.681,
+     "end": 295.901
+    },
+    {
+     "w": "engines",
+     "start": 295.901,
+     "end": 296.181
+    },
+    {
+     "w": "far",
+     "start": 296.181,
+     "end": 296.581
+    },
+    {
+     "w": "past",
+     "start": 296.581,
+     "end": 296.961
+    },
+    {
+     "w": "their",
+     "start": 296.961,
+     "end": 297.201
+    },
+    {
+     "w": "limits.",
+     "start": 297.201,
+     "end": 297.461
+    },
+    {
+     "w": "When",
+     "start": 298.221,
+     "end": 298.321
+    },
+    {
+     "w": "she",
+     "start": 298.321,
+     "end": 298.441
+    },
+    {
+     "w": "ran",
+     "start": 298.441,
+     "end": 298.601
+    },
+    {
+     "w": "out",
+     "start": 298.601,
+     "end": 298.901
+    },
+    {
+     "w": "of",
+     "start": 298.901,
+     "end": 299.001
+    },
+    {
+     "w": "high-explosive",
+     "start": 299.001,
+     "end": 299.621
+    },
+    {
+     "w": "shells,",
+     "start": 299.621,
+     "end": 300.141
+    },
+    {
+     "w": "she",
+     "start": 300.781,
+     "end": 300.841
+    },
+    {
+     "w": "fired",
+     "start": 300.841,
+     "end": 301.201
+    },
+    {
+     "w": "armour-piercing,",
+     "start": 301.201,
+     "end": 302.461
+    },
+    {
+     "w": "then",
+     "start": 302.461,
+     "end": 302.601
+    },
+    {
+     "w": "practice",
+     "start": 302.601,
+     "end": 303.001
+    },
+    {
+     "w": "rounds,",
+     "start": 303.001,
+     "end": 303.321
+    },
+    {
+     "w": "then",
+     "start": 303.921,
+     "end": 304.081
+    },
+    {
+     "w": "star",
+     "start": 304.081,
+     "end": 304.361
+    },
+    {
+     "w": "shells,",
+     "start": 304.361,
+     "end": 304.741
+    },
+    {
+     "w": "and",
+     "start": 305.181,
+     "end": 305.281
+    },
+    {
+     "w": "set",
+     "start": 305.281,
+     "end": 305.501
+    },
+    {
+     "w": "Chikuma's",
+     "start": 305.501,
+     "end": 306.321
+    },
+    {
+     "w": "decks",
+     "start": 306.321,
+     "end": 306.521
+    },
+    {
+     "w": "on",
+     "start": 306.521,
+     "end": 306.801
+    },
+    {
+     "w": "fire.",
+     "start": 306.801,
+     "end": 307.201
+    }
+   ]
+  },
+  {
+   "scene": 31,
+   "text": "Japanese commanders were now reporting American cruisers, even battleships. The smoke, the squalls and the sheer aggression were working.",
+   "start": 307.868,
+   "end": 316.377,
+   "words": [
+    {
+     "w": "Japanese",
+     "start": 307.768,
+     "end": 308.288
+    },
+    {
+     "w": "commanders",
+     "start": 308.288,
+     "end": 308.728
+    },
+    {
+     "w": "were",
+     "start": 308.728,
+     "end": 309.208
+    },
+    {
+     "w": "now",
+     "start": 309.208,
+     "end": 309.448
+    },
+    {
+     "w": "reporting",
+     "start": 309.448,
+     "end": 309.848
+    },
+    {
+     "w": "American",
+     "start": 309.848,
+     "end": 310.148
+    },
+    {
+     "w": "cruisers,",
+     "start": 310.148,
+     "end": 310.928
+    },
+    {
+     "w": "even",
+     "start": 311.448,
+     "end": 311.608
+    },
+    {
+     "w": "battleships.",
+     "start": 311.608,
+     "end": 312.308
+    },
+    {
+     "w": "The",
+     "start": 313.108,
+     "end": 313.148
+    },
+    {
+     "w": "smoke,",
+     "start": 313.148,
+     "end": 313.468
+    },
+    {
+     "w": "the",
+     "start": 313.968,
+     "end": 314.028
+    },
+    {
+     "w": "squalls",
+     "start": 314.028,
+     "end": 314.608
+    },
+    {
+     "w": "and",
+     "start": 314.708,
+     "end": 314.748
+    },
+    {
+     "w": "the",
+     "start": 314.748,
+     "end": 314.868
+    },
+    {
+     "w": "sheer",
+     "start": 314.868,
+     "end": 315.068
+    },
+    {
+     "w": "aggression",
+     "start": 315.068,
+     "end": 315.448
+    },
+    {
+     "w": "were",
+     "start": 315.448,
+     "end": 315.808
+    },
+    {
+     "w": "working.",
+     "start": 315.808,
+     "end": 316.128
+    }
+   ]
+  },
+  {
+   "scene": 32,
+   "text": "But courage doesn't stop an eighteen-inch shell.",
+   "start": 317.377,
+   "end": 319.826,
+   "words": [
+    {
+     "w": "But",
+     "start": 317.277,
+     "end": 317.477
+    },
+    {
+     "w": "courage",
+     "start": 317.477,
+     "end": 317.737
+    },
+    {
+     "w": "doesn't",
+     "start": 317.737,
+     "end": 318.277
+    },
+    {
+     "w": "stop",
+     "start": 318.277,
+     "end": 318.537
+    },
+    {
+     "w": "an",
+     "start": 318.537,
+     "end": 318.737
+    },
+    {
+     "w": "eighteen-inch",
+     "start": 318.737,
+     "end": 319.317
+    },
+    {
+     "w": "shell.",
+     "start": 319.317,
+     "end": 319.617
+    }
+   ]
+  },
+  {
+   "scene": 33,
+   "text": "The carrier Gambier Bay fell behind. Battleship and cruiser fire tore into her: at least fifteen hits in forty minutes. She rolled over and sank, the only American aircraft carrier ever sunk by enemy gunfire.",
+   "start": 320.276,
+   "end": 334.508,
+   "words": [
+    {
+     "w": "The",
+     "start": 320.176,
+     "end": 320.356
+    },
+    {
+     "w": "carrier",
+     "start": 320.356,
+     "end": 320.636
+    },
+    {
+     "w": "Gambier",
+     "start": 320.636,
+     "end": 321.356
+    },
+    {
+     "w": "Bay",
+     "start": 321.356,
+     "end": 321.516
+    },
+    {
+     "w": "fell",
+     "start": 321.516,
+     "end": 321.836
+    },
+    {
+     "w": "behind.",
+     "start": 321.836,
+     "end": 322.356
+    },
+    {
+     "w": "Battleship",
+     "start": 323.396,
+     "end": 323.596
+    },
+    {
+     "w": "and",
+     "start": 323.596,
+     "end": 323.776
+    },
+    {
+     "w": "cruiser",
+     "start": 323.776,
+     "end": 323.996
+    },
+    {
+     "w": "fire",
+     "start": 323.996,
+     "end": 324.556
+    },
+    {
+     "w": "tore",
+     "start": 324.556,
+     "end": 324.796
+    },
+    {
+     "w": "into",
+     "start": 324.796,
+     "end": 325.196
+    },
+    {
+     "w": "her:",
+     "start": 325.196,
+     "end": 325.396
+    },
+    {
+     "w": "at",
+     "start": 325.876,
+     "end": 325.936
+    },
+    {
+     "w": "least",
+     "start": 325.936,
+     "end": 326.076
+    },
+    {
+     "w": "fifteen",
+     "start": 326.076,
+     "end": 326.476
+    },
+    {
+     "w": "hits",
+     "start": 326.476,
+     "end": 326.896
+    },
+    {
+     "w": "in",
+     "start": 326.896,
+     "end": 327.116
+    },
+    {
+     "w": "forty",
+     "start": 327.116,
+     "end": 327.376
+    },
+    {
+     "w": "minutes.",
+     "start": 327.376,
+     "end": 327.716
+    },
+    {
+     "w": "She",
+     "start": 328.436,
+     "end": 328.656
+    },
+    {
+     "w": "rolled",
+     "start": 328.656,
+     "end": 328.856
+    },
+    {
+     "w": "over",
+     "start": 328.856,
+     "end": 329.396
+    },
+    {
+     "w": "and",
+     "start": 329.396,
+     "end": 329.636
+    },
+    {
+     "w": "sank,",
+     "start": 329.636,
+     "end": 329.916
+    },
+    {
+     "w": "the",
+     "start": 330.296,
+     "end": 330.516
+    },
+    {
+     "w": "only",
+     "start": 330.516,
+     "end": 330.796
+    },
+    {
+     "w": "American",
+     "start": 330.796,
+     "end": 331.276
+    },
+    {
+     "w": "aircraft",
+     "start": 331.276,
+     "end": 331.616
+    },
+    {
+     "w": "carrier",
+     "start": 331.616,
+     "end": 332.276
+    },
+    {
+     "w": "ever",
+     "start": 332.276,
+     "end": 332.676
+    },
+    {
+     "w": "sunk",
+     "start": 332.676,
+     "end": 332.956
+    },
+    {
+     "w": "by",
+     "start": 332.956,
+     "end": 333.256
+    },
+    {
+     "w": "enemy",
+     "start": 333.256,
+     "end": 333.556
+    },
+    {
+     "w": "gunfire.",
+     "start": 333.556,
+     "end": 333.936
+    }
+   ]
+  },
+  {
+   "scene": 34,
+   "text": "Hoel was hit more than forty times before she went down. Samuel B. Roberts, holed below the waterline, sank soon after.",
+   "start": 334.958,
+   "end": 342.812,
+   "words": [
+    {
+     "w": "Hoel",
+     "start": 334.958,
+     "end": 335.118
+    },
+    {
+     "w": "was",
+     "start": 335.118,
+     "end": 335.398
+    },
+    {
+     "w": "hit",
+     "start": 335.398,
+     "end": 335.578
+    },
+    {
+     "w": "more",
+     "start": 335.578,
+     "end": 335.818
+    },
+    {
+     "w": "than",
+     "start": 335.818,
+     "end": 335.998
+    },
+    {
+     "w": "forty",
+     "start": 335.998,
+     "end": 336.278
+    },
+    {
+     "w": "times",
+     "start": 336.278,
+     "end": 336.678
+    },
+    {
+     "w": "before",
+     "start": 336.678,
+     "end": 336.998
+    },
+    {
+     "w": "she",
+     "start": 336.998,
+     "end": 337.218
+    },
+    {
+     "w": "went",
+     "start": 337.218,
+     "end": 337.378
+    },
+    {
+     "w": "down.",
+     "start": 337.378,
+     "end": 337.678
+    },
+    {
+     "w": "Samuel",
+     "start": 338.758,
+     "end": 338.758
+    },
+    {
+     "w": "B.",
+     "start": 338.758,
+     "end": 339.058
+    },
+    {
+     "w": "Roberts,",
+     "start": 340.038,
+     "end": 340.038
+    },
+    {
+     "w": "holed",
+     "start": 340.038,
+     "end": 340.418
+    },
+    {
+     "w": "below",
+     "start": 340.418,
+     "end": 340.738
+    },
+    {
+     "w": "the",
+     "start": 340.738,
+     "end": 340.978
+    },
+    {
+     "w": "waterline,",
+     "start": 340.978,
+     "end": 341.498
+    },
+    {
+     "w": "sank",
+     "start": 341.498,
+     "end": 341.858
+    },
+    {
+     "w": "soon",
+     "start": 341.858,
+     "end": 342.138
+    },
+    {
+     "w": "after.",
+     "start": 342.138,
+     "end": 342.578
+    }
+   ]
+  },
+  {
+   "scene": 35,
+   "text": "And Johnston, crippled, came out of the rain one last time. She threw herself between the carriers and a cruiser leading a column of destroyers, and fought them until she couldn't move.",
+   "start": 343.262,
+   "end": 354.041,
+   "words": [
+    {
+     "w": "And",
+     "start": 343.162,
+     "end": 343.362
+    },
+    {
+     "w": "Johnston,",
+     "start": 343.362,
+     "end": 343.662
+    },
+    {
+     "w": "crippled,",
+     "start": 344.262,
+     "end": 344.422
+    },
+    {
+     "w": "came",
+     "start": 344.422,
+     "end": 345.002
+    },
+    {
+     "w": "out",
+     "start": 345.002,
+     "end": 345.202
+    },
+    {
+     "w": "of",
+     "start": 345.202,
+     "end": 345.302
+    },
+    {
+     "w": "the",
+     "start": 345.302,
+     "end": 345.382
+    },
+    {
+     "w": "rain",
+     "start": 345.382,
+     "end": 345.602
+    },
+    {
+     "w": "one",
+     "start": 345.602,
+     "end": 345.922
+    },
+    {
+     "w": "last",
+     "start": 345.922,
+     "end": 346.222
+    },
+    {
+     "w": "time.",
+     "start": 346.222,
+     "end": 346.622
+    },
+    {
+     "w": "She",
+     "start": 347.262,
+     "end": 347.442
+    },
+    {
+     "w": "threw",
+     "start": 347.442,
+     "end": 347.622
+    },
+    {
+     "w": "herself",
+     "start": 347.622,
+     "end": 347.942
+    },
+    {
+     "w": "between",
+     "start": 347.942,
+     "end": 348.342
+    },
+    {
+     "w": "the",
+     "start": 348.342,
+     "end": 348.522
+    },
+    {
+     "w": "carriers",
+     "start": 348.522,
+     "end": 348.822
+    },
+    {
+     "w": "and",
+     "start": 348.822,
+     "end": 349.222
+    },
+    {
+     "w": "a",
+     "start": 349.222,
+     "end": 349.282
+    },
+    {
+     "w": "cruiser",
+     "start": 349.282,
+     "end": 349.562
+    },
+    {
+     "w": "leading",
+     "start": 349.562,
+     "end": 349.982
+    },
+    {
+     "w": "a",
+     "start": 349.982,
+     "end": 350.222
+    },
+    {
+     "w": "column",
+     "start": 350.222,
+     "end": 350.582
+    },
+    {
+     "w": "of",
+     "start": 350.582,
+     "end": 350.802
+    },
+    {
+     "w": "destroyers,",
+     "start": 350.802,
+     "end": 351.622
+    },
+    {
+     "w": "and",
+     "start": 351.622,
+     "end": 352.082
+    },
+    {
+     "w": "fought",
+     "start": 352.082,
+     "end": 352.302
+    },
+    {
+     "w": "them",
+     "start": 352.302,
+     "end": 352.642
+    },
+    {
+     "w": "until",
+     "start": 352.642,
+     "end": 352.982
+    },
+    {
+     "w": "she",
+     "start": 352.982,
+     "end": 353.162
+    },
+    {
+     "w": "couldn't",
+     "start": 353.162,
+     "end": 353.442
+    },
+    {
+     "w": "move.",
+     "start": 353.442,
+     "end": 353.682
+    }
+   ]
+  },
+  {
+   "scene": 36,
+   "text": "As she went down, the Japanese destroyer Yukikaze came alongside. Her crew lined the rail, and her captain saluted.",
+   "start": 354.491,
+   "end": 362.495,
+   "words": [
+    {
+     "w": "As",
+     "start": 354.391,
+     "end": 354.571
+    },
+    {
+     "w": "she",
+     "start": 354.571,
+     "end": 354.711
+    },
+    {
+     "w": "went",
+     "start": 354.711,
+     "end": 354.851
+    },
+    {
+     "w": "down,",
+     "start": 354.851,
+     "end": 355.191
+    },
+    {
+     "w": "the",
+     "start": 355.491,
+     "end": 355.591
+    },
+    {
+     "w": "Japanese",
+     "start": 355.591,
+     "end": 356.051
+    },
+    {
+     "w": "destroyer",
+     "start": 356.051,
+     "end": 356.591
+    },
+    {
+     "w": "Yukikaze",
+     "start": 356.591,
+     "end": 357.611
+    },
+    {
+     "w": "came",
+     "start": 357.611,
+     "end": 358.011
+    },
+    {
+     "w": "alongside.",
+     "start": 358.011,
+     "end": 358.391
+    },
+    {
+     "w": "Her",
+     "start": 359.611,
+     "end": 359.671
+    },
+    {
+     "w": "crew",
+     "start": 359.671,
+     "end": 359.931
+    },
+    {
+     "w": "lined",
+     "start": 359.931,
+     "end": 360.211
+    },
+    {
+     "w": "the",
+     "start": 360.211,
+     "end": 360.511
+    },
+    {
+     "w": "rail,",
+     "start": 360.511,
+     "end": 360.751
+    },
+    {
+     "w": "and",
+     "start": 360.751,
+     "end": 361.271
+    },
+    {
+     "w": "her",
+     "start": 361.271,
+     "end": 361.351
+    },
+    {
+     "w": "captain",
+     "start": 361.351,
+     "end": 361.671
+    },
+    {
+     "w": "saluted.",
+     "start": 361.671,
+     "end": 362.271
+    }
+   ]
+  },
+  {
+   "scene": 37,
+   "text": "More than a hundred and eighty men died with Johnston. Commander Evans was never found.",
+   "start": 362.945,
+   "end": 368.485,
+   "words": [
+    {
+     "w": "More",
+     "start": 362.845,
+     "end": 363.125
+    },
+    {
+     "w": "than",
+     "start": 363.125,
+     "end": 363.345
+    },
+    {
+     "w": "a",
+     "start": 363.345,
+     "end": 363.465
+    },
+    {
+     "w": "hundred",
+     "start": 363.415,
+     "end": 363.535
+    },
+    {
+     "w": "and",
+     "start": 363.485,
+     "end": 363.605
+    },
+    {
+     "w": "eighty",
+     "start": 363.555,
+     "end": 363.675
+    },
+    {
+     "w": "men",
+     "start": 363.625,
+     "end": 364.545
+    },
+    {
+     "w": "died",
+     "start": 364.545,
+     "end": 364.925
+    },
+    {
+     "w": "with",
+     "start": 364.925,
+     "end": 365.225
+    },
+    {
+     "w": "Johnston.",
+     "start": 365.225,
+     "end": 365.525
+    },
+    {
+     "w": "Commander",
+     "start": 366.665,
+     "end": 366.665
+    },
+    {
+     "w": "Evans",
+     "start": 366.665,
+     "end": 367.125
+    },
+    {
+     "w": "was",
+     "start": 367.125,
+     "end": 367.485
+    },
+    {
+     "w": "never",
+     "start": 367.485,
+     "end": 367.785
+    },
+    {
+     "w": "found.",
+     "start": 367.785,
+     "end": 368.165
+    }
+   ]
+  },
+  {
+   "scene": 38,
+   "text": "By nine in the morning, Kurita was winning. Three American warships and a carrier were gone. Leyte Gulf, and the invasion fleet, lay open ahead of him.",
+   "start": 369.685,
+   "end": 379.135,
+   "words": [
+    {
+     "w": "By",
+     "start": 369.585,
+     "end": 369.765
+    },
+    {
+     "w": "nine",
+     "start": 369.765,
+     "end": 369.985
+    },
+    {
+     "w": "in",
+     "start": 369.985,
+     "end": 370.225
+    },
+    {
+     "w": "the",
+     "start": 370.225,
+     "end": 370.285
+    },
+    {
+     "w": "morning,",
+     "start": 370.285,
+     "end": 370.605
+    },
+    {
+     "w": "Kurita",
+     "start": 370.605,
+     "end": 371.285
+    },
+    {
+     "w": "was",
+     "start": 371.285,
+     "end": 371.625
+    },
+    {
+     "w": "winning.",
+     "start": 371.625,
+     "end": 371.865
+    },
+    {
+     "w": "Three",
+     "start": 372.705,
+     "end": 372.705
+    },
+    {
+     "w": "American",
+     "start": 372.705,
+     "end": 373.145
+    },
+    {
+     "w": "warships",
+     "start": 373.145,
+     "end": 373.525
+    },
+    {
+     "w": "and",
+     "start": 373.525,
+     "end": 373.985
+    },
+    {
+     "w": "a",
+     "start": 373.985,
+     "end": 374.045
+    },
+    {
+     "w": "carrier",
+     "start": 374.045,
+     "end": 374.365
+    },
+    {
+     "w": "were",
+     "start": 374.365,
+     "end": 374.625
+    },
+    {
+     "w": "gone.",
+     "start": 374.625,
+     "end": 374.905
+    },
+    {
+     "w": "Leyte",
+     "start": 374.905,
+     "end": 376.065
+    },
+    {
+     "w": "Gulf,",
+     "start": 376.065,
+     "end": 376.265
+    },
+    {
+     "w": "and",
+     "start": 376.265,
+     "end": 376.685
+    },
+    {
+     "w": "the",
+     "start": 376.685,
+     "end": 376.785
+    },
+    {
+     "w": "invasion",
+     "start": 376.785,
+     "end": 376.945
+    },
+    {
+     "w": "fleet,",
+     "start": 376.945,
+     "end": 377.585
+    },
+    {
+     "w": "lay",
+     "start": 377.585,
+     "end": 378.065
+    },
+    {
+     "w": "open",
+     "start": 378.065,
+     "end": 378.405
+    },
+    {
+     "w": "ahead",
+     "start": 378.405,
+     "end": 378.765
+    },
+    {
+     "w": "of",
+     "start": 378.765,
+     "end": 378.865
+    },
+    {
+     "w": "him.",
+     "start": 378.865,
+     "end": 379.005
+    }
+   ]
+  },
+  {
+   "scene": 39,
+   "text": "At about twenty past nine, he sent a signal: 'All ships, my course north, speed twenty.'",
+   "start": 379.585,
+   "end": 384.965,
+   "words": [
+    {
+     "w": "At",
+     "start": 379.485,
+     "end": 379.665
+    },
+    {
+     "w": "about",
+     "start": 379.665,
+     "end": 379.805
+    },
+    {
+     "w": "twenty",
+     "start": 379.805,
+     "end": 380.105
+    },
+    {
+     "w": "past",
+     "start": 380.105,
+     "end": 380.385
+    },
+    {
+     "w": "nine,",
+     "start": 380.385,
+     "end": 381.085
+    },
+    {
+     "w": "he",
+     "start": 381.085,
+     "end": 381.085
+    },
+    {
+     "w": "sent",
+     "start": 381.085,
+     "end": 381.225
+    },
+    {
+     "w": "a",
+     "start": 381.225,
+     "end": 381.365
+    },
+    {
+     "w": "signal:",
+     "start": 381.365,
+     "end": 381.705
+    },
+    {
+     "w": "'All",
+     "start": 381.705,
+     "end": 382.485
+    },
+    {
+     "w": "ships,",
+     "start": 382.485,
+     "end": 382.765
+    },
+    {
+     "w": "my",
+     "start": 382.765,
+     "end": 383.085
+    },
+    {
+     "w": "course",
+     "start": 383.085,
+     "end": 383.365
+    },
+    {
+     "w": "north,",
+     "start": 383.365,
+     "end": 383.685
+    },
+    {
+     "w": "speed",
+     "start": 384.065,
+     "end": 384.185
+    },
+    {
+     "w": "twenty.'",
+     "start": 384.185,
+     "end": 384.965
+    }
+   ]
+  },
+  {
+   "scene": 40,
+   "text": "Why? Start with what he thought he was fighting. Kurita believed those little escort carriers were Halsey's big fleet carriers. In his mind, he'd met the main American fleet, and more of it could be coming.",
+   "start": 385.415,
+   "end": 397.537,
+   "words": [
+    {
+     "w": "Why?",
+     "start": 385.315,
+     "end": 385.615
+    },
+    {
+     "w": "Start",
+     "start": 385.615,
+     "end": 386.075
+    },
+    {
+     "w": "with",
+     "start": 386.075,
+     "end": 386.335
+    },
+    {
+     "w": "what",
+     "start": 386.335,
+     "end": 386.475
+    },
+    {
+     "w": "he",
+     "start": 386.475,
+     "end": 386.555
+    },
+    {
+     "w": "thought",
+     "start": 386.555,
+     "end": 386.795
+    },
+    {
+     "w": "he",
+     "start": 386.795,
+     "end": 386.935
+    },
+    {
+     "w": "was",
+     "start": 386.935,
+     "end": 387.035
+    },
+    {
+     "w": "fighting.",
+     "start": 387.035,
+     "end": 387.375
+    },
+    {
+     "w": "Kurita",
+     "start": 388.375,
+     "end": 388.655
+    },
+    {
+     "w": "believed",
+     "start": 388.655,
+     "end": 389.135
+    },
+    {
+     "w": "those",
+     "start": 389.135,
+     "end": 389.495
+    },
+    {
+     "w": "little",
+     "start": 389.495,
+     "end": 389.715
+    },
+    {
+     "w": "escort",
+     "start": 389.715,
+     "end": 390.035
+    },
+    {
+     "w": "carriers",
+     "start": 390.035,
+     "end": 390.595
+    },
+    {
+     "w": "were",
+     "start": 390.595,
+     "end": 390.955
+    },
+    {
+     "w": "Halsey's",
+     "start": 390.955,
+     "end": 391.615
+    },
+    {
+     "w": "big",
+     "start": 391.615,
+     "end": 391.795
+    },
+    {
+     "w": "fleet",
+     "start": 391.795,
+     "end": 392.055
+    },
+    {
+     "w": "carriers.",
+     "start": 392.055,
+     "end": 392.435
+    },
+    {
+     "w": "In",
+     "start": 393.295,
+     "end": 393.355
+    },
+    {
+     "w": "his",
+     "start": 393.355,
+     "end": 393.475
+    },
+    {
+     "w": "mind,",
+     "start": 393.475,
+     "end": 393.775
+    },
+    {
+     "w": "he'd",
+     "start": 394.235,
+     "end": 394.355
+    },
+    {
+     "w": "met",
+     "start": 394.355,
+     "end": 394.495
+    },
+    {
+     "w": "the",
+     "start": 394.495,
+     "end": 394.695
+    },
+    {
+     "w": "main",
+     "start": 394.695,
+     "end": 394.915
+    },
+    {
+     "w": "American",
+     "start": 394.915,
+     "end": 395.455
+    },
+    {
+     "w": "fleet,",
+     "start": 395.455,
+     "end": 395.815
+    },
+    {
+     "w": "and",
+     "start": 395.815,
+     "end": 396.275
+    },
+    {
+     "w": "more",
+     "start": 396.275,
+     "end": 396.495
+    },
+    {
+     "w": "of",
+     "start": 396.495,
+     "end": 396.675
+    },
+    {
+     "w": "it",
+     "start": 396.675,
+     "end": 396.775
+    },
+    {
+     "w": "could",
+     "start": 396.775,
+     "end": 396.915
+    },
+    {
+     "w": "be",
+     "start": 396.915,
+     "end": 397.055
+    },
+    {
+     "w": "coming.",
+     "start": 397.055,
+     "end": 397.335
+    }
+   ]
+  },
+  {
+   "scene": 41,
+   "text": "Second, he had lost control. Dodging torpedoes had dragged Yamato out of the battle, and his fleet was scattered across miles of smoke and rain.",
+   "start": 397.987,
+   "end": 407.037,
+   "words": [
+    {
+     "w": "Second,",
+     "start": 397.887,
+     "end": 398.267
+    },
+    {
+     "w": "he",
+     "start": 398.507,
+     "end": 398.527
+    },
+    {
+     "w": "had",
+     "start": 398.527,
+     "end": 398.607
+    },
+    {
+     "w": "lost",
+     "start": 398.607,
+     "end": 398.787
+    },
+    {
+     "w": "control.",
+     "start": 398.787,
+     "end": 399.287
+    },
+    {
+     "w": "Dodging",
+     "start": 400.127,
+     "end": 400.547
+    },
+    {
+     "w": "torpedoes",
+     "start": 400.547,
+     "end": 401.287
+    },
+    {
+     "w": "had",
+     "start": 401.287,
+     "end": 401.407
+    },
+    {
+     "w": "dragged",
+     "start": 401.407,
+     "end": 401.747
+    },
+    {
+     "w": "Yamato",
+     "start": 401.747,
+     "end": 402.367
+    },
+    {
+     "w": "out",
+     "start": 402.367,
+     "end": 402.847
+    },
+    {
+     "w": "of",
+     "start": 402.847,
+     "end": 402.927
+    },
+    {
+     "w": "the",
+     "start": 402.927,
+     "end": 403.007
+    },
+    {
+     "w": "battle,",
+     "start": 403.007,
+     "end": 403.307
+    },
+    {
+     "w": "and",
+     "start": 403.807,
+     "end": 403.887
+    },
+    {
+     "w": "his",
+     "start": 403.887,
+     "end": 404.007
+    },
+    {
+     "w": "fleet",
+     "start": 404.007,
+     "end": 404.247
+    },
+    {
+     "w": "was",
+     "start": 404.247,
+     "end": 404.507
+    },
+    {
+     "w": "scattered",
+     "start": 404.507,
+     "end": 404.867
+    },
+    {
+     "w": "across",
+     "start": 404.867,
+     "end": 405.207
+    },
+    {
+     "w": "miles",
+     "start": 405.207,
+     "end": 405.547
+    },
+    {
+     "w": "of",
+     "start": 405.547,
+     "end": 405.867
+    },
+    {
+     "w": "smoke",
+     "start": 405.867,
+     "end": 406.147
+    },
+    {
+     "w": "and",
+     "start": 406.147,
+     "end": 406.427
+    },
+    {
+     "w": "rain.",
+     "start": 406.427,
+     "end": 406.707
+    }
+   ]
+  },
+  {
+   "scene": 42,
+   "text": "Third, he was blind. He never received the signal that Halsey had taken the bait. For all he knew, the Third Fleet was over the horizon.",
+   "start": 407.487,
+   "end": 416.119,
+   "words": [
+    {
+     "w": "Third,",
+     "start": 407.387,
+     "end": 407.687
+    },
+    {
+     "w": "he",
+     "start": 408.007,
+     "end": 408.027
+    },
+    {
+     "w": "was",
+     "start": 408.027,
+     "end": 408.127
+    },
+    {
+     "w": "blind.",
+     "start": 408.127,
+     "end": 408.427
+    },
+    {
+     "w": "He",
+     "start": 409.307,
+     "end": 409.327
+    },
+    {
+     "w": "never",
+     "start": 409.327,
+     "end": 409.507
+    },
+    {
+     "w": "received",
+     "start": 409.507,
+     "end": 409.927
+    },
+    {
+     "w": "the",
+     "start": 409.927,
+     "end": 410.227
+    },
+    {
+     "w": "signal",
+     "start": 410.227,
+     "end": 410.607
+    },
+    {
+     "w": "that",
+     "start": 410.607,
+     "end": 410.827
+    },
+    {
+     "w": "Halsey",
+     "start": 410.827,
+     "end": 411.267
+    },
+    {
+     "w": "had",
+     "start": 411.267,
+     "end": 411.467
+    },
+    {
+     "w": "taken",
+     "start": 411.467,
+     "end": 411.807
+    },
+    {
+     "w": "the",
+     "start": 411.807,
+     "end": 411.927
+    },
+    {
+     "w": "bait.",
+     "start": 411.927,
+     "end": 412.167
+    },
+    {
+     "w": "For",
+     "start": 412.887,
+     "end": 412.987
+    },
+    {
+     "w": "all",
+     "start": 412.987,
+     "end": 413.167
+    },
+    {
+     "w": "he",
+     "start": 413.167,
+     "end": 413.367
+    },
+    {
+     "w": "knew,",
+     "start": 413.367,
+     "end": 413.647
+    },
+    {
+     "w": "the",
+     "start": 413.987,
+     "end": 414.047
+    },
+    {
+     "w": "Third",
+     "start": 414.047,
+     "end": 414.367
+    },
+    {
+     "w": "Fleet",
+     "start": 414.367,
+     "end": 414.647
+    },
+    {
+     "w": "was",
+     "start": 414.647,
+     "end": 414.927
+    },
+    {
+     "w": "over",
+     "start": 414.927,
+     "end": 415.207
+    },
+    {
+     "w": "the",
+     "start": 415.207,
+     "end": 415.367
+    },
+    {
+     "w": "horizon.",
+     "start": 415.367,
+     "end": 415.707
+    }
+   ]
+  },
+  {
+   "scene": 43,
+   "text": "Fourth, fuel, and the planes that never stopped coming. Three of his heavy cruisers had been sunk or crippled from the air.",
+   "start": 416.569,
+   "end": 423.95,
+   "words": [
+    {
+     "w": "Fourth,",
+     "start": 416.469,
+     "end": 416.909
+    },
+    {
+     "w": "fuel,",
+     "start": 417.349,
+     "end": 417.349
+    },
+    {
+     "w": "and",
+     "start": 417.969,
+     "end": 418.009
+    },
+    {
+     "w": "the",
+     "start": 418.009,
+     "end": 418.109
+    },
+    {
+     "w": "planes",
+     "start": 418.109,
+     "end": 418.429
+    },
+    {
+     "w": "that",
+     "start": 418.429,
+     "end": 418.789
+    },
+    {
+     "w": "never",
+     "start": 418.789,
+     "end": 418.989
+    },
+    {
+     "w": "stopped",
+     "start": 418.989,
+     "end": 419.329
+    },
+    {
+     "w": "coming.",
+     "start": 419.329,
+     "end": 419.829
+    },
+    {
+     "w": "Three",
+     "start": 420.589,
+     "end": 420.649
+    },
+    {
+     "w": "of",
+     "start": 420.649,
+     "end": 420.769
+    },
+    {
+     "w": "his",
+     "start": 420.769,
+     "end": 420.869
+    },
+    {
+     "w": "heavy",
+     "start": 420.869,
+     "end": 421.109
+    },
+    {
+     "w": "cruisers",
+     "start": 421.109,
+     "end": 421.629
+    },
+    {
+     "w": "had",
+     "start": 421.629,
+     "end": 421.909
+    },
+    {
+     "w": "been",
+     "start": 421.909,
+     "end": 422.069
+    },
+    {
+     "w": "sunk",
+     "start": 422.069,
+     "end": 422.389
+    },
+    {
+     "w": "or",
+     "start": 422.389,
+     "end": 422.709
+    },
+    {
+     "w": "crippled",
+     "start": 422.709,
+     "end": 422.969
+    },
+    {
+     "w": "from",
+     "start": 422.969,
+     "end": 423.329
+    },
+    {
+     "w": "the",
+     "start": 423.329,
+     "end": 423.469
+    },
+    {
+     "w": "air.",
+     "start": 423.469,
+     "end": 423.709
+    }
+   ]
+  },
+  {
+   "scene": 44,
+   "text": "Kurita's own explanations changed over the years. He spoke of exhaustion. A friend said he talked of not wanting thousands of men to die for nothing. Historians are still arguing.",
+   "start": 424.4,
+   "end": 436.866,
+   "words": [
+    {
+     "w": "Kurita's",
+     "start": 424.3,
+     "end": 425.14
+    },
+    {
+     "w": "own",
+     "start": 425.14,
+     "end": 425.38
+    },
+    {
+     "w": "explanations",
+     "start": 425.38,
+     "end": 426.08
+    },
+    {
+     "w": "changed",
+     "start": 426.08,
+     "end": 426.6
+    },
+    {
+     "w": "over",
+     "start": 426.6,
+     "end": 427.0
+    },
+    {
+     "w": "the",
+     "start": 427.0,
+     "end": 427.18
+    },
+    {
+     "w": "years.",
+     "start": 427.18,
+     "end": 427.54
+    },
+    {
+     "w": "He",
+     "start": 428.22,
+     "end": 428.24
+    },
+    {
+     "w": "spoke",
+     "start": 428.24,
+     "end": 428.5
+    },
+    {
+     "w": "of",
+     "start": 428.5,
+     "end": 428.78
+    },
+    {
+     "w": "exhaustion.",
+     "start": 428.78,
+     "end": 429.28
+    },
+    {
+     "w": "A",
+     "start": 430.2,
+     "end": 430.22
+    },
+    {
+     "w": "friend",
+     "start": 430.22,
+     "end": 430.46
+    },
+    {
+     "w": "said",
+     "start": 430.46,
+     "end": 430.82
+    },
+    {
+     "w": "he",
+     "start": 430.82,
+     "end": 431.0
+    },
+    {
+     "w": "talked",
+     "start": 431.0,
+     "end": 431.2
+    },
+    {
+     "w": "of",
+     "start": 431.2,
+     "end": 431.48
+    },
+    {
+     "w": "not",
+     "start": 431.48,
+     "end": 431.64
+    },
+    {
+     "w": "wanting",
+     "start": 431.64,
+     "end": 432.08
+    },
+    {
+     "w": "thousands",
+     "start": 432.08,
+     "end": 432.46
+    },
+    {
+     "w": "of",
+     "start": 432.46,
+     "end": 432.88
+    },
+    {
+     "w": "men",
+     "start": 432.88,
+     "end": 433.08
+    },
+    {
+     "w": "to",
+     "start": 433.08,
+     "end": 433.3
+    },
+    {
+     "w": "die",
+     "start": 433.3,
+     "end": 433.58
+    },
+    {
+     "w": "for",
+     "start": 433.58,
+     "end": 433.82
+    },
+    {
+     "w": "nothing.",
+     "start": 433.82,
+     "end": 434.14
+    },
+    {
+     "w": "Historians",
+     "start": 434.88,
+     "end": 435.36
+    },
+    {
+     "w": "are",
+     "start": 435.36,
+     "end": 435.72
+    },
+    {
+     "w": "still",
+     "start": 435.72,
+     "end": 436.04
+    },
+    {
+     "w": "arguing.",
+     "start": 436.04,
+     "end": 436.5
+    }
+   ]
+  },
+  {
+   "scene": 45,
+   "text": "But on the bridge of the escort carriers, nobody was arguing. A sailor watching the giants leave shouted, 'Damn it, boys, they're getting away!'",
+   "start": 437.316,
+   "end": 446.097,
+   "words": [
+    {
+     "w": "But",
+     "start": 437.216,
+     "end": 437.396
+    },
+    {
+     "w": "on",
+     "start": 437.396,
+     "end": 437.496
+    },
+    {
+     "w": "the",
+     "start": 437.496,
+     "end": 437.596
+    },
+    {
+     "w": "bridge",
+     "start": 437.596,
+     "end": 437.856
+    },
+    {
+     "w": "of",
+     "start": 437.856,
+     "end": 438.036
+    },
+    {
+     "w": "the",
+     "start": 438.036,
+     "end": 438.136
+    },
+    {
+     "w": "escort",
+     "start": 438.136,
+     "end": 438.496
+    },
+    {
+     "w": "carriers,",
+     "start": 438.496,
+     "end": 438.856
+    },
+    {
+     "w": "nobody",
+     "start": 439.396,
+     "end": 439.696
+    },
+    {
+     "w": "was",
+     "start": 439.696,
+     "end": 439.916
+    },
+    {
+     "w": "arguing.",
+     "start": 439.916,
+     "end": 440.356
+    },
+    {
+     "w": "A",
+     "start": 441.216,
+     "end": 441.276
+    },
+    {
+     "w": "sailor",
+     "start": 441.276,
+     "end": 441.616
+    },
+    {
+     "w": "watching",
+     "start": 441.616,
+     "end": 442.056
+    },
+    {
+     "w": "the",
+     "start": 442.056,
+     "end": 442.296
+    },
+    {
+     "w": "giants",
+     "start": 442.296,
+     "end": 442.576
+    },
+    {
+     "w": "leave",
+     "start": 442.576,
+     "end": 442.956
+    },
+    {
+     "w": "shouted,",
+     "start": 442.956,
+     "end": 443.216
+    },
+    {
+     "w": "'Damn",
+     "start": 443.216,
+     "end": 444.056
+    },
+    {
+     "w": "it,",
+     "start": 444.056,
+     "end": 444.236
+    },
+    {
+     "w": "boys,",
+     "start": 444.436,
+     "end": 444.556
+    },
+    {
+     "w": "they're",
+     "start": 445.116,
+     "end": 445.256
+    },
+    {
+     "w": "getting",
+     "start": 445.256,
+     "end": 445.416
+    },
+    {
+     "w": "away!'",
+     "start": 445.416,
+     "end": 446.097
+    }
+   ]
+  },
+  {
+   "scene": 46,
+   "text": "It wasn't over. Within hours, Japanese suicide planes struck. The carrier St. Lo was sunk, one of the first ships lost to a planned kamikaze attack.",
+   "start": 447.097,
+   "end": 457.341,
+   "words": [
+    {
+     "w": "It",
+     "start": 446.997,
+     "end": 447.177
+    },
+    {
+     "w": "wasn't",
+     "start": 447.177,
+     "end": 447.477
+    },
+    {
+     "w": "over.",
+     "start": 447.477,
+     "end": 447.837
+    },
+    {
+     "w": "Within",
+     "start": 448.537,
+     "end": 448.537
+    },
+    {
+     "w": "hours,",
+     "start": 448.537,
+     "end": 448.957
+    },
+    {
+     "w": "Japanese",
+     "start": 448.957,
+     "end": 449.637
+    },
+    {
+     "w": "suicide",
+     "start": 449.637,
+     "end": 450.037
+    },
+    {
+     "w": "planes",
+     "start": 450.037,
+     "end": 450.597
+    },
+    {
+     "w": "struck.",
+     "start": 450.597,
+     "end": 451.077
+    },
+    {
+     "w": "The",
+     "start": 451.877,
+     "end": 451.897
+    },
+    {
+     "w": "carrier",
+     "start": 451.897,
+     "end": 452.157
+    },
+    {
+     "w": "St.",
+     "start": 452.157,
+     "end": 452.497
+    },
+    {
+     "w": "Lo",
+     "start": 452.497,
+     "end": 452.817
+    },
+    {
+     "w": "was",
+     "start": 452.817,
+     "end": 453.137
+    },
+    {
+     "w": "sunk,",
+     "start": 453.137,
+     "end": 453.417
+    },
+    {
+     "w": "one",
+     "start": 453.757,
+     "end": 453.997
+    },
+    {
+     "w": "of",
+     "start": 453.997,
+     "end": 454.077
+    },
+    {
+     "w": "the",
+     "start": 454.077,
+     "end": 454.177
+    },
+    {
+     "w": "first",
+     "start": 454.177,
+     "end": 454.417
+    },
+    {
+     "w": "ships",
+     "start": 454.417,
+     "end": 454.737
+    },
+    {
+     "w": "lost",
+     "start": 454.737,
+     "end": 455.077
+    },
+    {
+     "w": "to",
+     "start": 455.077,
+     "end": 455.397
+    },
+    {
+     "w": "a",
+     "start": 455.397,
+     "end": 455.497
+    },
+    {
+     "w": "planned",
+     "start": 455.497,
+     "end": 455.857
+    },
+    {
+     "w": "kamikaze",
+     "start": 455.857,
+     "end": 456.577
+    },
+    {
+     "w": "attack.",
+     "start": 456.577,
+     "end": 457.137
+    }
+   ]
+  },
+  {
+   "scene": 47,
+   "text": "Hundreds of survivors from the sunken ships drifted for two days because their position had been radioed wrongly. Men died of thirst, exposure and sharks.",
+   "start": 457.791,
+   "end": 467.869,
+   "words": [
+    {
+     "w": "Hundreds",
+     "start": 457.691,
+     "end": 458.051
+    },
+    {
+     "w": "of",
+     "start": 458.051,
+     "end": 458.291
+    },
+    {
+     "w": "survivors",
+     "start": 458.291,
+     "end": 458.731
+    },
+    {
+     "w": "from",
+     "start": 458.731,
+     "end": 459.151
+    },
+    {
+     "w": "the",
+     "start": 459.151,
+     "end": 459.271
+    },
+    {
+     "w": "sunken",
+     "start": 459.271,
+     "end": 459.731
+    },
+    {
+     "w": "ships",
+     "start": 459.731,
+     "end": 459.971
+    },
+    {
+     "w": "drifted",
+     "start": 459.971,
+     "end": 460.291
+    },
+    {
+     "w": "for",
+     "start": 460.291,
+     "end": 460.731
+    },
+    {
+     "w": "two",
+     "start": 460.731,
+     "end": 460.911
+    },
+    {
+     "w": "days",
+     "start": 460.911,
+     "end": 461.231
+    },
+    {
+     "w": "because",
+     "start": 461.231,
+     "end": 461.791
+    },
+    {
+     "w": "their",
+     "start": 461.791,
+     "end": 462.031
+    },
+    {
+     "w": "position",
+     "start": 462.031,
+     "end": 462.491
+    },
+    {
+     "w": "had",
+     "start": 462.491,
+     "end": 462.751
+    },
+    {
+     "w": "been",
+     "start": 462.751,
+     "end": 462.931
+    },
+    {
+     "w": "radioed",
+     "start": 462.931,
+     "end": 463.531
+    },
+    {
+     "w": "wrongly.",
+     "start": 463.531,
+     "end": 463.811
+    },
+    {
+     "w": "Men",
+     "start": 464.691,
+     "end": 464.871
+    },
+    {
+     "w": "died",
+     "start": 464.871,
+     "end": 465.291
+    },
+    {
+     "w": "of",
+     "start": 465.291,
+     "end": 465.511
+    },
+    {
+     "w": "thirst,",
+     "start": 465.511,
+     "end": 465.791
+    },
+    {
+     "w": "exposure",
+     "start": 466.371,
+     "end": 466.791
+    },
+    {
+     "w": "and",
+     "start": 466.791,
+     "end": 467.171
+    },
+    {
+     "w": "sharks.",
+     "start": 467.171,
+     "end": 467.411
+    }
+   ]
+  },
+  {
+   "scene": 48,
+   "text": "When a rescue ship finally came, its captain shouted one question to prove they were American: 'Who won the World Series?' 'St. Louis Cardinals!'",
+   "start": 468.319,
+   "end": 477.693,
+   "words": [
+    {
+     "w": "When",
+     "start": 468.219,
+     "end": 468.419
+    },
+    {
+     "w": "a",
+     "start": 468.419,
+     "end": 468.479
+    },
+    {
+     "w": "rescue",
+     "start": 468.479,
+     "end": 468.719
+    },
+    {
+     "w": "ship",
+     "start": 468.719,
+     "end": 469.239
+    },
+    {
+     "w": "finally",
+     "start": 469.239,
+     "end": 469.519
+    },
+    {
+     "w": "came,",
+     "start": 469.519,
+     "end": 470.039
+    },
+    {
+     "w": "its",
+     "start": 470.599,
+     "end": 470.659
+    },
+    {
+     "w": "captain",
+     "start": 470.659,
+     "end": 470.939
+    },
+    {
+     "w": "shouted",
+     "start": 470.939,
+     "end": 471.299
+    },
+    {
+     "w": "one",
+     "start": 471.299,
+     "end": 471.719
+    },
+    {
+     "w": "question",
+     "start": 471.719,
+     "end": 472.139
+    },
+    {
+     "w": "to",
+     "start": 472.139,
+     "end": 472.379
+    },
+    {
+     "w": "prove",
+     "start": 472.379,
+     "end": 472.639
+    },
+    {
+     "w": "they",
+     "start": 472.639,
+     "end": 472.899
+    },
+    {
+     "w": "were",
+     "start": 472.899,
+     "end": 473.099
+    },
+    {
+     "w": "American:",
+     "start": 473.099,
+     "end": 473.359
+    },
+    {
+     "w": "'Who",
+     "start": 473.359,
+     "end": 474.419
+    },
+    {
+     "w": "won",
+     "start": 474.419,
+     "end": 474.639
+    },
+    {
+     "w": "the",
+     "start": 474.639,
+     "end": 474.819
+    },
+    {
+     "w": "World",
+     "start": 474.819,
+     "end": 474.959
+    },
+    {
+     "w": "Series?'",
+     "start": 474.959,
+     "end": 475.642
+    },
+    {
+     "w": "'St.",
+     "start": 475.642,
+     "end": 476.326
+    },
+    {
+     "w": "Louis",
+     "start": 476.326,
+     "end": 477.01
+    },
+    {
+     "w": "Cardinals!'",
+     "start": 477.01,
+     "end": 477.693
+    }
+   ]
+  },
+  {
+   "scene": 49,
+   "text": "More than a thousand Americans died off Samar. Japan lost three heavy cruisers and close to three thousand men, and the invasion of the Philippines went on.",
+   "start": 478.143,
+   "end": 488.285,
+   "words": [
+    {
+     "w": "More",
+     "start": 478.043,
+     "end": 478.323
+    },
+    {
+     "w": "than",
+     "start": 478.323,
+     "end": 478.543
+    },
+    {
+     "w": "a",
+     "start": 478.543,
+     "end": 478.623
+    },
+    {
+     "w": "thousand",
+     "start": 478.623,
+     "end": 479.123
+    },
+    {
+     "w": "Americans",
+     "start": 479.123,
+     "end": 479.523
+    },
+    {
+     "w": "died",
+     "start": 479.523,
+     "end": 480.143
+    },
+    {
+     "w": "off",
+     "start": 480.143,
+     "end": 480.403
+    },
+    {
+     "w": "Samar.",
+     "start": 480.403,
+     "end": 481.723
+    },
+    {
+     "w": "Japan",
+     "start": 481.723,
+     "end": 481.903
+    },
+    {
+     "w": "lost",
+     "start": 481.903,
+     "end": 482.343
+    },
+    {
+     "w": "three",
+     "start": 482.343,
+     "end": 482.743
+    },
+    {
+     "w": "heavy",
+     "start": 482.743,
+     "end": 483.123
+    },
+    {
+     "w": "cruisers",
+     "start": 483.123,
+     "end": 483.603
+    },
+    {
+     "w": "and",
+     "start": 483.603,
+     "end": 483.963
+    },
+    {
+     "w": "close",
+     "start": 483.963,
+     "end": 484.183
+    },
+    {
+     "w": "to",
+     "start": 484.183,
+     "end": 484.423
+    },
+    {
+     "w": "three",
+     "start": 484.423,
+     "end": 484.823
+    },
+    {
+     "w": "thousand",
+     "start": 484.823,
+     "end": 485.223
+    },
+    {
+     "w": "men,",
+     "start": 485.223,
+     "end": 485.503
+    },
+    {
+     "w": "and",
+     "start": 486.003,
+     "end": 486.103
+    },
+    {
+     "w": "the",
+     "start": 486.103,
+     "end": 486.203
+    },
+    {
+     "w": "invasion",
+     "start": 486.203,
+     "end": 486.583
+    },
+    {
+     "w": "of",
+     "start": 486.583,
+     "end": 486.903
+    },
+    {
+     "w": "the",
+     "start": 486.903,
+     "end": 487.003
+    },
+    {
+     "w": "Philippines",
+     "start": 487.003,
+     "end": 487.343
+    },
+    {
+     "w": "went",
+     "start": 487.343,
+     "end": 487.783
+    },
+    {
+     "w": "on.",
+     "start": 487.783,
+     "end": 488.043
+    }
+   ]
+  },
+  {
+   "scene": 50,
+   "text": "Admiral Nimitz called Taffy 3's survival 'nothing short of special dispensation from the Lord Almighty.' Evans received the Medal of Honor. Taffy 3 received the Presidential Unit Citation.",
+   "start": 488.735,
+   "end": 501.48,
+   "words": [
+    {
+     "w": "Admiral",
+     "start": 488.635,
+     "end": 489.035
+    },
+    {
+     "w": "Nimitz",
+     "start": 489.035,
+     "end": 489.455
+    },
+    {
+     "w": "called",
+     "start": 489.455,
+     "end": 489.775
+    },
+    {
+     "w": "Taffy",
+     "start": 489.775,
+     "end": 490.335
+    },
+    {
+     "w": "3's",
+     "start": 490.335,
+     "end": 490.555
+    },
+    {
+     "w": "survival",
+     "start": 490.555,
+     "end": 490.975
+    },
+    {
+     "w": "'nothing",
+     "start": 490.975,
+     "end": 491.415
+    },
+    {
+     "w": "short",
+     "start": 491.415,
+     "end": 491.915
+    },
+    {
+     "w": "of",
+     "start": 491.915,
+     "end": 492.095
+    },
+    {
+     "w": "special",
+     "start": 492.095,
+     "end": 492.435
+    },
+    {
+     "w": "dispensation",
+     "start": 492.435,
+     "end": 493.335
+    },
+    {
+     "w": "from",
+     "start": 493.335,
+     "end": 493.535
+    },
+    {
+     "w": "the",
+     "start": 493.535,
+     "end": 493.675
+    },
+    {
+     "w": "Lord",
+     "start": 493.675,
+     "end": 493.915
+    },
+    {
+     "w": "Almighty.'",
+     "start": 493.915,
+     "end": 495.495
+    },
+    {
+     "w": "Evans",
+     "start": 495.495,
+     "end": 495.495
+    },
+    {
+     "w": "received",
+     "start": 495.495,
+     "end": 496.015
+    },
+    {
+     "w": "the",
+     "start": 496.015,
+     "end": 496.315
+    },
+    {
+     "w": "Medal",
+     "start": 496.315,
+     "end": 496.555
+    },
+    {
+     "w": "of",
+     "start": 496.555,
+     "end": 496.775
+    },
+    {
+     "w": "Honor.",
+     "start": 496.775,
+     "end": 497.075
+    },
+    {
+     "w": "Taffy",
+     "start": 497.915,
+     "end": 498.275
+    },
+    {
+     "w": "3",
+     "start": 498.275,
+     "end": 498.675
+    },
+    {
+     "w": "received",
+     "start": 498.675,
+     "end": 499.375
+    },
+    {
+     "w": "the",
+     "start": 499.375,
+     "end": 499.715
+    },
+    {
+     "w": "Presidential",
+     "start": 499.715,
+     "end": 500.155
+    },
+    {
+     "w": "Unit",
+     "start": 500.155,
+     "end": 500.595
+    },
+    {
+     "w": "Citation.",
+     "start": 500.595,
+     "end": 500.935
+    }
+   ]
+  },
+  {
+   "scene": 51,
+   "text": "And in 2021 and 2022, explorers found Johnston and Samuel B. Roberts, almost seven kilometres down. They are the deepest shipwrecks ever found, still lying where they fell.",
+   "start": 501.93,
+   "end": 514.448,
+   "words": [
+    {
+     "w": "And",
+     "start": 501.83,
+     "end": 502.01
+    },
+    {
+     "w": "in",
+     "start": 502.01,
+     "end": 502.09
+    },
+    {
+     "w": "2021",
+     "start": 502.09,
+     "end": 502.57
+    },
+    {
+     "w": "and",
+     "start": 502.57,
+     "end": 503.07
+    },
+    {
+     "w": "2022,",
+     "start": 503.07,
+     "end": 503.93
+    },
+    {
+     "w": "explorers",
+     "start": 504.17,
+     "end": 504.49
+    },
+    {
+     "w": "found",
+     "start": 504.49,
+     "end": 504.95
+    },
+    {
+     "w": "Johnston",
+     "start": 504.95,
+     "end": 505.27
+    },
+    {
+     "w": "and",
+     "start": 505.27,
+     "end": 505.87
+    },
+    {
+     "w": "Samuel",
+     "start": 505.87,
+     "end": 506.17
+    },
+    {
+     "w": "B.",
+     "start": 506.17,
+     "end": 506.53
+    },
+    {
+     "w": "Roberts,",
+     "start": 507.23,
+     "end": 507.41
+    },
+    {
+     "w": "almost",
+     "start": 507.97,
+     "end": 508.33
+    },
+    {
+     "w": "seven",
+     "start": 508.33,
+     "end": 508.7
+    },
+    {
+     "w": "kilometres",
+     "start": 508.7,
+     "end": 509.07
+    },
+    {
+     "w": "down.",
+     "start": 509.07,
+     "end": 509.81
+    },
+    {
+     "w": "They",
+     "start": 510.47,
+     "end": 510.69
+    },
+    {
+     "w": "are",
+     "start": 510.69,
+     "end": 510.79
+    },
+    {
+     "w": "the",
+     "start": 510.79,
+     "end": 510.91
+    },
+    {
+     "w": "deepest",
+     "start": 510.91,
+     "end": 511.27
+    },
+    {
+     "w": "shipwrecks",
+     "start": 511.27,
+     "end": 511.91
+    },
+    {
+     "w": "ever",
+     "start": 511.91,
+     "end": 512.09
+    },
+    {
+     "w": "found,",
+     "start": 512.09,
+     "end": 512.57
+    },
+    {
+     "w": "still",
+     "start": 512.79,
+     "end": 513.05
+    },
+    {
+     "w": "lying",
+     "start": 513.05,
+     "end": 513.33
+    },
+    {
+     "w": "where",
+     "start": 513.33,
+     "end": 513.71
+    },
+    {
+     "w": "they",
+     "start": 513.71,
+     "end": 513.89
+    },
+    {
+     "w": "fell.",
+     "start": 513.89,
+     "end": 514.15
+    }
+   ]
+  },
+  {
+   "scene": 52,
+   "text": "Thirteen small ships, against the biggest battleship ever built. Most historians agree it shouldn't have been a fight. It was one of the greatest last stands in naval history.",
+   "start": 514.898,
+   "end": 525.594,
+   "words": [
+    {
+     "w": "Thirteen",
+     "start": 514.898,
+     "end": 515.198
+    },
+    {
+     "w": "small",
+     "start": 515.198,
+     "end": 515.598
+    },
+    {
+     "w": "ships,",
+     "start": 515.598,
+     "end": 516.058
+    },
+    {
+     "w": "against",
+     "start": 516.058,
+     "end": 516.738
+    },
+    {
+     "w": "the",
+     "start": 516.738,
+     "end": 517.038
+    },
+    {
+     "w": "biggest",
+     "start": 517.038,
+     "end": 517.358
+    },
+    {
+     "w": "battleship",
+     "start": 517.358,
+     "end": 518.058
+    },
+    {
+     "w": "ever",
+     "start": 518.058,
+     "end": 518.258
+    },
+    {
+     "w": "built.",
+     "start": 518.258,
+     "end": 518.638
+    },
+    {
+     "w": "Most",
+     "start": 519.418,
+     "end": 519.498
+    },
+    {
+     "w": "historians",
+     "start": 519.498,
+     "end": 519.898
+    },
+    {
+     "w": "agree",
+     "start": 519.898,
+     "end": 520.618
+    },
+    {
+     "w": "it",
+     "start": 520.618,
+     "end": 520.918
+    },
+    {
+     "w": "shouldn't",
+     "start": 520.918,
+     "end": 521.218
+    },
+    {
+     "w": "have",
+     "start": 521.218,
+     "end": 521.298
+    },
+    {
+     "w": "been",
+     "start": 521.298,
+     "end": 521.458
+    },
+    {
+     "w": "a",
+     "start": 521.458,
+     "end": 521.558
+    },
+    {
+     "w": "fight.",
+     "start": 521.558,
+     "end": 521.858
+    },
+    {
+     "w": "It",
+     "start": 522.478,
+     "end": 522.578
+    },
+    {
+     "w": "was",
+     "start": 522.578,
+     "end": 522.698
+    },
+    {
+     "w": "one",
+     "start": 522.698,
+     "end": 522.918
+    },
+    {
+     "w": "of",
+     "start": 522.918,
+     "end": 522.998
+    },
+    {
+     "w": "the",
+     "start": 522.998,
+     "end": 523.118
+    },
+    {
+     "w": "greatest",
+     "start": 523.118,
+     "end": 523.458
+    },
+    {
+     "w": "last",
+     "start": 523.458,
+     "end": 523.778
+    },
+    {
+     "w": "stands",
+     "start": 523.778,
+     "end": 524.278
+    },
+    {
+     "w": "in",
+     "start": 524.278,
+     "end": 524.558
+    },
+    {
+     "w": "naval",
+     "start": 524.558,
+     "end": 524.758
+    },
+    {
+     "w": "history.",
+     "start": 524.758,
+     "end": 525.338
+    }
+   ]
+  }
+ ]
+}

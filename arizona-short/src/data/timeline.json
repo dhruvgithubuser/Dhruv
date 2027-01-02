@@ -1,0 +1,1036 @@
+{
+ "fps": 30,
+ "duration": 64.724,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "POV: You survived the Arizona. Then you went back.",
+   "start": 0.08,
+   "end": 2.558,
+   "words": [
+    {
+     "w": "POV:",
+     "start": 0.08,
+     "end": 0.8
+    },
+    {
+     "w": "You",
+     "start": 0.8,
+     "end": 0.84
+    },
+    {
+     "w": "survived",
+     "start": 0.84,
+     "end": 1.06
+    },
+    {
+     "w": "the",
+     "start": 1.06,
+     "end": 1.34
+    },
+    {
+     "w": "Arizona.",
+     "start": 1.34,
+     "end": 1.5
+    },
+    {
+     "w": "Then",
+     "start": 1.5,
+     "end": 1.94
+    },
+    {
+     "w": "you",
+     "start": 1.94,
+     "end": 2.02
+    },
+    {
+     "w": "went",
+     "start": 2.02,
+     "end": 2.14
+    },
+    {
+     "w": "back.",
+     "start": 2.14,
+     "end": 2.3
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "December 7, 1941. You're a sailor on the USS Arizona, moored on Battleship Row at Pearl Harbor.",
+   "start": 2.678,
+   "end": 8.979,
+   "words": [
+    {
+     "w": "December",
+     "start": 2.578,
+     "end": 2.858
+    },
+    {
+     "w": "7,",
+     "start": 2.858,
+     "end": 3.218
+    },
+    {
+     "w": "1941.",
+     "start": 3.438,
+     "end": 3.978
+    },
+    {
+     "w": "You're",
+     "start": 4.738,
+     "end": 4.758
+    },
+    {
+     "w": "a",
+     "start": 4.758,
+     "end": 4.838
+    },
+    {
+     "w": "sailor",
+     "start": 4.838,
+     "end": 5.058
+    },
+    {
+     "w": "on",
+     "start": 5.058,
+     "end": 5.318
+    },
+    {
+     "w": "the",
+     "start": 5.318,
+     "end": 5.418
+    },
+    {
+     "w": "USS",
+     "start": 5.418,
+     "end": 5.678
+    },
+    {
+     "w": "Arizona,",
+     "start": 6.478,
+     "end": 6.758
+    },
+    {
+     "w": "moored",
+     "start": 7.178,
+     "end": 7.318
+    },
+    {
+     "w": "on",
+     "start": 7.318,
+     "end": 7.418
+    },
+    {
+     "w": "Battleship",
+     "start": 7.418,
+     "end": 7.878
+    },
+    {
+     "w": "Row",
+     "start": 7.878,
+     "end": 8.038
+    },
+    {
+     "w": "at",
+     "start": 8.038,
+     "end": 8.218
+    },
+    {
+     "w": "Pearl",
+     "start": 8.218,
+     "end": 8.398
+    },
+    {
+     "w": "Harbor.",
+     "start": 8.398,
+     "end": 8.758
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "Just after 8 in the morning, a Japanese bomb hits between your forward turrets, and sets off the ammunition magazine.",
+   "start": 9.179,
+   "end": 15.481,
+   "words": [
+    {
+     "w": "Just",
+     "start": 9.079,
+     "end": 9.319
+    },
+    {
+     "w": "after",
+     "start": 9.319,
+     "end": 9.539
+    },
+    {
+     "w": "8",
+     "start": 9.539,
+     "end": 9.919
+    },
+    {
+     "w": "in",
+     "start": 9.919,
+     "end": 10.079
+    },
+    {
+     "w": "the",
+     "start": 10.079,
+     "end": 10.159
+    },
+    {
+     "w": "morning,",
+     "start": 10.159,
+     "end": 10.439
+    },
+    {
+     "w": "a",
+     "start": 10.819,
+     "end": 10.899
+    },
+    {
+     "w": "Japanese",
+     "start": 10.899,
+     "end": 11.279
+    },
+    {
+     "w": "bomb",
+     "start": 11.279,
+     "end": 11.619
+    },
+    {
+     "w": "hits",
+     "start": 11.619,
+     "end": 12.079
+    },
+    {
+     "w": "between",
+     "start": 12.079,
+     "end": 12.379
+    },
+    {
+     "w": "your",
+     "start": 12.379,
+     "end": 12.519
+    },
+    {
+     "w": "forward",
+     "start": 12.519,
+     "end": 12.819
+    },
+    {
+     "w": "turrets,",
+     "start": 12.819,
+     "end": 13.099
+    },
+    {
+     "w": "and",
+     "start": 13.099,
+     "end": 13.779
+    },
+    {
+     "w": "sets",
+     "start": 13.779,
+     "end": 13.979
+    },
+    {
+     "w": "off",
+     "start": 13.979,
+     "end": 14.239
+    },
+    {
+     "w": "the",
+     "start": 14.239,
+     "end": 14.399
+    },
+    {
+     "w": "ammunition",
+     "start": 14.399,
+     "end": 14.579
+    },
+    {
+     "w": "magazine.",
+     "start": 14.579,
+     "end": 15.079
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "1,177 of your shipmates die aboard. Nearly half of all the Americans killed that day.",
+   "start": 15.681,
+   "end": 21.775,
+   "words": [
+    {
+     "w": "1,177",
+     "start": 15.681,
+     "end": 16.361
+    },
+    {
+     "w": "of",
+     "start": 16.361,
+     "end": 17.741
+    },
+    {
+     "w": "your",
+     "start": 17.741,
+     "end": 17.821
+    },
+    {
+     "w": "shipmates",
+     "start": 17.821,
+     "end": 18.221
+    },
+    {
+     "w": "die",
+     "start": 18.221,
+     "end": 18.521
+    },
+    {
+     "w": "aboard.",
+     "start": 18.521,
+     "end": 18.861
+    },
+    {
+     "w": "Nearly",
+     "start": 19.741,
+     "end": 19.741
+    },
+    {
+     "w": "half",
+     "start": 19.741,
+     "end": 20.001
+    },
+    {
+     "w": "of",
+     "start": 20.001,
+     "end": 20.161
+    },
+    {
+     "w": "all",
+     "start": 20.161,
+     "end": 20.321
+    },
+    {
+     "w": "the",
+     "start": 20.321,
+     "end": 20.441
+    },
+    {
+     "w": "Americans",
+     "start": 20.441,
+     "end": 20.681
+    },
+    {
+     "w": "killed",
+     "start": 20.681,
+     "end": 21.181
+    },
+    {
+     "w": "that",
+     "start": 21.181,
+     "end": 21.421
+    },
+    {
+     "w": "day.",
+     "start": 21.421,
+     "end": 21.661
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "You're one of the few who get off. A line is thrown across from the repair ship Vestal. Men climb it, hand over hand.",
+   "start": 22.015,
+   "end": 27.766,
+   "words": [
+    {
+     "w": "You're",
+     "start": 21.915,
+     "end": 22.095
+    },
+    {
+     "w": "one",
+     "start": 22.095,
+     "end": 22.195
+    },
+    {
+     "w": "of",
+     "start": 22.195,
+     "end": 22.255
+    },
+    {
+     "w": "the",
+     "start": 22.255,
+     "end": 22.355
+    },
+    {
+     "w": "few",
+     "start": 22.355,
+     "end": 22.495
+    },
+    {
+     "w": "who",
+     "start": 22.495,
+     "end": 22.695
+    },
+    {
+     "w": "get",
+     "start": 22.695,
+     "end": 22.835
+    },
+    {
+     "w": "off.",
+     "start": 22.835,
+     "end": 23.035
+    },
+    {
+     "w": "A",
+     "start": 23.515,
+     "end": 23.535
+    },
+    {
+     "w": "line",
+     "start": 23.535,
+     "end": 23.795
+    },
+    {
+     "w": "is",
+     "start": 23.795,
+     "end": 23.955
+    },
+    {
+     "w": "thrown",
+     "start": 23.955,
+     "end": 24.175
+    },
+    {
+     "w": "across",
+     "start": 24.175,
+     "end": 24.435
+    },
+    {
+     "w": "from",
+     "start": 24.435,
+     "end": 24.755
+    },
+    {
+     "w": "the",
+     "start": 24.755,
+     "end": 24.855
+    },
+    {
+     "w": "repair",
+     "start": 24.855,
+     "end": 25.015
+    },
+    {
+     "w": "ship",
+     "start": 25.015,
+     "end": 25.355
+    },
+    {
+     "w": "Vestal.",
+     "start": 25.355,
+     "end": 25.815
+    },
+    {
+     "w": "Men",
+     "start": 26.075,
+     "end": 26.215
+    },
+    {
+     "w": "climb",
+     "start": 26.215,
+     "end": 26.495
+    },
+    {
+     "w": "it,",
+     "start": 26.495,
+     "end": 26.755
+    },
+    {
+     "w": "hand",
+     "start": 26.755,
+     "end": 26.935
+    },
+    {
+     "w": "over",
+     "start": 26.935,
+     "end": 27.235
+    },
+    {
+     "w": "hand.",
+     "start": 27.235,
+     "end": 27.515
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "One of them, Lauren Bruner, is burned over 70 percent of his body. He's the second-to-last man off the ship.",
+   "start": 27.966,
+   "end": 34.013,
+   "words": [
+    {
+     "w": "One",
+     "start": 27.866,
+     "end": 28.066
+    },
+    {
+     "w": "of",
+     "start": 28.066,
+     "end": 28.146
+    },
+    {
+     "w": "them,",
+     "start": 28.146,
+     "end": 28.306
+    },
+    {
+     "w": "Lauren",
+     "start": 28.446,
+     "end": 28.666
+    },
+    {
+     "w": "Bruner,",
+     "start": 28.666,
+     "end": 29.346
+    },
+    {
+     "w": "is",
+     "start": 29.346,
+     "end": 29.526
+    },
+    {
+     "w": "burned",
+     "start": 29.526,
+     "end": 29.766
+    },
+    {
+     "w": "over",
+     "start": 29.766,
+     "end": 30.106
+    },
+    {
+     "w": "70",
+     "start": 30.106,
+     "end": 30.486
+    },
+    {
+     "w": "percent",
+     "start": 30.486,
+     "end": 30.826
+    },
+    {
+     "w": "of",
+     "start": 30.826,
+     "end": 31.006
+    },
+    {
+     "w": "his",
+     "start": 31.006,
+     "end": 31.106
+    },
+    {
+     "w": "body.",
+     "start": 31.106,
+     "end": 31.406
+    },
+    {
+     "w": "He's",
+     "start": 32.046,
+     "end": 32.146
+    },
+    {
+     "w": "the",
+     "start": 32.146,
+     "end": 32.226
+    },
+    {
+     "w": "second-to-last",
+     "start": 32.226,
+     "end": 32.866
+    },
+    {
+     "w": "man",
+     "start": 32.866,
+     "end": 33.286
+    },
+    {
+     "w": "off",
+     "start": 33.286,
+     "end": 33.426
+    },
+    {
+     "w": "the",
+     "start": 33.426,
+     "end": 33.606
+    },
+    {
+     "w": "ship.",
+     "start": 33.606,
+     "end": 33.806
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "The Arizona is never raised. Most of your shipmates are still inside. She still leaks oil.",
+   "start": 34.253,
+   "end": 39.229,
+   "words": [
+    {
+     "w": "The",
+     "start": 34.153,
+     "end": 34.333
+    },
+    {
+     "w": "Arizona",
+     "start": 34.333,
+     "end": 34.493
+    },
+    {
+     "w": "is",
+     "start": 34.493,
+     "end": 34.973
+    },
+    {
+     "w": "never",
+     "start": 34.973,
+     "end": 35.173
+    },
+    {
+     "w": "raised.",
+     "start": 35.173,
+     "end": 35.553
+    },
+    {
+     "w": "Most",
+     "start": 36.173,
+     "end": 36.173
+    },
+    {
+     "w": "of",
+     "start": 36.173,
+     "end": 36.333
+    },
+    {
+     "w": "your",
+     "start": 36.333,
+     "end": 36.413
+    },
+    {
+     "w": "shipmates",
+     "start": 36.413,
+     "end": 36.833
+    },
+    {
+     "w": "are",
+     "start": 36.833,
+     "end": 37.013
+    },
+    {
+     "w": "still",
+     "start": 37.013,
+     "end": 37.213
+    },
+    {
+     "w": "inside.",
+     "start": 37.213,
+     "end": 37.433
+    },
+    {
+     "w": "She",
+     "start": 38.113,
+     "end": 38.173
+    },
+    {
+     "w": "still",
+     "start": 38.173,
+     "end": 38.413
+    },
+    {
+     "w": "leaks",
+     "start": 38.413,
+     "end": 38.613
+    },
+    {
+     "w": "oil.",
+     "start": 38.613,
+     "end": 38.973
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "text": "In 1962, a memorial is built over her.",
+   "start": 39.429,
+   "end": 42.234,
+   "words": [
+    {
+     "w": "In",
+     "start": 39.329,
+     "end": 39.489
+    },
+    {
+     "w": "1962,",
+     "start": 39.489,
+     "end": 40.289
+    },
+    {
+     "w": "a",
+     "start": 40.389,
+     "end": 40.869
+    },
+    {
+     "w": "memorial",
+     "start": 40.869,
+     "end": 41.089
+    },
+    {
+     "w": "is",
+     "start": 41.089,
+     "end": 41.449
+    },
+    {
+     "w": "built",
+     "start": 41.449,
+     "end": 41.649
+    },
+    {
+     "w": "over",
+     "start": 41.649,
+     "end": 41.949
+    },
+    {
+     "w": "her.",
+     "start": 41.949,
+     "end": 42.109
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "text": "Then, from 1982, you're given a choice. When you die, divers can place your ashes inside the ship. With them.",
+   "start": 42.434,
+   "end": 48.323,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 42.334,
+     "end": 42.554
+    },
+    {
+     "w": "from",
+     "start": 42.614,
+     "end": 42.734
+    },
+    {
+     "w": "1982,",
+     "start": 42.734,
+     "end": 43.214
+    },
+    {
+     "w": "you're",
+     "start": 43.214,
+     "end": 43.694
+    },
+    {
+     "w": "given",
+     "start": 43.694,
+     "end": 43.914
+    },
+    {
+     "w": "a",
+     "start": 43.914,
+     "end": 44.014
+    },
+    {
+     "w": "choice.",
+     "start": 44.014,
+     "end": 44.154
+    },
+    {
+     "w": "When",
+     "start": 44.894,
+     "end": 44.914
+    },
+    {
+     "w": "you",
+     "start": 44.914,
+     "end": 45.034
+    },
+    {
+     "w": "die,",
+     "start": 45.034,
+     "end": 45.254
+    },
+    {
+     "w": "divers",
+     "start": 45.794,
+     "end": 45.794
+    },
+    {
+     "w": "can",
+     "start": 45.794,
+     "end": 45.994
+    },
+    {
+     "w": "place",
+     "start": 45.994,
+     "end": 46.214
+    },
+    {
+     "w": "your",
+     "start": 46.214,
+     "end": 46.354
+    },
+    {
+     "w": "ashes",
+     "start": 46.354,
+     "end": 46.594
+    },
+    {
+     "w": "inside",
+     "start": 46.594,
+     "end": 46.934
+    },
+    {
+     "w": "the",
+     "start": 46.934,
+     "end": 47.234
+    },
+    {
+     "w": "ship.",
+     "start": 47.234,
+     "end": 47.454
+    },
+    {
+     "w": "With",
+     "start": 47.454,
+     "end": 47.914
+    },
+    {
+     "w": "them.",
+     "start": 47.914,
+     "end": 48.134
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "text": "44 survivors chose it.",
+   "start": 48.563,
+   "end": 50.088,
+   "words": [
+    {
+     "w": "44",
+     "start": 48.463,
+     "end": 48.783
+    },
+    {
+     "w": "survivors",
+     "start": 48.783,
+     "end": 49.303
+    },
+    {
+     "w": "chose",
+     "start": 49.303,
+     "end": 49.723
+    },
+    {
+     "w": "it.",
+     "start": 49.723,
+     "end": 50.003
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "text": "The last was Lauren Bruner. December 7, 2019. 78 years to the day.",
+   "start": 50.288,
+   "end": 55.208,
+   "words": [
+    {
+     "w": "The",
+     "start": 50.188,
+     "end": 50.348
+    },
+    {
+     "w": "last",
+     "start": 50.348,
+     "end": 50.528
+    },
+    {
+     "w": "was",
+     "start": 50.528,
+     "end": 50.768
+    },
+    {
+     "w": "Lauren",
+     "start": 50.768,
+     "end": 51.088
+    },
+    {
+     "w": "Bruner.",
+     "start": 51.088,
+     "end": 51.988
+    },
+    {
+     "w": "December",
+     "start": 51.988,
+     "end": 52.048
+    },
+    {
+     "w": "7,",
+     "start": 52.048,
+     "end": 52.588
+    },
+    {
+     "w": "2019.",
+     "start": 52.748,
+     "end": 53.288
+    },
+    {
+     "w": "78",
+     "start": 53.608,
+     "end": 54.068
+    },
+    {
+     "w": "years",
+     "start": 54.068,
+     "end": 54.528
+    },
+    {
+     "w": "to",
+     "start": 54.528,
+     "end": 54.728
+    },
+    {
+     "w": "the",
+     "start": 54.728,
+     "end": 54.808
+    },
+    {
+     "w": "day.",
+     "start": 54.808,
+     "end": 55.028
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "text": "The last Arizona survivor, Lou Conter, died in 2024. He was 102.",
+   "start": 55.448,
+   "end": 60.492,
+   "words": [
+    {
+     "w": "The",
+     "start": 55.348,
+     "end": 55.508
+    },
+    {
+     "w": "last",
+     "start": 55.508,
+     "end": 55.708
+    },
+    {
+     "w": "Arizona",
+     "start": 55.708,
+     "end": 56.008
+    },
+    {
+     "w": "survivor,",
+     "start": 56.008,
+     "end": 56.688
+    },
+    {
+     "w": "Lou",
+     "start": 56.688,
+     "end": 57.218
+    },
+    {
+     "w": "Conter,",
+     "start": 57.218,
+     "end": 57.748
+    },
+    {
+     "w": "died",
+     "start": 57.748,
+     "end": 57.888
+    },
+    {
+     "w": "in",
+     "start": 57.888,
+     "end": 58.128
+    },
+    {
+     "w": "2024.",
+     "start": 58.128,
+     "end": 58.708
+    },
+    {
+     "w": "He",
+     "start": 59.428,
+     "end": 59.468
+    },
+    {
+     "w": "was",
+     "start": 59.468,
+     "end": 59.548
+    },
+    {
+     "w": "102.",
+     "start": 59.548,
+     "end": 59.888
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "text": "Because 1,177 of your shipmates never left.",
+   "start": 60.732,
+   "end": 64.574,
+   "words": [
+    {
+     "w": "Because",
+     "start": 60.632,
+     "end": 60.892
+    },
+    {
+     "w": "1,177",
+     "start": 60.892,
+     "end": 61.732
+    },
+    {
+     "w": "of",
+     "start": 61.732,
+     "end": 62.932
+    },
+    {
+     "w": "your",
+     "start": 62.932,
+     "end": 63.032
+    },
+    {
+     "w": "shipmates",
+     "start": 63.032,
+     "end": 63.472
+    },
+    {
+     "w": "never",
+     "start": 63.472,
+     "end": 64.012
+    },
+    {
+     "w": "left.",
+     "start": 64.012,
+     "end": 64.332
+    }
+   ]
+  }
+ ]
+}

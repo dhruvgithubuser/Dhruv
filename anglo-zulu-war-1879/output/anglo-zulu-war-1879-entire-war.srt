@@ -1,0 +1,1920 @@
+1
+00:00:00,250 --> 00:00:02,320
+You were taught the Empire always won.
+
+2
+00:00:03,090 --> 00:00:05,800
+On January 22, 1879,
+
+3
+00:00:06,370 --> 00:00:09,280
+it lost more than 1,300 men before sunset.
+
+4
+00:00:10,088 --> 00:00:12,128
+That afternoon, over a hill in southern
+
+5
+00:00:12,128 --> 00:00:15,088
+Africa called Isandlwana, the sun began
+
+6
+00:00:15,088 --> 00:00:15,998
+to go dark.
+
+7
+00:00:16,563 --> 00:00:18,903
+Beneath it, a British camp was being overrun
+
+8
+00:00:18,903 --> 00:00:21,033
+by the army of the Zulu kingdom.
+
+9
+00:00:21,566 --> 00:00:23,686
+Within eight months, the Zulu capital was
+
+10
+00:00:23,686 --> 00:00:25,776
+ash, and its king was a prisoner.
+
+11
+00:00:26,540 --> 00:00:28,760
+This is how the British Empire lost to an
+
+12
+00:00:28,760 --> 00:00:30,570
+army armed mostly with spears,
+
+13
+00:00:31,220 --> 00:00:32,690
+and still destroyed a kingdom.
+
+14
+00:00:33,684 --> 00:00:35,714
+The entire Anglo-Zulu War.
+
+15
+00:00:35,764 --> 00:00:38,234
+Six months. Every battle that mattered.
+
+16
+00:00:39,245 --> 00:00:40,495
+To understand the war,
+
+17
+00:00:40,525 --> 00:00:41,355
+start with a map.
+
+18
+00:00:42,185 --> 00:00:43,975
+Southern Africa, 1878.
+
+19
+00:00:44,715 --> 00:00:46,795
+Britain held the Cape Colony and Natal,
+
+20
+00:00:46,795 --> 00:00:50,365
+on the coast. Inland lay the Boer republics.
+
+21
+00:00:50,935 --> 00:00:52,365
+Britain had annexed one of them,
+
+22
+00:00:52,415 --> 00:00:54,045
+the Transvaal, the year before.
+
+23
+00:00:54,650 --> 00:00:56,620
+In London, the Colonial Secretary,
+
+24
+00:00:56,850 --> 00:00:58,900
+Lord Carnarvon, had a plan.
+
+25
+00:00:59,530 --> 00:01:01,790
+Join it all into one confederation under
+
+26
+00:01:01,790 --> 00:01:04,450
+British rule, the way Canada had been joined
+
+27
+00:01:04,450 --> 00:01:05,920
+in 1867.
+
+28
+00:01:06,616 --> 00:01:07,606
+To make it happen,
+
+29
+00:01:07,936 --> 00:01:09,996
+he sent Sir Henry Bartle Frere to the Cape,
+
+30
+00:01:09,996 --> 00:01:11,926
+as Britain's High Commissioner.
+
+31
+00:01:12,749 --> 00:01:14,999
+Frere saw one obstacle above all.
+
+32
+00:01:15,549 --> 00:01:17,629
+On Natal's border sat an independent kingdom,
+
+33
+00:01:17,629 --> 00:01:19,759
+with an army of tens of thousands.
+
+34
+00:01:20,569 --> 00:01:21,399
+The Zulu kingdom.
+
+35
+00:01:21,963 --> 00:01:24,943
+Its king was Cetshwayo kaMpande.
+
+36
+00:01:24,943 --> 00:01:26,893
+He had ruled since 1873.
+
+37
+00:01:27,523 --> 00:01:29,173
+He did not want a war with Britain.
+
+38
+00:01:29,762 --> 00:01:31,752
+And London did not want one either.
+
+39
+00:01:32,362 --> 00:01:35,742
+In November 1878, the new Colonial Secretary
+
+40
+00:01:35,742 --> 00:01:38,762
+wrote that "we cannot have a Zulu war in
+
+41
+00:01:38,762 --> 00:01:41,022
+addition to other greater and too possible
+
+42
+00:01:41,022 --> 00:01:41,472
+troubles."
+
+43
+00:01:42,273 --> 00:01:45,243
+But Frere was nearly 6,000 miles from London,
+
+44
+00:01:45,653 --> 00:01:46,683
+and letters took weeks.
+
+45
+00:01:47,344 --> 00:01:49,384
+A boundary commission had studied a land
+
+46
+00:01:49,384 --> 00:01:52,014
+dispute between the Zulus and the Transvaal.
+
+47
+00:01:52,384 --> 00:01:55,044
+It found almost entirely for the Zulus.
+
+48
+00:01:55,044 --> 00:01:57,034
+Frere held back its findings.
+
+49
+00:01:57,831 --> 00:01:59,951
+Instead, he built a case on three border
+
+50
+00:01:59,951 --> 00:02:02,731
+incidents. Two wives of a Zulu chief,
+
+51
+00:02:02,731 --> 00:02:04,881
+Sihayo, had fled into Natal.
+
+52
+00:02:05,371 --> 00:02:06,861
+They were seized, taken back,
+
+53
+00:02:06,931 --> 00:02:07,561
+and executed.
+
+54
+00:02:08,222 --> 00:02:10,682
+A colonial surveyor and his assistant were
+
+55
+00:02:10,682 --> 00:02:12,302
+detained on the Thukela River,
+
+56
+00:02:12,302 --> 00:02:13,772
+and later released.
+
+57
+00:02:14,412 --> 00:02:16,612
+By themselves, these were flimsy grounds
+
+58
+00:02:16,612 --> 00:02:17,542
+for an invasion.
+
+59
+00:02:18,348 --> 00:02:20,958
+On December 11, 1878,
+
+60
+00:02:21,668 --> 00:02:24,148
+Zulu envoys were called to a fig tree beside
+
+61
+00:02:24,148 --> 00:02:25,398
+the Thukela River.
+
+62
+00:02:25,760 --> 00:02:27,530
+There, they were read an ultimatum.
+
+63
+00:02:27,940 --> 00:02:30,330
+13 demands. Hand over the accused.
+
+64
+00:02:30,920 --> 00:02:32,290
+Pay fines in cattle.
+
+65
+00:02:32,640 --> 00:02:34,420
+Accept a British Resident at the king's
+
+66
+00:02:34,420 --> 00:02:34,870
+court.
+
+67
+00:02:35,255 --> 00:02:37,935
+And the one no Zulu king could accept: disband
+
+68
+00:02:37,935 --> 00:02:38,825
+the army.
+
+69
+00:02:39,445 --> 00:02:41,555
+It was a demand built to be refused.
+
+70
+00:02:42,285 --> 00:02:44,865
+The deadlines ran out on January 10,
+
+71
+00:02:44,865 --> 00:02:45,855
+1879.
+
+72
+00:02:46,611 --> 00:02:48,551
+Frere had been slow to tell London what
+
+73
+00:02:48,551 --> 00:02:51,471
+he was doing. The full text of the ultimatum
+
+74
+00:02:51,471 --> 00:02:54,121
+only reached the government in early January.
+
+75
+00:02:54,811 --> 00:02:56,421
+By then, it was too late.
+
+76
+00:02:56,974 --> 00:03:00,144
+On the border, over 17,000 men were waiting.
+
+77
+00:03:00,674 --> 00:03:02,874
+Their commander was Lieutenant General Lord
+
+78
+00:03:02,874 --> 00:03:03,704
+Chelmsford.
+
+79
+00:03:04,616 --> 00:03:06,566
+So what was Britain about to invade?
+
+80
+00:03:07,272 --> 00:03:09,272
+The Zulu kingdom had been built by King
+
+81
+00:03:09,272 --> 00:03:11,302
+Shaka in the 1810s.
+
+82
+00:03:11,692 --> 00:03:13,722
+It was a nation organised for war.
+
+83
+00:03:14,283 --> 00:03:16,703
+Every Zulu man served the king in a regiment
+
+84
+00:03:16,703 --> 00:03:18,193
+of men his own age,
+
+85
+00:03:18,683 --> 00:03:20,443
+called an ibutho. Together,
+
+86
+00:03:20,443 --> 00:03:22,419
+they were the amabutho.
+
+87
+00:03:22,669 --> 00:03:24,139
+They were not paid professionals.
+
+88
+00:03:24,869 --> 00:03:25,989
+They were a citizen army,
+
+89
+00:03:25,989 --> 00:03:27,879
+called up when the king needed them.
+
+90
+00:03:28,317 --> 00:03:31,677
+How many? Estimates run from about 35,000
+
+91
+00:03:31,677 --> 00:03:33,047
+to 60,000 men.
+
+92
+00:03:33,537 --> 00:03:35,477
+Their main weapon was the iklwa,
+
+93
+00:03:35,477 --> 00:03:37,237
+a short, heavy stabbing spear,
+
+94
+00:03:37,237 --> 00:03:39,147
+carried with a cowhide shield.
+
+95
+00:03:39,721 --> 00:03:42,541
+Some carried firearms, mostly old muskets
+
+96
+00:03:42,541 --> 00:03:45,751
+and outdated rifles. Their powder was poor,
+
+97
+00:03:46,141 --> 00:03:47,771
+and few were trained to shoot well.
+
+98
+00:03:48,259 --> 00:03:49,889
+Their real weapons were speed,
+
+99
+00:03:50,159 --> 00:03:52,899
+discipline, and one famous formation: the
+
+100
+00:03:52,899 --> 00:03:54,069
+horns of the buffalo.
+
+101
+00:03:54,826 --> 00:03:56,156
+In the centre, the chest.
+
+102
+00:03:56,826 --> 00:03:59,046
+Its job was to drive straight at the enemy,
+
+103
+00:03:59,046 --> 00:04:00,396
+and pin him in place.
+
+104
+00:04:00,891 --> 00:04:02,301
+On each side, the horns.
+
+105
+00:04:02,811 --> 00:04:05,631
+Fast, young regiments that ran wide around
+
+106
+00:04:05,631 --> 00:04:06,701
+the enemy's flanks.
+
+107
+00:04:07,112 --> 00:04:09,852
+Behind, the loins. A reserve of veterans,
+
+108
+00:04:09,852 --> 00:04:11,662
+waiting to finish the job.
+
+109
+00:04:12,084 --> 00:04:14,114
+When the horns met behind the enemy,
+
+110
+00:04:14,404 --> 00:04:15,374
+the trap was closed.
+
+111
+00:04:16,222 --> 00:04:18,282
+Against this, Britain had the Martini-Henry
+
+112
+00:04:18,282 --> 00:04:21,602
+rifle. A breech-loader, firing a heavy lead
+
+113
+00:04:21,602 --> 00:04:23,832
+bullet, deadly at long range.
+
+114
+00:04:24,338 --> 00:04:25,398
+It had field guns,
+
+115
+00:04:25,398 --> 00:04:27,588
+rockets, and later, Gatling guns.
+
+116
+00:04:28,162 --> 00:04:30,762
+Chelmsford's biggest worry was not that
+
+117
+00:04:30,762 --> 00:04:32,232
+the Zulus would beat him.
+
+118
+00:04:32,762 --> 00:04:35,252
+It was that they would avoid a battle altogether.
+
+119
+00:04:36,332 --> 00:04:38,882
+On January 11, 1879,
+
+120
+00:04:39,192 --> 00:04:40,262
+the invasion began.
+
+121
+00:04:40,833 --> 00:04:43,913
+Chelmsford sent three columns into Zululand,
+
+122
+00:04:43,913 --> 00:04:46,093
+all aimed at the king's royal homestead,
+
+123
+00:04:46,093 --> 00:04:49,043
+oNdini, which the British called Ulundi.
+
+124
+00:04:49,437 --> 00:04:51,637
+On the coast, Colonel Charles Pearson's
+
+125
+00:04:51,637 --> 00:04:53,747
+column crossed the lower Thukela.
+
+126
+00:04:53,897 --> 00:04:56,117
+In the north, Colonel Evelyn Wood's column
+
+127
+00:04:56,117 --> 00:04:57,987
+advanced from Utrecht.
+
+128
+00:04:58,230 --> 00:04:58,970
+And in the centre,
+
+129
+00:04:58,970 --> 00:05:01,510
+the main column crossed the Buffalo River
+
+130
+00:05:01,510 --> 00:05:03,740
+at a mission station called Rorke's Drift.
+
+131
+00:05:04,490 --> 00:05:05,940
+Chelmsford rode with it.
+
+132
+00:05:06,283 --> 00:05:08,943
+A fourth force, under Colonel Anthony Durnford,
+
+133
+00:05:08,943 --> 00:05:11,333
+waited in reserve near the border.
+
+134
+00:05:11,836 --> 00:05:15,306
+The centre column was around 4,700 strong:
+
+135
+00:05:15,876 --> 00:05:18,426
+British regulars, colonial volunteers,
+
+136
+00:05:18,976 --> 00:05:21,506
+and African troops of the Natal Native Contingent.
+
+137
+00:05:22,237 --> 00:05:24,867
+It moved slowly. Heavy ox wagons,
+
+138
+00:05:24,957 --> 00:05:26,567
+rough tracks, and rivers to cross.
+
+139
+00:05:27,246 --> 00:05:30,046
+On January 20, it made camp beneath a strange,
+
+140
+00:05:30,046 --> 00:05:33,087
+sphinx-shaped hill. Isandlwana.
+
+141
+00:05:33,337 --> 00:05:35,127
+Chelmsford did not dig in.
+
+142
+00:05:35,517 --> 00:05:38,537
+He did not circle the wagons into a laager.
+
+143
+00:05:38,537 --> 00:05:39,787
+The camp was temporary,
+
+144
+00:05:40,017 --> 00:05:42,197
+and he did not believe the Zulus would dare
+
+145
+00:05:42,197 --> 00:05:43,007
+attack it.
+
+146
+00:05:43,345 --> 00:05:45,855
+But the Zulu army was already on its way.
+
+147
+00:05:46,605 --> 00:05:49,625
+Around 20,000 men, under the veteran commander
+
+148
+00:05:49,625 --> 00:05:51,587
+Ntshingwayo kaMahole.
+
+149
+00:05:51,837 --> 00:05:54,497
+The king's order, as it was recorded: "March
+
+150
+00:05:54,497 --> 00:05:56,177
+slowly, attack at dawn,
+
+151
+00:05:56,177 --> 00:05:57,727
+and eat up the red soldiers."
+
+152
+00:05:59,101 --> 00:06:02,381
+On January 21, the Zulu army slipped into
+
+153
+00:06:02,381 --> 00:06:05,401
+the Ngwebeni Valley, about seven miles from
+
+154
+00:06:05,401 --> 00:06:08,261
+the camp. The British had no idea it was
+
+155
+00:06:08,261 --> 00:06:08,731
+there.
+
+156
+00:06:09,200 --> 00:06:11,150
+Before dawn on the 22nd,
+
+157
+00:06:11,400 --> 00:06:13,000
+Chelmsford marched out to the south-east,
+
+158
+00:06:13,000 --> 00:06:15,610
+where Zulu groups had been seen.
+
+159
+00:06:16,320 --> 00:06:18,550
+He took about 2,800 men.
+
+160
+00:06:19,053 --> 00:06:20,053
+He had split his force,
+
+161
+00:06:20,053 --> 00:06:22,813
+in enemy country, without knowing where
+
+162
+00:06:22,813 --> 00:06:24,643
+the enemy's main army was.
+
+163
+00:06:25,198 --> 00:06:28,778
+Left behind at Isandlwana: just over 1,300
+
+164
+00:06:28,778 --> 00:06:31,766
+men under Lieutenant Colonel Henry Pulleine.
+
+165
+00:06:31,916 --> 00:06:34,636
+At about 10:30, Durnford arrived with about
+
+166
+00:06:34,636 --> 00:06:38,056
+500 more, most of them African horsemen,
+
+167
+00:06:38,056 --> 00:06:39,286
+and a rocket battery.
+
+168
+00:06:39,822 --> 00:06:42,572
+The camp now held around 1,800 men.
+
+169
+00:06:43,087 --> 00:06:45,567
+Around 11, a troop of Durnford's scouts
+
+170
+00:06:45,567 --> 00:06:48,007
+under Lieutenant Charles Raw chased a few
+
+171
+00:06:48,007 --> 00:06:49,837
+Zulus over the high ground.
+
+172
+00:06:50,307 --> 00:06:51,727
+They reached the edge of a valley,
+
+173
+00:06:51,727 --> 00:06:52,677
+and looked down.
+
+174
+00:06:53,146 --> 00:06:55,266
+Below them sat the main Zulu army.
+
+175
+00:06:55,266 --> 00:06:56,776
+20,000 men.
+
+176
+00:06:57,464 --> 00:06:59,524
+The regiments rose and poured out of the
+
+177
+00:06:59,524 --> 00:07:02,434
+valley. They had no time to form up as planned.
+
+178
+00:07:03,064 --> 00:07:04,374
+They deployed on the run.
+
+179
+00:07:04,792 --> 00:07:07,012
+And still they fell into the horns of the
+
+180
+00:07:07,012 --> 00:07:07,362
+buffalo.
+
+181
+00:07:07,995 --> 00:07:10,595
+The chest, 7,000 to 9,000 men,
+
+182
+00:07:10,595 --> 00:07:12,205
+came straight at the camp.
+
+183
+00:07:12,835 --> 00:07:15,205
+The horns ran wide around both flanks.
+
+184
+00:07:15,835 --> 00:07:18,135
+Pulleine sent his companies of the 24th
+
+185
+00:07:18,135 --> 00:07:20,685
+Regiment out into a long firing line,
+
+186
+00:07:20,955 --> 00:07:22,085
+far from the tents.
+
+187
+00:07:22,606 --> 00:07:23,936
+For a while, it worked.
+
+188
+00:07:24,586 --> 00:07:26,466
+Volley after volley pinned the Zulu chest
+
+189
+00:07:26,466 --> 00:07:27,576
+down in the grass.
+
+190
+00:07:28,190 --> 00:07:29,380
+But the line was long,
+
+191
+00:07:29,750 --> 00:07:32,680
+thin, and a long way from its reserve ammunition.
+
+192
+00:07:33,420 --> 00:07:35,600
+On the right, Durnford's men fought from
+
+193
+00:07:35,600 --> 00:07:38,450
+a dry riverbed. Far from the wagons,
+
+194
+00:07:38,800 --> 00:07:40,320
+they began to run out of ammunition,
+
+195
+00:07:40,320 --> 00:07:41,590
+and pulled back.
+
+196
+00:07:42,092 --> 00:07:44,412
+So how did spears overrun a camp full of
+
+197
+00:07:44,412 --> 00:07:46,172
+rifles? For a century,
+
+198
+00:07:46,172 --> 00:07:48,282
+one story explained it all.
+
+199
+00:07:48,601 --> 00:07:50,891
+Ammunition boxes, screwed shut,
+
+200
+00:07:51,001 --> 00:07:53,231
+and too few screwdrivers to open them.
+
+201
+00:07:53,661 --> 00:07:55,971
+Modern historians are not so sure.
+
+202
+00:07:56,541 --> 00:07:59,021
+Some argue the main firing line never ran
+
+203
+00:07:59,021 --> 00:08:02,081
+dry. The men far out on the flanks probably
+
+204
+00:08:02,081 --> 00:08:02,611
+did.
+
+205
+00:08:03,114 --> 00:08:05,754
+Others blame the deployment itself: too
+
+206
+00:08:05,754 --> 00:08:07,564
+wide a front, too few men,
+
+207
+00:08:07,714 --> 00:08:09,384
+and no laager to fall back on.
+
+208
+00:08:09,873 --> 00:08:11,403
+What is clear is the result.
+
+209
+00:08:12,093 --> 00:08:13,673
+The British fire slackened,
+
+210
+00:08:13,673 --> 00:08:15,543
+the line fell back toward the camp,
+
+211
+00:08:15,953 --> 00:08:17,893
+and the chest rose out of the grass and
+
+212
+00:08:17,893 --> 00:08:18,403
+charged.
+
+213
+00:08:19,302 --> 00:08:20,692
+And then, at about 2:30,
+
+214
+00:08:21,142 --> 00:08:22,232
+the sky went wrong.
+
+215
+00:08:22,852 --> 00:08:24,902
+The moon was passing in front of the sun.
+
+216
+00:08:25,192 --> 00:08:26,302
+A solar eclipse.
+
+217
+00:08:26,834 --> 00:08:29,634
+As one Zulu warrior remembered it: "The
+
+218
+00:08:29,634 --> 00:08:31,864
+sun turned black in the middle of the battle."
+
+219
+00:08:32,480 --> 00:08:33,660
+In the strange half-light,
+
+220
+00:08:33,660 --> 00:08:36,310
+the horns closed. The camp was surrounded.
+
+221
+00:08:36,946 --> 00:08:38,906
+The fighting swept through the tents and
+
+222
+00:08:38,906 --> 00:08:40,876
+the wagons, hand to hand.
+
+223
+00:08:41,366 --> 00:08:43,846
+Small groups of soldiers stood back to back,
+
+224
+00:08:43,846 --> 00:08:46,056
+until they had nothing left to fire.
+
+225
+00:08:46,556 --> 00:08:48,746
+Survivors ran for the Buffalo River,
+
+226
+00:08:49,036 --> 00:08:51,576
+down a rocky path later called Fugitives'
+
+227
+00:08:51,576 --> 00:08:51,946
+Drift.
+
+228
+00:08:52,549 --> 00:08:54,389
+Lieutenants Melvill and Coghill tried to
+
+229
+00:08:54,389 --> 00:08:56,999
+save the Queen's Colour of the 24th.
+
+230
+00:08:57,429 --> 00:08:58,979
+They were killed on the far bank.
+
+231
+00:08:59,529 --> 00:09:02,529
+In 1907, both were awarded the Victoria
+
+232
+00:09:02,529 --> 00:09:03,299
+Cross.
+
+233
+00:09:04,013 --> 00:09:06,403
+By about 3:30, the camp had fallen.
+
+234
+00:09:07,082 --> 00:09:09,312
+Of around 1,800 men in the camp,
+
+235
+00:09:09,542 --> 00:09:11,552
+more than 1,300 were killed.
+
+236
+00:09:12,482 --> 00:09:16,002
+52 officers died. Only five Imperial officers
+
+237
+00:09:16,002 --> 00:09:16,652
+survived.
+
+238
+00:09:17,424 --> 00:09:19,664
+The Zulu army paid too.
+
+239
+00:09:19,664 --> 00:09:20,974
+No one counted its dead.
+
+240
+00:09:21,684 --> 00:09:24,691
+Estimates run from about 1,000 to 3,000.
+
+241
+00:09:24,941 --> 00:09:27,361
+At sundown, Chelmsford marched back into
+
+242
+00:09:27,361 --> 00:09:30,051
+the silent camp. His words were recorded:
+
+243
+00:09:30,601 --> 00:09:33,081
+"But I left over 1,000 men to guard the
+
+244
+00:09:33,081 --> 00:09:33,511
+camp."
+
+245
+00:09:34,229 --> 00:09:35,779
+But the day was not over.
+
+246
+00:09:36,349 --> 00:09:38,229
+A Zulu reserve that had missed the main
+
+247
+00:09:38,229 --> 00:09:40,379
+battle crossed the river into Natal,
+
+248
+00:09:40,709 --> 00:09:42,669
+heading for the mission station at Rorke's
+
+249
+00:09:42,669 --> 00:09:42,999
+Drift.
+
+250
+00:09:43,673 --> 00:09:46,633
+Up to 4,000 men are now heading for about
+
+251
+00:09:46,633 --> 00:09:47,523
+150.
+
+252
+00:09:49,150 --> 00:09:51,440
+Rorke's Drift was a Swedish mission station,
+
+253
+00:09:51,730 --> 00:09:54,600
+turned into a supply depot and a field hospital.
+
+254
+00:09:55,113 --> 00:09:57,433
+It was held by B Company of the 2nd Battalion,
+
+255
+00:09:57,433 --> 00:10:01,183
+24th Foot, under Lieutenant Gonville Bromhead,
+
+256
+00:10:01,593 --> 00:10:02,983
+and Lieutenant John Chard,
+
+257
+00:10:03,093 --> 00:10:05,943
+a Royal Engineer. Chard was senior,
+
+258
+00:10:06,133 --> 00:10:06,963
+so he took command.
+
+259
+00:10:07,684 --> 00:10:10,244
+In the afternoon, riders from Isandlwana
+
+260
+00:10:10,244 --> 00:10:11,434
+came in with the news.
+
+261
+00:10:12,304 --> 00:10:13,084
+The camp was gone,
+
+262
+00:10:13,084 --> 00:10:14,794
+and the Zulus were coming.
+
+263
+00:10:15,208 --> 00:10:16,018
+They could have run.
+
+264
+00:10:16,708 --> 00:10:18,928
+But Acting Assistant Commissary James Dalton
+
+265
+00:10:18,928 --> 00:10:21,388
+pointed out that a small column in open
+
+266
+00:10:21,388 --> 00:10:24,458
+country, with carts full of hospital patients,
+
+267
+00:10:24,828 --> 00:10:26,178
+would be caught and destroyed.
+
+268
+00:10:26,921 --> 00:10:28,611
+So they stayed, and built walls.
+
+269
+00:10:29,361 --> 00:10:31,281
+Bags of maize, called mealie bags,
+
+270
+00:10:31,281 --> 00:10:33,281
+and heavy wooden biscuit boxes,
+
+271
+00:10:33,281 --> 00:10:35,811
+joining the hospital and the storehouse.
+
+272
+00:10:36,311 --> 00:10:38,421
+Then, as the Zulus came into view,
+
+273
+00:10:38,711 --> 00:10:40,991
+the African troops of the Natal Native Contingent
+
+274
+00:10:40,991 --> 00:10:45,601
+fled. The garrison fell to around 150 men,
+
+275
+00:10:45,891 --> 00:10:47,621
+some of them hospital patients.
+
+276
+00:10:48,276 --> 00:10:50,576
+The force coming at them was the Undi corps,
+
+277
+00:10:50,576 --> 00:10:53,226
+3,000 to 4,000 men,
+
+278
+00:10:53,576 --> 00:10:56,696
+led by Prince Dabulamanzi kaMpande,
+
+279
+00:10:56,696 --> 00:10:58,157
+the king's half-brother.
+
+280
+00:10:58,407 --> 00:11:00,667
+Cetshwayo had told his army not to cross
+
+281
+00:11:00,667 --> 00:11:03,797
+into Natal. Dabulamanzi crossed anyway.
+
+282
+00:11:04,490 --> 00:11:06,000
+At 4:30 in the afternoon,
+
+283
+00:11:06,390 --> 00:11:07,280
+the attack began.
+
+284
+00:11:07,804 --> 00:11:10,214
+Wave after wave came at the barricades.
+
+285
+00:11:10,784 --> 00:11:13,364
+The defenders fired, and fought with bayonets
+
+286
+00:11:13,364 --> 00:11:14,614
+across the mealie bags.
+
+287
+00:11:15,180 --> 00:11:17,420
+The Zulus set the hospital's thatched roof
+
+288
+00:11:17,420 --> 00:11:20,980
+alight. Inside, Private Henry Hook and Private
+
+289
+00:11:20,980 --> 00:11:23,280
+John Williams hacked holes through the walls,
+
+290
+00:11:23,280 --> 00:11:25,250
+and dragged the patients out,
+
+291
+00:11:25,560 --> 00:11:26,610
+room by room.
+
+292
+00:11:27,087 --> 00:11:29,807
+As darkness fell, Chard pulled his men back
+
+293
+00:11:29,807 --> 00:11:32,157
+into a smaller ring around the storehouse,
+
+294
+00:11:32,487 --> 00:11:35,107
+with a last redoubt of mealie bags in the
+
+295
+00:11:35,107 --> 00:11:35,477
+middle.
+
+296
+00:11:35,828 --> 00:11:37,778
+The burning hospital lit the yard.
+
+297
+00:11:38,328 --> 00:11:39,828
+The fighting went on in its glow,
+
+298
+00:11:39,828 --> 00:11:41,658
+for hour after hour.
+
+299
+00:11:42,088 --> 00:11:43,918
+By dawn, the Zulus had gone.
+
+300
+00:11:44,548 --> 00:11:46,108
+The defenders had fought for the better
+
+301
+00:11:46,108 --> 00:11:47,558
+part of ten hours.
+
+302
+00:11:48,208 --> 00:11:50,078
+Of 20,000 rounds at the mission,
+
+303
+00:11:50,308 --> 00:11:51,938
+only 900 were left.
+
+304
+00:11:52,493 --> 00:11:54,503
+17 of the garrison were killed.
+
+305
+00:11:55,333 --> 00:11:59,223
+Around the post, 351 Zulu bodies were counted.
+
+306
+00:11:59,772 --> 00:12:02,372
+11 Victoria Crosses were awarded to the
+
+307
+00:12:02,372 --> 00:12:05,942
+defenders. Seven went to men of the 24th,
+
+308
+00:12:06,012 --> 00:12:08,512
+the most ever received by one regiment for
+
+309
+00:12:08,512 --> 00:12:09,462
+a single action.
+
+310
+00:12:10,057 --> 00:12:11,607
+Not everyone was impressed.
+
+311
+00:12:12,297 --> 00:12:14,737
+Sir Garnet Wolseley wrote: "it is monstrous
+
+312
+00:12:14,737 --> 00:12:16,807
+making heroes of those who,
+
+313
+00:12:17,177 --> 00:12:19,007
+shut up in buildings at Rorke's Drift,
+
+314
+00:12:19,337 --> 00:12:21,457
+could not bolt and fought like rats for
+
+315
+00:12:21,457 --> 00:12:23,397
+their lives, which they could not otherwise
+
+316
+00:12:23,397 --> 00:12:24,167
+save."
+
+317
+00:12:24,897 --> 00:12:26,547
+So why did Rorke's Drift hold?
+
+318
+00:12:27,157 --> 00:12:28,667
+Walls. A small perimeter.
+
+319
+00:12:29,477 --> 00:12:30,807
+Ammunition within arm's reach.
+
+320
+00:12:31,237 --> 00:12:32,927
+And men who had nowhere to run.
+
+321
+00:12:33,424 --> 00:12:35,854
+Everything Isandlwana did not have.
+
+322
+00:12:36,793 --> 00:12:38,223
+So why did this happen?
+
+323
+00:12:38,813 --> 00:12:40,913
+If the Zulus could destroy a British camp
+
+324
+00:12:40,913 --> 00:12:42,243
+in a single afternoon,
+
+325
+00:12:42,673 --> 00:12:44,883
+why didn't Isandlwana win them the war?
+
+326
+00:12:45,468 --> 00:12:47,618
+Because Britain could send another army.
+
+327
+00:12:48,348 --> 00:12:50,628
+London was stunned, and reinforcements were
+
+328
+00:12:50,628 --> 00:12:53,368
+rushed out. The first troops reached Durban
+
+329
+00:12:53,368 --> 00:12:54,735
+on March 7.
+
+330
+00:12:54,985 --> 00:12:57,405
+On the coast, Pearson's column had won its
+
+331
+00:12:57,405 --> 00:12:59,045
+own battle at Inyezane,
+
+332
+00:12:59,045 --> 00:13:01,679
+the very same day as Isandlwana.
+
+333
+00:13:01,829 --> 00:13:03,769
+Then he dug in at an abandoned Norwegian
+
+334
+00:13:03,769 --> 00:13:06,729
+mission at Eshowe. The Zulus surrounded
+
+335
+00:13:06,729 --> 00:13:08,989
+it. He was trapped there for more than two
+
+336
+00:13:08,989 --> 00:13:09,419
+months.
+
+337
+00:13:09,934 --> 00:13:12,464
+His best link to the outside world was light:
+
+338
+00:13:13,014 --> 00:13:15,714
+a heliograph, flashing signals with a mirror,
+
+339
+00:13:15,714 --> 00:13:18,194
+to Fort Tenedos on the Thukela.
+
+340
+00:13:18,444 --> 00:13:20,714
+In the north, the war was still going badly.
+
+341
+00:13:21,524 --> 00:13:23,694
+On March 12, at the Ntombe River,
+
+342
+00:13:24,084 --> 00:13:26,764
+an escort guarding a supply convoy was overrun
+
+343
+00:13:26,764 --> 00:13:30,114
+at dawn. 80 to 100 British were killed.
+
+344
+00:13:30,727 --> 00:13:33,887
+On March 28, Colonel Redvers Buller's mounted
+
+345
+00:13:33,887 --> 00:13:37,207
+troops attacked the Zulu stronghold on Hlobane
+
+346
+00:13:37,207 --> 00:13:37,637
+mountain.
+
+347
+00:13:38,210 --> 00:13:40,010
+Then the main Zulu army appeared.
+
+348
+00:13:40,010 --> 00:13:42,470
+Buller's men were driven down a steep,
+
+349
+00:13:42,470 --> 00:13:45,130
+boulder-strewn slope known as Devil's Pass,
+
+350
+00:13:45,130 --> 00:13:46,580
+with heavy losses.
+
+351
+00:13:47,325 --> 00:13:49,535
+The next day, that same Zulu army,
+
+352
+00:13:49,665 --> 00:13:52,505
+some 20,000 men, attacked Wood's fortified
+
+353
+00:13:52,505 --> 00:13:54,135
+camp at Kambula.
+
+354
+00:13:54,285 --> 00:13:56,445
+The king had warned his commanders not to
+
+355
+00:13:56,445 --> 00:13:59,045
+attack fortified positions. They attacked
+
+356
+00:13:59,045 --> 00:13:59,635
+anyway.
+
+357
+00:14:00,221 --> 00:14:02,001
+This time, the British fought from wagon
+
+358
+00:14:02,001 --> 00:14:03,381
+laagers and a redoubt,
+
+359
+00:14:03,381 --> 00:14:05,881
+with artillery. For four hours,
+
+360
+00:14:05,881 --> 00:14:08,231
+the Zulus charged, and were shot down.
+
+361
+00:14:08,777 --> 00:14:10,547
+28 British were killed.
+
+362
+00:14:11,137 --> 00:14:13,197
+The Zulus lost up to 2,000.
+
+363
+00:14:13,197 --> 00:14:15,687
+Kambula was the turning point of the war.
+
+364
+00:14:16,201 --> 00:14:19,141
+On April 2, Chelmsford's relief column was
+
+365
+00:14:19,141 --> 00:14:21,891
+attacked at Gingindlovu. He had learned.
+
+366
+00:14:22,521 --> 00:14:24,341
+His men fought from inside a laager,
+
+367
+00:14:24,341 --> 00:14:27,131
+and around 1,000 Zulus were killed.
+
+368
+00:14:27,676 --> 00:14:29,566
+Eshowe was relieved the next day.
+
+369
+00:14:30,037 --> 00:14:32,877
+So, the answer. The Zulu army could beat
+
+370
+00:14:32,877 --> 00:14:34,627
+British soldiers in the open.
+
+371
+00:14:35,057 --> 00:14:37,197
+It could not beat them behind walls and
+
+372
+00:14:37,197 --> 00:14:39,247
+wagons. And from now on,
+
+373
+00:14:39,357 --> 00:14:41,077
+the British never fought them in a thin
+
+374
+00:14:41,077 --> 00:14:43,468
+line, far from their defences.
+
+375
+00:14:44,218 --> 00:14:46,098
+Then the war claimed a victim that shocked
+
+376
+00:14:46,098 --> 00:14:47,068
+all of Europe.
+
+377
+00:14:47,712 --> 00:14:49,782
+Louis-Napoléon, the Prince Imperial.
+
+378
+00:14:50,392 --> 00:14:53,042
+The only child of Emperor Napoleon III.
+
+379
+00:14:53,584 --> 00:14:55,214
+When his father lost his throne,
+
+380
+00:14:55,524 --> 00:14:57,574
+the family went into exile in England.
+
+381
+00:14:58,304 --> 00:15:00,144
+The prince trained at the Royal Military
+
+382
+00:15:00,144 --> 00:15:03,754
+Academy, Woolwich. To French Bonapartists,
+
+383
+00:15:04,004 --> 00:15:05,494
+he was Napoleon IV.
+
+384
+00:15:06,099 --> 00:15:07,189
+He wanted to fight.
+
+385
+00:15:07,759 --> 00:15:08,929
+With help from his mother,
+
+386
+00:15:08,999 --> 00:15:11,349
+Empress Eugénie, and from Queen Victoria,
+
+387
+00:15:11,839 --> 00:15:13,767
+he was allowed to go to Zululand.
+
+388
+00:15:14,017 --> 00:15:16,237
+Chelmsford ordered that he must be escorted
+
+389
+00:15:16,237 --> 00:15:19,477
+at all times. Lieutenant Jahleel Carey was
+
+390
+00:15:19,477 --> 00:15:20,747
+given charge of him.
+
+391
+00:15:21,161 --> 00:15:23,391
+On June 1, 1879,
+
+392
+00:15:23,781 --> 00:15:25,701
+the prince rode out on patrol with Carey
+
+393
+00:15:25,701 --> 00:15:26,711
+and a few troopers.
+
+394
+00:15:27,621 --> 00:15:29,961
+At noon, they stopped to rest at a deserted
+
+395
+00:15:29,961 --> 00:15:33,091
+Zulu homestead. No lookout was posted.
+
+396
+00:15:33,747 --> 00:15:35,607
+About 40 Zulus opened fire,
+
+397
+00:15:35,607 --> 00:15:36,737
+and rushed them.
+
+398
+00:15:37,071 --> 00:15:38,831
+The prince grabbed at the holster on his
+
+399
+00:15:38,831 --> 00:15:40,221
+saddle as his horse bolted.
+
+400
+00:15:40,931 --> 00:15:42,671
+The strap broke. He fell,
+
+401
+00:15:42,671 --> 00:15:44,661
+and his horse trampled his arm.
+
+402
+00:15:45,088 --> 00:15:47,228
+He got up, drew his revolver with his left
+
+403
+00:15:47,228 --> 00:15:50,078
+hand, and ran. The Zulus caught him.
+
+404
+00:15:50,496 --> 00:15:52,686
+When his body was recovered the next day,
+
+405
+00:15:53,096 --> 00:15:54,866
+a surgeon counted 18 wounds.
+
+406
+00:15:55,580 --> 00:15:57,820
+Two troopers and a guide were also killed.
+
+407
+00:15:57,820 --> 00:15:59,850
+Carey and the rest escaped.
+
+408
+00:16:00,465 --> 00:16:03,055
+Carey was court-martialled. In Europe,
+
+409
+00:16:03,245 --> 00:16:04,705
+the death of Napoleon's heir,
+
+410
+00:16:04,705 --> 00:16:06,725
+in a war London had never wanted,
+
+411
+00:16:06,725 --> 00:16:09,175
+became an international sensation.
+
+412
+00:16:10,261 --> 00:16:12,871
+By now, Chelmsford was a man in a hurry.
+
+413
+00:16:13,741 --> 00:16:16,041
+London had sent Sir Garnet Wolseley to replace
+
+414
+00:16:16,041 --> 00:16:16,591
+him.
+
+415
+00:16:16,881 --> 00:16:19,621
+Chelmsford wanted one final battle before
+
+416
+00:16:19,621 --> 00:16:20,731
+Wolseley arrived.
+
+417
+00:16:21,387 --> 00:16:24,097
+Cetshwayo sent messengers, asking for peace.
+
+418
+00:16:24,707 --> 00:16:26,537
+They brought elephant tusks as a gift.
+
+419
+00:16:26,947 --> 00:16:27,737
+They were turned away.
+
+420
+00:16:28,382 --> 00:16:30,952
+On July 4, 1879,
+
+421
+00:16:31,382 --> 00:16:34,202
+Chelmsford's army crossed the White Mfolozi
+
+422
+00:16:34,202 --> 00:16:36,602
+River and marched onto the plain in front
+
+423
+00:16:36,602 --> 00:16:37,578
+of oNdini.
+
+424
+00:16:37,728 --> 00:16:40,458
+He formed his army into a giant hollow square.
+
+425
+00:16:41,128 --> 00:16:42,878
+More than 5,000 men,
+
+426
+00:16:43,148 --> 00:16:45,528
+with field guns and Gatling guns at the
+
+427
+00:16:45,528 --> 00:16:46,618
+corners and sides.
+
+428
+00:16:47,194 --> 00:16:49,314
+This time, there would be no thin line far
+
+429
+00:16:49,314 --> 00:16:52,024
+from the camp. The square was the fortress.
+
+430
+00:16:52,691 --> 00:16:56,591
+Around 12,000 to 15,000 Zulus attacked from
+
+431
+00:16:56,591 --> 00:16:57,481
+every side.
+
+432
+00:16:57,830 --> 00:16:59,420
+None of them reached the square.
+
+433
+00:17:00,010 --> 00:17:01,950
+After about half an hour of concentrated
+
+434
+00:17:01,950 --> 00:17:05,390
+fire from artillery, Gatling guns and thousands
+
+435
+00:17:05,390 --> 00:17:08,160
+of rifles, the Zulu attack broke.
+
+436
+00:17:08,618 --> 00:17:11,178
+Then the 17th Lancers rode out of the square,
+
+437
+00:17:11,178 --> 00:17:13,668
+and chased down the retreating warriors.
+
+438
+00:17:14,289 --> 00:17:16,199
+British losses: 13 killed.
+
+439
+00:17:16,809 --> 00:17:18,719
+Zulu casualties: around 1,500.
+
+440
+00:17:19,559 --> 00:17:21,899
+On Chelmsford's orders, the royal homestead
+
+441
+00:17:21,899 --> 00:17:23,089
+was set on fire.
+
+442
+00:17:23,579 --> 00:17:24,609
+It burned for days.
+
+443
+00:17:25,261 --> 00:17:27,721
+Chelmsford handed his command to Wolseley,
+
+444
+00:17:27,721 --> 00:17:30,301
+and went home. He never commanded in the
+
+445
+00:17:30,301 --> 00:17:31,071
+field again.
+
+446
+00:17:31,659 --> 00:17:34,209
+Cetshwayo escaped, and was hunted for weeks.
+
+447
+00:17:34,919 --> 00:17:37,399
+On August 28, he was captured in the Ngome
+
+448
+00:17:37,399 --> 00:17:40,289
+forest, and sent into exile at Cape Town.
+
+449
+00:17:41,327 --> 00:17:43,247
+Britain did not annex Zululand.
+
+450
+00:17:43,247 --> 00:17:46,557
+Wolseley broke it into 13 separate chiefdoms.
+
+451
+00:17:47,038 --> 00:17:48,188
+Within a few years,
+
+452
+00:17:48,258 --> 00:17:50,698
+rival Zulu factions were at war with each
+
+453
+00:17:50,698 --> 00:17:51,208
+other.
+
+454
+00:17:51,563 --> 00:17:54,863
+In 1882, Cetshwayo was allowed to come to
+
+455
+00:17:54,863 --> 00:17:56,213
+London to plead his case.
+
+456
+00:17:56,843 --> 00:17:57,933
+He met Queen Victoria.
+
+457
+00:17:58,563 --> 00:18:00,493
+This photograph was taken that year.
+
+458
+00:18:00,972 --> 00:18:02,952
+Britain restored him to part of his kingdom
+
+459
+00:18:02,952 --> 00:18:05,342
+in 1883. It failed.
+
+460
+00:18:06,572 --> 00:18:07,502
+Rivals drove him out,
+
+461
+00:18:07,592 --> 00:18:09,542
+and in February 1884,
+
+462
+00:18:09,652 --> 00:18:10,916
+he died at Eshowe.
+
+463
+00:18:11,166 --> 00:18:14,646
+In 1887, Britain annexed what was left of
+
+464
+00:18:14,646 --> 00:18:15,599
+Zululand.
+
+465
+00:18:15,849 --> 00:18:18,829
+In London, the war helped bring down Disraeli's
+
+466
+00:18:18,829 --> 00:18:20,769
+government in the 1880 election.
+
+467
+00:18:20,769 --> 00:18:22,659
+Frere was recalled.
+
+468
+00:18:23,779 --> 00:18:25,269
+So why did Britain win?
+
+469
+00:18:25,919 --> 00:18:27,609
+Not because it won every battle.
+
+470
+00:18:27,839 --> 00:18:29,179
+Because it could lose an army,
+
+471
+00:18:29,179 --> 00:18:30,169
+and send another.
+
+472
+00:18:30,667 --> 00:18:32,197
+The Zulu kingdom could not.
+
+473
+00:18:32,707 --> 00:18:35,087
+Every victory cost it thousands of men it
+
+474
+00:18:35,087 --> 00:18:36,037
+could never replace.
+
+475
+00:18:36,797 --> 00:18:39,547
+On January 22, 1879,
+
+476
+00:18:40,037 --> 00:18:43,077
+the sun went dark over Isandlwana.
+
+477
+00:18:43,077 --> 00:18:44,127
+For the Zulu kingdom,
+
+478
+00:18:44,377 --> 00:18:46,107
+the light never fully came back.
+
+479
+00:18:46,929 --> 00:18:49,299
+If you want that afternoon minute by minute,
+
+480
+00:18:49,529 --> 00:18:51,979
+the full story of Isandlwana is next.
+

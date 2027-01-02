@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Channel analytics chat</title>
+<meta name="claude:search" content="An interactive analytics page for a military-history YouTube channel: ask questions in a chat box and get answers grounded in every video's views, likes and dates. Shows headline figures, the top Shorts as bars, Shorts against long videos, and a searchable table of all uploads. Works like a personal analytics assistant or a YouTube Studio companion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4efe4,#141210);--panel:light-dark(#fffdf8,#1e1b17);--ink:light-dark(#1d1a16,#efe7d8);--dim:light-dark(#6d6457,#a89c88);--line:light-dark(#e3d9c6,#33302a);--red:#b3261e;--gold:light-dark(#9a6b12,#e2b45a);--bar:light-dark(#2b2620,#e9dfcc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Oswald,Impact,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,4.6vw,48px)}h2{font-size:24px;margin-bottom:12px}
+header{background:#1d1a16;color:#efe7d8;padding:28px 16px 30px}
+header .in,main{max-width:1240px;margin:0 auto}
+header p{margin:8px 0 0;color:#c9bda8;max-width:70ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
+.kpi{border-left:4px solid var(--red);padding:2px 0 2px 12px}
+.kpi b{display:block;font:700 34px/1.1 Oswald,sans-serif;color:#fff}
+.kpi span{font-size:14px;color:#c9bda8}
+main{padding:22px 16px 48px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+#chat{display:flex;flex-direction:column;min-height:560px}
+#log{flex:1;overflow-y:auto;max-height:62vh;display:flex;flex-direction:column;gap:12px;padding:4px 2px 12px}
+.m{padding:12px 14px;border-radius:10px;max-width:92%;white-space:pre-wrap;overflow-wrap:anywhere}
+.m.u{align-self:flex-end;background:var(--red);color:#fff}
+.m.a{align-self:flex-start;background:light-dark(#f1e9da,#2a2621)}
+.m.a strong{color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.chips button{font:600 14px Inter,sans-serif;padding:9px 12px;min-height:44px;border-radius:22px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chips button:hover{border-color:var(--red)}
+form{display:flex;gap:8px}
+textarea{flex:1;font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:none;min-height:52px}
+.go{font:700 16px Oswald,sans-serif;letter-spacing:.5px;padding:0 20px;min-height:52px;border:0;border-radius:10px;background:var(--red);color:#fff;cursor:pointer}
+.go:disabled{opacity:.5}
+button:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:13px;color:var(--dim);margin:8px 0 0}
+.bars{display:grid;gap:7px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 56px;gap:8px;align-items:center;font-size:14px}
+.row .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .track{grid-column:1/-1;height:8px;background:light-dark(#ece3d2,#2a2621);border-radius:4px}
+.row .fill{height:8px;border-radius:4px;background:var(--bar)}
+.row .v{text-align:end;font-weight:800}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:6px}
+.split div{padding:12px;border-radius:8px;background:light-dark(#f1e9da,#2a2621)}
+.split b{display:block;font:700 28px/1.1 Oswald,sans-serif}
+.side{display:grid;gap:22px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.tools input,.tools select{font:16px Inter,sans-serif;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.tools input{flex:1}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+th{font-weight:800;cursor:pointer;white-space:nowrap}
+td.n,th.n{text-align:end;white-space:nowrap}
+.tag{font-size:12px;font-weight:800;padding:2px 7px;border-radius:10px;background:light-dark(#efe2c8,#3a3328)}
+.scroll{overflow-x:auto;max-height:520px;overflow-y:auto}
+@media(max-width:600px){table{font-size:13px}.scroll .name{position:sticky;inset-inline-start:0;width:42vw;background:var(--panel)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>Shorts bring in 98.6% of Buried Chronicles' views</h1>
+  <p>Ask anything about your channel below. Answers use only the numbers on this page: every public Short with its views, likes and date, the long videos, and the 30-day figures from the last vidIQ report.</p>
+  <div class="kpis" id="kpis"></div>
+</div></header>
+
+<main>
+  <section id="chat" aria-label="Analytics chat">
+    <h2>Ask your analytics</h2>
+    <div class="chips" id="chips"></div>
+    <div id="log" aria-live="polite"></div>
+    <form id="f">
+      <textarea id="q" rows="2" placeholder="e.g. Which topics get the most views per Short?"></textarea>
+      <button class="go" id="send" type="submit">Ask</button>
+    </form>
+    <p class="note" id="status">Data as of 27 Dec 2026 · public YouTube stats via vidIQ · subscribers and 30-day views from the 22 Dec vidIQ report.</p>
+  </section>
+
+  <div class="side">
+    <section>
+      <h2>Shorts vs long videos</h2>
+      <div class="split" id="split"></div>
+      <p class="note">Total views to date. Long-video views are public counts from YouTube.</p>
+    </section>
+    <section>
+      <h2>Top 10 Shorts</h2>
+      <div class="bars" id="bars"></div>
+    </section>
+  </div>
+
+  <section style="grid-column:1/-1">
+    <h2>Every upload</h2>
+    <div class="tools">
+      <input id="s" type="search" placeholder="Search titles" aria-label="Search titles">
+      <select id="k" aria-label="Format"><option value="">All formats</option><option>Short</option><option>Long</option></select>
+    </div>
+    <div class="scroll"><table><thead><tr>
+      <th class="name" data-c="t">Title</th><th data-c="k">Format</th><th data-c="d">Published</th><th class="n" data-c="v">Views</th><th class="n" data-c="l">Likes</th><th class="n" data-c="r">Likes per 100 views</th><th class="n" data-c="s">Length</th>
+    </tr></thead><tbody id="tb"></tbody></table></div>
+  </section>
+</main>
+
+<script>
+{
+// [title, published (YYYY-MM-DD), views, likes, comments, seconds, vidIQ breakout score or null] — Shorts, vidIQ public data, 27 Dec 2026
+const SHORTS = [
+["Jimmy Stewart: The Oscar Winner Who Bombed Berlin (WW2)","2026-12-27",0,0,0,57,null],
+["Christmas Truce 1914: 100,000 Soldiers Stopped the War","2026-12-24",422,20,0,67,2.94],
+["22,000 Surrounded. 2 Hours to Surrender. 1 Word Back (1944)","2026-12-23",69,5,0,69,null],
+["The Bridge Named After the Man Who Lost It (Arnhem, 1944)","2026-12-20",10,0,0,71,null],
+["Why Japan Turned Back at Pearl Harbor (1941)","2026-12-14",1126,17,0,68,5.33],
+["Napoleon's Heir Fired Left-Handed. All 5 Missed","2026-12-10",1252,22,0,76,8.52],
+["Battle of Isandlwana (1879): The Day the Moon Crossed the Sun Mid-Battle","2026-12-08",125,1,0,69,null],
+["USS Nevada: The Only Battleship That Ran (Pearl Harbor 1941)","2026-12-07",493,9,0,67,3.67],
+["Air Raid Pearl Harbor. This Is No Drill (December 7, 1941)","2026-12-06",256,4,1,70,2.29],
+["POV: You Survived the USS Arizona. Then You Went Back (1941)","2026-12-04",169,2,0,66,1.53],
+["Niihau Incident 1941: The Pearl Harbor Pilot Who Crashed Where Nobody Knew","2026-12-02",32,1,0,59,null],
+["America Bought an Empire for $20 Million: Treaty of Paris 1898","2026-12-02",332,4,0,60,2.35],
+["1 Plane vs 9 Bombers: How Butch O'Hare Saved a Carrier in 1942","2026-11-30",25,1,0,61,null],
+["This Pigeon Is a War Hero!","2026-11-29",103,3,0,63,null],
+["He Was Shot… Then Gave a 50-Minute Speech","2026-11-28",24,0,0,56,null],
+["They Saw Pearl Harbor Coming on Radar 46 Minutes Early (Part 1)","2026-11-26",1277,38,2,81,2.04],
+["Churchill Was Wanted Dead or Alive for £25","2026-11-24",24,2,0,75,null],
+["The Fake General Who Tried to Fool Hitler, Operation Copperhead","2026-11-23",121,7,0,80,null],
+["Admiral Nelson's Blood Wasn't Rum: Sent Home in Brandy","2026-11-21",167,7,1,80,null],
+["Britain Shot Its Own Admiral in 1757","2026-11-20",678,14,1,80,null],
+["Mad Jack Churchill's Longbow Kill: Legend or Truth?","2026-11-19",1313,37,1,83,1.63],
+["The Unkillable Soldier: Wounded 9 Times, Never Quit","2026-11-18",2387,66,0,86,4.5],
+["Napoleon's coffin was opened 19 years later","2026-11-17",1361,13,1,80,2.64],
+["Admiral Yamamoto Never Said \"Sleeping Giant\" (1941)","2026-11-16",418,12,0,66,null],
+["Custer's Last Message: 9 Words That Couldn't Save 210 Men","2026-11-15",586,11,0,62,null],
+["Rorke's Drift: 150 Men vs 4,000 Zulus","2026-11-13",1277,33,1,69,1.61],
+["The Ghost Army of WW2: An Army Made of Balloons","2026-11-11",1032,42,0,62,1.34],
+["America's Biggest Win of 1812 Came After the Peace Treaty: Battle of New Orleans","2026-11-10",205,8,0,63,null],
+["Operation Valkyrie: The 20th July Plot to Kill Hitler","2026-11-09",424,21,0,72,null],
+["The Wrong Turn That Started World War I","2026-11-08",10,0,0,81,null],
+["The Nuclear Torpedo the US Didn't Know About (1962)","2026-11-07",4,0,0,90,null],
+["The Man Who Saved the World by Doing Nothing in 1983 (Stanislav Petrov)","2026-11-07",1258,38,0,81,1.39],
+["The Corpse That Fooled Hitler: Operation Mincemeat","2026-07-15",935,19,1,65,1.06],
+["She Risked Everything to Save Others: Harriet Tubman","2026-07-14",642,76,1,55,null],
+["Omaha Beach: The Bloodiest Hour of D-Day (Normandy 1944)","2026-07-12",946,44,1,119,1.13],
+["The Shortcut That Became America's Biggest Mistake (Donner Party)","2026-07-11",904,41,0,94,1.11],
+["He Was Never Allowed to Hold a Gun. At Pearl Harbor, He Manned One Anyway","2026-07-10",375,19,0,63,null],
+["The Halifax Explosion (1917)","2026-07-09",9,1,0,116,null],
+["189 Men vs 2,000 Soldiers: The Last Stand That Changed Texas (Alamo)","2026-07-08",880,39,3,64,1.03],
+["Audie Murphy: The WW2 Hero Who Stopped an Entire German Army Alone","2026-07-07",1026,44,2,79,1.25],
+["The Battle of Saratoga 1777: Day the American Revolution Changed Forever","2026-07-06",952,33,2,73,null],
+["The Boston Tea Party 1773: One Night That Changed American History","2026-07-05",142,7,0,78,null],
+["Who Really Got Rich From the 1848 Gold Rush?","2026-07-04",163,11,0,80,null],
+["The Lost Colony of Roanoke: 117 People Vanished","2026-07-03",73,4,0,51,null],
+["The President Who Refused to Be King: George Washington","2026-07-02",811,44,1,44,null]];
+// [title, views] — long videos, public YouTube counts, 27 Dec 2026
+const LONGS = [["Why Hitler Lost Stalingrad: Christmas in the Pocket (1942)",8],["How 22,000 Americans Held Bastogne at Christmas (1944)",22],["How the Zulus Beat Britain, and Still Lost the War (1879)",56],["WW2 Pearl Harbor Attack: 5 Clear Warnings That America Ignored",15],["Battle of Isandlwana: Zulu vs British (1879)",99],["Battle of Trafalgar Documentary: Nelson's Last Battle (1805)",108],["The Battle of Little Bighorn 1876: The Man America Blamed for Custer",15],["Napoleon's Invasion of Russia: Napoleon's True Mistake",21],["The 15-Minute Ambush That Started a World War in 1754",12]];
+const REPORT = {subs:72, views30:8500, views30prev:8200, growthPct:3, asOf:'22 Dec 2026'};
+const PLAN = 'Posting plan: one Short every day at 10:30 PM IST and one long video every Saturday at 9:30 PM IST. Audience target: US and UK viewers. Niche: American, British and Russian military history and leaders.';
+
+const rows = [...SHORTS.map(([t,d,v,l,c,s,b])=>({t,k:'Short',d,v,l,c,s,b})), ...LONGS.map(([t,v])=>({t,k:'Long',d:'',v,l:null,c:null,s:null,b:null}))];
+const $ = id => document.getElementById(id);
+const fmt = n => n==null ? '–' : n.toLocaleString('en-US');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sv = SHORTS.reduce((a,r)=>a+r[2],0), lv = LONGS.reduce((a,r)=>a+r[1],0);
+const med = a => { const s=[...a].sort((x,y)=>x-y), m=s.length>>1; return s.length%2?s[m]:(s[m-1]+s[m])/2; };
+const shortsAged = SHORTS.filter(r=>r[0].indexOf('Jimmy Stewart')<0);
+const share = (100*sv/(sv+lv)).toFixed(1);
+
+$('kpis').innerHTML = [
+  [fmt(REPORT.subs),'subscribers (22 Dec)'],
+  [(REPORT.views30/1000).toFixed(1)+'K','views, last 30 days (+'+REPORT.growthPct+'% vs previous 30)'],
+  [fmt(sv),'total Short views ('+SHORTS.length+' Shorts)'],
+  [share+'%','of all views come from Shorts'],
+  [fmt(med(shortsAged.map(r=>r[2]))),'median views per Short']
+].map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+$('split').innerHTML = `<div><b>${fmt(sv)}</b>Shorts · median ${fmt(med(shortsAged.map(r=>r[2])))}</div><div><b>${fmt(lv)}</b>Long videos · median ${fmt(med(LONGS.map(r=>r[1])))}</div>`;
+
+const top = [...SHORTS].sort((a,b)=>b[2]-a[2]).slice(0,10), mx = top[0][2];
+$('bars').innerHTML = top.map(r=>`<div class="row"><span class="t" title="${esc(r[0])}">${esc(r[0])}</span><span class="v">${fmt(r[2])}</span><div class="track"><div class="fill" style="width:${(100*r[2]/mx).toFixed(1)}%"></div></div></div>`).join('');
+
+// table
+let sortC='v', sortD=-1;
+const rate = r => r.l==null||!r.v ? null : 100*r.l/r.v;
+function drawTable(){
+  const q=$('s').value.trim().toLowerCase(), k=$('k').value;
+  const list = rows.filter(r=>(!k||r.k===k)&&(!q||r.t.toLowerCase().includes(q))).sort((a,b)=>{
+    const x = sortC==='r'?rate(a):a[sortC], y = sortC==='r'?rate(b):b[sortC];
+    if(x==null&&y==null) return 0; if(x==null) return 1; if(y==null) return -1;
+    return (x>y?1:x<y?-1:0)*sortD;
+  });
+  $('tb').innerHTML = list.map(r=>`<tr><td class="name">${esc(r.t)}</td><td><span class="tag">${r.k}</span></td><td>${esc(r.d||'–')}</td><td class="n">${fmt(r.v)}</td><td class="n">${fmt(r.l)}</td><td class="n">${rate(r)==null?'–':rate(r).toFixed(1)}</td><td class="n">${r.s?Math.floor(r.s/60)+':'+String(r.s%60).padStart(2,'0'):'–'}</td></tr>`).join('');
+}
+document.querySelectorAll('th[data-c]').forEach(th=>th.addEventListener('click',()=>{const c=th.dataset.c; sortD = sortC===c? -sortD : (c==='t'||c==='k'?1:-1); sortC=c; drawTable();}));
+$('s').addEventListener('input',drawTable); $('k').addEventListener('change',drawTable);
+drawTable();
+
+// chat
+const CHIPS = ['Which topics get the most views per Short?','Why did some Shorts get under 50 views?','What should I post next week to grow subscribers?','Do longer Shorts do better or worse?','Which titles should I fix first?','Compare December Shorts with July Shorts'];
+$('chips').innerHTML = CHIPS.map((c,i)=>`<button type="button" data-i="${i}">${esc(c)}</button>`).join('');
+const DATA_CSV = 'format,title,published,views,likes,comments,seconds,breakout\n' + rows.map(r=>[r.k,'"'+r.t.replace(/"/g,"'")+'"',r.d,r.v,r.l??'',r.c??'',r.s??'',r.b??''].join(',')).join('\n');
+const SYSTEM = `You are the analytics assistant for the YouTube channel "Buried Chronicles" (military history documentaries and Shorts). ${PLAN}
+Answer ONLY from the data below; if the data cannot answer, say what is missing (for example traffic sources, watch time, retention or CTR are not in this data and live in YouTube Studio). Never invent numbers. Show the numbers you use. Keep answers short and practical: lead with the answer in one sentence, then up to 5 bullet points, then one concrete next step. Use plain text; you may use **bold** and lines starting with "- " for bullets. The newest Short (Jimmy Stewart, 27 Dec) is under a day old, so leave it out of performance comparisons.
+Channel figures (vidIQ report, ${REPORT.asOf}): ${REPORT.subs} subscribers; ${REPORT.views30} views in the last 30 days (previous 30 days ${REPORT.views30prev}).
+Video data (public stats, 27 Dec 2026; breakout = vidIQ score vs the channel's typical video, blank if none):
+${DATA_CSV}`;
+let history = [];
+// keep the conversation and the unsent question across page reloads (one viewer only)
+try { const d = window.claude?.hot?.data || {}; if (Array.isArray(d.history)) history = d.history; if (typeof d.draft === 'string') $('q').value = d.draft; if (typeof d.search === 'string') { $('s').value = d.search; drawTable(); } } catch(e) {}
+window.claude?.hot?.snapshot?.(()=>({history, draft: $('q').value, search: $('s').value}));
+
+function render(text){ // escape first, then allow **bold** and "- " bullets
+  return esc(text).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/^- /gm,'• ');
+}
+function bubble(role,text){
+  const d=document.createElement('div'); d.className='m '+(role==='user'?'u':'a');
+  if(role==='user') d.textContent=text; else d.innerHTML=render(text);
+  $('log').appendChild(d); $('log').scrollTop=$('log').scrollHeight; return d;
+}
+history.forEach(m=>bubble(m.role,m.content));
+if(!history.length) bubble('assistant','Hi! Ask me about your views, best and worst Shorts, topics, titles or what to post next. I answer from the channel data on this page.');
+
+let sample=null, busy=false;
+claude.use('sample').then(s=>{ sample=s; if(!s){ $('status').textContent='Chat is unavailable in this view. The figures, chart and table still work.'; $('send').disabled=true; } });
+
+async function ask(q){
+  if(!q||busy) return;
+  if(!sample){ $('status').textContent='Chat is still connecting (or unavailable here). Try again in a moment.'; return; }
+  busy=true; $('send').disabled=true; $('q').value='';
+  history.push({role:'user',content:q}); bubble('user',q);
+  const out=bubble('assistant','Thinking…');
+  const msgs=[{role:'user',content:SYSTEM+'\n\nReply "Ready." to confirm.'},{role:'assistant',content:'Ready.'},...history.slice(-12)];
+  try{
+    const r=await sample(msgs,{modelTier:'default',cache:false,onText:({text})=>{ out.innerHTML=render(text); $('log').scrollTop=$('log').scrollHeight; }});
+    out.innerHTML=render(r.text); history.push({role:'assistant',content:r.text});
+  }catch(e){
+    const msg = e&&e.code==='rate_limited' ? 'Too many questions right now. Please wait a minute and try again.' : e&&e.code==='not_granted' ? 'Chat needs your permission to ask Claude. Allow it when prompted, then ask again.' : 'Something went wrong getting an answer. Please try again.';
+    out.textContent=msg; history.pop();
+  }
+  busy=false; $('send').disabled=false;
+}
+$('f').addEventListener('submit',e=>{e.preventDefault(); ask($('q').value.trim());});
+$('q').addEventListener('keydown',e=>{ if(e.key==='Enter'&&!e.shiftKey){ e.preventDefault(); ask($('q').value.trim()); } });
+$('chips').addEventListener('click',e=>{ const b=e.target.closest('button'); if(b) ask(CHIPS[+b.dataset.i]); });
+}
+</script>
+</body>
+</html>

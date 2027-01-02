@@ -1,0 +1,93 @@
+{
+ "bs2": {
+  "file": "bs2.jpg",
+  "credit": "THE 2ND BATTLE SQUADRON, GRAND FLEET, 1914 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "tiger_1914": {
+  "file": "tiger_1914.jpg",
+  "credit": "THE REAL HMS TIGER · KONINKLIJKE MARINE, CC BY-SA 4.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "forth": {
+  "file": "forth.jpg",
+  "credit": "THE GRAND FLEET IN THE FIRTH OF FORTH · 1919 BOOK ILLUSTRATION (NO KNOWN RESTRICTIONS)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "dard": {
+  "file": "dard.jpg",
+  "credit": "ALLIED WARSHIPS OFF THE DARDANELLES, 1915 · ROYAL NAVY (PD)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "tiger_anchor": {
+  "file": "tiger_anchor.jpg",
+  "credit": "THE REAL HMS TIGER, 1916–17 · ROYAL NAVY (PD)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "centurion": {
+  "file": "centurion.jpg",
+  "credit": "HMS CENTURION, 1919 · W.J. BRUNELL / IWM (PD)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "haddock": {
+  "file": "haddock.jpg",
+  "credit": "CAPT. HERBERT HADDOCK (LEFT) ABOARD RMS OLYMPIC, 1912 · PUBLIC DOMAIN",
+  "fx": 0.3,
+  "fy": 0.35,
+  "kind": "REAL PHOTO"
+ },
+ "grandfleet": {
+  "file": "grandfleet.jpg",
+  "credit": "BRITAIN'S GRAND FLEET, FIRST WORLD WAR · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "ub8gun": {
+  "file": "ub8gun.jpg",
+  "credit": "A GUN FROM UB-8, NAVAL MUSEUM, VARNA · SPASIMIR PILEV, CC BY-SA 4.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "PHOTO · TODAY"
+ },
+ "merion": {
+  "file": "merion.jpg",
+  "credit": "THE LINER SS MERION, c. 1902 · POSTCARD (PD)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "mudros": {
+  "file": "mudros.jpg",
+  "credit": "MUDROS HARBOUR, LEMNOS, AEGEAN SEA, 1915 · H.C. MARSHALL (PD)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "a9982": {
+  "file": "a9982.jpg",
+  "credit": "THE ROYAL NAVY, 1939–45 · IWM A9982 (PD)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "churchill1904": {
+  "file": "churchill1904.jpg",
+  "credit": "WINSTON CHURCHILL, 1904 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.3,
+  "kind": "REAL PHOTO"
+ }
+}

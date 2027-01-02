@@ -1,0 +1,868 @@
+{
+ "fps": 30,
+ "duration": 55.598,
+ "voice": "kokoro am_michael/am_onyx blend (en-us)",
+ "phrases": [
+  {
+   "scene": 1,
+   "text": "You rule a country. It's New Year's Eve. By 3 a.m., you have to run. Why?",
+   "start": 0.08,
+   "end": 4.581,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "w": "rule",
+     "start": 0.14,
+     "end": 0.34
+    },
+    {
+     "w": "a",
+     "start": 0.34,
+     "end": 0.46
+    },
+    {
+     "w": "country.",
+     "start": 0.46,
+     "end": 0.82
+    },
+    {
+     "w": "It's",
+     "start": 0.82,
+     "end": 1.22
+    },
+    {
+     "w": "New",
+     "start": 1.22,
+     "end": 1.34
+    },
+    {
+     "w": "Year's",
+     "start": 1.34,
+     "end": 1.7
+    },
+    {
+     "w": "Eve.",
+     "start": 1.7,
+     "end": 1.86
+    },
+    {
+     "w": "By",
+     "start": 1.86,
+     "end": 2.34
+    },
+    {
+     "w": "3",
+     "start": 2.34,
+     "end": 2.58
+    },
+    {
+     "w": "a.m.,",
+     "start": 2.58,
+     "end": 3.24
+    },
+    {
+     "w": "you",
+     "start": 3.24,
+     "end": 3.34
+    },
+    {
+     "w": "have",
+     "start": 3.34,
+     "end": 3.52
+    },
+    {
+     "w": "to",
+     "start": 3.52,
+     "end": 3.7
+    },
+    {
+     "w": "run.",
+     "start": 3.7,
+     "end": 3.9
+    },
+    {
+     "w": "Why?",
+     "start": 3.9,
+     "end": 4.3
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "text": "Fulgencio Batista. He seized power in Cuba in a coup in 1952, and for years Washington treated him as a friend.",
+   "start": 4.964,
+   "end": 12.768,
+   "words": [
+    {
+     "w": "Fulgencio",
+     "start": 5.064,
+     "end": 5.584
+    },
+    {
+     "w": "Batista.",
+     "start": 5.584,
+     "end": 6.024
+    },
+    {
+     "w": "He",
+     "start": 6.764,
+     "end": 6.764
+    },
+    {
+     "w": "seized",
+     "start": 6.764,
+     "end": 7.024
+    },
+    {
+     "w": "power",
+     "start": 7.024,
+     "end": 7.504
+    },
+    {
+     "w": "in",
+     "start": 7.504,
+     "end": 7.764
+    },
+    {
+     "w": "Cuba",
+     "start": 7.764,
+     "end": 8.004
+    },
+    {
+     "w": "in",
+     "start": 8.004,
+     "end": 8.324
+    },
+    {
+     "w": "a",
+     "start": 8.324,
+     "end": 8.344
+    },
+    {
+     "w": "coup",
+     "start": 8.344,
+     "end": 8.564
+    },
+    {
+     "w": "in",
+     "start": 8.564,
+     "end": 8.784
+    },
+    {
+     "w": "1952,",
+     "start": 8.784,
+     "end": 9.544
+    },
+    {
+     "w": "and",
+     "start": 10.164,
+     "end": 10.284
+    },
+    {
+     "w": "for",
+     "start": 10.284,
+     "end": 10.424
+    },
+    {
+     "w": "years",
+     "start": 10.424,
+     "end": 10.624
+    },
+    {
+     "w": "Washington",
+     "start": 10.624,
+     "end": 11.264
+    },
+    {
+     "w": "treated",
+     "start": 11.264,
+     "end": 11.724
+    },
+    {
+     "w": "him",
+     "start": 11.724,
+     "end": 12.024
+    },
+    {
+     "w": "as",
+     "start": 12.024,
+     "end": 12.164
+    },
+    {
+     "w": "a",
+     "start": 12.164,
+     "end": 12.244
+    },
+    {
+     "w": "friend.",
+     "start": 12.244,
+     "end": 12.504
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "text": "But in the mountains, Fidel Castro's rebels kept winning. In March 1958, America stopped shipping him rifles. And on New Year's Eve, Che Guevara's fighters were taking the city of Santa Clara.",
+   "start": 13.066,
+   "end": 25.169,
+   "words": [
+    {
+     "w": "But",
+     "start": 12.966,
+     "end": 13.126
+    },
+    {
+     "w": "in",
+     "start": 13.126,
+     "end": 13.226
+    },
+    {
+     "w": "the",
+     "start": 13.226,
+     "end": 13.306
+    },
+    {
+     "w": "mountains,",
+     "start": 13.306,
+     "end": 13.666
+    },
+    {
+     "w": "Fidel",
+     "start": 14.146,
+     "end": 14.246
+    },
+    {
+     "w": "Castro's",
+     "start": 14.246,
+     "end": 15.126
+    },
+    {
+     "w": "rebels",
+     "start": 15.126,
+     "end": 15.306
+    },
+    {
+     "w": "kept",
+     "start": 15.306,
+     "end": 15.666
+    },
+    {
+     "w": "winning.",
+     "start": 15.666,
+     "end": 15.986
+    },
+    {
+     "w": "In",
+     "start": 16.806,
+     "end": 16.806
+    },
+    {
+     "w": "March",
+     "start": 16.806,
+     "end": 16.966
+    },
+    {
+     "w": "1958,",
+     "start": 16.966,
+     "end": 17.926
+    },
+    {
+     "w": "America",
+     "start": 18.426,
+     "end": 18.726
+    },
+    {
+     "w": "stopped",
+     "start": 18.726,
+     "end": 19.166
+    },
+    {
+     "w": "shipping",
+     "start": 19.166,
+     "end": 19.486
+    },
+    {
+     "w": "him",
+     "start": 19.486,
+     "end": 19.766
+    },
+    {
+     "w": "rifles.",
+     "start": 19.766,
+     "end": 20.006
+    },
+    {
+     "w": "And",
+     "start": 20.886,
+     "end": 20.886
+    },
+    {
+     "w": "on",
+     "start": 20.886,
+     "end": 21.006
+    },
+    {
+     "w": "New",
+     "start": 21.006,
+     "end": 21.166
+    },
+    {
+     "w": "Year's",
+     "start": 21.166,
+     "end": 21.506
+    },
+    {
+     "w": "Eve,",
+     "start": 21.506,
+     "end": 21.686
+    },
+    {
+     "w": "Che",
+     "start": 21.686,
+     "end": 22.206
+    },
+    {
+     "w": "Guevara's",
+     "start": 22.206,
+     "end": 22.786
+    },
+    {
+     "w": "fighters",
+     "start": 22.786,
+     "end": 23.006
+    },
+    {
+     "w": "were",
+     "start": 23.006,
+     "end": 23.406
+    },
+    {
+     "w": "taking",
+     "start": 23.406,
+     "end": 23.626
+    },
+    {
+     "w": "the",
+     "start": 23.626,
+     "end": 23.846
+    },
+    {
+     "w": "city",
+     "start": 23.846,
+     "end": 24.066
+    },
+    {
+     "w": "of",
+     "start": 24.066,
+     "end": 24.226
+    },
+    {
+     "w": "Santa",
+     "start": 24.226,
+     "end": 24.406
+    },
+    {
+     "w": "Clara.",
+     "start": 24.406,
+     "end": 24.906
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "text": "That night, Batista gathered his generals at Camp Columbia, the army's headquarters in Havana. In the early hours, he told them he was resigning. Then he walked out to the waiting planes.",
+   "start": 25.466,
+   "end": 35.856,
+   "words": [
+    {
+     "w": "That",
+     "start": 25.366,
+     "end": 25.566
+    },
+    {
+     "w": "night,",
+     "start": 25.566,
+     "end": 25.786
+    },
+    {
+     "w": "Batista",
+     "start": 25.786,
+     "end": 26.226
+    },
+    {
+     "w": "gathered",
+     "start": 26.226,
+     "end": 26.546
+    },
+    {
+     "w": "his",
+     "start": 26.546,
+     "end": 26.846
+    },
+    {
+     "w": "generals",
+     "start": 26.846,
+     "end": 27.186
+    },
+    {
+     "w": "at",
+     "start": 27.186,
+     "end": 27.526
+    },
+    {
+     "w": "Camp",
+     "start": 27.526,
+     "end": 27.706
+    },
+    {
+     "w": "Columbia,",
+     "start": 27.706,
+     "end": 28.226
+    },
+    {
+     "w": "the",
+     "start": 28.766,
+     "end": 28.806
+    },
+    {
+     "w": "army's",
+     "start": 28.806,
+     "end": 29.276
+    },
+    {
+     "w": "headquarters",
+     "start": 29.276,
+     "end": 29.746
+    },
+    {
+     "w": "in",
+     "start": 29.746,
+     "end": 30.046
+    },
+    {
+     "w": "Havana.",
+     "start": 30.046,
+     "end": 30.186
+    },
+    {
+     "w": "In",
+     "start": 31.126,
+     "end": 31.146
+    },
+    {
+     "w": "the",
+     "start": 31.146,
+     "end": 31.246
+    },
+    {
+     "w": "early",
+     "start": 31.246,
+     "end": 31.426
+    },
+    {
+     "w": "hours,",
+     "start": 31.426,
+     "end": 31.906
+    },
+    {
+     "w": "he",
+     "start": 32.206,
+     "end": 32.226
+    },
+    {
+     "w": "told",
+     "start": 32.226,
+     "end": 32.406
+    },
+    {
+     "w": "them",
+     "start": 32.406,
+     "end": 32.626
+    },
+    {
+     "w": "he",
+     "start": 32.626,
+     "end": 32.726
+    },
+    {
+     "w": "was",
+     "start": 32.726,
+     "end": 32.846
+    },
+    {
+     "w": "resigning.",
+     "start": 32.846,
+     "end": 33.526
+    },
+    {
+     "w": "Then",
+     "start": 33.926,
+     "end": 34.026
+    },
+    {
+     "w": "he",
+     "start": 34.026,
+     "end": 34.106
+    },
+    {
+     "w": "walked",
+     "start": 34.106,
+     "end": 34.286
+    },
+    {
+     "w": "out",
+     "start": 34.286,
+     "end": 34.566
+    },
+    {
+     "w": "to",
+     "start": 34.566,
+     "end": 34.726
+    },
+    {
+     "w": "the",
+     "start": 34.726,
+     "end": 34.806
+    },
+    {
+     "w": "waiting",
+     "start": 34.806,
+     "end": 34.986
+    },
+    {
+     "w": "planes.",
+     "start": 34.986,
+     "end": 35.366
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "text": "By about 3 in the morning, he was in the air, bound for the Dominican Republic. The next day, The New York Times ran the headline: Batista and Regime Flee Cuba.",
+   "start": 36.153,
+   "end": 45.63,
+   "words": [
+    {
+     "w": "By",
+     "start": 36.053,
+     "end": 36.213
+    },
+    {
+     "w": "about",
+     "start": 36.213,
+     "end": 36.453
+    },
+    {
+     "w": "3",
+     "start": 36.453,
+     "end": 36.713
+    },
+    {
+     "w": "in",
+     "start": 36.713,
+     "end": 36.873
+    },
+    {
+     "w": "the",
+     "start": 36.873,
+     "end": 36.933
+    },
+    {
+     "w": "morning,",
+     "start": 36.933,
+     "end": 37.253
+    },
+    {
+     "w": "he",
+     "start": 37.433,
+     "end": 37.473
+    },
+    {
+     "w": "was",
+     "start": 37.473,
+     "end": 37.553
+    },
+    {
+     "w": "in",
+     "start": 37.553,
+     "end": 37.713
+    },
+    {
+     "w": "the",
+     "start": 37.713,
+     "end": 37.813
+    },
+    {
+     "w": "air,",
+     "start": 37.813,
+     "end": 38.153
+    },
+    {
+     "w": "bound",
+     "start": 38.553,
+     "end": 38.653
+    },
+    {
+     "w": "for",
+     "start": 38.653,
+     "end": 39.053
+    },
+    {
+     "w": "the",
+     "start": 39.053,
+     "end": 39.133
+    },
+    {
+     "w": "Dominican",
+     "start": 39.133,
+     "end": 39.413
+    },
+    {
+     "w": "Republic.",
+     "start": 39.413,
+     "end": 39.873
+    },
+    {
+     "w": "The",
+     "start": 40.773,
+     "end": 40.813
+    },
+    {
+     "w": "next",
+     "start": 40.813,
+     "end": 40.973
+    },
+    {
+     "w": "day,",
+     "start": 40.973,
+     "end": 41.293
+    },
+    {
+     "w": "The",
+     "start": 41.413,
+     "end": 41.553
+    },
+    {
+     "w": "New",
+     "start": 41.553,
+     "end": 41.673
+    },
+    {
+     "w": "York",
+     "start": 41.673,
+     "end": 41.913
+    },
+    {
+     "w": "Times",
+     "start": 41.913,
+     "end": 42.233
+    },
+    {
+     "w": "ran",
+     "start": 42.233,
+     "end": 42.553
+    },
+    {
+     "w": "the",
+     "start": 42.553,
+     "end": 42.753
+    },
+    {
+     "w": "headline:",
+     "start": 42.753,
+     "end": 42.993
+    },
+    {
+     "w": "Batista",
+     "start": 43.593,
+     "end": 44.033
+    },
+    {
+     "w": "and",
+     "start": 44.033,
+     "end": 44.293
+    },
+    {
+     "w": "Regime",
+     "start": 44.293,
+     "end": 44.513
+    },
+    {
+     "w": "Flee",
+     "start": 44.513,
+     "end": 45.353
+    },
+    {
+     "w": "Cuba.",
+     "start": 45.353,
+     "end": 45.353
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "text": "Havana woke up without a president. One week later, Fidel Castro rode into the capital.",
+   "start": 45.97,
+   "end": 51.191,
+   "words": [
+    {
+     "w": "Havana",
+     "start": 45.87,
+     "end": 46.15
+    },
+    {
+     "w": "woke",
+     "start": 46.15,
+     "end": 46.49
+    },
+    {
+     "w": "up",
+     "start": 46.49,
+     "end": 46.73
+    },
+    {
+     "w": "without",
+     "start": 46.73,
+     "end": 46.95
+    },
+    {
+     "w": "a",
+     "start": 46.95,
+     "end": 47.07
+    },
+    {
+     "w": "president.",
+     "start": 47.07,
+     "end": 47.41
+    },
+    {
+     "w": "One",
+     "start": 48.13,
+     "end": 48.23
+    },
+    {
+     "w": "week",
+     "start": 48.23,
+     "end": 48.47
+    },
+    {
+     "w": "later,",
+     "start": 48.47,
+     "end": 48.85
+    },
+    {
+     "w": "Fidel",
+     "start": 49.15,
+     "end": 49.27
+    },
+    {
+     "w": "Castro",
+     "start": 49.27,
+     "end": 49.77
+    },
+    {
+     "w": "rode",
+     "start": 49.77,
+     "end": 50.19
+    },
+    {
+     "w": "into",
+     "start": 50.19,
+     "end": 50.51
+    },
+    {
+     "w": "the",
+     "start": 50.51,
+     "end": 50.63
+    },
+    {
+     "w": "capital.",
+     "start": 50.63,
+     "end": 50.91
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "text": "Two years later, the CIA tried to topple him, at the Bay of Pigs.",
+   "start": 51.488,
+   "end": 55.448,
+   "words": [
+    {
+     "w": "Two",
+     "start": 51.388,
+     "end": 51.588
+    },
+    {
+     "w": "years",
+     "start": 51.588,
+     "end": 51.808
+    },
+    {
+     "w": "later,",
+     "start": 51.808,
+     "end": 52.188
+    },
+    {
+     "w": "the",
+     "start": 52.408,
+     "end": 52.508
+    },
+    {
+     "w": "CIA",
+     "start": 52.508,
+     "end": 52.748
+    },
+    {
+     "w": "tried",
+     "start": 52.748,
+     "end": 53.288
+    },
+    {
+     "w": "to",
+     "start": 53.288,
+     "end": 53.428
+    },
+    {
+     "w": "topple",
+     "start": 53.428,
+     "end": 53.788
+    },
+    {
+     "w": "him,",
+     "start": 53.788,
+     "end": 54.028
+    },
+    {
+     "w": "at",
+     "start": 54.028,
+     "end": 54.448
+    },
+    {
+     "w": "the",
+     "start": 54.448,
+     "end": 54.508
+    },
+    {
+     "w": "Bay",
+     "start": 54.508,
+     "end": 54.688
+    },
+    {
+     "w": "of",
+     "start": 54.688,
+     "end": 54.848
+    },
+    {
+     "w": "Pigs.",
+     "start": 54.848,
+     "end": 55.108
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,621 @@
+"""Sound effects for "Napoleon's Heir Was Killed by Zulus?" (Short). The music is the creator's own track, not generated.
+"""
+import json
+import subprocess
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+from scipy.signal import butter, fftconvolve, sosfilt
+
+ROOT = Path(__file__).resolve().parent.parent
+SR = 48000
+rng = np.random.default_rng(1876)
+TL = json.loads((ROOT / "src" / "data" / "timeline.json").read_text())
+PH = TL["phrases"]
+DUR = float(np.ceil(TL["duration"]))
+OUT = ROOT / "public" / "assets" / "sound"
+MUS = ROOT / "public" / "assets" / "music"
+OUT.mkdir(parents=True, exist_ok=True); MUS.mkdir(parents=True, exist_ok=True)
+
+
+def ph(n):
+    return [p for p in PH if p["scene"] == n]
+
+
+S = {1: 0.0}
+for n in range(2, max(p["scene"] for p in PH) + 1):
+    S[n] = ph(n)[0]["start"] - 0.3
+
+
+def word_t(scene, word, nth=0):
+    ws = [w for p in ph(scene) for w in p.get("words", [])]
+    hits = [w for w in ws if "".join(c for c in w["w"].lower() if c.isalnum()) == word]
+    if not hits: print("MISSING WORD", scene, word)
+    return hits[min(nth, len(hits) - 1)]["start"] if hits else S[scene]
+
+
+t_ = lambda n: np.arange(n) / SR
+lp = lambda x, f: sosfilt(butter(2, f, "lowpass", fs=SR, output="sos"), x)
+hp = lambda x, f: sosfilt(butter(2, f, "highpass", fs=SR, output="sos"), x)
+bp = lambda x, a, b: sosfilt(butter(2, [a, b], "bandpass", fs=SR, output="sos"), x)
+hz = lambda m: 440.0 * 2 ** ((m - 69) / 12)
+
+
+def env(n, a, r):
+    e = np.ones(n)
+    na, nr = min(n, int(a * SR)), min(n, int(r * SR))
+    if na: e[:na] = np.linspace(0, 1, na)
+    if nr: e[-nr:] *= np.linspace(1, 0, nr)
+    return e
+
+
+def reverb(x, secs=3.5, decay=1.4, wet=0.35):
+    n = int(secs * SR)
+    ir = lp(rng.standard_normal(n) * np.exp(-t_(n) / decay), 5000)
+    ir /= np.sqrt((ir ** 2).sum())
+    return x + wet * fftconvolve(x, ir)[: len(x)]
+
+
+def place(bus, sig, at, g=1.0):
+    i = int(at * SR)
+    j = min(len(bus), i + len(sig))
+    if i < len(bus): bus[i:j] += g * sig[: j - i]
+
+
+def piano(m, length=4.0):
+    n = int(length * SR); t = t_(n); f = hz(m)
+    x = sum(a * np.sin(2 * np.pi * f * k * (1 + 0.0003 * k * k) * t) * np.exp(-t * (0.8 + 0.5 * k)) for k, a in ((1, 1), (2, .4), (3, .15), (4, .06)))
+    return x * (1 - np.exp(-t / 0.004))
+
+
+def pad(ms, length, cutoff=900):
+    n = int(length * SR); x = np.zeros(n)
+    for m in ms:
+        for d in (-0.08, 0, 0.08):
+            ph0 = rng.random()
+            x += 2 * ((hz(m) * 2 ** (d / 12) * t_(n) + ph0) % 1) - 1
+    return lp(x, cutoff) / (len(ms) * 3) ** 0.5 * env(n, 1.5, 2.0)
+
+
+
+
+
+# ---------------------------------------------------------------- instruments
+def strings(ms, length, cutoff=1400):
+    n = int(length * SR); x = np.zeros(n); t = t_(n)
+    vib = 1 + 0.003 * np.sin(2 * np.pi * 5.0 * t)
+    for m in ms:
+        for d in (-0.07, 0, 0.07):
+            x += 2 * ((np.cumsum(hz(m) * 2 ** (d / 12) * vib) / SR + rng.random()) % 1) - 1
+    return lp(x, cutoff) / (len(ms) * 3) ** 0.5 * env(n, 1.4, 2.0)
+
+
+def kick(g=1.0):
+    m = int(0.4 * SR); tm = t_(m)
+    return np.sin(2 * np.pi * (44 + 50 * np.exp(-tm / 0.03)) * tm) * np.exp(-tm / 0.15) * g
+
+
+def snare(g=1.0):
+    m = int(0.18 * SR); tm = t_(m)
+    return (bp(rng.standard_normal(m), 1500, 7000) * np.exp(-tm / 0.03) + np.sin(2 * np.pi * 200 * tm) * np.exp(-tm / 0.02) * 0.4) * g
+
+
+def march_drum(length):
+    n = int(length * SR); x = np.zeros(n); tt = 0.0; k = 0
+    pat = [1, 0, 0.5, 0.5, 1, 0, 0.5, 0]
+    while tt < length - 0.2:
+        g = pat[k % 8]
+        if g: place(x, snare(0.5 * g), tt)
+        tt += 0.25; k += 1
+    return x * env(n, 1.0, 1.5)
+
+
+# ---------------------------------------------------------------- score
+BEAT = 60 / 96
+
+
+def pluck(m, length=0.9, g=1.0):
+    n = int(length * SR); t = t_(n); f = hz(m)
+    x = sum(a * np.sin(2 * np.pi * f * k * t) * np.exp(-t * (6 + 3 * k)) for k, a in ((1, 1), (2, .5), (3, .2)))
+    return lp(x, 3500) * (1 - np.exp(-t / 0.002)) * g
+
+
+def hat(g=1.0):
+    m = int(0.06 * SR); return hp(rng.standard_normal(m), 7000) * np.exp(-t_(m) / 0.012) * g
+
+
+def brass(ms, length, cutoff=700):
+    n = int(length * SR); x = np.zeros(n)
+    for m in ms:
+        for d in (-0.06, 0.06):
+            x += 2 * ((hz(m) * 2 ** (d / 12) * t_(n) + rng.random()) % 1) - 1
+    swell = np.minimum(1, t_(n) / (length * 0.6))
+    return (lp(x, cutoff) * (1 - swell) + lp(x, cutoff + 900) * swell) / len(ms) * env(n, min(0.6, length * 0.3), min(1.4, length * 0.5)) * (0.5 + 0.5 * swell)
+
+
+def snare_roll(length, g0=0.2, g1=1.0):
+    n = int(length * SR); x = np.zeros(n); tt = 0.0; k = 0
+    while tt < length:
+        m = int(0.05 * SR); tm = t_(m)
+        hit = bp(rng.standard_normal(m), 1800, 7000) * np.exp(-tm / 0.012) + np.sin(2 * np.pi * 190 * tm) * np.exp(-tm / 0.02) * 0.5
+        place(x, hit * (g0 + (g1 - g0) * tt / length) * (1.0 if k % 2 else 0.75), tt)
+        tt += 0.065; k += 1
+    return x
+
+
+def timpani(m=38, g=1.0, length=2.2):
+    n = int(length * SR); tm = t_(n); f0 = hz(m)
+    body = sum(a * np.sin(2 * np.pi * f0 * k * (1 + 0.004 * np.exp(-tm / 0.05)) * tm) * np.exp(-tm / d) for k, a, d in ((1, 1, 0.9), (1.5, 0.35, 0.5), (1.98, 0.2, 0.35)))
+    thud = lp(rng.standard_normal(n), 300) * np.exp(-tm / 0.03) * 0.6
+    return (body + thud) * g
+
+
+def cello(m, length=0.3, g=1.0):
+    n = int(length * SR); tm = t_(n); x = np.zeros(n)
+    for d in (-0.05, 0.05):
+        x += 2 * ((hz(m) * 2 ** (d / 12) * tm + rng.random()) % 1) - 1
+    return lp(x, 900) * env(n, 0.012, 0.08) * g * 0.5
+
+
+def march(start, end, g=0.5):
+    """Military snare: 2/4 march with flams and a roll every 4 bars."""
+    bar = 4 * BEAT; tt = start; k = 0
+    while tt < end - 0.1:
+        b = k % 4
+        place(X, snare(0.55 * g), tt); place(X, snare(0.3 * g), tt + BEAT); place(X, snare(0.35 * g), tt + 1.5 * BEAT)
+        place(X, snare(0.5 * g), tt + 2 * BEAT); place(X, snare(0.28 * g), tt + 3 * BEAT); place(X, snare(0.3 * g), tt + 3.5 * BEAT)
+        if b == 3: place(X, snare_roll(BEAT * 1.6, 0.15 * g, 0.6 * g), tt + 2.3 * BEAT)
+        tt += bar; k += 1
+
+
+def ostinato(start, end, roots, g=0.5):
+    tt = start; k = 0
+    while tt < end - 0.05:
+        r = roots[int((tt - start) / (8 * BEAT)) % len(roots)]
+        m = r + (0, 0, 7, 0, 12, 0, 7, 3)[k % 8]
+        place(X, cello(m, BEAT * 0.45, g * (1.0 if k % 2 == 0 else 0.7)), tt)
+        tt += BEAT / 2; k += 1
+
+
+X = None
+
+
+def war_drum(g=1.0):
+    """Big cinematic war drum: pitched body + skin slap + room."""
+    n = int(1.6 * SR); tm = t_(n)
+    body = np.sin(2 * np.pi * (48 + 50 * np.exp(-tm / 0.06)) * tm) * np.exp(-tm / 0.45)
+    slap = bp(rng.standard_normal(n), 300, 2500) * np.exp(-tm / 0.03) * 0.5
+    return (body + slap) * g
+
+
+def pipes(start, tune, g=0.2, drone=45, step=0.36):
+    """Synth Highland pipes: two drones (A) under a nasal chanter line. `tune` is a list of (midi, beats)."""
+    total = sum(b for _, b in tune) * step + 0.6
+    n = int(total * SR); tm = t_(n)
+    d = sum(np.sign(np.sin(2 * np.pi * hz(drone + o) * tm)) * w for o, w in ((0, 0.5), (12, 0.35)))
+    d = lp(d, 1200) * 0.35
+    ch = np.zeros(n); tt = 0.0
+    for m, beats in tune:
+        k0 = int(tt * SR); k1 = min(n, int((tt + beats * step) * SR)); tk = t_(k1 - k0)
+        saw = 2 * ((hz(m) * tk) % 1) - 1
+        ch[k0:k1] += saw * env(k1 - k0, 0.008, 0.02)
+        tt += beats * step
+    ch = bp(ch, 600, 4200) * 0.8
+    sig = (d + ch) * env(n, 0.2, 0.5)
+    place(X, sig, start, g)
+
+
+def score():
+    """Original war score for the Prince Imperial Short (composed here in code; replaces "War Trailer" after a
+    copyright claim). D minor, 96 BPM: a driving drum-and-cello hook, a quieter backstory under strings, a tense
+    patrol heartbeat, a full battle section for the attack, a lament for the aftermath and a final brass rise."""
+    global X
+    n = int((DUR + 1) * SR); X = np.zeros(n)
+    def pads(start, end, chords, g=0.16, cutoff=900, step=8 * BEAT):
+        tt, k = start, 0
+        while tt < end - 0.5:
+            place(X, strings(chords[k % len(chords)], min(step + 1.5, end - tt + 1), cutoff), tt, g); tt += step; k += 1
+    def drums(start, end, pattern, g=0.6):
+        tt = start
+        while tt < end - 0.3:
+            for off, acc in pattern:
+                if tt + off * BEAT < end: place(X, war_drum(g * acc), tt + off * BEAT)
+            tt += 4 * BEAT
+    def brassline(start, end, chords, g=0.2, step=4 * BEAT, cutoff=1000):
+        tt, k = start, 0
+        while tt < end - 0.5:
+            place(X, brass(chords[k % len(chords)], min(step + 1.0, end - tt + 1), cutoff), tt, g); tt += step; k += 1
+    def heart(start, end, g=0.45):
+        tt = start
+        while tt < end - 0.4: place(X, timpani(26, g, 1.4), tt); place(X, timpani(26, g * 0.6, 1.2), tt + 0.32); tt += 2 * BEAT
+    Dm = [[38, 45, 50, 53], [34, 41, 46, 50], [36, 43, 48, 52], [33, 40, 45, 49]]          # Dm Bb C A
+    low = [[26, 33, 38, 41], [22, 29, 34, 38], [24, 31, 36, 40], [21, 28, 33, 37]]
+    hi = [[50, 53, 57, 62], [46, 50, 53, 58], [48, 52, 55, 60], [45, 49, 52, 57]]
+    roots = [38, 34, 36, 33]
+    w = word_t
+    # S1 hook: driving war drums, cello ostinato, low brass, hit on "40"
+    drums(0.0, S[2], [(0, 1.0), (1, 0.55), (1.5, 0.5), (2, 0.9), (3, 0.6), (3.5, 0.5)], 0.6)
+    ostinato(0.0, S[2], roots, 0.55); pads(0, S[2], low, 0.2, 800)
+    brassline(w(1, "napoleons") - 0.2, S[2], [[50, 57, 62], [46, 53, 58]], 0.22, 4 * BEAT, 2000)
+    place(X, war_drum(1.6), w(1, "40")); place(X, timpani(26, 1.0), w(1, "40")); place(X, snare_roll(1.2, 0.1, 0.8), w(1, "running") - 0.6)
+    # S2-S5 backstory: strings, light ostinato, timpani on "throne", drums return on "invades"
+    pads(S[2], S[6], Dm, 0.2, 1800); ostinato(S[2], S[5], roots, 0.28)
+    place(X, timpani(26, 0.9), w(3, "throne")); place(X, war_drum(1.0), w(3, "throne"))
+    brassline(w(4, "napoleon"), S[5], [[50, 54, 57], [46, 50, 53]], 0.16, 4 * BEAT, 1100)
+    drums(w(5, "invades") - 0.1, S[6], [(0, 1.0), (2, 0.8)], 0.5); march(w(5, "invades"), S[6], 0.35)
+    # S6 patrol: tension, low strings and a timpani heartbeat
+    pads(S[6], S[7], low, 0.22, 650, 4 * BEAT); heart(S[6], S[7], 0.4)
+    place(X, snare_roll(1.6, 0.05, 0.6), S[7] - 1.6)
+    # S7-S9 the attack: full battle
+    drums(S[7], S[10], [(0, 1.0), (0.5, 0.5), (1, 0.7), (2, 0.95), (2.5, 0.5), (3, 0.7), (3.5, 0.6)], 0.62)
+    march(S[7], S[10], 0.55); ostinato(S[7], S[10], roots, 0.6)
+    brassline(S[7], S[10], hi, 0.24, 4 * BEAT, 2600); pads(S[7], S[10], [[62, 65, 69], [58, 62, 65], [60, 64, 67], [57, 61, 64]], 0.1, 3200, 4 * BEAT); pads(S[7], S[10], low, 0.2, 900, 4 * BEAT)
+    for t0 in (w(7, "fire"), w(7, "tears"), w(8, "miss"), w(9, "spear")): place(X, war_drum(1.4), t0); place(X, timpani(26, 0.8), t0)
+    place(X, war_drum(1.8), w(9, "down")); place(X, timpani(26, 1.1), w(9, "down"))
+    # S10 aftermath: lament
+    pads(S[10], S[11], [[38, 45, 50, 53, 57], [34, 41, 46, 50, 53], [36, 43, 48, 52, 55], [33, 40, 45, 49, 52]], 0.24, 1000, 4 * BEAT)
+    place(X, brass([38, 45, 50, 53], 4.0, 900), w(10, "lion"), 0.18)
+    # S11-S12 Carey, the locket: sombre strings, soft heartbeat
+    pads(S[11], S[13], Dm, 0.2, 850); heart(S[11], S[13], 0.28)
+    # S13 the end: rise to a final hit, ringing into the loop
+    drums(S[13], DUR - 0.6, [(0, 1.0), (1, 0.6), (2, 0.9), (3, 0.6), (3.5, 0.5)], 0.55)
+    brassline(S[13], DUR, [[50, 57, 62, 65], [46, 53, 58, 62], [45, 49, 52, 57]], 0.24, 4 * BEAT, 2400); pads(S[13], DUR + 1, low, 0.22, 900)
+    place(X, snare_roll(1.4, 0.1, 0.9), w(13, "killed") - 1.4); place(X, war_drum(1.8), w(13, "killed") + 0.3); place(X, timpani(26, 1.1), w(13, "killed") + 0.3)
+    x = reverb(X, 3.0, 1.4, 0.3)[: int((DUR + 1) * SR)]
+    fade = int(1.0 * SR); x[-fade:] *= np.linspace(1, 0, fade) ** 1.5
+    return x
+
+
+# ---------------------------------------------------------------- sfx
+def paper():
+    m = int(0.5 * SR); tm = t_(m)
+    return bp(rng.standard_normal(m), 1500, 9000) * np.exp(-tm / 0.12) * (0.6 + 0.4 * np.abs(np.sin(2 * np.pi * 23 * tm)))
+
+
+def quill(length=1.6):
+    n = int(length * SR); x = bp(rng.standard_normal(n), 3000, 9000) * 0.3
+    return x * (0.4 + 0.6 * (np.sin(2 * np.pi * 3.3 * t_(n)) > 0)) * env(n, 0.05, 0.3)
+
+
+def impact():
+    m = int(1.6 * SR); tm = t_(m)
+    return reverb(np.sin(2 * np.pi * (38 + 40 * np.exp(-tm / 0.05)) * tm) * np.exp(-tm / 0.5) + bp(rng.standard_normal(m), 100, 1200) * np.exp(-tm / 0.05) * 0.4, 2, 1.0, 0.3)
+
+
+def musket():
+    n = int(2.6 * SR); tt = t_(n)
+    crack = bp(rng.standard_normal(n), 300, 7000) * np.exp(-tt / 0.03)
+    boom = np.sin(2 * np.pi * (50 + 80 * np.exp(-tt / 0.02)) * tt) * np.exp(-tt / 0.25)
+    return reverb(crack * 1.2 + boom, 2.5, 1.2, 0.5)
+
+
+def volley(k=6, spread=0.5):
+    x = np.zeros(int((spread + 3) * SR))
+    for i in range(k): place(x, musket() * (0.6 + 0.4 * rng.random()), spread * rng.random())
+    return x
+
+
+def forest(length):
+    n = int(length * SR); tt = t_(n)
+    x = lp(rng.standard_normal(n), 900) * 0.25
+    for k in range(int(length * 0.8)):
+        at = rng.random() * (length - 1); m = int(0.35 * SR); tm = t_(m)
+        f0 = 2400 + 1600 * rng.random()
+        chirp = np.sin(2 * np.pi * np.cumsum(f0 + 600 * np.sin(2 * np.pi * 9 * tm)) / SR) * np.exp(-((tm - 0.12) ** 2) / 0.004)
+        place(x, chirp * 0.25, at)
+    return x * env(n, 2.0, 2.0)
+
+
+def rain(length):
+    n = int(length * SR)
+    x = bp(rng.standard_normal(n), 800, 8000) * 0.5 + lp(rng.standard_normal(n), 300) * 0.4
+    for k in range(int(length * 20)): place(x, bp(rng.standard_normal(200), 2000, 9000) * 0.6, rng.random() * length)
+    return x * env(n, 1.5, 2.0)
+
+
+def thunder():
+    n = int(5 * SR); tt = t_(n)
+    return reverb(lp(rng.standard_normal(n), 200) * np.exp(-tt / 1.6) * (1 + 0.6 * np.sin(2 * np.pi * 3 * tt)), 3, 1.6, 0.3)
+
+
+def stinger():
+    n = int(3.0 * SR); tt = t_(n)
+    return reverb(kick(1.0)[: n] if False else np.concatenate([kick(1.0), np.zeros(n - int(0.4 * SR))]) + strings([38, 45, 50], 3.0, 900) * 0.6, 3, 1.5, 0.4)
+
+
+def whoosh(length=1.4, f0=150, f1=2500):
+    n = int(length * SR); x = rng.standard_normal(n); out = np.zeros(n)
+    for b in range(40):
+        i0, i1 = b * n // 40, (b + 1) * n // 40
+        fc = f0 * (f1 / f0) ** (b / 40)
+        out[i0:i1] = bp(x[i0:i1], max(30, fc * 0.6), min(20000, fc * 1.5))
+    return out * np.sin(np.pi * t_(n) / length) ** 2
+
+
+def save(name, x):
+    x = x / (np.abs(x).max() + 1e-9) * 0.7
+    sf.write(OUT / name, x.astype(np.float32), SR, subtype="PCM_16")
+
+
+
+
+def fire(length=6.0):
+    n = int(length * SR); x = lp(rng.standard_normal(n), 500) * 0.35
+    for k in range(int(length * 30)):
+        m = int(0.012 * SR); place(x, bp(rng.standard_normal(m), 1500, 8000) * np.exp(-t_(m) / 0.003) * (0.3 + rng.random()), rng.random() * length)
+    return x * env(n, 0.6, 1.2)
+
+
+def pop():
+    m = int(0.12 * SR); tm = t_(m)
+    return np.sin(2 * np.pi * (300 + 500 * np.exp(-tm / 0.01)) * tm) * np.exp(-tm / 0.03) + bp(rng.standard_normal(m), 2000, 6000) * np.exp(-tm / 0.01) * 0.3
+
+
+def marker(length=0.45):
+    n = int(length * SR); tm = t_(n)
+    return bp(rng.standard_normal(n), 2500, 6000) * (0.6 + 0.4 * np.sin(2 * np.pi * 14 * tm)) * env(n, 0.03, 0.1)
+
+
+def stamp():
+    m = int(0.6 * SR); tm = t_(m)
+    return np.sin(2 * np.pi * (70 + 60 * np.exp(-tm / 0.02)) * tm) * np.exp(-tm / 0.12) + bp(rng.standard_normal(m), 300, 3000) * np.exp(-tm / 0.02) * 0.6
+
+
+def tick():
+    m = int(0.03 * SR); return bp(rng.standard_normal(m), 3000, 9000) * np.exp(-t_(m) / 0.004)
+
+
+def ticks(length=1.2, rate=18):
+    x = np.zeros(int(length * SR))
+    for k in range(int(length * rate)): place(x, tick(), k / rate, 0.5 + 0.5 * k / (length * rate))
+    return x
+
+
+def wind(length=7.0):
+    n = int(length * SR); tm = t_(n); x = rng.standard_normal(n)
+    sweep = 450 + 220 * np.sin(2 * np.pi * 0.7 * tm) + 120 * np.sin(2 * np.pi * 2.3 * tm)
+    out = np.zeros(n)
+    for b in range(70):
+        i0, i1 = b * n // 70, (b + 1) * n // 70
+        fc = float(sweep[(i0 + i1) // 2]); out[i0:i1] = bp(x[i0:i1], fc * 0.5, fc * 1.6)
+    return (out + lp(rng.standard_normal(n), 90) * 0.8) * env(n, 1.0, 1.5)
+
+
+def clock(length=4.0):
+    x = np.zeros(int(length * SR))
+    for k in range(int(length * 2)): place(x, tick() * 1.5, k * 0.5)
+    return x
+
+
+def bell():
+    m = int(1.2 * SR); tm = t_(m)
+    return sum(np.sin(2 * np.pi * f0 * tm) * np.exp(-tm * d) * g for f0, d, g in ((2100, 5, 1), (2650, 7, .6), (4200, 9, .3)))
+
+
+def hiss(length=1.4):
+    n = int(length * SR); out = np.zeros(n); x = rng.standard_normal(n)
+    for b in range(30):
+        i0, i1 = b * n // 30, (b + 1) * n // 30; fc = 1500 + 4000 * b / 30
+        out[i0:i1] = bp(x[i0:i1], fc * 0.6, min(18000, fc * 1.4))
+    return out * env(n, 0.15, 0.25)
+
+
+def morse(code="-.-. --.- -.. . ...- ..--- ...-- .-. -.. ...-- -....", unit=0.06):
+    seq = []
+    for ch in code:
+        if ch == '.': seq += [(1, 1), (0, 1)]
+        elif ch == '-': seq += [(1, 3), (0, 1)]
+        else: seq += [(0, 3)]
+    x = np.zeros(int(sum(d for _, d in seq) * unit * SR) + SR // 10); t0 = 0
+    for on, d in seq:
+        m = int(d * unit * SR)
+        if on: x[t0:t0 + m] += np.sin(2 * np.pi * 720 * t_(m)) * env(m, 0.004, 0.004)
+        t0 += m
+    return x
+
+
+def rumble(length=4.0):
+    n = int(length * SR); tm = t_(n)
+    eng = lp(rng.standard_normal(n), 120) * (1 + 0.5 * np.sin(2 * np.pi * 9 * tm)) + np.sin(2 * np.pi * 38 * tm) * 0.4
+    clank = np.zeros(n)
+    for k in range(int(length * 7)): place(clank, bp(rng.standard_normal(1200), 800, 3000) * np.exp(-t_(1200) / 0.01), k / 7 + 0.02 * rng.random(), 0.5)
+    return bp(eng + clank, 60, 3500) * env(n, 0.4, 0.8)
+
+
+def cannon():
+    n = int(3.0 * SR); tt = t_(n)
+    boom = np.sin(2 * np.pi * (35 + 60 * np.exp(-tt / 0.04)) * tt) * np.exp(-tt / 0.6)
+    crack = bp(rng.standard_normal(n), 200, 5000) * np.exp(-tt / 0.05)
+    return reverb(boom + crack * 0.8, 3, 1.6, 0.5)
+
+
+def gallop(length=6.0):
+    x = np.zeros(int(length * SR)); tt = 0.0
+    while tt < length - 0.3:
+        for d in (0, 0.09, 0.2):
+            m = int(0.06 * SR); place(x, lp(rng.standard_normal(m), 400) * np.exp(-t_(m) / 0.015) * 0.8, tt + d)
+        tt += 0.42
+    return x * env(len(x), 1.0, 1.5)
+
+
+def ice(length=3.0):
+    n = int(length * SR); x = np.zeros(n)
+    for k in range(25):
+        m = int(0.02 * SR); place(x, bp(rng.standard_normal(m), 2000, 9000) * np.exp(-t_(m) / 0.004) * rng.random(), rng.random() * length)
+    return x + lp(rng.standard_normal(n), 300) * 0.3 * env(n, 0.5, 1.0)
+
+
+def gavel():
+    out = np.zeros(int(1.2 * SR))
+    for k, g in ((0, 1.0), (0.32, 0.8)):
+        m = int(0.25 * SR); tm = t_(m)
+        hit = (np.sin(2 * np.pi * 180 * tm) * 0.8 + np.sin(2 * np.pi * 410 * tm) * 0.4) * np.exp(-tm / 0.05) + bp(rng.standard_normal(m), 600, 3500) * np.exp(-tm / 0.012)
+        place(out, hit * g, k)
+    return reverb(out, 1.6, 1.0, 0.4)
+
+
+def murmur(length=8.0):
+    n = int(length * SR); x = np.zeros(n)
+    for v in range(10):
+        s = bp(rng.standard_normal(n), 250 + 40 * v, 900 + 60 * v) * (0.6 + 0.4 * np.sin(2 * np.pi * (0.4 + 0.13 * v) * t_(n) + v))
+        x += s
+    return x * 0.25 * env(n, 1.0, 1.5)
+
+
+def bugle():
+    out = np.zeros(int(2.6 * SR))
+    for k, (m, d) in enumerate([(67, 0.18), (72, 0.18), (76, 0.18), (79, 0.7)]):
+        place(out, brass([m], d + 0.15, 2400), sum(x[1] for x in [(67, 0.18), (72, 0.18), (76, 0.18), (79, 0.7)][:k]) * 1.1, 0.9)
+    return reverb(out, 2.5, 1.4, 0.5)
+
+
+def gavel():
+    out = np.zeros(int(1.2 * SR))
+    for k, g in ((0, 1.0), (0.32, 0.8)):
+        m = int(0.25 * SR); tm = t_(m)
+        hit = (np.sin(2 * np.pi * 180 * tm) * 0.8 + np.sin(2 * np.pi * 410 * tm) * 0.4) * np.exp(-tm / 0.05) + bp(rng.standard_normal(m), 600, 3500) * np.exp(-tm / 0.012)
+        place(out, hit * g, k)
+    return reverb(out, 1.6, 1.0, 0.4)
+
+
+def murmur(length=8.0):
+    n = int(length * SR); x = np.zeros(n)
+    for v in range(10):
+        s = bp(rng.standard_normal(n), 250 + 40 * v, 900 + 60 * v) * (0.6 + 0.4 * np.sin(2 * np.pi * (0.4 + 0.13 * v) * t_(n) + v))
+        x += s
+    return x * 0.25 * env(n, 1.0, 1.5)
+
+
+def bugle():
+    out = np.zeros(int(2.6 * SR))
+    for k, (m, d) in enumerate([(67, 0.18), (72, 0.18), (76, 0.18), (79, 0.7)]):
+        place(out, brass([m], d + 0.15, 2400), sum(x[1] for x in [(67, 0.18), (72, 0.18), (76, 0.18), (79, 0.7)][:k]) * 1.1, 0.9)
+    return reverb(out, 2.5, 1.4, 0.5)
+
+
+def dig(length=3.0):
+    x = np.zeros(int(length * SR))
+    for k in range(int(length * 1.6)):
+        m = int(0.18 * SR); tm = t_(m)
+        hit = lp(rng.standard_normal(m), 900) * np.exp(-tm / 0.04) + bp(rng.standard_normal(m), 1500, 5000) * np.exp(-tm / 0.015) * 0.4
+        place(x, hit * (0.7 + 0.3 * rng.random()), k / 1.6 + 0.05 * rng.random())
+    return reverb(x, 1.5, 1.0, 0.3)
+
+
+def creak(length=1.2):
+    n = int(length * SR); tm = t_(n)
+    f0 = 140 + 60 * np.sin(2 * np.pi * 0.8 * tm)
+    saw = (np.cumsum(f0) / SR) % 1.0 - 0.5
+    grit = (rng.random(n) < 0.004) * 1.0
+    return bp(saw + grit * 2, 300, 3000) * env(n, 0.05, 0.4) * 0.7
+
+
+def explosion():
+    n = int(3.5 * SR); tm = t_(n)
+    boom = np.sin(2 * np.pi * (30 + 70 * np.exp(-tm / 0.05)) * tm) * np.exp(-tm / 0.9)
+    crack = bp(rng.standard_normal(n), 300, 6000) * np.exp(-tm / 0.08)
+    rumble = lp(rng.standard_normal(n), 140) * np.exp(-tm / 1.4) * 1.5
+    return reverb(boom + crack * 0.9 + rumble, 3.0, 1.6, 0.45)
+
+
+def plane_flyby(length=4.0):
+    n = int(length * SR); tm = t_(n)
+    f0 = 90 + 30 * np.tanh((tm - length / 2) * 1.5) * -1
+    eng = np.sin(2 * np.pi * np.cumsum(f0) / SR) + 0.5 * np.sin(4 * np.pi * np.cumsum(f0) / SR)
+    noise = bp(rng.standard_normal(n), 200, 2000) * 0.6
+    amp = np.exp(-((tm - length / 2) ** 2) / 0.9)
+    return (eng * 0.6 + noise) * amp
+
+
+def waves(length=8.0):
+    n = int(length * SR); tm = t_(n)
+    sw = lp(rng.standard_normal(n), 900) * (0.55 + 0.45 * np.sin(2 * np.pi * tm / 3.1) ** 2)
+    return sw * np.minimum(1, tm / 0.8) * np.minimum(1, (length - tm) / 1.0)
+
+
+def splash():
+    n = int(2.5 * SR); tm = t_(n)
+    return (bp(rng.standard_normal(n), 300, 5000) * np.exp(-tm / 0.35) + lp(rng.standard_normal(n), 300) * np.exp(-tm / 0.8)) * 0.9
+
+
+def arrow_sfx():
+    n = int(0.9 * SR); tm = t_(n)
+    swish = bp(rng.standard_normal(n), 1500, 7000) * np.exp(-((tm - 0.3) ** 2) / 0.01) * 0.8
+    thud = lp(rng.standard_normal(n), 300) * np.exp(-np.maximum(0, tm - 0.55) / 0.05) * (tm > 0.55) * 1.4
+    return swish + thud
+
+
+def bowstring():
+    n = int(0.6 * SR); tm = t_(n)
+    return np.sin(2 * np.pi * 95 * tm) * np.exp(-tm / 0.12) * 0.8 + bp(rng.standard_normal(n), 800, 3000) * np.exp(-tm / 0.03) * 0.5
+
+
+def blip(n=3, gap=0.9):
+    """Radar return pings: short sine chirps with a long tail."""
+    out = np.zeros(int((n * gap + 1.5) * SR))
+    for k in range(n):
+        m = int(0.35 * SR); tm = t_(m)
+        x = np.sin(2 * np.pi * 1180 * tm) * np.exp(-tm / 0.07)
+        i = int(k * gap * SR); out[i:i + m] += x
+    return reverb(out / (np.abs(out).max() + 1e-9), 1.2, 1.6, 0.3)
+
+
+def ring(length=2.4):
+    """1940s field-telephone ring: two bells at ~20 Hz tremolo."""
+    tm = t_(int(length * SR))
+    x = (np.sin(2 * np.pi * 950 * tm) + 0.6 * np.sin(2 * np.pi * 1420 * tm)) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 20 * tm)))
+    gate = ((tm % 1.2) < 0.8).astype(float)
+    return x * gate * np.exp(-tm / 3) * 0.6
+
+
+def mg_burst(length=0.9, rate=13.0):
+    """.50-cal machine-gun burst: rapid sharp cracks with a short tail."""
+    n = int((length + 0.6) * SR); out = np.zeros(n)
+    for k in range(int(length * rate)):
+        m = int(0.09 * SR); tm = t_(m)
+        crack = bp(rng.standard_normal(m), 400, 6000) * np.exp(-tm / 0.012) + 0.6 * np.sin(2 * np.pi * 90 * tm) * np.exp(-tm / 0.03)
+        i = int(k / rate * SR); j = min(n, i + m); out[i:j] += crack[: j - i] * (0.8 + 0.2 * rng.random())
+    return reverb(out / (np.abs(out).max() + 1e-9), 0.8, 2.0, 0.2)
+
+
+def engine(length=6.0):
+    """Radial-engine drone: low rumble with a propeller beat."""
+    tm = t_(int(length * SR))
+    x = 0.6 * np.sin(2 * np.pi * 62 * tm) * (0.7 + 0.3 * np.sin(2 * np.pi * 18 * tm)) + 0.3 * bp(rng.standard_normal(len(tm)), 60, 400)
+    return x / (np.abs(x).max() + 1e-9) * 0.8
+
+
+def main():
+    """Sound effects plus the original score (public/assets/music/score.wav, encoded by scripts/make-score.sh)."""
+    files = {"paper.wav": paper(), "impact.wav": impact(), "whoosh.wav": whoosh(0.8, 200, 3000), "stamp.wav": stamp(),
+             "ticks.wav": ticks(1.0, 14), "wind.wav": wind(6.0), "rumble.wav": rumble(6.0), "musket.wav": musket(), "drum.wav": reverb(war_drum(), 2.5, 1.2, 0.3) / 1.4}
+    for k, v in files.items():
+        save(k, v)
+    mus = score(); mus = mus / (np.abs(mus).max() + 1e-9) * 0.9
+    sf.write(MUS / "score.wav", np.stack([mus, mus], 1).astype(np.float32), SR)
+    w = word_t
+    # v2: war-heavy sound design under the creator's War Trailer track (musket volleys, war drums, impacts)
+    cues = [("rumble.wav", 0.0, 0.4), ("drum.wav", 0.0, 0.55), ("whoosh.wav", w(1, "napoleons") - 0.3, 0.3), ("musket.wav", w(1, "revolver"), 0.35),
+            ("drum.wav", w(1, "40") - 0.1, 0.6), ("rumble.wav", w(1, "running"), 0.45),
+            ("whoosh.wav", S[2], 0.3), ("stamp.wav", w(2, "only"), 0.35),
+            ("whoosh.wav", S[3], 0.3), ("musket.wav", w(3, "loses"), 0.3), ("impact.wav", w(3, "throne"), 0.45), ("whoosh.wav", w(3, "flees"), 0.3),
+            ("whoosh.wav", S[4], 0.25), ("stamp.wav", w(4, "iv"), 0.45), ("ticks.wav", w(4, "woolwich"), 0.2),
+            ("drum.wav", S[5] + 0.1, 0.5), ("stamp.wav", w(5, "invades"), 0.35), ("whoosh.wav", w(5, "mother") - 0.2, 0.25),
+            ("wind.wav", S[6], 0.35), ("ticks.wav", w(6, "patrol"), 0.2), ("stamp.wav", w(6, "lookout"), 0.45),
+            ("musket.wav", w(7, "fire") - 0.15, 0.6), ("musket.wav", w(7, "fire") + 0.15, 0.5), ("musket.wav", w(7, "fire") + 0.45, 0.45), ("drum.wav", w(7, "40"), 0.5),
+            ("whoosh.wav", w(7, "horse") - 0.2, 0.35), ("rumble.wav", w(7, "bolts"), 0.45), ("impact.wav", w(7, "tears"), 0.5),
+            ("impact.wav", w(8, "tramples"), 0.45), ("musket.wav", w(8, "five"), 0.45), ("musket.wav", w(8, "five") + 0.3, 0.4), ("musket.wav", w(8, "shots"), 0.4),
+            ("musket.wav", w(8, "shots") + 0.25, 0.35), ("musket.wav", w(8, "all"), 0.35), ("stamp.wav", w(8, "miss"), 0.45),
+            ("impact.wav", w(9, "spear"), 0.55), ("drum.wav", w(9, "fights"), 0.5), ("impact.wav", w(9, "down"), 0.55), ("rumble.wav", w(9, "down"), 0.45),
+            ("drum.wav", w(10, "18"), 0.55), ("ticks.wav", w(10, "18") - 0.3, 0.25), ("whoosh.wav", w(10, "lion"), 0.25), ("impact.wav", w(10, "stabs"), 0.4),
+            ("wind.wav", S[11], 0.3), ("stamp.wav", w(11, "courtmartialled"), 0.5),
+            ("whoosh.wav", S[12], 0.25), ("paper.wav", w(12, "locket"), 0.3),
+            ("drum.wav", w(13, "23"), 0.5), ("whoosh.wav", w(13, "known") - 0.3, 0.3), ("rumble.wav", w(13, "killed"), 0.4)]
+    cues = [c for c in cues if c[2] > 0]
+    (ROOT / "src" / "data" / "sfx-cues.json").write_text(json.dumps([{"file": f, "at": round(a, 3), "volume": v} for f, a, v in cues], indent=1))
+    print("sfx", len(files), "cues", len(cues), "+ original score.wav")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,86 @@
+{
+ "l_fdr": {
+  "file": "l_fdr.jpg",
+  "credit": "ROOSEVELT SIGNS THE LEND-LEASE ACT, 11 MARCH 1941 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "l_llfood": {
+  "file": "l_llfood.jpg",
+  "credit": "LEND-LEASE FOOD FROM AMERICA, LONDON, 1941 · MINISTRY OF INFORMATION / IWM",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "l_piccadilly": {
+  "file": "l_piccadilly.jpg",
+  "credit": "VJ DAY CELEBRATIONS, PICCADILLY CIRCUS, LONDON, 1945 · MINISTRY OF INFORMATION / IWM",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "l_guns": {
+  "file": "l_guns.jpg",
+  "credit": "LEND-LEASE MACHINE GUNS ARRIVE IN BRITAIN, c.1941 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "l_keynes": {
+  "file": "l_keynes.jpg",
+  "credit": "JOHN MAYNARD KEYNES, 1929 · PUBLIC DOMAIN",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "l_bretton": {
+  "file": "l_bretton.jpg",
+  "credit": "THE BRETTON WOODS CONFERENCE, 1944 · ARCHIVES NEW ZEALAND / CC BY-SA 2.0",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "l_ration": {
+  "file": "l_ration.jpg",
+  "credit": "A BRITISH SHOPKEEPER CANCELS RATION COUPONS, 1943 · U.S. OFFICE OF WAR INFORMATION",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "l_timessq": {
+  "file": "l_timessq.jpg",
+  "credit": "V-J DAY, TIMES SQUARE, NEW YORK, 14 AUG 1945 · NEW YORK WORLD-TELEGRAM / LIBRARY OF CONGRESS",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "l_truman": {
+  "file": "l_truman.jpg",
+  "credit": "TRUMAN ANNOUNCES JAPAN'S SURRENDER, 14 AUG 1945 · ABBIE ROWE / NARA",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "l_white": {
+  "file": "l_white.jpg",
+  "credit": "HARRY DEXTER WHITE AND KEYNES (RIGHT), 1946 · INTERNATIONAL MONETARY FUND",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ },
+ "l_rationbook": {
+  "file": "l_rationbook.jpg",
+  "credit": "A CHILD'S RATION BOOK, BRITAIN · THE NATIONAL ARCHIVES UK",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL DOCUMENT"
+ },
+ "l_attlee": {
+  "file": "l_attlee.jpg",
+  "credit": "PRIME MINISTER CLEMENT ATTLEE WITH KING GEORGE VI, JULY 1945 · BRITISH GOVERNMENT / IWM",
+  "fx": 0.5,
+  "fy": 0.5,
+  "kind": "REAL PHOTO"
+ }
+}
