@@ -1,0 +1,1 @@
+{ "name": "gurez-3d", "private": true, "version": "1.0.0", "type": "module", "scripts": { "render": "node scripts/render.mjs final" }, "dependencies": { "three": "^0.188.0" } }
